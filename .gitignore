@@ -1,0 +1,41 @@
+# Dependencies / build
+node_modules/
+target/
+dist/
+build/
+*.tsbuildinfo
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+
+# Logs / temp
+*.log
+tmp/
+.tmp/
+coverage/
+
+# Tauri
+apps/manager/src-tauri/target/
+apps/manager/src-tauri/gen/
+
+# .NET
+runtime/**/bin/
+runtime/**/obj/
+*.user
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# Game data / local dumps
+game/
+dump/
+*.bundle
+*.assets
+*.resS

@@ -1,0 +1,33 @@
+{
+  "name": "munchkin-multilang-dx-mods",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Munchkin Multilang — fan translation tooling, manager and runtime for Munchkin Digital",
+  "license": "MIT",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "lint": "oxlint apps packages",
+    "lint:fix": "oxlint --fix apps packages",
+    "typecheck": "tsc -b",
+    "test": "vitest run",
+    "build": "npm run build -w @munchkin-multilang/core && npm run build -w @munchkin-multilang/manager",
+    "dev:manager": "npm --workspace @munchkin-multilang/manager run dev",
+    "tauri": "npm --workspace @munchkin-multilang/manager run tauri",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "oxlint": "^1.97.0",
+    "prettier": "^3.10.2",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

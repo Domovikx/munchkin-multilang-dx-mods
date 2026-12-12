@@ -1,0 +1,31 @@
+# Content License / Лицензия на контент
+
+## Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)
+
+Our **translation, translation data and glossary** are licensed under CC BY-NC 4.0.
+
+- Legal code: <https://creativecommons.org/licenses/by-nc/4.0/legalcode>
+- Human-readable summary: <https://creativecommons.org/licenses/by-nc/4.0/>
+
+You are free to share and adapt our translation for non-commercial purposes, provided you give
+appropriate credit, link to the license, and indicate changes.
+
+## Scope / Границы
+
+This license covers **only our contribution**: translation choices, glossary, our UI strings,
+and the compiled `key=translation` tables.
+
+It does **not** cover the original game text, characters, story, art, audio, fonts or trademarks.
+Those rights belong to Dire Wolf Digital and Steve Jackson Games. The original English text is
+included in development PO files only as a necessary carrier for translation; it is not licensed
+by us and is not shipped in release data.
+
+## No warranty / Без гарантий
+
+The content is provided "as is", without warranties of any kind. The authors are not liable for
+any damages arising from its use. See the full CC BY-NC 4.0 legal code for the binding terms.
+
+---
+
+**Rights holders:** if you believe this material infringes your rights, open an issue in this
+repository or contact the maintainer. We will remove the material on the first request.

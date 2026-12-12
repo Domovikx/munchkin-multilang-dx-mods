@@ -1,0 +1,63 @@
+# Munchkin Multilang — правила проекта
+
+Фан-перевод **Munchkin Digital** (Steam 1722860) и DLC. Неофициальная работа; права на игру —
+у Dire Wolf Digital и Steve Jackson Games. См. `NOTICE-FANWORK.md`, `EULA-RISK.md`.
+
+## Где что живёт
+
+- `docs/` — ресёрч, БТ, нейминг, лицензии, системный анализ. Источник требований.
+- `specs/` — SDD-спеки: один контракт = один файл; статусы `DRAFT → APPROVED → IMPLEMENTING → DONE`.
+- `crates/mlx-l10n` — Rust-ядро: таблицы `key=value`, merge, QA.
+- `crates/mlx-cli` — CLI пайплайна.
+- `packages/core` — TS-типы и константы (языки, статусы, манифест).
+- `apps/manager` — Tauri 2 + React менеджер установки/обновления.
+- `runtime/MunchkinMultilang` — C# BepInEx 6 IL2CPP плагин (единственный C#; вынужденно).
+- `po/` — PO-хаб; в релиз не входит.
+- `dist/` — артефакты сборки (не коммитить).
+
+## Стек
+
+- **TypeScript + Rust + Tauri 2 + React** — продукт и тулзы.
+- **C#** — только runtime-плагин BepInEx/Harmony; не тащить C# в остальное.
+- Новый код — `.ts`/`.mts`/`.tsx`/`.rs`; без новых Python/PS1 в продукте.
+- Извлечение ассетов — dev-only (UnityPy/AssetRipper); не входит в релиз.
+
+## Команды
+
+```bash
+npm install
+npm run typecheck
+npm test
+npm run lint
+cargo test --workspace
+cargo run -p mlx-cli -- --help
+npm run dev:manager
+```
+
+## Правила
+
+- **KISS → DRY → YAGNI.** Сначала простая вещь под реальную задачу; абстракция — после второго
+  случая. Не строить «на вырост».
+- **Один источник истины.** Требования — `docs/` + `specs/`; не дублировать в README.
+- **Приёмка проверяема.** «Работает» — не критерий; нужна команда/тест/скрин/счётчик.
+- **Файлы игры не менять.** Только `BepInEx/`, `winhttp.dll`, `doorstop_config.ini`,
+  `BepInEx/plugins/MunchkinMultilang/`; ничего в `Munchkin_Data/`.
+- **Никаких игровых ассетов/шрифтов в релизе.** Релизные данные — `key=translation`.
+- **Лицензии едут в архив.** `LICENSE`, `LICENSE-CONTENT`, `NOTICE-FANWORK`,
+  `THIRD-PARTY-NOTICES`, `LICENSES/`, `CREDITS`, `SOURCE-OFFER`.
+- **Без платного доступа.** Донаты — только добровольные.
+- **Не коммитить без явной просьбы человека.** Коммит/пуш — отдельное разрешение.
+- **Перед релизом:** `cargo fmt`, `cargo clippy`, `npm run lint`, `npm run typecheck`, `npm test`,
+  E2E на живой игре, проверка архива, юридический чек-лист.
+
+## Юридический статус
+
+EULA/ToS Dire Wolf запрещают модификацию и перевод; политика SJG не разрешает использовать текст
+без разрешения. Проект — серая зона, не «разрешено». Решение о публикации принимает владелец;
+`EULA-RISK.md` — внутренний документ, не для игроков. Takedown — по первому требованию.
+
+## Ссылки
+
+- `docs/05-sa.md` — архитектура MVP.
+- `specs/2026-12-12-munchkin-multilang-mvp.md` — контракт MVP.
+- `docs/01-research.md` — факты и источники.
