@@ -4,6 +4,9 @@ Unofficial, free, multi-language fan translation for **Munchkin Digital** (Steam
 
 > **Status: SCAFFOLD / MVP SPEC DRAFT.** The repository is initialized, the BRD/research/license are migrated, and the SDD spec + system analysis are drafted. The runtime plugin, manager and translation pipeline are not implemented yet.
 
+- **Repository:** `Domovikx/munchkin-multilang-dx-mods` (private until the legal/release review)
+- **Incubator task:** `indie-ops/tasks/2026-12-12-munchkin-digital-localization.md` (DONE)
+
 - **Game:** Munchkin Digital (Dire Wolf, under license from Steve Jackson Games)
 - **Steam:** <https://store.steampowered.com/app/1722860/Munchkin_Digital/>
 - **DLC in scope:** Unnatural Axe, Clerical Errors, Pixels & Paper Promos, Pathfinder
