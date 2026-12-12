@@ -85,8 +85,10 @@
 - **P0 — hook/CDN:** на buildid `22202510` hook `TextAsset.text` применяет ru-строки и с сетью, и
   без; лог `locale=ru_RU applied=N/M`. Если CDN-версия не перехватывается — остановиться и
   пересмотреть архитектуру, не править `game.cfg` в MVP.
-- **P1 — шрифты:** кириллица рендерится без «тофу» через `LiberationSans SDF - Fallback`; если
-  нет — спайк своего OFL `TMP_FontAsset` и fallback-цепочки (см. СА).
+- **P1 — шрифты:** RU рендерится без «тофу»; фактическая цепочка Caslon → Noto JP даёт Thin,
+  поэтому спайк: добавить игровой `LiberationSans SDF - Fallback` в `TMP_Settings.fallbackFontAssets`
+  перед Noto (RU/PL/CS). Если `Resources.Load`/Addressables не сработает — свой OFL
+  `TMP_FontAsset`. PL/CS — диакритика; ZH/KO — отдельные гейты и OFL Noto SC/KR; TR покрыт Caslon.
 - **P2 — Steam verify:** после «Проверить целостность» мод работает или восстанавливается
   документированной командой; `winhttp.dll` не удалён.
 - **P3 — DLC:** база + все 4 DLC доступны для теста; если DLC не куплены — зафиксировать

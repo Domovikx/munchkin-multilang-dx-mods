@@ -31,7 +31,7 @@
 
 use crate::{QaIssue, Table, qa_table};
 use serde::{Deserialize, Serialize};
-use std::collections::HashMap;
+use std::collections::{HashMap, HashSet};
 use std::fmt;
 
 #[derive(Debug, Clone, Default, PartialEq, Eq)]
@@ -640,6 +640,21 @@ pub fn qa_po_present(pot: &str, po: &str) -> Result<Vec<QaIssue>, PoError> {
         }
     }
     Ok(qa_table(&base, &translation))
+}
+
+/// Drop `untranslated` issues for exact keys that are allowed to stay identical
+/// (brands, proper names, markup-only strings). Load the list from
+/// `po/qa-allowlist.txt`.
+pub fn filter_untranslated_allowlist(
+    issues: Vec<QaIssue>,
+    allowed_keys: &HashSet<String>,
+) -> Vec<QaIssue> {
+    issues
+        .into_iter()
+        .filter(|issue| {
+            !(issue.class == crate::QaClass::Untranslated && allowed_keys.contains(&issue.key))
+        })
+        .collect()
 }
 
 #[derive(Debug, Clone, Copy, Default, PartialEq, Eq, Serialize)]

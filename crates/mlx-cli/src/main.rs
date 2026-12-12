@@ -1,7 +1,9 @@
 use mlx_l10n::po::{
-    Categories, po_compile, po_init, po_stats, pot_from_table, qa_po, qa_po_present,
+    Categories, filter_untranslated_allowlist, po_compile, po_init, po_stats, pot_from_table,
+    qa_po, qa_po_present,
 };
 use mlx_l10n::{Table, merge, qa_table};
+use std::collections::HashSet;
 use std::path::{Path, PathBuf};
 use std::process::ExitCode;
 
@@ -104,12 +106,23 @@ fn run() -> Result<ExitCode, String> {
             let po = std::fs::read_to_string(po_path)
                 .map_err(|error| format!("cannot read {po_path}: {error}"))?;
             let present_only = args.iter().any(|arg| arg == "--present-only");
-            let issues = if present_only {
+            let mut issues = if present_only {
                 qa_po_present(&pot, &po)
             } else {
                 qa_po(&pot, &po)
             }
             .map_err(|error| format!("{po_path}: {error}"))?;
+            if let Some(allowlist_path) = flag(&args, "--allowlist") {
+                let text = std::fs::read_to_string(allowlist_path)
+                    .map_err(|error| format!("cannot read {allowlist_path}: {error}"))?;
+                let allowed: HashSet<String> = text
+                    .lines()
+                    .map(str::trim)
+                    .filter(|line| !line.is_empty() && !line.starts_with('#'))
+                    .map(ToOwned::to_owned)
+                    .collect();
+                issues = filter_untranslated_allowlist(issues, &allowed);
+            }
             let _ = print_json(&issues)?;
             exit_for_issues(&issues)
         }
@@ -176,7 +189,7 @@ fn print_help() {
            mlx-cli pot <en_table> [--categories <json>] --out <pot>\n\
            mlx-cli po-init <pot> --lang <lang> --out <po>\n\
            mlx-cli po-compile <po> --base <en_table> --out <txt>\n\
-           mlx-cli po-qa <pot> <po> [--present-only]\n\
+           mlx-cli po-qa <pot> <po> [--present-only] [--allowlist <file>]\n\
            mlx-cli po-stats <po>\n\
            mlx-cli --help\n\
          \n\

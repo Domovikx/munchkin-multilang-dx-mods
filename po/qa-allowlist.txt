@@ -1,0 +1,7 @@
+# Keys where msgstr == msgid is allowed (brands, proper names, markup-only).
+# Exact `msgctxt` values, one per line. Comments and blank lines are ignored.
+set.name.pathfinder
+store.product.pathfinder.name
+playonline.joinedplayer.label
+kin.pathfinder.header
+kin.tooltip.expansion.pathfinder

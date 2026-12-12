@@ -45,9 +45,10 @@ uncertain lines: key — why
 After filling the batch, run (when available):
 
 ```bash
-cargo run -q -p mlx-cli -- po-qa po/template.pot po/batches/<batch>.po --present-only
+cargo run -q -p mlx-cli -- po-qa po/template.pot po/batches/<batch>.po --present-only --allowlist po/qa-allowlist.txt
 ```
 
 `--present-only` checks only entries in the batch, so other batches are not reported as missing.
+`--allowlist` permits brand/proper-name strings to stay identical.
 If `po-qa` is not available yet, do a manual check and report; the merge/QA step will run it.
 Do not commit; the orchestrator commits after merge and QA.

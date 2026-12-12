@@ -28,9 +28,16 @@ if (!fs.existsSync(potPath)) {
 }
 
 const source = fs.readFileSync(potPath, "utf8").replace(/\r\n/g, "\n");
-const blocks = source.split(/\n\s*\n/).map((block) => block.trim()).filter(Boolean);
-const header = blocks.find((block) => /^msgid ""$/m.test(block) && /^msgstr ""$/m.test(block));
-const entries = blocks.filter((block) => block !== header && /^msgctxt /m.test(block));
+const blocks = source
+  .split(/\n\s*\n/)
+  .map((block) => block.trim())
+  .filter(Boolean);
+const header = blocks.find(
+  (block) => /^msgid ""$/m.test(block) && /^msgstr ""$/m.test(block),
+);
+const entries = blocks.filter(
+  (block) => block !== header && /^msgctxt /m.test(block),
+);
 
 function field(block, name) {
   const escaped = name.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
@@ -68,17 +75,31 @@ function pick(entry) {
 
   if (key.startsWith("eula.") || category === "eula") return null;
 
-  if (category === "cards" || /^(base|unnaturalaxe|clericalerrors|pixelsandpaperpromos|pathfinder)\./.test(key)) {
-    if (key.startsWith("base.") || key.startsWith("unnaturalaxe.")) return "ru_cards_a";
+  if (
+    category === "cards" ||
+    /^(base|unnaturalaxe|clericalerrors|pixelsandpaperpromos|pathfinder)\./.test(
+      key,
+    )
+  ) {
+    if (key.startsWith("base.") || key.startsWith("unnaturalaxe."))
+      return "ru_cards_a";
     return "ru_cards_b";
   }
   if (category === "messages" || /^(kin|log|ai|dialogmessages)\./.test(key)) {
     return key.startsWith("kin.") ? "ru_messages_a" : "ru_messages_b";
   }
-  if (category === "tutorial" || category === "rules" || /^(t1|t2|rules)\./.test(key)) {
+  if (
+    category === "tutorial" ||
+    category === "rules" ||
+    /^(t1|t2|rules)\./.test(key)
+  ) {
     return "ru_tutorial_rules";
   }
-  if (category === "ui" || category === "terms" || /^(button|settings|multiplayer|marketing|prompt|card)\./.test(key)) {
+  if (
+    category === "ui" ||
+    category === "terms" ||
+    /^(button|settings|multiplayer|marketing|prompt|card)\./.test(key)
+  ) {
     return "ru_ui";
   }
   return "ru_misc";
@@ -92,14 +113,18 @@ for (const entry of entries) {
   buckets.get(bucket).push(withoutMsgstr(entry));
 }
 
-const headerText = header ?? 'msgid ""\nmsgstr ""\n"Content-Type: text/plain; charset=UTF-8\\n"';
+const headerText =
+  header ?? 'msgid ""\nmsgstr ""\n"Content-Type: text/plain; charset=UTF-8\\n"';
 const summary = [];
 for (const [name, bucketEntries] of [...buckets.entries()].sort()) {
-  const chunks = maxEntries > 0 && bucketEntries.length > maxEntries
-    ? Array.from({ length: Math.ceil(bucketEntries.length / maxEntries) }, (_, index) =>
-        bucketEntries.slice(index * maxEntries, (index + 1) * maxEntries),
-      )
-    : [bucketEntries];
+  const chunks =
+    maxEntries > 0 && bucketEntries.length > maxEntries
+      ? Array.from(
+          { length: Math.ceil(bucketEntries.length / maxEntries) },
+          (_, index) =>
+            bucketEntries.slice(index * maxEntries, (index + 1) * maxEntries),
+        )
+      : [bucketEntries];
 
   chunks.forEach((chunk, index) => {
     const chunkName = chunks.length > 1 ? `${name}_${index + 1}` : name;
@@ -113,5 +138,7 @@ for (const [name, bucketEntries] of [...buckets.entries()].sort()) {
   });
 }
 
-console.log(`POT entries: ${entries.length}; batches: ${buckets.size}; lang: ${lang}`);
+console.log(
+  `POT entries: ${entries.length}; batches: ${buckets.size}; lang: ${lang}`,
+);
 console.log(summary.join("\n"));

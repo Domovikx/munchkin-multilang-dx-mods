@@ -44,6 +44,16 @@ jobs:
         working-directory: apps/manager/src-tauri
       - run: cargo clippy --all-targets -- -D warnings
         working-directory: apps/manager/src-tauri
+      - run: cargo test
+        working-directory: apps/manager/src-tauri
+  runtime-selftest:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 6.0.x
+      - run: dotnet run --project runtime/MunchkinMultilang.SelfTest
   qa:
     runs-on: ubuntu-latest
     steps:

@@ -20,12 +20,11 @@
 - **Целевой набор автора:** 10 языков — `de, es, fr, it, ja, ko, pl, pt, ru, zh`. **MVP — только `ru`**, но архитектура (PO, runtime, manager) обязана поддерживать все языки с первого дня.
 - **Локали игры:** 11 selectable (`en, fr, de, es-ES, tr, it, ja, pl, ru, cs, zh-CN`) + 4 table-only (`ko, pt-PT, uk, zh-TW`). `ko/pt/uk/zh-TW` требуют Locale-инъекции — отдельный спайк, не блокер RU.
 - **Фазы языков:** RU → PL/IT/CS → JA/ZH-CN → KO/PT/UK/ZH-TW (по спросу и силам). Не смешивать языки в одном PO: `po/ru.po`, `po/pl.po`, …
-- **Шрифты:** `CaslonAntique-Bold` не содержит кириллицу и часть диакритики; в игре есть динамический `LiberationSans SDF - Fallback` (кириллица + Latin Extended) и Noto SC/JP/KR для CJK. Проверять на живой игре:
-  - RU — кириллица без «тофу»;
-  - PL/CS/TR — `ą/ć/ę/ł/ń/ś/ź/ż`, `č/ď/ě/ň/ř/š/ť/ů/ž`, `ğ/ı/İ/ş`;
-  - JA/ZH/KO — Noto, без квадратов и обрезания.
-- **Правило:** игровые шрифты не распространяем. Если фолбэка не хватает — только свой OFL-шрифт (fallback-цепочка, не подмена игрового атласа). Для каждого языка — E2E-скриншоты ключевых экранов и проверка глифов.
-- **MVP-гейт P1:** кириллица рендерится; PL/CS/TR проверяются перед соответствующим языком; CJK — перед JA/ZH.
+- **Шрифты (фактическая цепочка):** `CaslonAntique-Bold` (default) → `NotoSansJP SDF` → `NotoSansKR SDF` → `NotoSansSC SDF`. `LiberationSans SDF - Fallback` **не входит** в цепочку Caslon; он подключён только к `LiberationSans SDF` (314 TMP-компонента).
+- **Покрытие:** RU — Noto JP покрывает кириллицу, но Thin; PL/CS — не хватает `ĄąĘęŚśŹźŻż` / `ĎďŘřŤťŮů`; TR/DE/FR/ES/IT/PT — Caslon покрывает; JA — Noto JP достаточно; ZH — JP не знает часть упрощённых, SC static почти пуст; KO — KR static 727 слогов, мало.
+- **MVP-план:** в рантайме добавить игровой `LiberationSans SDF - Fallback` (dynamic, кириллица + Latin Extended) в fallback-цепочку **перед** Noto — закрывает RU/PL/CS без поставки шрифта. Проверить `Resources.Load`/Addressables.
+- **ZH/KO:** нужен свой dynamic OFL `Noto Sans SC/KR` (Regular, не Thin); ZH — SC **перед** JP, иначе японские формы. Игровые шрифты не распространяем; свой — только OFL.
+- **MVP-гейт P1:** RU без «тофу» (Liberation Regular предпочтительнее Thin); PL/CS/TR — диакритика; JA/ZH/KO — отдельные гейты перед соответствующим языком. Для каждого — E2E-скриншоты.
 
 ## Батчи
 

@@ -175,6 +175,29 @@
 - **Внутренние:** `docs/01-research.md` (3 132 ключа, плейсхолдеры, CAPS, DLC), `docs/02-brd.md` (юмор, глоссарий-кандидат), `po/README.md` (PO-хаб).
 - **Вводные владельца:** список терминов цифровой локализации («пакости», «искать проблемы»); подлежит сверке со строками `ru_RU` (см. §11).
 
-## 13. История
+## 13. Термины из батчей (на ревью, применять единообразно)
+
+Эти варианты предложены переводчиками `kin.*`; до финального ревью считаются рабочими, но
+должны использоваться одинаково во всех батчах.
+
+- Siege Engine — «Осадная машина»; Skull Helmet — «Черепной шлем»; Cursed Thingy — «Проклятая штуковина».
+- Blessed Mallet of St. Eeeeeeuuuuuuuwww — «Благословенная кувалда св. Иииииууууу» (шутка-«фу»).
+- Jabberwock — «Бармаглот»; Flying Nose — «Летающий нос»; Cat Girl — «Кошкодевочка».
+- Itching Powder — «Чесоточный порошок»; Wishing Ring — «Кольцо желаний»; The Other Ring — «Другое кольцо».
+- Casting Couch — «Диван для кастинга»; Sugar Rush — «Сахарный припадок»; Sometimes Reliable Amulet — «Иногда надёжный амулет».
+- Duck of Many Things — «Утёнок многих вещей»; Freudian Slippers — «Фрейдистские тапочки»; Pit Bull — «Питбуль»; Stone Golem — «Каменный голем»; Garage Sale — «Гаражная распродажа».
+- Pathfinder factions: Knight of the Eagle — «Рыцарь орла»; Hellknight — «Адский рыцарь»; Red Mantis — «Красный богомол».
+- Item requirements: «Только для клириков» / «Не для клириков» — единый паттерн.
+- `kin.item.bonustext.thumb` (`" +{0}!"`) — «ещё +{0}!», чтобы не было `msgstr == msgid`; проверить бейдж на вёрстке.
+- `GM` — «Мастер»; классовые способности: Resurrection — «Воскрешение», Turning — «Изгнание нежити», Backstabbing — «Удар в спину», Theft — «Кража», Berserking — «Берсерк», Flight Spell — «Заклинание полёта», Charm Spell — «Заклинание обаяния».
+- Усилители: Ancient — «Древний», Baby — «Малыш», Enraged — «Разъярённый», Humongous — «Огромный», Intelligent — «Умный», Mate — «Дружок».
+- Карты (рабочие, сверить с картами Hobby World): MR. BONES — «Мистер Костяк», BULLROG — «Буллрог», SQUIDZILLA — «Кальмардзилла», STONED GOLEM — «Обкуренный голем», SNAILS ON SPEED — «Улитки под кайфом», PLATYCORE — «Платикор», HORNY HELMET — «Рогатый шлем» (двусмысленность EN потеряна; решить отдельно), COTION OF PONFUSION — «Зелье смущения», POLLYMORPH POTION — «Зелье попугайморфа», BUCKLER OF SWASHING — «Баклер лихого маха», BAD-ASS BANDANA — «Отвязная бандана», BIGFOOT — «Снежный человек».
+- Draft — «Драфт»; Wand of Dowsing — «Жезл лозоходца»; Malign Mirror — «Зловещее зеркало»; Ghoulfiends — «Вурдалаки»; Bad Ass — «Плохой осёл»; Pack Rat — «Крыса-барахольщик»; Bobble Head — «Болванчик»; Filthy Rich — «Богач»; Doppleganger — «Двойник»; Dopplegangsters — «Доппельгангстеры»; Tripelgangers — «Триплгангеры»; Aspis Agent — «Агент Асписа»; Reloaded Die — «Перезаряженный кубик».
+- Способности: Stand Fast — «Стоять насмерть»; Murder for Hire — «Убийство на заказ»; Summoning — «Призыв»; Reanimation — «Оживление»; Eidolon — «Эйдолон»; Enthrall — «Очарование»; Illusion — «Иллюзия»; Allegiance Changed! — «Смена стороны!».
+- Jump-In — «вмешаться / вмешательство» (единый термин; `Interfere` — тоже «вмешаться»); Advanced Tutorials — «Продвинутое обучение»; Equip — «Надеть», equipped — «надетые», carried — «несомое»; Configure — «настройка снаряжения»; Gender Neutral — «Пол не важен»; Shrieking Geek — «Визгливый Ботан».
+- Paste Pot — «Банка клея»; Lens — «Линза»; Scepter of Ages — «Скипетр веков»; Sun Orchid Elixir — «Эликсир солнечной орхидеи»; Double Life — «Двойная жизнь»; The Dungeon Casino — «Подземное казино»; Boots of Running Really Fast — «Башмаки очень быстрого бега»; Sandals of Protection — «Сандалии защиты»; Rat on a Stick — «Крыса на палочке»; Nasty Tasting Sports Drink — «Спортивный напиток мерзкого вкуса»; Face Suckers — «Лицососы».
+- Hex — «Сглаз» (не «порча»); Tripelgangers — «Трипельгангеры»; Babies — «малыши»; Turning — «Изгнание нежити» (в коротком UI — «Изгнание»).
+
+## 14. История
 
 - 2026-12-12 — DRAFT: первая версия; официальные термины Hobby World + решения по брендам и CAPS.

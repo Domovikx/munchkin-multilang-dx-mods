@@ -21,9 +21,16 @@ const outPath = get("out", "po/ru.po");
 const dry = args.includes("--dry");
 
 const source = fs.readFileSync(basePath, "utf8").replace(/\r\n/g, "\n");
-const blocks = source.split(/\n\s*\n/).map((block) => block.trim()).filter(Boolean);
-const header = blocks.find((block) => /^msgid ""$/m.test(block) && /^msgstr ""$/m.test(block));
-const entries = blocks.filter((block) => block !== header && /^msgctxt /m.test(block));
+const blocks = source
+  .split(/\n\s*\n/)
+  .map((block) => block.trim())
+  .filter(Boolean);
+const header = blocks.find(
+  (block) => /^msgid ""$/m.test(block) && /^msgstr ""$/m.test(block),
+);
+const entries = blocks.filter(
+  (block) => block !== header && /^msgctxt /m.test(block),
+);
 
 function unescape(value) {
   return value
@@ -81,9 +88,17 @@ function replaceMsgstr(block, value) {
 
 const translations = new Map();
 const conflicts = [];
-for (const file of fs.readdirSync(batchesDir).filter((name) => name.endsWith(".po")).sort()) {
-  const text = fs.readFileSync(path.join(batchesDir, file), "utf8").replace(/\r\n/g, "\n");
-  for (const block of text.split(/\n\s*\n/).map((item) => item.trim()).filter(Boolean)) {
+for (const file of fs
+  .readdirSync(batchesDir)
+  .filter((name) => name.endsWith(".po"))
+  .sort()) {
+  const text = fs
+    .readFileSync(path.join(batchesDir, file), "utf8")
+    .replace(/\r\n/g, "\n");
+  for (const block of text
+    .split(/\n\s*\n/)
+    .map((item) => item.trim())
+    .filter(Boolean)) {
     if (!/^msgctxt /m.test(block)) continue;
     const key = field(block, "msgctxt");
     const value = field(block, "msgstr");
@@ -112,7 +127,8 @@ console.log(`missing: ${entries.length - filled}`);
 console.log(`batch values: ${translations.size}`);
 if (conflicts.length) {
   console.log(`conflicts: ${conflicts.length}`);
-  for (const conflict of conflicts.slice(0, 10)) console.log(JSON.stringify(conflict));
+  for (const conflict of conflicts.slice(0, 10))
+    console.log(JSON.stringify(conflict));
 }
 if (dry) process.exit(0);
 

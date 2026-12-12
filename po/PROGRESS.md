@@ -4,22 +4,22 @@
 - **Target:** `po/ru.po` and `languages/ru.txt`
 - **Rule:** one batch = one file; no direct edits to `po/ru.po` by translators.
 
-| Batch | Entries | Status | Notes |
-| --- | ---: | --- | --- |
-| `ru_cards_a_1` | 280 | pilot | base + Unnatural Axe, part 1 |
-| `ru_cards_a_2` | 266 | pending | base + Unnatural Axe, part 2 |
-| `ru_cards_b_1` | 280 | pending | Clerical/Pixels/Pathfinder, part 1 |
-| `ru_cards_b_2` | 275 | pending | Clerical/Pixels/Pathfinder, part 2 |
-| `ru_messages_a_1` | 280 | pilot | `kin.*`, part 1 |
-| `ru_messages_a_2` | 280 | pending | `kin.*`, part 2 |
-| `ru_messages_a_3` | 179 | pending | `kin.*`, part 3 |
-| `ru_messages_b_1` | 280 | pending | `log/ai/dialog`, part 1 |
-| `ru_messages_b_2` | 280 | pending | `log/ai/dialog`, part 2 |
-| `ru_messages_b_3` | 13 | pending | `log/ai/dialog`, part 3 |
-| `ru_ui_1` | 280 | done | UI, part 1; 280/280, present-only QA clean |
-| `ru_ui_2` | 207 | pending | UI, part 2 |
-| `ru_misc` | 10 | done | direbytes/news; 10/10, present-only QA clean |
-| `ru_tutorial_rules` | 155 | pending | tutorial + rules |
+| Batch               | Entries | Status  | Notes                                           |
+| ------------------- | ------: | ------- | ----------------------------------------------- |
+| `ru_cards_a_1`      |     280 | done    | base, part 1; 280/280, present-only QA clean    |
+| `ru_cards_a_2`      |     266 | done    | base + Unnatural Axe, part 2; 266/266, QA clean |
+| `ru_cards_b_1`      |     280 | pending | Clerical/Pixels/Pathfinder, part 1              |
+| `ru_cards_b_2`      |     275 | pending | Clerical/Pixels/Pathfinder, part 2              |
+| `ru_messages_a_1`   |     280 | done    | `kin.*`, part 1; 280/280, present-only QA clean |
+| `ru_messages_a_2`   |     280 | done    | `kin.*`, part 2; 280/280, allowlist QA clean    |
+| `ru_messages_a_3`   |     179 | done    | `kin.*`, part 3; 179/179, allowlist QA clean    |
+| `ru_messages_b_1`   |     280 | done    | `log/ai/dialog`, part 1; 280/280, QA clean      |
+| `ru_messages_b_2`   |     280 | done    | `log/ai/dialog`, part 2; 280/280, QA clean      |
+| `ru_messages_b_3`   |      13 | pending | `log/ai/dialog`, part 3                         |
+| `ru_ui_1`           |     280 | done    | UI, part 1; 280/280, present-only QA clean      |
+| `ru_ui_2`           |     207 | done    | UI, part 2; 207/207, allowlist QA clean         |
+| `ru_misc`           |      10 | done    | direbytes/news; 10/10, present-only QA clean    |
+| `ru_tutorial_rules` |     155 | done    | tutorial + rules; 155/155, QA clean             |
 
 ## Acceptance per batch
 
