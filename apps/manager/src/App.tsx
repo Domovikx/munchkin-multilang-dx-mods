@@ -12,6 +12,9 @@ type LogLine = { id: number; text: string; kind: "info" | "error" };
 
 let logId = 0;
 
+/** The buildid this scaffold was checked against (2026-03-14). */
+const KNOWN_BUILD_ID = "22202510";
+
 async function call<T>(
   command: string,
   args?: Record<string, unknown>,
@@ -128,6 +131,12 @@ export default function App() {
             </dd>
           </div>
         </dl>
+        {game?.detected && game.buildId && game.buildId !== KNOWN_BUILD_ID ? (
+          <p className="warn">
+            Build {game.buildId} отличается от проверенного {KNOWN_BUILD_ID}.
+            Мод может не примениться; проверьте совместимость.
+          </p>
+        ) : null}
       </section>
 
       <section className="card">
