@@ -4,22 +4,22 @@
 - **Target:** `po/ru.po` and `languages/ru.txt`
 - **Rule:** one batch = one file; no direct edits to `po/ru.po` by translators.
 
-| Batch               | Entries | Status  | Notes                                           |
-| ------------------- | ------: | ------- | ----------------------------------------------- |
-| `ru_cards_a_1`      |     280 | done    | base, part 1; 280/280, present-only QA clean    |
-| `ru_cards_a_2`      |     266 | done    | base + Unnatural Axe, part 2; 266/266, QA clean |
-| `ru_cards_b_1`      |     280 | pending | Clerical/Pixels/Pathfinder, part 1              |
-| `ru_cards_b_2`      |     275 | pending | Clerical/Pixels/Pathfinder, part 2              |
-| `ru_messages_a_1`   |     280 | done    | `kin.*`, part 1; 280/280, present-only QA clean |
-| `ru_messages_a_2`   |     280 | done    | `kin.*`, part 2; 280/280, allowlist QA clean    |
-| `ru_messages_a_3`   |     179 | done    | `kin.*`, part 3; 179/179, allowlist QA clean    |
-| `ru_messages_b_1`   |     280 | done    | `log/ai/dialog`, part 1; 280/280, QA clean      |
-| `ru_messages_b_2`   |     280 | done    | `log/ai/dialog`, part 2; 280/280, QA clean      |
-| `ru_messages_b_3`   |      13 | pending | `log/ai/dialog`, part 3                         |
-| `ru_ui_1`           |     280 | done    | UI, part 1; 280/280, present-only QA clean      |
-| `ru_ui_2`           |     207 | done    | UI, part 2; 207/207, allowlist QA clean         |
-| `ru_misc`           |      10 | done    | direbytes/news; 10/10, present-only QA clean    |
-| `ru_tutorial_rules` |     155 | done    | tutorial + rules; 155/155, QA clean             |
+| Batch               | Entries | Status | Notes                                           |
+| ------------------- | ------: | ------ | ----------------------------------------------- |
+| `ru_cards_a_1`      |     280 | done   | base, part 1; 280/280, present-only QA clean    |
+| `ru_cards_a_2`      |     266 | done   | base + Unnatural Axe, part 2; 266/266, QA clean |
+| `ru_cards_b_1`      |     280 | done   | Clerical/Pixels/Pathfinder, part 1; QA clean    |
+| `ru_cards_b_2`      |     275 | done   | Clerical/Pixels/Pathfinder, part 2; QA clean    |
+| `ru_messages_a_1`   |     280 | done   | `kin.*`, part 1; 280/280, present-only QA clean |
+| `ru_messages_a_2`   |     280 | done   | `kin.*`, part 2; 280/280, allowlist QA clean    |
+| `ru_messages_a_3`   |     179 | done   | `kin.*`, part 3; 179/179, allowlist QA clean    |
+| `ru_messages_b_1`   |     280 | done   | `log/ai/dialog`, part 1; 280/280, QA clean      |
+| `ru_messages_b_2`   |     280 | done   | `log/ai/dialog`, part 2; 280/280, QA clean      |
+| `ru_messages_b_3`   |      13 | done   | `log/ai/dialog`, part 3; 13/13, QA clean        |
+| `ru_ui_1`           |     280 | done   | UI, part 1; 280/280, present-only QA clean      |
+| `ru_ui_2`           |     207 | done   | UI, part 2; 207/207, allowlist QA clean         |
+| `ru_misc`           |      10 | done   | direbytes/news; 10/10, present-only QA clean    |
+| `ru_tutorial_rules` |     155 | done   | tutorial + rules; 155/155, QA clean             |
 
 ## Acceptance per batch
 
@@ -35,3 +35,10 @@
 3. `po-compile` → `languages/ru.txt`.
 4. Glyph test + E2E screenshots (RU).
 5. Human sample review ≥30 lines per category.
+
+## Result (2026-12-12)
+
+- 14/14 batches filled; 3 065/3 065 translatable entries translated (4 `eula.*` intentionally skipped).
+- `po-qa po/template.pot po/ru.po --allowlist po/qa-allowlist.txt` → **0 issues**.
+- `languages/ru.txt` → **3 066 lines** (header + 3 065 `key=translation`); `mlx-cli qa` against `en_US` → **0 issues**.
+- E2E/live game and human sample review are still pending.

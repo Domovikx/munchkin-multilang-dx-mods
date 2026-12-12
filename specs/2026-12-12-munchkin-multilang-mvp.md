@@ -1,6 +1,6 @@
 # Munchkin Multilang MVP — спека
 
-- **Статус:** DRAFT
+- **Статус:** IMPLEMENTING (RU translation + runtime/manager source done; live E2E pending)
 - **Дата:** 2026-12-12
 - **Автор/владелец:** DomovikX
 - **Связанные:** `docs/02-brd.md`, `docs/04-license.md`, `docs/05-sa.md`
@@ -151,3 +151,4 @@ MunchkinMultilang/`; никаких записей в `Munchkin_Data/`.
 ## История
 
 - 2026-12-12 — DRAFT: контракт MVP, границы, приёмка.
+- 2026-12-12 — IMPLEMENTING: RU translation 3 065/3 065, `po-qa` 0, `languages/ru.txt` compiled; runtime/manager source + tests; live E2E, human review and release packaging pending.

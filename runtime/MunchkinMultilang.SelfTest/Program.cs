@@ -27,6 +27,7 @@ internal static class Program
         MergeKeepsPlaceholders();
         LocaleMapping();
         LocaleDiscovery();
+        FallbackOrdering();
 
         Console.WriteLine(
             _failures == 0
@@ -202,6 +203,34 @@ internal static class Program
         {
             Directory.Delete(directory, recursive: true);
         }
+    }
+
+    private static void FallbackOrdering()
+    {
+        const string liberation = "LiberationSans SDF - Fallback";
+        var stock = new List<string> { "NotoSansJP SDF", "NotoSansKR SDF", "NotoSansSC SDF" };
+
+        var injected = FallbackOrder.PrependUnique(stock, liberation, name => name);
+        Equal(4, injected.Count, "fallback: inject adds one item");
+        Equal(liberation, injected[0], "fallback: injected asset is first");
+        Equal("NotoSansJP SDF", injected[1], "fallback: stock order preserved");
+
+        var moved = FallbackOrder.PrependUnique(stock, "NotoSansJP SDF", name => name);
+        Equal(3, moved.Count, "fallback: existing asset is not duplicated");
+        Equal("NotoSansJP SDF", moved[0], "fallback: existing asset moves to front");
+        Equal("NotoSansKR SDF", moved[1], "fallback: remaining order preserved");
+
+        var withSameReference = new List<string> { liberation, "NotoSansJP SDF" };
+        var sameReference = FallbackOrder.PrependUnique(withSameReference, liberation, name => name);
+        Equal(2, sameReference.Count, "fallback: same reference is not duplicated");
+
+        var withSameName = new List<string> { new string(liberation.ToCharArray()), "NotoSansJP SDF" };
+        var sameName = FallbackOrder.PrependUnique(withSameName, liberation, name => name);
+        Equal(2, sameName.Count, "fallback: duplicate name is not duplicated");
+
+        var empty = FallbackOrder.PrependUnique(Array.Empty<string>(), liberation, name => name);
+        Equal(1, empty.Count, "fallback: empty list accepts the injected asset");
+        Equal(liberation, empty[0], "fallback: empty list order");
     }
 
     private static void Equal<T>(T expected, T actual, string message)

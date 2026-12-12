@@ -33,12 +33,22 @@ const entries = blocks.filter(
 );
 
 function unescape(value) {
-  return value
-    .replace(/\\n/g, "\n")
-    .replace(/\\r/g, "\r")
-    .replace(/\\t/g, "\t")
-    .replace(/\\"/g, '"')
-    .replace(/\\\\/g, "\\");
+  let result = "";
+  for (let i = 0; i < value.length; i += 1) {
+    if (value[i] !== "\\" || i + 1 >= value.length) {
+      result += value[i];
+      continue;
+    }
+    const next = value[i + 1];
+    if (next === "n") result += "\n";
+    else if (next === "r") result += "\r";
+    else if (next === "t") result += "\t";
+    else if (next === '"') result += '"';
+    else if (next === "\\") result += "\\";
+    else result += `\\${next}`;
+    i += 1;
+  }
+  return result;
 }
 
 function escape(value) {
@@ -57,7 +67,7 @@ function field(block, name) {
   for (const line of lines) {
     if (!collecting && line.startsWith(`${name} "`)) {
       collecting = true;
-      value += line.slice(name.length + 3, -1);
+      value += line.slice(name.length + 2, -1);
       continue;
     }
     if (collecting && line.startsWith('"')) {

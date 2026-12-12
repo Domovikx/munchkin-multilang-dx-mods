@@ -2,7 +2,7 @@
 
 Unofficial, free, multi-language fan translation for **Munchkin Digital** (Steam, App ID 1722860) and its DLC.
 
-> **Status: SCAFFOLD / MVP SPEC DRAFT.** The repository is initialized, the BRD/research/license are migrated, and the SDD spec + system analysis are drafted. The runtime plugin, manager and translation pipeline are not implemented yet.
+> **Status: MVP IMPLEMENTATION IN PROGRESS.** The RU translation is complete (3 065/3 065 translatable lines, `po-qa` 0), the runtime plugin and manager installer are implemented in source, and the E2E harness is ready. Live game E2E, final legal review and release packaging are still pending.
 
 - **Repository:** `Domovikx/munchkin-multilang-dx-mods` (private until the legal/release review)
 - **Incubator task:** `indie-ops/tasks/2026-12-12-munchkin-digital-localization.md` (DONE)
@@ -24,14 +24,16 @@ The game ships 15 localization tables but only 11 selectable locales; Russian ha
 apps/
   manager/            Tauri 2 + React + TS desktop manager (install/status; update Phase 2)
 crates/
-  mlx-l10n/           Rust core: key=value tables, merge, QA (PO planned)
-  mlx-cli/            Rust CLI: stats/merge/qa (pot/compile/manifest planned)
+  mlx-l10n/           Rust core: key=value tables, PO, merge, QA
+  mlx-cli/            Rust CLI: stats/merge/qa/pot/po-init/po-compile/po-qa/po-stats
 packages/
   core/               TS types and shared API
-po/                    Translation hub (POT/PO planned), no game assets in release data
+po/                    Translation hub (POT/PO, batches, glossary), no game assets in release data
 runtime/
   MunchkinMultilang/   C# BepInEx 6 IL2CPP plugin (forced by BepInEx/Harmony)
-docs/                  Research, BRD, naming, license, system analysis, legal/donations
+languages/
+  ru.txt               Compiled release table: key=translation, 3 065 lines
+docs/                  Research, BRD, naming, license, fonts, tests, E2E, legal/donations
 specs/                 SDD specs (one contract per file)
 scripts/               Planned release/dev helpers (see scripts/README.md)
 README-INSTALL.md      Install/uninstall + legal footer (MVP placeholder)

@@ -19,8 +19,13 @@ of scope.
   `locale=ru_RU applied=2987/3071 translation_keys=2987`.
 - The merge result is cached per `TextAsset` name and original content, so repeated getter calls do
   not re-merge and do not spam the log. A changed content (for example a CDN refresh) re-merges once.
+- Optional in-memory font fallback (`Fonts.InjectLiberationFallback`, default `true`): loads the
+  game's own `Fonts & Materials/LiberationSans SDF - Fallback` via `Resources.Load` and moves it to
+  the front of `TMP_Settings.fallbackFontAssets`, before Noto JP/KR/SC. It never duplicates an
+  asset and never edits Caslon/Quasimodo, atlases or materials. If loading or mutation fails it
+  logs a warning and leaves the stock chain untouched.
 - Read-only font probe: asks the loaded TMP font chain whether representative Cyrillic,
-  Latin Extended (PL/CS/TR) and CJK (JA/ZH) glyphs exist. It never edits fonts, atlases or game
+  Latin Extended (PL/CS/TR), JA, ZH and Hangul glyphs exist. It never edits fonts, atlases or game
   files. If TMP is not loaded yet, it retries on the first merges and then logs a
   `visual check required` warning.
 
@@ -49,12 +54,13 @@ underscores (`ru_RU`), while release files may use short/hyphenated stems; both 
 
 BepInEx creates `BepInEx/config/com.domovikx.munchkinmultilang.cfg` on first run:
 
-| Key                     | Default | Meaning                                                               |
-| ----------------------- | ------- | --------------------------------------------------------------------- |
-| `General.Enabled`       | `true`  | Master switch; `false` loads no hook, the game stays vanilla.         |
-| `General.Language`      | `auto`  | `auto` = every `languages/*.txt`; otherwise `ru`, `ru_RU`, `zh-CN`, … |
-| `General.DataDirectory` | empty   | Empty = `<plugin folder>/languages`; relative paths resolve to it.    |
-| `General.Verbose`       | `false` | Extra debug: cache hits and per-key diagnostics.                      |
+| Key                              | Default | Meaning                                                                |
+| -------------------------------- | ------- | ---------------------------------------------------------------------- |
+| `General.Enabled`                | `true`  | Master switch; `false` loads no hook, the game stays vanilla.          |
+| `General.Language`               | `auto`  | `auto` = every `languages/*.txt`; otherwise `ru`, `ru_RU`, `zh-CN`, …  |
+| `General.DataDirectory`          | empty   | Empty = `<plugin folder>/languages`; relative paths resolve to it.     |
+| `General.Verbose`                | `false` | Extra debug: cache hits and per-key diagnostics.                       |
+| `Fonts.InjectLiberationFallback` | `true`  | Insert the game's own LiberationSans fallback before Noto (in-memory). |
 
 Config changes require a game restart. Selecting a language in the game menu still decides which
 table the game requests; `General.Language` only restricts which files the plugin loads.
@@ -68,12 +74,13 @@ dependency-free console runner:
 
 ```bash
 dotnet run --project runtime/MunchkinMultilang.SelfTest
-# OK: 53 checks passed
+# OK: 63 checks passed
 ```
 
 It exits with code 1 on any failure. It covers: `key=value`, `=` inside a value, BOM, CRLF, blank
-translation, unknown key, duplicate key, `[name]`/`{0}`/`<b>` preservation, and locale mapping /
-discovery (`ru`→`ru_RU`, `zh-CN`→`zh_CN`, `en` skipped, filter). It targets `net6.0` to match the
+translation, unknown key, duplicate key, `[name]`/`{0}`/`<b>` preservation, locale mapping /
+discovery (`ru`→`ru_RU`, `zh-CN`→`zh_CN`, `en` skipped, filter), and fallback-list ordering /
+deduplication (`Liberation` first, existing asset moved not duplicated). It targets `net6.0` to match the
 plugin; a newer .NET SDK prints an `NETSDK1138` (EOL framework) warning, which is expected and does
 not affect the result.
 
@@ -126,7 +133,8 @@ plugin directory: .../BepInEx/plugins/MunchkinMultilang
 data directory: .../languages; filter=auto; files=2
 loaded locale=ru_RU keys=2987 empty_values=0 file=ru.txt
 loaded locales: pl_PL (… keys, pl.txt), ru_RU (2987 keys, ru.txt)
-font-probe: cyrillic=ok latin-ext=ok cjk=missing fonts=1 (first-merge)
+font-fallback: liberation=ok order=[LiberationSans SDF - Fallback, NotoSansJP SDF, NotoSansKR SDF, NotoSansSC SDF] coverage=ru/pl/cs:liberation ja:noto-jp(thin) zh/ko:gap (startup)
+font-probe: cyrillic=ok latin-ext=ok cjk-ja=ok cjk-zh=missing hangul=missing fonts=1 (first-merge)
 Harmony TextAsset.text hook installed; locales loaded=2
 locale=ru_RU applied=2987/3071 translation_keys=2987
 ```
@@ -134,15 +142,44 @@ locale=ru_RU applied=2987/3071 translation_keys=2987
 Missing directory, unreadable file, malformed lines and duplicate keys produce warnings, not
 crashes. A completely empty `languages/` keeps the game in vanilla languages.
 
-## Fonts (risk, not touched)
+## Fonts (in-memory injection, live-spike required)
 
-`CaslonAntique-Bold` has no Cyrillic; the game ships dynamic fallbacks
-(`LiberationSans SDF - Fallback`, Noto CJK). The runtime **does not modify** any `TMP_FontAsset`,
-atlas or material; it only logs a best-effort probe:
+Facts from `docs/06-fonts.md`:
+
+- Caslon-path text uses `CaslonAntique-Bold` → `NotoSansJP SDF` (dynamic, **Thin**) →
+  `NotoSansKR SDF` (static) → `NotoSansSC SDF` (static).
+- `LiberationSans SDF - Fallback` is attached only to `LiberationSans SDF`; it is **not** in the
+  Caslon chain.
+- RU glyphs exist in Noto JP, but that TMP asset is Thin. PL/CS glyphs are not covered by the stock
+  global chain at all.
+
+With `Fonts.InjectLiberationFallback=true` the plugin loads the game's own asset
+`Fonts & Materials/LiberationSans SDF - Fallback` and moves it to the front of
+`TMP_Settings.fallbackFontAssets`. It does not modify any `TMP_FontAsset`, atlas, material or
+game file, and it never ships or extracts a font.
+
+Coverage after a successful injection:
+
+- **RU** — LiberationSans (Regular). Without injection: Noto JP (Thin risk).
+- **PL / CS** — LiberationSans. Without injection: gap (`ĄąĘęŚśŹźŻż`, `ĎďŘřŤťŮů`).
+- **TR / DE / FR / ES / IT / PT** — Caslon covers them; no extra fallback needed.
+- **JA** — Noto JP dynamic; still Thin, verify weight/look.
+- **ZH-CN / KO** — still a gap: Noto SC has 7 hanzi, Noto KR has 727 static syllables. A full
+  translation needs a separate OFL dynamic Noto SC / Noto KR font pack (out of this stage).
+
+The probe log is best-effort and never crashes the game:
 
 - `cyrillic=ok|missing|unknown`
 - `latin-ext=ok|missing|unknown` (PL `Ł`, CS `Č`, TR `Ş`/`Ğ`, …)
-- `cjk=ok|missing|unknown` (JA/ZH representative glyphs)
+- `cjk-ja=ok|missing|unknown`
+- `cjk-zh=ok|missing|unknown`
+- `hangul=ok|missing|unknown`
+
+The injection has two honest failure modes: `Resources.Load` may be stripped in an IL2CPP build, or
+the TMP Settings instance may be reloaded after our early attempt. In both cases the log says
+`font-fallback: liberation=unknown`; the game keeps the stock chain and a live spike is required.
+Addressables is **not** attempted in the runtime because synchronous `WaitForCompletion` would block
+the main thread; it is a documented live-spike option.
 
 If the probe reports `missing`, or reports `unknown` and a live screen shows empty boxes (tofu),
 the fix is a separate task: add our own OFL-licensed font as a TMP fallback chain, never replace
@@ -155,17 +192,23 @@ translation is applied.
    command above, and copy `MunchkinMultilang.dll` + `languages/ru.txt` into
    `BepInEx/plugins/MunchkinMultilang/`.
 2. Start the game, select Russian, and check `BepInEx/LogOutput.log` for the version, loaded
-   locales, `locale=ru_RU applied=N/3071` and the `font-probe` line.
+   locales, `locale=ru_RU applied=N/3071`, `font-fallback` and `font-probe` lines. Expected order
+   after injection: `LiberationSans SDF - Fallback` first, then Noto JP/KR/SC.
 3. Check key screens: main menu, hand/cards, combat, settings, tutorial. No English left where a
-   translation exists, no blank lines, no tofu. Take screenshots into `tmp/shots/`.
+   translation exists, no blank lines, no tofu. Check that Cyrillic weight matches Latin and is not
+   the Thin Noto look. Take screenshots into `tmp/shots/`.
 4. Re-open a screen that reads the same table again: no second `locale=ru_RU applied=` line
    (cache hit). A second line is expected only after the game actually reloads/updates the table.
 5. Rename `languages/ru.txt`, restart: a clear warning, no crash, vanilla Russian returned.
 6. Corrupt a few lines (no `=`, duplicate key): warnings are logged, the rest still applies.
 7. Repeat with a second locale file (for example `pl.txt`) while Polish is selectable in the game;
-   expect `locale=pl_PL applied=N/M`. For table-only locales (`ko_KR`, `pt_PT`, `uk_UA`, `zh_TW`)
-   the runtime patches the table but the stock menu cannot select them yet.
-8. Verify hashes of `Munchkin.exe`, `GameAssembly.dll`, `Munchkin_Data/` before and after: they
+   expect `locale=pl_PL applied=N/M` and PL diacritics rendered via Liberation. For table-only
+   locales (`ko_KR`, `pt_PT`, `uk_UA`, `zh_TW`) the runtime patches the table but the stock menu
+   cannot select them yet.
+8. Set `Fonts.InjectLiberationFallback=false` and restart: expect the disabled log, no injection,
+   no crash. Then set it back to `true`; if injection fails, expect `liberation=unknown` warnings
+   and an unchanged stock chain.
+9. Verify hashes of `Munchkin.exe`, `GameAssembly.dll`, `Munchkin_Data/` before and after: they
    must be unchanged.
 
 ## Limitations and not verified
@@ -178,8 +221,11 @@ translation is applied.
 - **Multiplayer (BR-F-09):** only text values are patched, keys/IDs are not; nevertheless 10 online
   matches against a vanilla client are still required before release.
 - **DLC:** base + 4 DLC must be checked; if DLC is not owned, coverage cannot be claimed.
-- **Fonts:** the probe is best-effort reflection over TMP. Under IL2CPP it may return `unknown`;
-  that is not a crash, but a visual check is mandatory.
+- **Fonts:** injection and probe are best-effort reflection over TMP. Under IL2CPP they may return
+  `unknown`; that is not a crash, but a visual check is mandatory. Addressables loading and a
+  persistent re-inject after a TMP Settings reload are live-spike work, not implemented here.
+- **Font weight:** even with Liberation injected for RU/PL/CS, JA remains Noto JP Thin; ZH/KO
+  remain gaps and need an OFL Noto SC/KR font pack.
 - **Locale assets:** the runtime can only patch locales the game already exposes (`ru_RU` is
   selectable). Injecting new Locale assets for table-only languages is out of scope here.
 - **Build:** real plugin compilation was not verified in this repository because the game's

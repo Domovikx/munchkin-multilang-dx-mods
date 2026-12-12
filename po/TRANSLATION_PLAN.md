@@ -39,6 +39,8 @@
 
 Каждый файл — самостоятельный PO с теми же `msgctxt`/`msgid`, что в `po/template.pot`; перевод только в `msgstr`.
 
+Фактическая нарезка — **14 файлов ≤280 записей** (`ru_cards_a_1/_2`, `ru_cards_b_1/_2`, `ru_messages_a_1/_2/_3`, `ru_messages_b_1/_2/_3`, `ru_ui_1/_2`, `ru_tutorial_rules`, `ru_misc`); статусы и числа — `po/PROGRESS.md`.
+
 ## Правила переводчика
 
 - Читать `po/GLOSSARY.md` и `po/STYLE.md`; сомнительные термины — в отчёт, не выдумывать.

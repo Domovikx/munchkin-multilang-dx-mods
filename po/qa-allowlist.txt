@@ -5,3 +5,4 @@ store.product.pathfinder.name
 playonline.joinedplayer.label
 kin.pathfinder.header
 kin.tooltip.expansion.pathfinder
+pathfinder.door.221391b8-1a35-4890-9659-6e5090237675.name

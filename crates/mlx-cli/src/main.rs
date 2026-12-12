@@ -52,7 +52,18 @@ fn run() -> Result<ExitCode, String> {
             let translation_path = args.get(2).ok_or("qa: missing <translation>")?;
             let base = read_table(base_path)?;
             let translation = read_table(translation_path)?;
-            let issues = qa_table(&base, &translation);
+            let mut issues = qa_table(&base, &translation);
+            if let Some(allowlist_path) = flag(&args, "--allowlist") {
+                let text = std::fs::read_to_string(allowlist_path)
+                    .map_err(|error| format!("cannot read {allowlist_path}: {error}"))?;
+                let allowed: HashSet<String> = text
+                    .lines()
+                    .map(str::trim)
+                    .filter(|line| !line.is_empty() && !line.starts_with('#'))
+                    .map(ToOwned::to_owned)
+                    .collect();
+                issues = filter_untranslated_allowlist(issues, &allowed);
+            }
             let _ = print_json(&issues)?;
             exit_for_issues(&issues)
         }

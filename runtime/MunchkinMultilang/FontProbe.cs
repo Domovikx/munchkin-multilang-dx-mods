@@ -18,16 +18,31 @@ internal static class FontProbe
     // Representative glyphs, not full alphabets: one missing glyph is enough to see tofu.
     private static readonly char[] CyrillicChars = { 'Ж', 'я', 'ё' };
     private static readonly char[] LatinExtendedChars = { 'Ł', 'ł', 'Č', 'č', 'Ş', 'ş', 'Ğ', 'ğ', 'ů' };
-    private static readonly char[] CjkChars = { '日', '中', '漢' };
+    private static readonly char[] CjkJaChars = { '日', '中', '漢', 'あ', 'カ' };
+    private static readonly char[] CjkZhChars = { '为', '们', '军', '发', '对' };
+    private static readonly char[] HangulChars = { '한', '글', '퍼', '습' };
 
     private static int _attempts;
     private static bool _finished;
+    private static bool _hasProbed;
+    private static FontFallbackStatus _probedStatus = FontFallbackStatus.Unknown;
 
     public static void Probe(string trigger)
     {
-        if (_finished || _attempts >= MaxAttempts)
+        var fallbackStatus = FontFallback.Status;
+        if (_hasProbed && _probedStatus == fallbackStatus && (_finished || _attempts >= MaxAttempts))
             return;
 
+        // The fallback chain changed (for example Liberation was injected after startup): probe
+        // again with a fresh budget instead of keeping a stale pre-injection result.
+        if (_hasProbed && _probedStatus != fallbackStatus)
+        {
+            _attempts = 0;
+            _finished = false;
+        }
+
+        _hasProbed = true;
+        _probedStatus = fallbackStatus;
         _attempts++;
         if (TryProbe() is not ProbeResult result)
         {
@@ -48,7 +63,8 @@ internal static class FontProbe
 
         Plugin.Logger.LogInfo(
             $"font-probe: cyrillic={Format(result.Cyrillic)} latin-ext={Format(result.LatinExtended)} "
-            + $"cjk={Format(result.Cjk)} fonts={result.FontCount} ({trigger})");
+            + $"cjk-ja={Format(result.CjkJa)} cjk-zh={Format(result.CjkZh)} "
+            + $"hangul={Format(result.Hangul)} fonts={result.FontCount} ({trigger})");
         _finished = true;
     }
 
@@ -61,7 +77,7 @@ internal static class FontProbe
 
     private static ProbeResult? TryProbe()
     {
-        var fontType = FindType("TMPro.TMP_FontAsset");
+        var fontType = ReflectionUtil.FindType("TMPro.TMP_FontAsset", "Unity.TextMeshPro");
         if (fontType is null)
             return null;
 
@@ -85,49 +101,18 @@ internal static class FontProbe
         return new ProbeResult(
             ProbeGroup(fonts, CyrillicChars),
             ProbeGroup(fonts, LatinExtendedChars),
-            ProbeGroup(fonts, CjkChars),
+            ProbeGroup(fonts, CjkJaChars),
+            ProbeGroup(fonts, CjkZhChars),
+            ProbeGroup(fonts, HangulChars),
             fonts.Count);
-    }
-
-    private static Type? FindType(string fullName)
-    {
-        try
-        {
-            var direct = Type.GetType(fullName + ", Unity.TextMeshPro", throwOnError: false);
-            if (direct is not null)
-                return direct;
-        }
-        catch
-        {
-            // Fall through to the assembly scan.
-        }
-
-        foreach (var assembly in AppDomain.CurrentDomain.GetAssemblies())
-        {
-            try
-            {
-                var type = assembly.GetType(fullName, throwOnError: false);
-                if (type is not null)
-                    return type;
-            }
-            catch
-            {
-                // Some IL2CPP proxy assemblies throw on type resolution; ignore and continue.
-            }
-        }
-
-        return null;
     }
 
     private static object? FindDefaultFontAsset(Type fontType)
     {
         try
         {
-            var settingsType = FindType("TMPro.TMP_Settings");
-            var property = settingsType?.GetProperty(
-                "defaultFontAsset",
-                BindingFlags.Public | BindingFlags.Static);
-            var value = property?.GetValue(null);
+            var settingsType = ReflectionUtil.FindType("TMPro.TMP_Settings", "Unity.TextMeshPro");
+            var value = ReflectionUtil.GetStaticProperty(settingsType, "defaultFontAsset");
             return value is not null && fontType.IsInstanceOfType(value) ? value : null;
         }
         catch
@@ -142,7 +127,7 @@ internal static class FontProbe
         {
             // Reflection keeps this probe optional: if a stripped IL2CPP build lacks
             // Resources.FindObjectsOfTypeAll, the plugin still compiles and only logs "unknown".
-            var resourcesType = FindType("UnityEngine.Resources");
+            var resourcesType = ReflectionUtil.FindType("UnityEngine.Resources", "UnityEngine.CoreModule");
             var method = resourcesType?.GetMethod("FindObjectsOfTypeAll", new[] { typeof(Type) });
             if (method is null)
                 return Array.Empty<object>();
@@ -210,10 +195,13 @@ internal static class FontProbe
         {
             var method = fontAsset.GetType()
                 .GetMethods(BindingFlags.Public | BindingFlags.Instance)
-                .FirstOrDefault(candidate =>
+                .Where(candidate =>
                     candidate.Name == "HasCharacter"
                     && candidate.GetParameters().Length > 0
-                    && candidate.GetParameters()[0].ParameterType == typeof(char));
+                    && candidate.GetParameters()[0].ParameterType == typeof(char))
+                // Prefer the overload with searchFallbacks/tryAddCharacter over the plain one.
+                .OrderByDescending(candidate => candidate.GetParameters().Length)
+                .FirstOrDefault();
             if (method is null)
                 return null;
 
@@ -246,11 +234,19 @@ internal static class FontProbe
 
     private readonly struct ProbeResult
     {
-        public ProbeResult(bool? cyrillic, bool? latinExtended, bool? cjk, int fontCount)
+        public ProbeResult(
+            bool? cyrillic,
+            bool? latinExtended,
+            bool? cjkJa,
+            bool? cjkZh,
+            bool? hangul,
+            int fontCount)
         {
             Cyrillic = cyrillic;
             LatinExtended = latinExtended;
-            Cjk = cjk;
+            CjkJa = cjkJa;
+            CjkZh = cjkZh;
+            Hangul = hangul;
             FontCount = fontCount;
         }
 
@@ -258,7 +254,11 @@ internal static class FontProbe
 
         public bool? LatinExtended { get; }
 
-        public bool? Cjk { get; }
+        public bool? CjkJa { get; }
+
+        public bool? CjkZh { get; }
+
+        public bool? Hangul { get; }
 
         public int FontCount { get; }
     }

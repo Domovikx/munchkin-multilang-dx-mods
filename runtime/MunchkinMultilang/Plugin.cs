@@ -49,8 +49,14 @@ public sealed class Plugin : BasePlugin
             "Verbose",
             false,
             "Log every loaded key set and cache decisions. Cache hits are never logged; the first successful merge per table is always logged once.");
+        var injectFallback = Config.Bind(
+            "Fonts",
+            "InjectLiberationFallback",
+            true,
+            "Insert the game's own 'LiberationSans SDF - Fallback' before Noto in TMP_Settings.fallbackFontAssets. Read-only: no game files, fonts or atlases are modified. Requires a game restart.");
 
         Verbose = verbose.Value;
+        InjectLiberationFallback = injectFallback.Value;
         LogHealthHeader();
 
         var dataDir = ResolveDataDirectory(dataDirectory.Value);
@@ -61,6 +67,10 @@ public sealed class Plugin : BasePlugin
         }
 
         LoadTables(dataDir, language.Value);
+        FontFallback.TryInject("startup");
+        if (!InjectLiberationFallback)
+            Logger.LogInfo("font-fallback: disabled by config (Fonts.InjectLiberationFallback=false)");
+
         FontProbe.Probe("startup");
 
         Harmony.CreateAndPatchAll(typeof(TextAssetPatch));
@@ -68,6 +78,8 @@ public sealed class Plugin : BasePlugin
     }
 
     internal static bool Verbose { get; private set; }
+
+    internal static bool InjectLiberationFallback { get; private set; } = true;
 
     /// <summary>Look up a translation table by the game's TextAsset name.</summary>
     internal static IReadOnlyDictionary<string, string>? GetTable(string localeName)
@@ -209,7 +221,8 @@ internal static class TextAssetPatch
                 __result = merged.Text;
                 Plugin.Logger.LogInfo(
                     $"locale={name} applied={merged.Applied}/{merged.Total} translation_keys={table.Count}");
-                // Fonts usually finish loading after the plugin starts; retry the probe here.
+                // Fonts usually finish loading after the plugin starts; retry both here.
+                FontFallback.TryInject("first-merge");
                 FontProbe.Probe("first-merge");
             }
         }

@@ -190,13 +190,15 @@
 - Item requirements: «Только для клириков» / «Не для клириков» — единый паттерн.
 - `kin.item.bonustext.thumb` (`" +{0}!"`) — «ещё +{0}!», чтобы не было `msgstr == msgid`; проверить бейдж на вёрстке.
 - `GM` — «Мастер»; классовые способности: Resurrection — «Воскрешение», Turning — «Изгнание нежити», Backstabbing — «Удар в спину», Theft — «Кража», Berserking — «Берсерк», Flight Spell — «Заклинание полёта», Charm Spell — «Заклинание обаяния».
-- Усилители: Ancient — «Древний», Baby — «Малыш», Enraged — «Разъярённый», Humongous — «Огромный», Intelligent — «Умный», Mate — «Дружок».
+- Усилители: Ancient — «Древний», Baby — «Малыш», Enraged — «Разъярённый», Humongous — «Огромный», Intelligent — «Умный», Mate — «Напарник».
 - Карты (рабочие, сверить с картами Hobby World): MR. BONES — «Мистер Костяк», BULLROG — «Буллрог», SQUIDZILLA — «Кальмардзилла», STONED GOLEM — «Обкуренный голем», SNAILS ON SPEED — «Улитки под кайфом», PLATYCORE — «Платикор», HORNY HELMET — «Рогатый шлем» (двусмысленность EN потеряна; решить отдельно), COTION OF PONFUSION — «Зелье смущения», POLLYMORPH POTION — «Зелье попугайморфа», BUCKLER OF SWASHING — «Баклер лихого маха», BAD-ASS BANDANA — «Отвязная бандана», BIGFOOT — «Снежный человек».
 - Draft — «Драфт»; Wand of Dowsing — «Жезл лозоходца»; Malign Mirror — «Зловещее зеркало»; Ghoulfiends — «Вурдалаки»; Bad Ass — «Плохой осёл»; Pack Rat — «Крыса-барахольщик»; Bobble Head — «Болванчик»; Filthy Rich — «Богач»; Doppleganger — «Двойник»; Dopplegangsters — «Доппельгангстеры»; Tripelgangers — «Триплгангеры»; Aspis Agent — «Агент Асписа»; Reloaded Die — «Перезаряженный кубик».
 - Способности: Stand Fast — «Стоять насмерть»; Murder for Hire — «Убийство на заказ»; Summoning — «Призыв»; Reanimation — «Оживление»; Eidolon — «Эйдолон»; Enthrall — «Очарование»; Illusion — «Иллюзия»; Allegiance Changed! — «Смена стороны!».
 - Jump-In — «вмешаться / вмешательство» (единый термин; `Interfere` — тоже «вмешаться»); Advanced Tutorials — «Продвинутое обучение»; Equip — «Надеть», equipped — «надетые», carried — «несомое»; Configure — «настройка снаряжения»; Gender Neutral — «Пол не важен»; Shrieking Geek — «Визгливый Ботан».
 - Paste Pot — «Банка клея»; Lens — «Линза»; Scepter of Ages — «Скипетр веков»; Sun Orchid Elixir — «Эликсир солнечной орхидеи»; Double Life — «Двойная жизнь»; The Dungeon Casino — «Подземное казино»; Boots of Running Really Fast — «Башмаки очень быстрого бега»; Sandals of Protection — «Сандалии защиты»; Rat on a Stick — «Крыса на палочке»; Nasty Tasting Sports Drink — «Спортивный напиток мерзкого вкуса»; Face Suckers — «Лицососы».
 - Hex — «Сглаз» (не «порча»); Tripelgangers — «Трипельгангеры»; Babies — «малыши»; Turning — «Изгнание нежити» (в коротком UI — «Изгнание»).
+- Backstab — «Подставить»; Backstabbing — «Удар в спину»; Carried — «При себе», Equipped — «Надето», In Hand — «На руке»; Halfling Sell — «Продажа хафлинга», Halfling Reroll — «Переброс хафлинга».
+- Dead — «Мёртвый»; B.O. — «Вонь»; Stick Figure — «Палкин человечек»; Fowl Fiend — «Пернатый изверг»; Knight Light — «Рыцарский ночник»; LOADED DIE — «ШУЛЬЕРСКИЙ КУБИК»; High Magic Setting — «Мир высокой магии»; Flayleaf Powder — «Порошок листодёра»; Sandpoint Devil — «Сэндпоинтский дьявол»; Gothyanki — «Гитьянки»; Lamashtu — «Ламашту»; Div — «Див».
 
 ## 14. История
 
