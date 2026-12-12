@@ -46,12 +46,25 @@ fn find_game_dir() -> Option<PathBuf> {
         .find(|path| looks_like_game_dir(path))
 }
 
+fn read_build_id(game: &Path) -> Option<String> {
+    let steamapps = game.parent()?.parent()?;
+    let manifest = steamapps.join("appmanifest_1722860.acf");
+    let text = std::fs::read_to_string(manifest).ok()?;
+    for line in text.lines() {
+        let line = line.trim();
+        if let Some(rest) = line.strip_prefix("\"buildid\"") {
+            return Some(rest.trim().trim_matches('"').to_string());
+        }
+    }
+    None
+}
+
 #[tauri::command]
 fn detect_game() -> GameInfo {
     match find_game_dir() {
         Some(path) => GameInfo {
             path: path.display().to_string(),
-            build_id: None,
+            build_id: read_build_id(&path),
             version: None,
             detected: true,
         },
@@ -85,7 +98,7 @@ fn get_status() -> ModStatus {
         translated_lines: 0,
         total_lines: 3071,
         runtime_loaded: false,
-        game_build_id: None,
+        game_build_id: game.as_ref().and_then(|path| read_build_id(path)),
     }
 }
 
@@ -100,7 +113,11 @@ fn install_mod(language: String) -> Result<String, String> {
 
 pub fn run() {
     tauri::Builder::default()
-        .invoke_handler(tauri::generate_handler![detect_game, get_status, install_mod])
+        .invoke_handler(tauri::generate_handler![
+            detect_game,
+            get_status,
+            install_mod
+        ])
         .run(tauri::generate_context!())
         .expect("error while running Munchkin Multilang manager");
 }

@@ -1,0 +1,6 @@
+#_=_
+hello=Hello {0}
+name=[name] kicks the door. <b>Bold</b>
+newline=Line one\nLine two
+brand=GAZEBO
+empty=

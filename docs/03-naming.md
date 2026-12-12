@@ -1,6 +1,6 @@
 # Munchkin Digital — кастинг нейминга мода, репозитория и сайта
 
-- **Статус:** DRAFT, ждёт решения владельца
+- **Статус:** DECIDED: мод `Munchkin Multilang`, репозиторий `munchkin-multilang-dx-mods` (DX = DomovikX). Остальные варианты — история кастинга.
 - **Дата:** 2026-12-12
 - **Связанные:** `01-research.md`, `02-brd.md`
 - **Задача:** выбрать имя мода, имя репозитория и (опционально) домен сайта так, чтобы:
@@ -136,11 +136,12 @@
 
 ## 8. Открытые вопросы
 
-- [ ] Владелец выбирает финальное имя: `munchkin-multilang-dx-mods` (рекомендация), `dungeon-polyglot`, `munchkin-babel` или `kick-the-door` как бренд сайта.
+- [x] Владелец выбрал: мод `Munchkin Multilang`, репозиторий `munchkin-multilang-dx-mods`.
 - [ ] Нужен ли отдельный домен или страница на существующем сайте автора.
 - [ ] Нужен ли npm-пакет CLI (если да — имя `munchkin` занято, брать `munchkin-multilang`).
-- [ ] Проверить вручную Google/Reddit/Discord на «munchkin digital multilang» перед фиксацией.
+- [ ] Проверить вручную Google/Reddit/Discord на «munchkin digital multilang» перед публичным релизом.
 
 ## История
 
 - 2026-12-12 — DRAFT: кастинг 30 вариантов, проверка коллизий, топ-5.
+- 2026-12-12 — DECIDED: `munchkin-multilang-dx-mods` (DX = DomovikX).

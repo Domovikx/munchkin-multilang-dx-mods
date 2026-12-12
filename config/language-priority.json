@@ -1,0 +1,20 @@
+{
+  "comment": "UI priority for Munchkin Multilang. Source: Steam language demand + Munchkin community signals; reorder only with a recorded decision.",
+  "priority": [
+    "en",
+    "ru",
+    "de",
+    "fr",
+    "es",
+    "pl",
+    "it",
+    "cs",
+    "tr",
+    "ja",
+    "zh-CN",
+    "ko",
+    "pt-PT",
+    "uk",
+    "zh-TW"
+  ]
+}

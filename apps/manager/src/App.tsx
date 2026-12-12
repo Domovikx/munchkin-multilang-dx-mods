@@ -81,7 +81,6 @@ export default function App() {
 
   useEffect(() => {
     void detectGame();
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   return (
@@ -191,7 +190,8 @@ export default function App() {
         <p>
           Неофициальная фан-работа. Не связана с Dire Wolf Digital и Steve
           Jackson Games. Munchkin — товарный знак Steve Jackson Games. Нужна
-          купленная копия игры. Файлы бесплатны; донаты не оплата контента.
+          купленная копия игры. Файлы бесплатны; донаты не оплата контента. «Как
+          есть», без гарантий. Takedown: Issues или domovikx@gmail.com.
         </p>
         <p className="hint">
           Код — MIT · перевод — CC BY-NC 4.0 · шрифты — OFL 1.1 · см. LICENSE,

@@ -44,7 +44,7 @@ npm run dev:manager
   `BepInEx/plugins/MunchkinMultilang/`; ничего в `Munchkin_Data/`.
 - **Никаких игровых ассетов/шрифтов в релизе.** Релизные данные — `key=translation`.
 - **Лицензии едут в архив.** `LICENSE`, `LICENSE-CONTENT`, `NOTICE-FANWORK`,
-  `THIRD-PARTY-NOTICES`, `LICENSES/`, `CREDITS`, `SOURCE-OFFER`.
+  `THIRD-PARTY-NOTICES`, `LICENSES/`, `CREDITS.md`, `SOURCE-OFFER`.
 - **Без платного доступа.** Донаты — только добровольные.
 - **Не коммитить без явной просьбы человека.** Коммит/пуш — отдельное разрешение.
 - **Перед релизом:** `cargo fmt`, `cargo clippy`, `npm run lint`, `npm run typecheck`, `npm test`,

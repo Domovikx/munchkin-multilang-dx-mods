@@ -204,6 +204,10 @@ pub fn qa_table(base: &Table, translation: &Table) -> Vec<QaIssue> {
         if entry.value.trim().is_empty() {
             continue;
         }
+        // Legal text is out of scope until a legal review; do not flag it.
+        if entry.key.starts_with("eula.") {
+            continue;
+        }
         let Some(target) = translation.get(&entry.key) else {
             issues.push(QaIssue {
                 key: entry.key.clone(),
@@ -374,5 +378,20 @@ mod tests {
                 .any(|issue| issue.class == QaClass::Untranslated)
         );
         assert!(issues.iter().any(|issue| issue.class == QaClass::Missing));
+    }
+
+    #[test]
+    fn golden_fixtures_are_synthetic_and_qa_clean() {
+        let base = Table::parse(include_str!("../tests/fixtures/en_sample.txt")).unwrap();
+        let translation = Table::parse(include_str!("../tests/fixtures/ru_sample.txt")).unwrap();
+        assert_eq!(base.stats().keys, 5);
+        assert_eq!(base.stats().non_empty, 4);
+        assert!(qa_table(&base, &translation).is_empty());
+
+        let (merged, report) = merge(&base, &translation);
+        assert_eq!(report.total, 4);
+        assert_eq!(report.translated, 4);
+        assert_eq!(merged.get("brand"), Some("БЕСЕДКА"));
+        assert_eq!(merged.get("empty"), Some(""));
     }
 }

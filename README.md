@@ -10,7 +10,7 @@ Unofficial, free, multi-language fan translation for **Munchkin Digital** (Steam
 - **Game:** Munchkin Digital (Dire Wolf, under license from Steve Jackson Games)
 - **Steam:** <https://store.steampowered.com/app/1722860/Munchkin_Digital/>
 - **DLC in scope:** Unnatural Axe, Clerical Errors, Pixels & Paper Promos, Pathfinder
-- **Target languages (MVP):** Russian first; then the partially translated locales the game already exposes
+- **MVP language:** Russian only; other partially translated locales come after the MVP and demand review
 - **Runtime:** BepInEx 6 (IL2CPP) + Harmony; no game files are replaced
 - **Tooling/manager:** TypeScript + Rust + Tauri 2 + React
 
@@ -22,18 +22,19 @@ The game ships 15 localization tables but only 11 selectable locales; Russian ha
 
 ```text
 apps/
-  manager/            Tauri 2 + React + TS desktop manager (install/update/status)
+  manager/            Tauri 2 + React + TS desktop manager (install/status; update Phase 2)
 crates/
-  mlx-l10n/           Rust core: key=value tables, PO, merge, QA
-  mlx-cli/            Rust CLI: extract/pot/compile/qa/manifest
+  mlx-l10n/           Rust core: key=value tables, merge, QA (PO planned)
+  mlx-cli/            Rust CLI: stats/merge/qa (pot/compile/manifest planned)
 packages/
   core/               TS types and shared API
-po/                    Translation hub (POT/PO), no game assets in release data
+po/                    Translation hub (POT/PO planned), no game assets in release data
 runtime/
   MunchkinMultilang/   C# BepInEx 6 IL2CPP plugin (forced by BepInEx/Harmony)
-docs/                  Research, BRD, naming, license, system analysis
+docs/                  Research, BRD, naming, license, system analysis, legal/donations
 specs/                 SDD specs (one contract per file)
-scripts/               Dev/release helpers
+scripts/               Planned release/dev helpers (see scripts/README.md)
+README-INSTALL.md      Install/uninstall + legal footer (MVP placeholder)
 ```
 
 The C# runtime is the only non-TS/Rust/Tauri piece: BepInEx 6 IL2CPP and Harmony require a .NET assembly. Everything around it is TS/Rust.
@@ -74,6 +75,10 @@ This is an **unofficial fan work**, not affiliated with or endorsed by Dire Wolf
 - Fonts: OFL 1.1 only; no game fonts or assets are redistributed
 - Third-party notices: `THIRD-PARTY-NOTICES.md`
 - Full fan-work notice: `NOTICE-FANWORK.md`
+- Provided **as is**, without warranty; authors are not liable for damages, data loss or account issues
+- Takedown: open an issue or email **domovikx@gmail.com**; we remove on the first request
+- Files are free; **donations are optional and unlock nothing**
+- Install/uninstall: `README-INSTALL.md`
 
 ## License
 

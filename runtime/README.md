@@ -13,8 +13,9 @@ C# BepInEx 6 IL2CPP plugin. This is the only C# part of the project: BepInEx and
 
 ## Build (after BepInEx first run)
 
-BepInEx generates interop assemblies on the first game launch. After that, point the project at the
-generated `BepInEx/interop` and `BepInEx/core` folders:
+BepInEx generates interop assemblies on the first game launch. The target framework is `net6.0`
+because BepInEx 6 IL2CPP pins .NET 6 (EOL upstream); this is not our choice. After the first run,
+point the project at the generated `BepInEx/interop` and `BepInEx/core` folders:
 
 ```bash
 dotnet build runtime/MunchkinMultilang/MunchkinMultilang.csproj \

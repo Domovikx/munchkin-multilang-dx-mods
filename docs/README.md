@@ -5,5 +5,6 @@
 - `03-naming.md` — naming casting; chosen name and repository convention.
 - `04-license.md` — licenses, disclaimers, third-party notices, takedown, donations.
 - `05-sa.md` — system analysis/architecture for the MVP.
+- `legal/donations.md` — donation wording and platform rules.
 
 SDD specs live in `../specs/`. Start with `../specs/2026-12-12-munchkin-multilang-mvp.md`.

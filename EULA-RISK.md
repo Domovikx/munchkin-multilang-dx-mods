@@ -50,7 +50,7 @@ Source: <https://www.sjgames.com/general/online_policy.html> (updated 2026-08-12
 
 ## Takedown runbook
 
-1. Acknowledge the request within 72 hours.
+1. Acknowledge the request within 72 hours (domovikx@gmail.com / GitHub Issues).
 2. Remove the release archives and any mirrors we control (GitHub Releases, landing, Boosty/Ko-fi
    posts with files).
 3. Keep only code/tooling if it does not contain the requested material.

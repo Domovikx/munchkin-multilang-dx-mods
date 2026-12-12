@@ -18,7 +18,9 @@ its own terms; this file does not relicense them. Full license texts are in `LIC
 - **MonoMod** — MIT. **Mono.Cecil** — MIT. **AsmResolver** — MIT. **Iced** — MIT.
 - **Gee.External.Capstone** — MIT. **dobby** — Apache-2.0.
 - **.NET 6 runtime** — MIT. Copyright (C) .NET Foundation and Contributors.
-  Includes Microsoft `THIRD-PARTY-NOTICES.TXT`; see `LICENSES/`.
+  The .NET version is dictated by BepInEx 6 IL2CPP (not our choice; .NET 6 is EOL upstream). We
+  follow the BepInEx-pinned runtime and include Microsoft's upstream `THIRD-PARTY-NOTICES.TXT` link
+  in `LICENSES/README.md`; we do not ship a newer/older runtime without a BepInEx upgrade.
 
 ## Fonts
 

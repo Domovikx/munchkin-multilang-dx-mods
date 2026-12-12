@@ -13,3 +13,15 @@ Full texts for the licenses referenced by `LICENSE`, `LICENSE-CONTENT`, `THIRD-P
 
 `THIRD-PARTY-NOTICES.md` maps components to these files. Do not remove these texts from the release
 archive; the LGPL requires a copy of the license with the binaries.
+
+## Microsoft .NET third-party notices
+
+The .NET runtime is redistributed as part of the BepInEx 6 IL2CPP package. Microsoft's
+`THIRD-PARTY-NOTICES.TXT` is not copied here because it is large and versioned with the runtime;
+the release script must fetch the exact file for the pinned .NET version from
+<https://github.com/dotnet/runtime> and ship it in the archive. Until then, this is a known release
+TODO, not a claim that the file is present.
+
+## Fonts
+
+Only OFL 1.1 fonts are shipped. Per-font license files are added when the font subset is built.

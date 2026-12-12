@@ -133,10 +133,10 @@
 - **BepInEx** — LGPL-2.1; версия, ссылка на репозиторий/тег, copyright BepInEx Team; полный текст в `LICENSES/LGPL-2.1.txt`; предложение исходников (source offer) на 3 года.
 - **Doorstop (UnityDoorstop, `winhttp.dll`)** — LGPL-2.1; copyright NeighTools/UnityDoorstop; текст в `LICENSES/LGPL-2.1.txt`; source offer.
 - **Il2CppInterop** — LGPL-3.0; copyright BepInEx Team/Il2CppInterop contributors; полный текст в `LICENSES/LGPL-3.0.txt`; source offer.
-- **Harmony/HarmonyX (0Harmony)** — MIT; copyright Andreas Pardeike/BepInEx; текст в `LICENSES/MIT-Harmony.txt`.
+- **Harmony/HarmonyX (0Harmony)** — MIT; copyright Andreas Pardeike/BepInEx; текст в `LICENSES/MIT.txt` (общий MIT; Harmony — тот же текст).
 - **Cpp2IL / MonoMod / Mono.Cecil / AsmResolver / Iced / LibCpp2IL** — MIT (проверить по конкретным репозиториям); тексты в `LICENSES/`.
 - **Gee.External.Capstone** — MIT; **dobby** — Apache-2.0; тексты в `LICENSES/`.
-- **.NET 6 runtime** — MIT; `LICENSES/MIT-dotnet.txt` + Microsoft `THIRD-PARTY-NOTICES.TXT` (в официальном runtime он есть).
+- **.NET 6 runtime** — MIT; `LICENSES/MIT.txt` + ссылка на Microsoft `THIRD-PARTY-NOTICES.TXT` в `LICENSES/README.md`.
 - **Шрифты** — OFL 1.1; `LICENSES/OFL-*.txt`.
 - **UnityPy/AssetRipper** (если попадут в релиз/тулзу) — их лицензии; если только dev-dependency, не обязаны, но лучше указать. Сам AssetRipper-приложение — GPL-3.0, `AssetRipper.Primitives/CIL` — MIT; не путать.
 
@@ -201,7 +201,7 @@
 - Даём **source offer**: ссылки на точные теги/релизы (BepInEx build #, Doorstop tag, Il2CppInterop tag) + обещание прислать исходники по запросу; письменное предложение действует минимум 3 года. Для сборок BepInEx фиксируем номер build/хеш.
 - Наш плагин — отдельная сборка, лицензирован MIT; это не делает BepInEx/Doorstop/Il2CppInterop MIT. LGPL-2.1 §5 прямо говорит, что «work that uses the Library» само по себе не производная; §6 разрешает распространять связку на наших условиях при выполнении notices/source offer.
 - Если мы модифицируем BepInEx/Doorstop/Il2CppInterop — изменения публикуем под соответствующей LGPL.
-- `.NET` runtime: берём из официального релиза BepInEx, включаем MIT-текст и Microsoft `THIRD-PARTY-NOTICES.TXT`; не выдаём за наш код. Проверяем, что версия runtime ещё поддерживается (в UA-релизе был .NET 6.0.7 — EOL; не копируем его без причины).
+- `.NET` runtime: версию диктует BepInEx 6 IL2CPP (сейчас .NET 6, EOL upstream) — это не наш выбор; следуем BepInEx и не подменяем runtime отдельно. Включаем MIT-текст и ссылку на Microsoft `THIRD-PARTY-NOTICES.TXT`; не выдаём за наш код.
 - Если не хотим тащить LGPL-бинарники в архив — можно сделать установщик, который скачивает BepInEx с официального релиза; UX хуже, но обязанностей распространителя меньше.
 
 ## 8. Шрифты

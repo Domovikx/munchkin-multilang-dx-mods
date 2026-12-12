@@ -26,7 +26,7 @@ Dire Wolf Digital и Steve Jackson Games, не представляем их и 
 
 ### EULA/ToS
 
-EULA и ToS Dire Wolf могут запрещать модификацию и перевод игры. Проект существует как
+EULA и ToS Dire Wolf запрещают модификацию и перевод игры. Проект существует как
 некоммерческая фан-работа, распространяется бесплатно и без разрешения правообладателя.
 Установка — на ответственность пользователя. Мы не призываем к нарушению EULA, не помогаем
 пиратским копиям и не выдаём проект за официальный.
@@ -34,8 +34,8 @@ EULA и ToS Dire Wolf могут запрещать модификацию и п
 ### Удаление по требованию
 
 Если вы правообладатель или автор и считаете, что материал нарушает ваши права, напишите в
-Issues репозитория или на контактный email мейнтейнера. Мы **удалим материал по первому
-обращению**, без споров и условий.
+Issues репозитория или на **domovikx@gmail.com**. Мы **удалим материал по первому обращению**,
+без споров и условий.
 
 ### Деньги и приватность
 
@@ -75,7 +75,7 @@ Dire Wolf Digital or Steve Jackson Games, do not represent them, and do not spea
 
 ### EULA/ToS
 
-The game's EULA/ToS may prohibit modification and translation. This project exists as
+The game's EULA/ToS prohibit modification and translation. This project exists as
 non-commercial fan work, is distributed free of charge and without the rights holder's permission.
 Installation is at your own risk. We do not encourage EULA violations, do not support piracy, and
 do not present this as official content.
@@ -83,8 +83,8 @@ do not present this as official content.
 ### Takedown
 
 If you are a rights holder or author and believe this material infringes your rights, open an issue
-or contact the maintainer. We will **remove the material on the first request**, without argument
-or conditions.
+or email **domovikx@gmail.com**. We will **remove the material on the first request**, without
+argument or conditions.
 
 ### Money and privacy
 

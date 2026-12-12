@@ -45,7 +45,7 @@ internal static class TranslationTable
 
         foreach (var raw in File.ReadLines(path))
         {
-            var line = raw.TrimEnd('\r');
+            var line = raw.TrimEnd('\r').TrimStart('\uFEFF');
             if (line.Length == 0 || line[0] == '#') continue;
             var split = line.IndexOf('=');
             if (split <= 0) continue;
@@ -102,6 +102,8 @@ internal static class TextAssetPatch
         "ru_RU",
     };
 
+    private static readonly Dictionary<string, (int Hash, string Merged)> Cache = new(StringComparer.Ordinal);
+
     [HarmonyPostfix]
     private static void Postfix(TextAsset __instance, ref string __result)
     {
@@ -111,7 +113,16 @@ internal static class TextAssetPatch
             var name = __instance.name;
             if (!LocaleNames.Contains(name)) return;
 
-            __result = TranslationTable.Merge(__result, Plugin.Russian, out var applied, out var total);
+            var hash = __result.GetHashCode();
+            if (Cache.TryGetValue(name, out var cached) && cached.Hash == hash)
+            {
+                __result = cached.Merged;
+                return;
+            }
+
+            var merged = TranslationTable.Merge(__result, Plugin.Russian, out var applied, out var total);
+            Cache[name] = (hash, merged);
+            __result = merged;
             Plugin.Log.LogInfo($"locale={name} applied={applied}/{total}");
         }
         catch (Exception error)
