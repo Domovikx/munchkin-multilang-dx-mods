@@ -29,10 +29,20 @@ npm install
 npm run typecheck
 npm test
 npm run lint
+npm run test:qa        # PO/table QA harness (после QA-саба)
+npm run test:e2e:dry   # E2E dry-run на temp-папках (после E2E-саба)
 cargo test --workspace
 cargo run -p mlx-cli -- --help
 npm run dev:manager
 ```
+
+## Тесты и приёмка
+
+- Unit: `cargo test --workspace` + `npm test`; CLI/QA — `npm run test:qa` (см. `docs/07-test-plan.md`).
+- E2E dry-run — `npm run test:e2e:dry`; живая игра — `docs/08-e2e.md`/`tools/e2e/` (установка, скриншоты, лог, хэши, Steam verify, удаление).
+- Перевод принимается только после `po-qa` (0 missing/empty), glyph-теста шрифтов, выборочной вычитки и E2E-скриншотов; машинный перевод без проверки — fail.
+- Мультиплеер — 10 матчей с ванильным клиентом (BR-F-09) на финальном этапе.
+- CI должен быть зелёным; Tauri-крейт проверяется отдельным Windows-job.
 
 ## Правила
 

@@ -1,0 +1,6 @@
+msgid ""
+msgstr ""
+
+msgctxt "a=b=c"
+msgid "x=y"
+msgstr "z=\"w\""

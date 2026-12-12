@@ -1,0 +1,4 @@
+#_=_
+ui.play=Zagraj
+ui.turn=Tura {0}
+card.axe=Topór [name]

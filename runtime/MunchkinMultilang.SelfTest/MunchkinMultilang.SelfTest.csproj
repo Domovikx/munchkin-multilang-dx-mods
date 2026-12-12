@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net6.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>MunchkinMultilang.SelfTest</AssemblyName>
+    <RootNamespace>MunchkinMultilang.SelfTest</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Pure logic only: no BepInEx/Unity references, no NuGet packages. -->
+    <Compile Include="../MunchkinMultilang/TranslationTable.cs" Link="TranslationTable.cs" />
+    <Compile Include="../MunchkinMultilang/LocaleCatalog.cs" Link="LocaleCatalog.cs" />
+  </ItemGroup>
+</Project>

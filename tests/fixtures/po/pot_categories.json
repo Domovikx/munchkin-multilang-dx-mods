@@ -1,0 +1,7 @@
+{
+  "rules": [
+    { "key": "ui.play", "category": "ui" },
+    { "prefix": "card.", "category": "card", "dlc": "base" },
+    { "prefix": "log.", "category": "log" }
+  ]
+}

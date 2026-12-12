@@ -1,0 +1,4 @@
+#_=_
+ui.play=プレイ
+ui.turn=ターン {0}
+card.axe=斧 [name]

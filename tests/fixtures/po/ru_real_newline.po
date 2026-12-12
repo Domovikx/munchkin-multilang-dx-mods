@@ -1,0 +1,26 @@
+msgid ""
+msgstr ""
+
+msgctxt "ui.play"
+msgid "Play"
+msgstr "Играть"
+
+msgctxt "ui.turn"
+msgid "Turn {0}"
+msgstr "Ход {0}"
+
+msgctxt "card.axe"
+msgid "<b>Axe</b> [name]"
+msgstr "<b>Топор</b> [name]"
+
+msgctxt "log.line"
+msgid "Line one\nLine two"
+msgstr "Строка один\nСтрока два"
+
+msgctxt "brand"
+msgid "Munchkin"
+msgstr "Манчкин"
+
+msgctxt "broken.newline"
+msgid "One line"
+msgstr "Первая строка\nвторая строка"

@@ -1,0 +1,3 @@
+#_=_
+ui.play=Play
+eula.terms=Placeholder legal text that is not part of this fan work.

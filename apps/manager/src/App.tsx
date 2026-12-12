@@ -8,34 +8,91 @@ import {
   type ModStatus,
 } from "@munchkin-multilang/core";
 
-type LogLine = { id: number; text: string; kind: "info" | "error" };
+type LogLine = { id: number; text: string; kind: "info" | "warn" | "error" };
+
+type ManagerStatus = ModStatus & {
+  readonly installedLanguages: readonly string[];
+};
+
+type InstallReport = {
+  readonly dryRun: boolean;
+  readonly gameDir: string;
+  readonly language: string;
+  readonly copied: readonly string[];
+  readonly skipped: readonly string[];
+  readonly warnings: readonly string[];
+  readonly log: readonly string[];
+};
+
+type UninstallReport = {
+  readonly gameDir: string;
+  readonly removed: readonly string[];
+  readonly kept: readonly string[];
+  readonly log: readonly string[];
+};
 
 let logId = 0;
 
 /** The buildid this scaffold was checked against (2026-03-14). */
 const KNOWN_BUILD_ID = "22202510";
 
-async function call<T>(
+/** First partial locale from the shared catalogue is the MVP target; nothing is hard-coded. */
+function defaultLanguage(): LanguageCode {
+  const target = LANGUAGES.find((item) => item.status === "partial");
+  return (target ?? LANGUAGES[0])?.code ?? "en";
+}
+
+/** Font coverage required by the selected locale. The manager does not ship or patch fonts. */
+function fontNote(code: LanguageCode): string {
+  switch (code) {
+    case "ru":
+    case "uk":
+      return "кириллица: нужен TMP-фолбэк с кириллическими глифами";
+    case "pl":
+    case "cs":
+    case "tr":
+      return "латинская диакритика: ą/č/ğ и подобные должны быть в шрифте";
+    case "ja":
+      return "CJK: нужен фолбэк с японскими иероглифами и каной";
+    case "zh-CN":
+    case "zh-TW":
+      return "CJK: нужен фолбэк с китайскими иероглифами";
+    case "ko":
+      return "CJK: нужен фолбэк с хангылем";
+    default:
+      return "базовая латиница игры";
+  }
+}
+
+type InvokeResult<T> = { ok: true; value: T } | { ok: false; error: string };
+
+async function invokeSafe<T>(
   command: string,
   args?: Record<string, unknown>,
-): Promise<T | null> {
+): Promise<InvokeResult<T>> {
   try {
-    return await invoke<T>(command, args);
+    return { ok: true, value: await invoke<T>(command, args) };
   } catch (error) {
     console.warn(`invoke ${command} failed`, error);
-    return null;
+    return {
+      ok: false,
+      error: error instanceof Error ? error.message : String(error),
+    };
   }
 }
 
 export default function App() {
   const [game, setGame] = useState<GameInfo | null>(null);
-  const [status, setStatus] = useState<ModStatus | null>(null);
-  const [language, setLanguage] = useState<LanguageCode>("ru");
+  const [status, setStatus] = useState<ManagerStatus | null>(null);
+  const [language, setLanguage] = useState<LanguageCode>(defaultLanguage);
+  const [payloadDir, setPayloadDir] = useState("");
+  const [dryRun, setDryRun] = useState(false);
+  const [purgeBepInEx, setPurgeBepInEx] = useState(false);
   const [busy, setBusy] = useState(false);
   const [log, setLog] = useState<LogLine[]>([]);
 
   const addLog = (text: string, kind: LogLine["kind"] = "info") => {
-    setLog((prev) => [...prev.slice(-49), { id: ++logId, text, kind }]);
+    setLog((prev) => [...prev.slice(-149), { id: ++logId, text, kind }]);
   };
 
   const selected = useMemo(
@@ -43,48 +100,111 @@ export default function App() {
     [language],
   );
 
-  async function refreshStatus() {
-    const result = await call<ModStatus>("get_status");
-    if (result) setStatus(result);
+  const installedLanguages = status?.installedLanguages ?? [];
+  const selectedInstalled = installedLanguages.includes(language);
+  const buildMismatch =
+    game?.detected && game.buildId && game.buildId !== KNOWN_BUILD_ID;
+
+  async function refreshStatus(code: LanguageCode) {
+    const result = await invokeSafe<ManagerStatus>("get_status", {
+      language: code,
+    });
+    if (result.ok) {
+      setStatus(result.value);
+    }
   }
 
   async function detectGame() {
     setBusy(true);
-    const result = await call<GameInfo>("detect_game");
-    if (result) {
-      setGame(result);
+    const result = await invokeSafe<GameInfo>("detect_game");
+    if (!result.ok) {
+      addLog(`Не удалось определить игру: ${result.error}`, "error");
+      setBusy(false);
+      return;
+    }
+    const info = result.value;
+    setGame(info);
+    if (info.detected) {
       addLog(
-        result.detected
-          ? `Игра найдена: ${result.path} (build ${result.buildId ?? "?"})`
-          : "Игра не найдена. Укажите папку вручную (TODO).",
-        result.detected ? "info" : "error",
+        `Игра найдена: ${info.path} (build ${info.buildId ?? "?"})`,
+        "info",
       );
-      await refreshStatus();
+      await refreshStatus(language);
     } else {
+      setStatus(null);
       addLog(
-        "Не удалось вызвать detect_game (браузерный режим или ошибка Tauri).",
+        "Игра не найдена. Задайте MUNCHKIN_DIR или установите Munchkin Digital в Steam.",
         "error",
       );
     }
     setBusy(false);
   }
 
-  async function installOrUpdate() {
-    setBusy(true);
-    addLog(`Установка/обновление языка: ${language}`);
-    const result = await call<string>("install_mod", { language });
-    if (result) {
-      addLog(result);
-      await refreshStatus();
-    } else {
-      addLog("install_mod пока заглушка: бэкенд не реализован.", "error");
+  async function installFromFolder() {
+    const dir = payloadDir.trim();
+    if (!dir) {
+      addLog("Укажите папку payload.", "error");
+      return;
     }
+    if (!selected) return;
+    setBusy(true);
+    addLog(
+      `${dryRun ? "Проверка" : "Установка"}: ${selected.nativeLabel} (${language}) из ${dir}`,
+    );
+    const result = await invokeSafe<InstallReport>("install_mod", {
+      payloadDir: dir,
+      language,
+      dryRun,
+    });
+    if (!result.ok) {
+      addLog(`Ошибка установки: ${result.error}`, "error");
+      setBusy(false);
+      return;
+    }
+    const report = result.value;
+    for (const line of report.log) addLog(line);
+    for (const warning of report.warnings)
+      addLog(`Внимание: ${warning}`, "warn");
+    for (const skipped of report.skipped) addLog(`Пропущено: ${skipped}`);
+    addLog(
+      report.dryRun
+        ? "Dry-run завершён: файловая система не изменена."
+        : `Готово: скопировано ${report.copied.length} файлов.`,
+    );
+    if (!report.dryRun) {
+      setDryRun(false);
+      await refreshStatus(language);
+    }
+    setBusy(false);
+  }
+
+  async function uninstallMod() {
+    setBusy(true);
+    addLog(purgeBepInEx ? "Удаление мода вместе с BepInEx…" : "Удаление мода…");
+    const result = await invokeSafe<UninstallReport>("uninstall_mod", {
+      purgeBepinex: purgeBepInEx,
+    });
+    if (!result.ok) {
+      addLog(`Ошибка удаления: ${result.error}`, "error");
+      setBusy(false);
+      return;
+    }
+    for (const line of result.value.log) addLog(line);
+    for (const kept of result.value.kept) addLog(`Оставлено: ${kept}`);
+    setPurgeBepInEx(false);
+    await refreshStatus(language);
     setBusy(false);
   }
 
   useEffect(() => {
     void detectGame();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
+
+  useEffect(() => {
+    if (game?.detected) void refreshStatus(language);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [language]);
 
   return (
     <main className="app">
@@ -92,7 +212,7 @@ export default function App() {
         <div>
           <h1>Munchkin Multilang</h1>
           <p className="subtitle">
-            DX Mods · unofficial fan translation · MVP scaffold
+            DX Mods · unofficial fan translation · MVP manager
           </p>
         </div>
         <span
@@ -112,31 +232,100 @@ export default function App() {
         <dl className="facts">
           <div>
             <dt>Папка</dt>
-            <dd>{game?.path ?? "не найдена"}</dd>
+            <dd>{game?.path || "не найдена"}</dd>
           </div>
           <div>
             <dt>Build</dt>
             <dd>{game?.buildId ?? "—"}</dd>
           </div>
           <div>
-            <dt>Версия</dt>
+            <dt>Версия игры</dt>
             <dd>{game?.version ?? "—"}</dd>
           </div>
           <div>
-            <dt>Строк переведено</dt>
+            <dt>Проверенный build</dt>
+            <dd>{KNOWN_BUILD_ID}</dd>
+          </div>
+        </dl>
+        {buildMismatch ? (
+          <p className="warn">
+            Build {game?.buildId} отличается от проверенного {KNOWN_BUILD_ID}.
+            Мод может не примениться; проверьте совместимость.
+          </p>
+        ) : null}
+      </section>
+
+      <section className="card">
+        <div className="card-head">
+          <h2>Состояние мода</h2>
+          <span className="hint">все 15 локалей из общего каталога</span>
+        </div>
+        <dl className="facts">
+          <div>
+            <dt>Плагин</dt>
+            <dd>{status?.installed ? "установлен" : "не установлен"}</dd>
+          </div>
+          <div>
+            <dt>Версия мода</dt>
+            <dd>{status?.modVersion ?? "—"}</dd>
+          </div>
+          <div>
+            <dt>Языки в моде</dt>
+            <dd>
+              {installedLanguages.length ? installedLanguages.join(", ") : "—"}
+            </dd>
+          </div>
+          <div>
+            <dt>Выбранный язык</dt>
+            <dd>
+              {selected ? `${selected.nativeLabel} (${selected.code})` : "—"}
+            </dd>
+          </div>
+          <div>
+            <dt>Покрытие перевода (аудит)</dt>
+            <dd>{selected ? formatPercent(selected.coverage) : "—"}</dd>
+          </div>
+          <div>
+            <dt>Строк в файле языка</dt>
             <dd>
               {status
                 ? `${status.translatedLines} / ${status.totalLines}`
                 : "—"}
             </dd>
           </div>
+          <div>
+            <dt>Покрытие установленного файла</dt>
+            <dd>
+              {status && status.totalLines > 0
+                ? formatPercent(status.translatedLines / status.totalLines)
+                : "—"}
+            </dd>
+          </div>
+          <div>
+            <dt>Runtime</dt>
+            <dd>
+              {status?.runtimeLoaded
+                ? "загружен по логу BepInEx"
+                : status?.installed
+                  ? "нет отметки в логе"
+                  : "—"}
+            </dd>
+          </div>
+          <div>
+            <dt>Шрифт</dt>
+            <dd>{selected ? fontNote(selected.code) : "—"}</dd>
+          </div>
         </dl>
-        {game?.detected && game.buildId && game.buildId !== KNOWN_BUILD_ID ? (
+        {status?.installed && !selectedInstalled ? (
           <p className="warn">
-            Build {game.buildId} отличается от проверенного {KNOWN_BUILD_ID}.
-            Мод может не примениться; проверьте совместимость.
+            Мод установлен, но файла языка {language} в нём нет. Установите
+            payload с languages/{language}.txt.
           </p>
         ) : null}
+        <p className="hint">
+          Менеджер не меняет шрифты игры. Если в выбранной локали видны «тофу»
+          вместо символов — нужен шрифтовой фолбэк в runtime (см. README).
+        </p>
       </section>
 
       <section className="card">
@@ -158,37 +347,82 @@ export default function App() {
               <span className="language-meta">
                 {formatPercent(item.coverage)} ·{" "}
                 {item.selectable ? "в меню игры" : "нужен Locale"}
+                {installedLanguages.includes(item.code) ? " · установлен" : ""}
               </span>
             </button>
           ))}
         </div>
         <p className="hint">
-          MVP: русский. Остальные языки — после QA и решения по спросу. Языки
-          без Locale-ассета требуют отдельной регистрации.
+          Устанавливать можно любую из 15 локалей (файл languages/
+          {"<code>"}.txt в payload). Локали без Locale-ассета требуют отдельной
+          регистрации в меню игры.
         </p>
       </section>
 
       <section className="card">
         <div className="card-head">
-          <h2>Установка</h2>
+          <h2>Установка из папки</h2>
+        </div>
+        <div className="field">
+          <label htmlFor="payload-path">Папка payload</label>
+          <input
+            id="payload-path"
+            type="text"
+            value={payloadDir}
+            placeholder="C:\path\to\payload"
+            onChange={(event) => setPayloadDir(event.target.value)}
+            disabled={busy}
+          />
+        </div>
+        <p className="hint">
+          Ожидается BepInEx/, winhttp.dll, doorstop_config.ini и languages/
+          {"<code>"}.txt. Другие файлы и папки payload игнорируются; в
+          Munchkin_Data не пишется ничего.
+        </p>
+        <div className="actions">
+          <label className="checkbox">
+            <input
+              type="checkbox"
+              checked={dryRun}
+              onChange={(event) => setDryRun(event.target.checked)}
+              disabled={busy}
+            />
+            только проверить (dry-run)
+          </label>
           <button
             type="button"
-            onClick={installOrUpdate}
+            onClick={installFromFolder}
             disabled={busy || !selected}
           >
-            Установить / обновить
+            {dryRun ? "Проверить установку" : "Установить из папки"}
           </button>
         </div>
-        <p>
-          Выбран язык: <strong>{selected?.nativeLabel ?? "—"}</strong> (
-          {language}). Бэкенд установки — заглушка до реализации СА.
+        <div className="actions">
+          <label className="checkbox">
+            <input
+              type="checkbox"
+              checked={purgeBepInEx}
+              onChange={(event) => setPurgeBepInEx(event.target.checked)}
+              disabled={busy}
+            />
+            удалить BepInEx и загрузчик (если чужих плагинов нет)
+          </label>
+          <button
+            type="button"
+            className="button-danger"
+            onClick={uninstallMod}
+            disabled={busy}
+          >
+            Удалить мод
+          </button>
+        </div>
+        <p className="hint">
+          Удаление по умолчанию убирает только
+          BepInEx/plugins/MunchkinMultilang. Чужие плагины не затрагиваются.
         </p>
         <ul className="log">
           {log.map((line) => (
-            <li
-              key={line.id}
-              className={line.kind === "error" ? "log-error" : undefined}
-            >
+            <li key={line.id} className={`log-${line.kind}`}>
               {line.text}
             </li>
           ))}

@@ -1,0 +1,6 @@
+#_=_
+ui.play=Играть
+ui.turn=Ход
+card.axe=<b>Топор</b> [name]
+log.line=Строка один\nСтрока два
+brand=Манчкин

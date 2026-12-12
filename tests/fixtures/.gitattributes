@@ -1,0 +1,2 @@
+# Byte-exact fixtures: git must not normalise line endings.
+tables/en_bom_crlf.txt -text

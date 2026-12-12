@@ -1,0 +1,4 @@
+#_=_
+ui.play=Играть
+ui.turn=Ход {0}
+card.axe=Топор [name]

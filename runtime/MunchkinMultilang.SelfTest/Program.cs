@@ -1,0 +1,226 @@
+using System;
+using System.Collections.Generic;
+using System.IO;
+using MunchkinMultilang;
+
+namespace MunchkinMultilang.SelfTest;
+
+/// <summary>
+/// Dependency-free test runner for the pure runtime logic. Exits with code 1 on any failure so CI
+/// or a human can use it as a gate: <c>dotnet run --project runtime/MunchkinMultilang.SelfTest</c>.
+/// </summary>
+internal static class Program
+{
+    private static int _checks;
+    private static int _failures;
+
+    private static int Main()
+    {
+        ParseBasic();
+        ParseBomAndCrLf();
+        ParseInvalidAndDuplicate();
+        MergeBasic();
+        MergePreservesLayout();
+        MergeEmptyAndUnknown();
+        MergeBomAndCrLf();
+        MergeMixedLineEndings();
+        MergeKeepsPlaceholders();
+        LocaleMapping();
+        LocaleDiscovery();
+
+        Console.WriteLine(
+            _failures == 0
+                ? $"OK: {_checks} checks passed"
+                : $"FAILED: {_failures} of {_checks} checks");
+        return _failures == 0 ? 0 : 1;
+    }
+
+    private static void ParseBasic()
+    {
+        var parsed = TranslationTable.Parse("#_=_\nhello=Hello\nbrand=GAZEBO\nmath=1+1=2\n");
+        Equal(3, parsed.KeyCount, "parse: three keys");
+        Equal("Hello", parsed.Values["hello"], "parse: simple value");
+        Equal("GAZEBO", parsed.Values["brand"], "parse: uppercase value");
+        Equal("1+1=2", parsed.Values["math"], "parse: equals inside value");
+        Equal(0, parsed.InvalidLines, "parse: no invalid lines");
+        Equal(0, parsed.DuplicateKeys, "parse: no duplicates");
+    }
+
+    private static void ParseBomAndCrLf()
+    {
+        var parsed = TranslationTable.Parse("\uFEFF#_=_\r\nhello=Hello\r\nempty=\r\n");
+        Equal(1, parsed.KeyCount, "bom/crlf: one non-empty key");
+        Equal("Hello", parsed.Values["hello"], "bom/crlf: value without CR");
+        Equal(1, parsed.EmptyValues, "bom/crlf: empty value counted");
+    }
+
+    private static void ParseInvalidAndDuplicate()
+    {
+        var parsed = TranslationTable.Parse("good=1\nno equals\n=bad\nother=2\ngood=3\n");
+        Equal(2, parsed.KeyCount, "invalid: two valid keys");
+        Equal(2, parsed.InvalidLines, "invalid: two malformed lines");
+        Equal(1, parsed.DuplicateKeys, "invalid: one duplicate");
+        Equal("1", parsed.Values["good"], "invalid: first duplicate wins");
+    }
+
+    private static void MergeBasic()
+    {
+        var translation = new Dictionary<string, string>(StringComparer.Ordinal)
+        {
+            ["a"] = "Один",
+            ["b"] = "Два",
+        };
+        var merged = TranslationTable.Merge("a=One\nb=Two\nc=Three\n", translation);
+        Equal("a=Один\nb=Два\nc=Three\n", merged.Text, "merge: translated and fallback");
+        Equal(2, merged.Applied, "merge: applied count");
+        Equal(3, merged.Total, "merge: total non-empty base lines");
+    }
+
+    private static void MergePreservesLayout()
+    {
+        var translation = new Dictionary<string, string>(StringComparer.Ordinal)
+        {
+            ["a"] = "Один",
+        };
+        const string original = "#_=_\na=One\n# keep me\nb=Two\n";
+        var merged = TranslationTable.Merge(original, translation);
+        Equal(
+            "#_=_\na=Один\n# keep me\nb=Two\n",
+            merged.Text,
+            "layout: comments, blank lines and order preserved");
+        Equal(1, merged.Applied, "layout: applied count");
+        Equal(2, merged.Total, "layout: total");
+    }
+
+    private static void MergeEmptyAndUnknown()
+    {
+        var translation = new Dictionary<string, string>(StringComparer.Ordinal)
+        {
+            ["a"] = "A",
+            ["b"] = "   ",
+            ["missing"] = "X",
+        };
+        var merged = TranslationTable.Merge("a=One\nb=Two\nc=\n", translation);
+        Equal("a=A\nb=Two\nc=\n", merged.Text, "empty/unknown: blank translation and unknown key ignored");
+        Equal(1, merged.Applied, "empty/unknown: only non-blank applied");
+        Equal(2, merged.Total, "empty/unknown: empty base line not in total");
+    }
+
+    private static void MergeBomAndCrLf()
+    {
+        var translation = new Dictionary<string, string>(StringComparer.Ordinal)
+        {
+            ["a"] = "Один",
+        };
+        var merged = TranslationTable.Merge("\uFEFF#_=_\r\na=One\r\nb=Two", translation);
+        Equal("\uFEFF#_=_\r\na=Один\r\nb=Two", merged.Text, "bom/crlf merge: BOM and CRLF preserved, no added newline");
+        Equal(1, merged.Applied, "bom/crlf merge: applied");
+        Equal(2, merged.Total, "bom/crlf merge: total");
+    }
+
+    private static void MergeMixedLineEndings()
+    {
+        var translation = new Dictionary<string, string>(StringComparer.Ordinal)
+        {
+            ["a"] = "A",
+            ["b"] = "B",
+        };
+        var merged = TranslationTable.Merge("a=One\r\nb=Two\nc=Three\r\n", translation);
+        Equal(
+            "a=A\r\nb=B\nc=Three\r\n",
+            merged.Text,
+            "mixed: per-line terminators preserved without dropping lines");
+        Equal(2, merged.Applied, "mixed: applied");
+        Equal(3, merged.Total, "mixed: total");
+    }
+
+    private static void MergeKeepsPlaceholders()
+    {
+        var translation = new Dictionary<string, string>(StringComparer.Ordinal)
+        {
+            ["hello"] = "Привет {0}",
+            ["name"] = "[name] вышибает дверь. <b>Жирный</b>",
+            ["math"] = "1+1=2!",
+        };
+        var merged = TranslationTable.Merge(
+            "hello=Hello {0}\nname=[name] kicks the door. <b>Bold</b>\nmath=1+1=2\n",
+            translation);
+        Equal(
+            "hello=Привет {0}\nname=[name] вышибает дверь. <b>Жирный</b>\nmath=1+1=2!\n",
+            merged.Text,
+            "placeholders: {0}, [name], <b> and = in value survive");
+    }
+
+    private static void LocaleMapping()
+    {
+        Equal("ru_RU", LocaleCatalog.LocaleFromFileStem("ru"), "locale: ru");
+        Equal("ru_RU", LocaleCatalog.LocaleFromFileStem("ru_RU"), "locale: ru_RU");
+        Equal("ru_RU", LocaleCatalog.LocaleFromFileStem("ru-RU"), "locale: ru-RU");
+        Equal("pl_PL", LocaleCatalog.LocaleFromFileStem("pl"), "locale: pl");
+        Equal("cs_CZ", LocaleCatalog.LocaleFromFileStem("cs"), "locale: cs");
+        Equal("tr_TR", LocaleCatalog.LocaleFromFileStem("tr"), "locale: tr");
+        Equal("zh_CN", LocaleCatalog.LocaleFromFileStem("zh-CN"), "locale: zh-CN");
+        Equal("zh_TW", LocaleCatalog.LocaleFromFileStem("zh-TW"), "locale: zh-TW");
+        Check(LocaleCatalog.LocaleFromFileStem("readme") is null, "locale: readme is not a locale");
+        Check(LocaleCatalog.LocaleFromFileStem("backup-2026") is null, "locale: backup name is not a locale");
+        Check(LocaleCatalog.IsBaseLocale("en"), "locale: en is base");
+        Check(LocaleCatalog.IsBaseLocale("en-US"), "locale: en-US is base");
+        Check(!LocaleCatalog.IsBaseLocale("ru_RU"), "locale: ru_RU is not base");
+        Equal("ru_ru", LocaleCatalog.NormalizeLocale("ru-RU"), "locale: normalize");
+        Check(LocaleCatalog.ResolveFilter("auto") is null, "locale: auto filter");
+        Equal("ru_RU", LocaleCatalog.ResolveFilter("ru"), "locale: filter ru");
+    }
+
+    private static void LocaleDiscovery()
+    {
+        var directory = Path.Combine(
+            Path.GetTempPath(),
+            "munchkin-multilang-selftest-" + Guid.NewGuid().ToString("N"));
+        Directory.CreateDirectory(directory);
+        try
+        {
+            File.WriteAllText(Path.Combine(directory, "ru.txt"), "a=1\n");
+            File.WriteAllText(Path.Combine(directory, "en.txt"), "a=1\n");
+            File.WriteAllText(Path.Combine(directory, "zh-CN.txt"), "a=1\n");
+            File.WriteAllText(Path.Combine(directory, "notes.txt"), "x\n");
+
+            var all = LocaleCatalog.Discover(directory, "auto");
+            Equal(2, all.Files.Count, "discover: only locale files");
+            Equal("ru_RU", all.Files[0].Locale, "discover: sorted ru first");
+            Equal("zh_CN", all.Files[1].Locale, "discover: sorted zh second");
+            Equal(1, all.BaseSkipped.Count, "discover: en skipped");
+            Equal(1, all.Ignored.Count, "discover: notes ignored");
+
+            var russian = LocaleCatalog.Discover(directory, "ru");
+            Equal(1, russian.Files.Count, "discover: filter ru");
+            Equal("ru_RU", russian.Files[0].Locale, "discover: filter resolves ru");
+
+            var german = LocaleCatalog.Discover(directory, "de");
+            Equal(0, german.Files.Count, "discover: missing language yields no files");
+        }
+        finally
+        {
+            Directory.Delete(directory, recursive: true);
+        }
+    }
+
+    private static void Equal<T>(T expected, T actual, string message)
+    {
+        _checks++;
+        if (EqualityComparer<T>.Default.Equals(expected, actual))
+            return;
+
+        _failures++;
+        Console.WriteLine($"FAIL: {message} (expected={expected}, actual={actual})");
+    }
+
+    private static void Check(bool condition, string message)
+    {
+        _checks++;
+        if (condition)
+            return;
+
+        _failures++;
+        Console.WriteLine($"FAIL: {message}");
+    }
+}

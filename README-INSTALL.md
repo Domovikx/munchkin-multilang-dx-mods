@@ -1,30 +1,41 @@
-# Install / Установка (MVP placeholder)
+# Install / Установка (MVP)
 
-> **Status:** scaffold. The real installer and runtime are not implemented yet; this file is the
-> contract for the steps and the legal footer.
+> **Status:** the manager installer is implemented (dry-run + atomic copy, no auto-update);
+> the C# runtime is ready for the live E2E phase. Live install/Steam verify/multiplayer are still
+> prototype gates.
 
-## Windows (Steam)
+## Windows (Steam) — manager
+
+1. Close the game.
+2. Open the manager (`npm run tauri -- dev` in development, or the release build later).
+3. Press «Найти игру»; check the detected path and buildid.
+4. Choose the payload folder (`BepInEx/`, `winhttp.dll`, `doorstop_config.ini`,
+   `BepInEx/plugins/MunchkinMultilang/` with `MunchkinMultilang.dll` and `languages/ru.txt`).
+5. Choose the language and press «Dry-run» first; then «Установить».
+6. Launch the game; the first BepInEx launch may take 1–2 minutes.
+7. Select the language in the game (or use the manager).
+
+No files under `Munchkin_Data/` are modified. Foreign plugins in the payload are skipped.
+
+## Manual
 
 1. Close the game.
 2. Install BepInEx 6 (IL2CPP) into the game folder if it is not installed yet.
 3. Copy `BepInEx/plugins/MunchkinMultilang/` with `MunchkinMultilang.dll` and
    `languages/ru.txt`.
 4. Launch the game; the first BepInEx launch may take 1–2 minutes.
-5. Select Russian in the game's language menu (or use the manager).
-
-No files under `Munchkin_Data/` are modified.
 
 ## Uninstall
 
 1. Close the game.
-2. Delete `BepInEx/plugins/MunchkinMultilang/`.
-3. If this is the only BepInEx mod, remove the BepInEx files you added (`winhttp.dll`,
-   `doorstop_config.ini`, `BepInEx/`) — or leave BepInEx for other mods.
+2. Manager → «Удалить мод» (default: only `BepInEx/plugins/MunchkinMultilang/`).
+3. Purge BepInEx (`BepInEx/`, `winhttp.dll`, `doorstop_config.ini`) is blocked if foreign plugins or
+   patchers are present — remove them first or leave BepInEx installed.
 
 ## Steam "Verify integrity"
 
-If Steam removes `winhttp.dll` or the plugin, reinstall BepInEx and the plugin. The manager's
-"repair" action is planned; until then, re-run the install steps.
+If Steam removes `winhttp.dll` or the plugin, reinstall via the manager or repeat the manual steps.
+A one-click repair action is not implemented yet.
 
 ## Legal footer
 

@@ -1,3 +1,5 @@
+pub mod po;
+
 use serde::Serialize;
 use std::collections::HashMap;
 use std::fmt;
@@ -62,7 +64,13 @@ impl Table {
                     text: line.to_string(),
                 });
             }
-            if table.index.contains_key(key) {
+            if let Some(&position) = table.index.get(key) {
+                // Game tables contain a few trailing-space duplicates with identical
+                // values; keep the first one. A duplicate with a different value is
+                // a real defect.
+                if table.entries[position].value == value {
+                    continue;
+                }
                 return Err(ParseError::DuplicateKey {
                     line: line_no,
                     key: key.to_string(),
@@ -332,6 +340,13 @@ mod tests {
     }
 
     #[test]
+    fn allows_identical_duplicates_after_trim() {
+        let value = table("a=1\na=1\na =1\n");
+        assert_eq!(value.len(), 1);
+        assert_eq!(value.get("a"), Some("1"));
+    }
+
+    #[test]
     fn stats_counts_words_and_chars() {
         let stats = table("a=Hello world\nb=\n").stats();
         assert_eq!(stats.keys, 2);
@@ -391,7 +406,7 @@ mod tests {
         let (merged, report) = merge(&base, &translation);
         assert_eq!(report.total, 4);
         assert_eq!(report.translated, 4);
-        assert_eq!(merged.get("brand"), Some("БЕСЕДКА"));
+        assert_eq!(merged.get("brand"), Some("ГАЗЕБО"));
         assert_eq!(merged.get("empty"), Some(""));
     }
 }

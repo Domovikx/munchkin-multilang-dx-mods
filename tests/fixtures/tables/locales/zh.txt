@@ -1,0 +1,4 @@
+#_=_
+ui.play=开始
+ui.turn=回合 {0}
+card.axe=斧头 [name]

@@ -28,6 +28,7 @@ name = "mlx-l10n"
 version = "0.1.0"
 dependencies = [
  "serde",
+ "serde_json",
 ]
 
 [[package]]

@@ -1,0 +1,4 @@
+#_=_
+ui.play=플레이
+ui.turn=턴 {0}
+card.axe=도끼 [name]

@@ -1,0 +1,7 @@
+#_=_
+ui.play=Play
+ui.turn=Turn {0}
+card.axe=<b>Axe</b> [name]
+log.line=Line one\nLine two
+brand=Munchkin
+empty.bad=

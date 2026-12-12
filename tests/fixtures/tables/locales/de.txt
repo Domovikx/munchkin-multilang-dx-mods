@@ -1,0 +1,4 @@
+#_=_
+ui.play=Spielen
+ui.turn=Zug {0}
+card.axe=Axt [name]

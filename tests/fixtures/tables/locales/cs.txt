@@ -1,0 +1,4 @@
+#_=_
+ui.play=Hrát
+ui.turn=Tah {0}
+card.axe=Sekera [name]

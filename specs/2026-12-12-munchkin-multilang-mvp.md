@@ -99,9 +99,10 @@
 3. `cargo run -p mlx-cli -- stats crates/mlx-l10n/tests/fixtures/en_sample.txt` → JSON;
    `merge ... --out <tmp>` пишет файл; `qa` на фикстуре с дефектом → exit 2. Фикстуры
    синтетические, не игровой текст.
-4. `npm run build` собирает React; `cargo check` в `apps/manager/src-tauri` проходит (Windows);
-   `detect_game` на установленной игре отдаёт path+buildid, на отсутствующей — `detected=false`
-   без падения; при buildid ≠ `22202510` UI показывает предупреждение о совместимости.
+4. `npm run build` собирает React; `cargo test`/`cargo check` в `apps/manager/src-tauri` зелёные
+   (21 тест на temp-папках: install/dry-run/uninstall/purge/чужие плагины); `detect_game` на
+   установленной игре отдаёт path+buildid, на отсутствующей — `detected=false` без падения; при
+   buildid ≠ `22202510` UI показывает предупреждение; `Munchkin_Data` не меняется.
 5. На живой игре: установка → в меню выбран русский → экраны «главное меню», «карта в руке»,
    «бой», «настройки», «обучение» без английского/пустых/«тофу»; скриншоты в `tmp/shots/`;
    `applied=N/M` в логе; хэши файлов игры до/после совпадают.

@@ -1,0 +1,4 @@
+#_=_
+ui.play=Oyna
+ui.turn=Tur {0}
+card.axe=Balta [name]
