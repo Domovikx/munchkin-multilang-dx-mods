@@ -9,14 +9,21 @@ import {
 } from "./index.js";
 
 describe("LANGUAGES", () => {
-  it("contains 11 selectable and 4 table-only locales", () => {
-    expect(LANGUAGES).toHaveLength(15);
+  it("contains 11 selectable locales and 5 project/table-only ones", () => {
+    expect(LANGUAGES).toHaveLength(16);
     expect(selectableLanguages()).toHaveLength(11);
     expect(
       LANGUAGES.filter((language) => !language.selectable).map(
         (language) => language.code,
       ),
-    ).toEqual(["ko", "pt-PT", "uk", "zh-TW"]);
+    ).toEqual(["be", "ko", "pt-PT", "uk", "zh-TW"]);
+  });
+
+  it("keeps Belarusian as a project language without a game slot", () => {
+    const be = languageByCode("be");
+    expect(be?.locale).toBe("be-BY");
+    expect(be?.selectable).toBe(false);
+    expect(be?.status).toBe("target");
   });
 
   it("finds a language by code", () => {

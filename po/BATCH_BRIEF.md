@@ -1,10 +1,11 @@
 # Brief for translation batches
 
-Use this brief for each translator subagent. One batch = one PO file in `po/batches/`.
+Use this brief for each translator subagent. One batch = one PO file in `po/batches/<lang>/`
+(`po/batches/ru/` for Russian, `po/batches/be/` for Belarusian, …).
 
 ## Inputs
 
-- `po/batches/<batch>.po` — entries copied from `po/template.pot` with empty `msgstr`.
+- `po/batches/<lang>/<lang>_<batch>.po` — entries copied from `po/template.pot` with empty `msgstr`.
 - `po/GLOSSARY.md` — approved terms; do not invent alternatives.
 - `po/STYLE.md` — tone, CAPS, placeholders, humor.
 - `po/TRANSLATION_PLAN.md` — batch map and acceptance.
@@ -45,7 +46,7 @@ uncertain lines: key — why
 After filling the batch, run (when available):
 
 ```bash
-cargo run -q -p mlx-cli -- po-qa po/template.pot po/batches/<batch>.po --present-only --allowlist po/qa-allowlist.txt
+cargo run -q -p mlx-cli -- po-qa po/template.pot po/batches/<lang>/<batch>.po --present-only --allowlist po/qa-allowlist.txt
 ```
 
 `--present-only` checks only entries in the batch, so other batches are not reported as missing.

@@ -4,7 +4,7 @@ Dev-only helper for the translation phase. It splits `po/template.pot` into per-
 with empty `msgstr`, so each translator works on a separate file and merge conflicts are avoided.
 
 ```bash
-node tools/po/split_batches.mjs --pot po/template.pot --out po/batches --lang ru
+node tools/po/split_batches.mjs --pot po/template.pot --lang ru   # -> po/batches/ru/
 node tools/po/split_batches.mjs --pot po/template.pot --dry
 ```
 
@@ -26,7 +26,7 @@ The script only copies POT entries; it does not translate. It expects the POT to
 ## Merge translated batches
 
 ```bash
-node tools/po/merge_batches.mjs --base po/ru.po --batches po/batches --out po/ru.po
+node tools/po/merge_batches.mjs --base po/ru.po   # -> merges po/batches/ru/ only
 node tools/po/merge_batches.mjs --dry
 ```
 

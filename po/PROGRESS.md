@@ -42,3 +42,19 @@
 - `po-qa po/template.pot po/ru.po --allowlist po/qa-allowlist.txt` → **0 issues**.
 - `languages/ru.txt` → **3 066 lines** (header + 3 065 `key=translation`); `mlx-cli qa` against `en_US` → **0 issues**.
 - E2E/live game and human sample review are still pending.
+
+# Belarusian translation progress
+
+- **Source:** `po/template.pot` (3 069 entries), target `po/be.po` → `languages/be.txt`.
+- **Batches:** `po/batches/be/` (one folder per language; `merge_batches.mjs` never
+  mixes languages).
+- **Status 2026-12-13:** infra + first pass of the UI batch (170/487 entries:
+  кнопки, меню, логин, лобби, мультиплеер). Остальные батчи пустые.
+- **Release table:** `languages/be.txt` собрана как overlay поверх `languages/ru.txt`
+  (`tools/po/compile_overlay.mjs`): непереведённые строки остаются русскими,
+  поэтому язык сразу играбелен, а не показывает сырые ключи.
+- **Known limitation:** шрифт игры не содержит `і`/`ў` — две буквы дают «тофу».
+  Нужен шрифтовой слой (`docs/font-casting/README.md`, `docs/06-fonts.md` §10).
+- **Как включить:** в игре выбрать русский, в конфиге плагина
+  `BepInEx/config/com.domovikx.munchkinmultilang.cfg` → `General.Language = be`
+  (force-language: файл be.txt накладывается на выбранную локаль).

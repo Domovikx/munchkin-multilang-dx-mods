@@ -3,6 +3,7 @@
 export type LanguageCode =
   | "en"
   | "ru"
+  | "be"
   | "pl"
   | "it"
   | "cs"
@@ -20,6 +21,7 @@ export type LanguageCode =
 export type LocaleCode =
   | "en-US"
   | "ru-RU"
+  | "be-BY"
   | "pl-PL"
   | "it-IT"
   | "cs-CZ"
@@ -70,6 +72,17 @@ export const LANGUAGES: readonly LanguageInfo[] = [
     selectable: true,
     coverage: 273 / 3071,
     status: "partial",
+  },
+  {
+    code: "be",
+    locale: "be-BY",
+    label: "Belarusian",
+    nativeLabel: "Беларуская",
+    // The game ships no be_BY table and no Locale asset: the runtime applies
+    // be.txt on top of the selected non-English locale (force-language mode).
+    selectable: false,
+    coverage: 0,
+    status: "target",
   },
   {
     code: "pl",
@@ -189,6 +202,35 @@ export const LANGUAGES: readonly LanguageInfo[] = [
     status: "stub",
   },
 ];
+
+/**
+ * The 10 languages of the project scope. `de/fr/es` are already official and
+ * complete; `ru` is the MVP; the rest are partial or table-only.
+ */
+export const TARGET_LANGUAGES: readonly LanguageCode[] = [
+  "be",
+  "de",
+  "es",
+  "fr",
+  "it",
+  "ja",
+  "ko",
+  "pl",
+  "pt-PT",
+  "ru",
+  "zh-CN",
+];
+
+/** The only language shipped in the MVP. */
+export const MVP_LANGUAGE: LanguageCode = "ru";
+
+export function isTargetLanguage(code: string): boolean {
+  return (TARGET_LANGUAGES as readonly string[]).includes(code);
+}
+
+export function targetLanguages(): readonly LanguageInfo[] {
+  return LANGUAGES.filter((language) => isTargetLanguage(language.code));
+}
 
 export interface GameInfo {
   readonly path: string;

@@ -9,7 +9,8 @@
 - **Unity extraction** — дамп `Localization/win/localization`, `tmp/extract/en_US.txt`, stats/categories.
 - **Rust PO pipeline** — PO/POT, `po-init`, `po-compile`, `po-qa`, CLI.
 - **Domain/glossary** — `po/GLOSSARY.md`, `po/STYLE.md`, официальная терминология Munchkin.
-- **Translators (4–5)** — батчи по категориям, отдельные файлы `po/batches/ru_*.po`.
+- **Translators (4–5)** — батчи по категориям, отдельные файлы `po/batches/<lang>/<lang>_*.po`
+  (RU живёт в `po/batches/ru/`; папка на язык, чтобы `merge` не смешал языки).
 - **Merge/QA** — слияние батчей в `po/ru.po`, механический QA, отчёт покрытия.
 - **C# runtime** — per-locale hook, cache, health-check.
 - **Tauri manager** — безопасная установка/удаление, статус.
@@ -83,7 +84,7 @@
 
 - Установка payload → запуск → русский язык → экраны «главное меню», «карта в руке», «бой», «настройки», «обучение» без английского/пустых/«тофу»; скриншоты в `tmp/e2e/shots/`.
 - Лог `BepInEx/LogOutput.log` содержит `locale=ru_RU applied=N/M`; ошибок загрузки нет.
-- Хэши файлов игры до/после совпадают (кроме наших добавленных `BepInEx/`, `winhttp.dll`, `doorstop_config.ini`); `game.cfg` и `Munchkin_Data/` не менялись.
+- Хэши файлов игры до/после совпадают (кроме наших добавленных `BepInEx/`, `dotnet/`, `winhttp.dll`, `doorstop_config.ini`); `game.cfg` и `Munchkin_Data/` не менялись.
 - Steam «Проверить целостность» → мод работает или восстанавливается по `README-INSTALL.md`.
 - Удаление → игра возвращается в ваниль; чужие плагины не тронуты.
 - Языки/шрифты: RU, затем PL/CS/TR, затем JA/ZH/KO — glyph-тест + скриншоты ключевых экранов.

@@ -1,10 +1,15 @@
 #!/usr/bin/env node
 /**
- * Merge translated batch POs into po/ru.po by msgctxt.
- * Dev-only helper. Translators never edit po/ru.po directly.
+ * Merge translated batch POs into po/<lang>.po by msgctxt.
+ * Dev-only helper. Translators never edit po/<lang>.po directly.
+ *
+ * Batches are per language: `po/batches/<lang>/*.po`. A flat `po/batches/*.po`
+ * layout is still accepted but only files named `<lang>_*.po` are merged, so
+ * one language can never leak into another.
  *
  * Usage:
- *   node tools/po/merge_batches.mjs --base po/ru.po --batches po/batches --out po/ru.po
+ *   node tools/po/merge_batches.mjs --base po/ru.po            # lang from file name
+ *   node tools/po/merge_batches.mjs --base po/be.po --lang be
  *   node tools/po/merge_batches.mjs --dry
  */
 import fs from "node:fs";
@@ -16,8 +21,12 @@ const get = (name, fallback) => {
   return index >= 0 ? args[index + 1] : fallback;
 };
 const basePath = get("base", "po/ru.po");
-const batchesDir = get("batches", "po/batches");
-const outPath = get("out", "po/ru.po");
+const outPath = get("out", basePath);
+const lang = get("lang", path.basename(basePath).replace(/\.po$/i, ""));
+const batchesRoot = get("batches", path.join("po", "batches"));
+const batchesDir = fs.existsSync(path.join(batchesRoot, lang))
+  ? path.join(batchesRoot, lang)
+  : batchesRoot;
 const dry = args.includes("--dry");
 
 const source = fs.readFileSync(basePath, "utf8").replace(/\r\n/g, "\n");
@@ -98,10 +107,25 @@ function replaceMsgstr(block, value) {
 
 const translations = new Map();
 const conflicts = [];
-for (const file of fs
+const batchFiles = fs
   .readdirSync(batchesDir)
   .filter((name) => name.endsWith(".po"))
-  .sort()) {
+  .filter((name) => {
+    // Nested layout: the folder already selects the language. Flat layout: the
+    // file name must carry it, otherwise `ru` would swallow `be` batches.
+    if (batchesDir !== batchesRoot) return true;
+    return name.startsWith(`${lang}_`);
+  })
+  .sort();
+const skippedBatches = fs
+  .readdirSync(batchesDir)
+  .filter((name) => name.endsWith(".po") && !batchFiles.includes(name));
+if (skippedBatches.length) {
+  console.log(
+    `skipped ${skippedBatches.length} batch file(s) of another language in ${batchesDir}`,
+  );
+}
+for (const file of batchFiles) {
   const text = fs
     .readFileSync(path.join(batchesDir, file), "utf8")
     .replace(/\r\n/g, "\n");

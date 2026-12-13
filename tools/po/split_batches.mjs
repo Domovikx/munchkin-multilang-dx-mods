@@ -5,7 +5,8 @@
  * replaces msgstr with "".
  *
  * Usage:
- *   node tools/po/split_batches.mjs --pot po/template.pot --out po/batches --lang ru
+ *   node tools/po/split_batches.mjs --pot po/template.pot --lang ru
+ *   # -> po/batches/ru/ru_*.po (one folder per language)
  *   node tools/po/split_batches.mjs --pot po/template.pot --dry
  */
 import fs from "node:fs";
@@ -17,8 +18,8 @@ const get = (name, fallback) => {
   return index >= 0 ? args[index + 1] : fallback;
 };
 const potPath = get("pot", "po/template.pot");
-const outDir = get("out", "po/batches");
 const lang = get("lang", "ru");
+const outDir = get("out", path.join("po", "batches", lang));
 const maxEntries = Number(get("max-entries", "0"));
 const dry = args.includes("--dry");
 
@@ -70,6 +71,7 @@ function withoutMsgstr(block) {
 
 function pick(entry) {
   const key = field(entry, "key") || msgctxt(entry);
+  const prefix = (name) => `${lang}_${name}`;
   const category = field(entry, "category").toLowerCase();
   const dlc = field(entry, "dlc").toLowerCase();
 
@@ -82,27 +84,27 @@ function pick(entry) {
     )
   ) {
     if (key.startsWith("base.") || key.startsWith("unnaturalaxe."))
-      return "ru_cards_a";
-    return "ru_cards_b";
+      return prefix("cards_a");
+    return prefix("cards_b");
   }
   if (category === "messages" || /^(kin|log|ai|dialogmessages)\./.test(key)) {
-    return key.startsWith("kin.") ? "ru_messages_a" : "ru_messages_b";
+    return prefix(key.startsWith("kin.") ? "messages_a" : "messages_b");
   }
   if (
     category === "tutorial" ||
     category === "rules" ||
     /^(t1|t2|rules)\./.test(key)
   ) {
-    return "ru_tutorial_rules";
+    return prefix("tutorial_rules");
   }
   if (
     category === "ui" ||
     category === "terms" ||
     /^(button|settings|multiplayer|marketing|prompt|card)\./.test(key)
   ) {
-    return "ru_ui";
+    return prefix("ui");
   }
-  return "ru_misc";
+  return prefix("misc");
 }
 
 const buckets = new Map();

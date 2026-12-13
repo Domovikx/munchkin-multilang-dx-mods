@@ -2,6 +2,8 @@ import { useEffect, useMemo, useState } from "react";
 import { invoke } from "@tauri-apps/api/core";
 import {
   LANGUAGES,
+  MVP_LANGUAGE,
+  TARGET_LANGUAGES,
   formatPercent,
   type GameInfo,
   type LanguageCode,
@@ -85,6 +87,7 @@ export default function App() {
   const [game, setGame] = useState<GameInfo | null>(null);
   const [status, setStatus] = useState<ManagerStatus | null>(null);
   const [language, setLanguage] = useState<LanguageCode>(defaultLanguage);
+  const [showAllLanguages, setShowAllLanguages] = useState(false);
   const [payloadDir, setPayloadDir] = useState("");
   const [dryRun, setDryRun] = useState(false);
   const [purgeBepInEx, setPurgeBepInEx] = useState(false);
@@ -98,6 +101,16 @@ export default function App() {
   const selected = useMemo(
     () => LANGUAGES.find((item) => item.code === language),
     [language],
+  );
+
+  const visibleLanguages = useMemo(
+    () =>
+      showAllLanguages
+        ? LANGUAGES
+        : LANGUAGES.filter((item) =>
+            (TARGET_LANGUAGES as readonly string[]).includes(item.code),
+          ),
+    [showAllLanguages],
   );
 
   const installedLanguages = status?.installedLanguages ?? [];
@@ -331,10 +344,21 @@ export default function App() {
       <section className="card">
         <div className="card-head">
           <h2>Языки</h2>
-          <span className="hint">покрытие по данным аудита 2026-12</span>
+          <button
+            type="button"
+            onClick={() => setShowAllLanguages((value) => !value)}
+            disabled={busy}
+          >
+            {showAllLanguages ? "Только цели (10)" : "Все 15 локалей игры"}
+          </button>
         </div>
+        <p className="hint">
+          {showAllLanguages
+            ? "Все локали игры: 11 выбираемых в меню + 4 таблицы без Locale-ассета. Это каталог игры, а не список целей перевода."
+            : "10 целевых языков проекта. de/fr/es уже официальные; ru — MVP; остальные требуют перевода/добора. en и ещё 4 локали — вне scope."}
+        </p>
         <div className="language-grid">
-          {LANGUAGES.map((item) => (
+          {visibleLanguages.map((item) => (
             <button
               type="button"
               key={item.code}
@@ -343,7 +367,10 @@ export default function App() {
               disabled={busy}
             >
               <span className="language-native">{item.nativeLabel}</span>
-              <span className="language-code">{item.code}</span>
+              <span className="language-code">
+                {item.code}
+                {item.code === MVP_LANGUAGE ? " · MVP" : ""}
+              </span>
               <span className="language-meta">
                 {formatPercent(item.coverage)} ·{" "}
                 {item.selectable ? "в меню игры" : "нужен Locale"}
