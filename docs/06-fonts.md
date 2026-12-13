@@ -440,3 +440,27 @@ python tools/fonts/check_glyphs.py <font.ttf> --text-file tmp\ru_sample.txt
 - [ ] Сколько памяти/времени занимает прогрев dynamic CJK-атласа на слабой машине?
 - [ ] Не ломает ли вставка в `TMP_Settings.fallbackFontAssets` ванильные
       en/ja/zh экраны?
+
+## 10. Живая проверка 2026-12-13 (build 22202510, BepInEx 6.0.0-be.793)
+
+Проверено на русском и белорусском UI (скриншоты — `docs/e2e/2026-12-13/`,
+`docs/font-casting/`).
+
+- **RU рендерится полностью**, «тофу» нет: меню, лобби, карты, длинное описание
+  карты (Хафлинг) — всё читается. То есть цепочка Caslon → Noto JP для
+  кириллицы в этой сборке работает.
+- **BE ломается на двух буквах:** `і` (U+0456) и `ў` (U+045E) дают «□»
+  («Выйсц□», «Увайшл□ як»). Программная проверка (`fontTools`) подтвердила:
+  Noto Sans JP и Noto Sans SC этих кодпойнтов не содержат. Значит be/uk
+  требуют отдельного шрифтового слоя.
+- **Инъекция в `TMP_Settings.fallbackFontAssets` не удалась:** ассет
+  `LiberationSans SDF - Fallback` не грузится ни `Resources.Load` (любой из
+  стандартных путей), ни `Resources.LoadAll`, ни через
+  `Resources.FindObjectsOfTypeAll` (0 объектов — метод, похоже, вырезан).
+  `TMP_FontAsset.CreateFontAsset(Font)` от OS-шрифта и от встроенного
+  `LegacyRuntime.ttf` возвращает `null`.
+- **Ассет в игре есть:** он лежит в `resources.assets` (path_id 1940) и в
+  Addressables-каталоге по ключу `Fonts & Materials/LiberationSans SDF - Fallback`.
+  Следующий шаг — грузить его через Addressables (`LoadAssetAsync` +
+  `WaitForCompletion`) либо поставлять собственный TMP-ассет, собранный офлайн.
+- Кастинг шрифтов (OFL) и рекомендации — `docs/font-casting/README.md`.

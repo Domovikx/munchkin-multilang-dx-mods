@@ -1,0 +1,668 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Munchkin Multilang — кастинг шрифтов</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;700&family=Comfortaa:wght@400;700&family=Fira+Sans:wght@400;600&family=Lora:wght@400;700&family=Noto+Sans:wght@400;600&family=Noto+Serif:wght@400;700&family=PT+Sans:wght@400;700&family=PT+Serif:wght@400;700&family=Philosopher:wght@400;700&family=Prata&family=Russo+One&family=Spectral:wght@400;700&family=Underdog&family=Yeseva+One&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --ink: #1b1a18;
+        --paper: #f4ecd8;
+        --paper-2: #e8dcc0;
+        --wood: #3b2a1c;
+        --accent: #7a1f16;
+        --muted: #6b6257;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        padding: 32px 40px 80px;
+        background: #17150f;
+        color: #efe6d2;
+        font-family: "PT Sans", "Segoe UI", sans-serif;
+        font-size: 16px;
+        line-height: 1.5;
+      }
+      h1 {
+        font-family: "Yeseva One", serif;
+        font-weight: 400;
+        font-size: 40px;
+        margin: 0 0 8px;
+        color: #f3b34a;
+      }
+      h2 {
+        font-family: "PT Serif", serif;
+        font-size: 22px;
+        margin: 48px 0 12px;
+        color: #f3b34a;
+        border-bottom: 1px solid #3a322a;
+        padding-bottom: 6px;
+      }
+      p.lead {
+        max-width: 980px;
+        color: #cfc4b1;
+      }
+      .note {
+        max-width: 980px;
+        background: #221e17;
+        border-left: 4px solid #f3b34a;
+        padding: 12px 16px;
+        color: #d9cfbc;
+      }
+      table.coverage {
+        border-collapse: collapse;
+        margin: 12px 0 8px;
+        font-size: 14px;
+        background: #221e17;
+      }
+      table.coverage th,
+      table.coverage td {
+        border: 1px solid #3a322a;
+        padding: 5px 10px;
+        text-align: left;
+      }
+      table.coverage th {
+        background: #2c261d;
+        color: #f3b34a;
+      }
+      .ok {
+        color: #8fd18f;
+      }
+      .no {
+        color: #e07070;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+        max-width: 1400px;
+      }
+      .spec {
+        background: #221e17;
+        border: 1px solid #3a322a;
+        border-radius: 8px;
+        padding: 14px 16px 16px;
+      }
+      .spec .name {
+        font-family: "PT Sans", sans-serif;
+        font-size: 12px;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: #a89a83;
+        margin-bottom: 6px;
+      }
+      .title-sample {
+        font-size: 34px;
+        line-height: 1.15;
+        margin: 0 0 8px;
+        color: #f0e6d0;
+      }
+      .body-sample {
+        font-size: 17px;
+        color: #ddd2bd;
+        margin: 0;
+      }
+      .be {
+        color: #f3b34a;
+      }
+      .card {
+        width: 340px;
+        background: var(--paper);
+        color: var(--ink);
+        border: 6px solid #b99a5f;
+        border-radius: 10px;
+        padding: 14px 16px 18px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+      }
+      .card .kind {
+        font-family: "PT Sans", sans-serif;
+        font-size: 12px;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: #7a6a4a;
+        margin-bottom: 2px;
+      }
+      .card .card-title {
+        font-size: 24px;
+        line-height: 1.12;
+        margin: 0 0 10px;
+      }
+      .card .card-text {
+        font-size: 14.5px;
+        line-height: 1.42;
+        margin: 0;
+        color: #2a2723;
+        white-space: pre-line;
+      }
+      .card .card-foot {
+        margin-top: 10px;
+        font-size: 12px;
+        color: #6b5d43;
+        border-top: 1px solid #d3c3a0;
+        padding-top: 6px;
+      }
+      .cards {
+        display: flex;
+        gap: 20px;
+        flex-wrap: wrap;
+        align-items: flex-start;
+      }
+      .menu {
+        background: linear-gradient(#4a2f1d, #2b1a10);
+        border: 2px solid #6b4426;
+        border-radius: 10px;
+        padding: 18px 20px;
+        min-width: 420px;
+      }
+      .menu .plank {
+        background: linear-gradient(#c8945a, #a8743c);
+        border: 2px solid #6b4426;
+        border-radius: 4px;
+        padding: 8px 16px;
+        margin: 10px 0;
+        color: #2b1a10;
+        font-size: 26px;
+      }
+      .menus {
+        display: flex;
+        gap: 20px;
+        flex-wrap: wrap;
+      }
+      .legend {
+        color: #a89a83;
+        font-size: 14px;
+      }
+      code {
+        background: #2c261d;
+        padding: 1px 5px;
+        border-radius: 3px;
+        color: #f3b34a;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Кастинг шрифтов для мода</h1>
+    <p class="lead">
+      Цель: выбрать шрифты, которые читаются в игре на русском, белорусском и
+      языках с латинской диакритикой (pl/cs/tr), не ломают «Munchkin»-стиль и
+      лицензированы для свободного распространения. Все кандидаты — SIL Open
+      Font License; игровые шрифты и атласы не используются.
+    </p>
+    <p class="note">
+      Покрытие глифов проверено программно (fontTools, cmap) на реальных TTF из
+      репозитория Google Fonts: 2026-12-13. Кириллица + белорусские
+      <code>Ў ў І і</code> + <code>Ł ł Č č Ş ş Ğ ğ Ů ů Ő ő Ń ń</code> есть у
+      всех кандидатов, кроме Philosopher и Prata (частично/полностью без
+      латинской диакритики). CJK нет ни у одного — японский/китайский/корейский
+      требуют отдельных Noto Sans/Serif JP/SC/KR (они большие, подключаются
+      отдельным fallback-слоем).
+    </p>
+
+    <h2>Покрытие (проверено)</h2>
+    <table class="coverage" id="coverage-table">
+      <thead>
+        <tr>
+          <th>Шрифт</th>
+          <th>Кириллица</th>
+          <th>Бел. (Ў ў І і)</th>
+          <th>Лат. диакритика</th>
+          <th>— « » … №</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Yeseva One</td>
+          <td class="ok">66/66</td>
+          <td class="ok">4/4</td>
+          <td class="ok">14/14</td>
+          <td class="ok">5/5</td>
+        </tr>
+        <tr>
+          <td>Russo One</td>
+          <td class="ok">66/66</td>
+          <td class="ok">4/4</td>
+          <td class="ok">14/14</td>
+          <td class="ok">5/5</td>
+        </tr>
+        <tr>
+          <td>PT Serif</td>
+          <td class="ok">66/66</td>
+          <td class="ok">4/4</td>
+          <td class="ok">14/14</td>
+          <td class="ok">5/5</td>
+        </tr>
+        <tr>
+          <td>Alegreya</td>
+          <td class="ok">66/66</td>
+          <td class="ok">4/4</td>
+          <td class="ok">14/14</td>
+          <td class="ok">5/5</td>
+        </tr>
+        <tr>
+          <td>Lora</td>
+          <td class="ok">66/66</td>
+          <td class="ok">4/4</td>
+          <td class="ok">14/14</td>
+          <td class="ok">5/5</td>
+        </tr>
+        <tr>
+          <td>Spectral</td>
+          <td class="ok">66/66</td>
+          <td class="ok">4/4</td>
+          <td class="ok">14/14</td>
+          <td class="ok">5/5</td>
+        </tr>
+        <tr>
+          <td>Noto Serif</td>
+          <td class="ok">66/66</td>
+          <td class="ok">4/4</td>
+          <td class="ok">14/14</td>
+          <td class="ok">5/5</td>
+        </tr>
+        <tr>
+          <td>PT Sans</td>
+          <td class="ok">66/66</td>
+          <td class="ok">4/4</td>
+          <td class="ok">14/14</td>
+          <td class="ok">5/5</td>
+        </tr>
+        <tr>
+          <td>Fira Sans</td>
+          <td class="ok">66/66</td>
+          <td class="ok">4/4</td>
+          <td class="ok">14/14</td>
+          <td class="ok">5/5</td>
+        </tr>
+        <tr>
+          <td>Noto Sans</td>
+          <td class="ok">66/66</td>
+          <td class="ok">4/4</td>
+          <td class="ok">14/14</td>
+          <td class="ok">5/5</td>
+        </tr>
+        <tr>
+          <td>Comfortaa</td>
+          <td class="ok">66/66</td>
+          <td class="ok">4/4</td>
+          <td class="ok">14/14</td>
+          <td class="ok">5/5</td>
+        </tr>
+        <tr>
+          <td>Underdog</td>
+          <td class="ok">66/66</td>
+          <td class="ok">4/4</td>
+          <td class="ok">14/14</td>
+          <td class="ok">5/5</td>
+        </tr>
+        <tr>
+          <td>Marmelad</td>
+          <td class="ok">66/66</td>
+          <td class="ok">4/4</td>
+          <td class="ok">14/14</td>
+          <td class="ok">5/5</td>
+        </tr>
+        <tr>
+          <td>Philosopher</td>
+          <td class="ok">66/66</td>
+          <td class="ok">4/4</td>
+          <td class="no">4/14</td>
+          <td class="ok">5/5</td>
+        </tr>
+        <tr>
+          <td>Prata</td>
+          <td class="ok">66/66</td>
+          <td class="ok">4/4</td>
+          <td class="no">0/14</td>
+          <td class="no">3/5</td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="legend">
+      «Лат. диакритика» — польский/чешский/турецкий набор; без него pl/cs/tr
+      получат «тофу» на картах. Prata выбывает, Philosopher — только как
+      заголовки и только если латиница не нужна.
+    </p>
+
+    <h2>Заголовки карт (34 px)</h2>
+    <div class="grid">
+      <div class="spec">
+        <div class="name">Yeseva One — display serif</div>
+        <p
+          class="title-sample"
+          style="font-family: &quot;Yeseva One&quot;, serif"
+        >
+          Лук с ленточками
+        </p>
+        <p
+          class="body-sample be"
+          style="font-family: &quot;Yeseva One&quot;, serif"
+        >
+          Цыбуля і лук
+        </p>
+      </div>
+      <div class="spec">
+        <div class="name">Russo One — display sans</div>
+        <p
+          class="title-sample"
+          style="font-family: &quot;Russo One&quot;, sans-serif"
+        >
+          Лук с ленточками
+        </p>
+        <p
+          class="body-sample be"
+          style="font-family: &quot;Russo One&quot;, sans-serif"
+        >
+          Цыбуля і лук
+        </p>
+      </div>
+      <div class="spec">
+        <div class="name">PT Serif — body serif</div>
+        <p
+          class="title-sample"
+          style="font-family: &quot;PT Serif&quot;, serif"
+        >
+          Лук с ленточками
+        </p>
+        <p
+          class="body-sample be"
+          style="font-family: &quot;PT Serif&quot;, serif"
+        >
+          Цыбуля і лук
+        </p>
+      </div>
+      <div class="spec">
+        <div class="name">Alegreya — warm book serif</div>
+        <p
+          class="title-sample"
+          style="font-family: &quot;Alegreya&quot;, serif"
+        >
+          Лук с ленточками
+        </p>
+        <p
+          class="body-sample be"
+          style="font-family: &quot;Alegreya&quot;, serif"
+        >
+          Цыбуля і лук
+        </p>
+      </div>
+      <div class="spec">
+        <div class="name">Lora — contrast serif</div>
+        <p class="title-sample" style="font-family: &quot;Lora&quot;, serif">
+          Лук с ленточками
+        </p>
+        <p class="body-sample be" style="font-family: &quot;Lora&quot;, serif">
+          Цыбуля і лук
+        </p>
+      </div>
+      <div class="spec">
+        <div class="name">Spectral — screen serif</div>
+        <p
+          class="title-sample"
+          style="font-family: &quot;Spectral&quot;, serif"
+        >
+          Лук с ленточками
+        </p>
+        <p
+          class="body-sample be"
+          style="font-family: &quot;Spectral&quot;, serif"
+        >
+          Цыбуля і лук
+        </p>
+      </div>
+      <div class="spec">
+        <div class="name">Comfortaa — rounded, «мультяшный»</div>
+        <p
+          class="title-sample"
+          style="font-family: &quot;Comfortaa&quot;, sans-serif"
+        >
+          Лук с ленточками
+        </p>
+        <p
+          class="body-sample be"
+          style="font-family: &quot;Comfortaa&quot;, sans-serif"
+        >
+          Цыбуля і лук
+        </p>
+      </div>
+      <div class="spec">
+        <div class="name">Underdog — comic sans-serif</div>
+        <p
+          class="title-sample"
+          style="font-family: &quot;Underdog&quot;, sans-serif"
+        >
+          Лук с ленточками
+        </p>
+        <p
+          class="body-sample be"
+          style="font-family: &quot;Underdog&quot;, sans-serif"
+        >
+          Цыбуля і лук
+        </p>
+      </div>
+      <div class="spec">
+        <div class="name">Marmelad — handwritten</div>
+        <p
+          class="title-sample"
+          style="font-family: &quot;Marmelad&quot;, sans-serif"
+        >
+          Лук с ленточками
+        </p>
+        <p
+          class="body-sample be"
+          style="font-family: &quot;Marmelad&quot;, sans-serif"
+        >
+          Цыбуля і лук
+        </p>
+      </div>
+    </div>
+
+    <h2>Текст карт (17 px)</h2>
+    <div class="grid">
+      <div class="spec">
+        <div class="name">PT Serif</div>
+        <p class="body-sample" style="font-family: &quot;PT Serif&quot;, serif">
+          Каждый ход можешь продать одну шмотку за двойную цену (остальные
+          шмотки — по обычной). Если провалил первый бросок на смывку, можешь
+          сбросить карту и попробовать ещё раз.
+          <span class="be"
+            >Кожны ход можаш прадаць адну шмотку за падвойную цану (астатнія
+            шмоткі — па звычайнай).</span
+          >
+        </p>
+      </div>
+      <div class="spec">
+        <div class="name">Alegreya</div>
+        <p class="body-sample" style="font-family: &quot;Alegreya&quot;, serif">
+          Каждый ход можешь продать одну шмотку за двойную цену (остальные
+          шмотки — по обычной). Если провалил первый бросок на смывку, можешь
+          сбросить карту и попробовать ещё раз.
+          <span class="be"
+            >Кожны ход можаш прадаць адну шмотку за падвойную цану (астатнія
+            шмоткі — па звычайнай).</span
+          >
+        </p>
+      </div>
+      <div class="spec">
+        <div class="name">Lora</div>
+        <p class="body-sample" style="font-family: &quot;Lora&quot;, serif">
+          Каждый ход можешь продать одну шмотку за двойную цену (остальные
+          шмотки — по обычной). Если провалил первый бросок на смывку, можешь
+          сбросить карту и попробовать ещё раз.
+          <span class="be"
+            >Кожны ход можаш прадаць адну шмотку за падвойную цану (астатнія
+            шмоткі — па звычайнай).</span
+          >
+        </p>
+      </div>
+      <div class="spec">
+        <div class="name">Noto Serif</div>
+        <p
+          class="body-sample"
+          style="font-family: &quot;Noto Serif&quot;, serif"
+        >
+          Каждый ход можешь продать одну шмотку за двойную цену (остальные
+          шмотки — по обычной). Если провалил первый бросок на смывку, можешь
+          сбросить карту и попробовать ещё раз.
+          <span class="be"
+            >Кожны ход можаш прадаць адну шмотку за падвойную цану (астатнія
+            шмоткі — па звычайнай).</span
+          >
+        </p>
+      </div>
+    </div>
+
+    <h2>Мелкий UI (16 px)</h2>
+    <div class="grid">
+      <div class="spec">
+        <div class="name">PT Sans</div>
+        <p
+          class="body-sample"
+          style="font-family: &quot;PT Sans&quot;, sans-serif"
+        >
+          Сложность ИИ: Средне · Настройки таймера · Создать игру · Сегодня
+          <span class="be">· Складанасць ШІ: Сярэдне</span>
+        </p>
+      </div>
+      <div class="spec">
+        <div class="name">Fira Sans</div>
+        <p
+          class="body-sample"
+          style="font-family: &quot;Fira Sans&quot;, sans-serif"
+        >
+          Сложность ИИ: Средне · Настройки таймера · Создать игру · Сегодня
+          <span class="be">· Складанасць ШІ: Сярэдне</span>
+        </p>
+      </div>
+      <div class="spec">
+        <div class="name">Noto Sans</div>
+        <p
+          class="body-sample"
+          style="font-family: &quot;Noto Sans&quot;, sans-serif"
+        >
+          Сложность ИИ: Средне · Настройки таймера · Создать игру · Сегодня
+          <span class="be">· Складанасць ШІ: Сярэдне</span>
+        </p>
+      </div>
+      <div class="spec">
+        <div class="name">Латиница с диакритикой (pl/cs/tr)</div>
+        <p
+          class="body-sample"
+          style="font-family: &quot;PT Sans&quot;, sans-serif"
+        >
+          Zażółć gęślą jaźń — Łódź · Škoda, Čeština · Şişli, Ğ — İstanbul
+        </p>
+      </div>
+    </div>
+
+    <h2>Макет карты</h2>
+    <div class="cards">
+      <div class="card" style="font-family: &quot;PT Serif&quot;, serif">
+        <div class="kind">Раса</div>
+        <div
+          class="card-title"
+          style="font-family: &quot;Yeseva One&quot;, serif"
+        >
+          Хафлинг
+        </div>
+        <p class="card-text">
+          Каждый ход можешь продать одну шмотку за двойную цену (остальные
+          шмотки — по обычной). Если провалил первый бросок на смывку, можешь
+          сбросить карту и попробовать ещё раз.
+        </p>
+        <div class="card-foot">Только для эльфов · 400 золота</div>
+      </div>
+      <div class="card" style="font-family: &quot;Alegreya&quot;, serif">
+        <div class="kind">Раса</div>
+        <div
+          class="card-title"
+          style="font-family: &quot;Yeseva One&quot;, serif"
+        >
+          Хафлинг
+        </div>
+        <p class="card-text">
+          Каждый ход можешь продать одну шмотку за двойную цену (остальные
+          шмотки — по обычной). Если провалил первый бросок на смывку, можешь
+          сбросить карту и попробовать ещё раз.
+        </p>
+        <div class="card-foot">Только для эльфов · 400 золота</div>
+      </div>
+      <div class="card" style="font-family: &quot;Lora&quot;, serif">
+        <div class="kind">Раса</div>
+        <div
+          class="card-title"
+          style="font-family: &quot;Yeseva One&quot;, serif"
+        >
+          Хафлинг
+        </div>
+        <p class="card-text">
+          Каждый ход можешь продать одну шмотку за двойную цену (остальные
+          шмотки — по обычной). Если провалил первый бросок на смывку, можешь
+          сбросить карту и попробовать ещё раз.
+        </p>
+        <div class="card-foot">Только для эльфов · 400 золота</div>
+      </div>
+    </div>
+
+    <h2>Макет меню</h2>
+    <div class="menus">
+      <div class="menu">
+        <div class="plank" style="font-family: &quot;Yeseva One&quot;, serif">
+          Локальная игра
+        </div>
+        <div class="plank" style="font-family: &quot;Yeseva One&quot;, serif">
+          Сетевая игра
+        </div>
+        <div class="legend">Yeseva One</div>
+      </div>
+      <div class="menu">
+        <div
+          class="plank"
+          style="font-family: &quot;Russo One&quot;, sans-serif"
+        >
+          Локальная игра
+        </div>
+        <div
+          class="plank"
+          style="font-family: &quot;Russo One&quot;, sans-serif"
+        >
+          Сетевая игра
+        </div>
+        <div class="legend">Russo One</div>
+      </div>
+      <div class="menu">
+        <div class="plank" style="font-family: &quot;PT Serif&quot;, serif">
+          Локальная игра
+        </div>
+        <div class="plank" style="font-family: &quot;PT Serif&quot;, serif">
+          Сетевая игра
+        </div>
+        <div class="legend">PT Serif</div>
+      </div>
+    </div>
+
+    <h2>Рекомендация</h2>
+    <p class="lead">
+      <b>Заголовки и названия карт:</b> Yeseva One — тяжёлый «книжный» serif,
+      ближе всего к рисованному стилю игры; альтернатива — Russo One, если нужен
+      более «плакатный» вид. <b>Текст карт:</b> PT Serif — родная кириллица,
+      отличная читаемость в мелком кегле, есть белорусские буквы; альтернатива —
+      Alegreya (теплее, но чуть тоньше) и Lora. <b>Мелкий UI:</b> PT Sans —
+      самый компактный и разборчивый в 14–16 px. <b>CJK:</b> отдельный слой Noto
+      Sans/Serif JP/SC/KR; ни один «универсальный» кандидат CJK не покрывает.
+      <b>Prata</b> и <b>Philosopher</b> в основной набор не берём: первая без
+      латинской диакритики и части пунктуации, второй — без диакритики.
+    </p>
+    <p class="legend">
+      Все перечисленные семейства — SIL OFL 1.1 (Google Fonts). В релиз едут
+      только выбранные TTF + текст лицензии, без игровых шрифтов и атласов.
+    </p>
+  </body>
+</html>
