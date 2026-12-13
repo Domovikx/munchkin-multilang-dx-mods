@@ -15,7 +15,7 @@ pub const PLUGIN_DIR_NAME: &str = "MunchkinMultilang";
 pub const PLUGIN_DLL: &str = "MunchkinMultilang.dll";
 pub const TOTAL_LINES: u32 = 3071;
 
-const ALLOWED_TOP_LEVEL: [&str; 3] = ["BepInEx", "winhttp.dll", "doorstop_config.ini"];
+const ALLOWED_TOP_LEVEL: [&str; 4] = ["BepInEx", "dotnet", "winhttp.dll", "doorstop_config.ini"];
 
 #[derive(Debug, Serialize)]
 #[serde(rename_all = "camelCase")]
@@ -125,7 +125,7 @@ pub fn install_from_payload(
         assert_safe_relative(rel)?;
         if !is_allowed_game_rel(rel) {
             return Err(format!(
-                "Отказ: путь вне whitelist (BepInEx, winhttp.dll, doorstop_config.ini): {}",
+                "Отказ: путь вне whitelist (BepInEx, dotnet, winhttp.dll, doorstop_config.ini): {}",
                 rel.display()
             ));
         }
@@ -221,6 +221,10 @@ pub fn uninstall_from(game_dir: &Path, purge_bepinex: bool) -> Result<UninstallR
             report.removed.push("BepInEx".to_string());
             report.log.push("удалена папка BepInEx".to_string());
         }
+        if remove_dir_if_exists(&game_dir.join("dotnet"))? {
+            report.removed.push("dotnet".to_string());
+            report.log.push("удалена папка dotnet (рантайм BepInEx)".to_string());
+        }
         for name in ["winhttp.dll", "doorstop_config.ini"] {
             if remove_file_if_exists(&game_dir.join(name))? {
                 report.removed.push(name.to_string());
@@ -228,7 +232,7 @@ pub fn uninstall_from(game_dir: &Path, purge_bepinex: bool) -> Result<UninstallR
             }
         }
     } else {
-        for name in ["BepInEx", "winhttp.dll", "doorstop_config.ini"] {
+        for name in ["BepInEx", "dotnet", "winhttp.dll", "doorstop_config.ini"] {
             if game_dir.join(name).exists() {
                 report.kept.push(name.to_string());
             }
@@ -310,7 +314,9 @@ fn plan_payload(payload_dir: &Path, language: &str) -> Result<PayloadPlan, Strin
 
     collect_bepinex(&bepinex, &mut plan)?;
 
-    for name in ["winhttp.dll", "doorstop_config.ini"] {
+    // `dotnet/` is the self-contained CoreCLR that BepInEx 6 IL2CPP loads; without it the
+    // doorstop target cannot start at all.
+    for name in ["winhttp.dll", "doorstop_config.ini", "dotnet"] {
         let source = payload_dir.join(name);
         if !source.exists() {
             plan.warnings.push(format!(
@@ -371,7 +377,7 @@ fn plan_payload(payload_dir: &Path, language: &str) -> Result<PayloadPlan, Strin
         let name = entry.file_name().to_string_lossy().to_string();
         if matches!(
             name.as_str(),
-            "BepInEx" | "winhttp.dll" | "doorstop_config.ini" | "languages"
+            "BepInEx" | "dotnet" | "winhttp.dll" | "doorstop_config.ini" | "languages"
         ) {
             continue;
         }

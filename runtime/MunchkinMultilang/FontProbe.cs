@@ -26,6 +26,7 @@ internal static class FontProbe
     private static bool _finished;
     private static bool _hasProbed;
     private static FontFallbackStatus _probedStatus = FontFallbackStatus.Unknown;
+    private static bool _inventoryLogged;
 
     public static void Probe(string trigger)
     {
@@ -95,6 +96,35 @@ internal static class FontProbe
 
         if (fonts.Count == 0)
             return null;
+
+        if (!_inventoryLogged)
+        {
+            _inventoryLogged = true;
+            var all = new List<string>();
+            foreach (var font in FontFallback.FindLoadedAssets(fontType))
+                all.Add(ReflectionUtil.GetObjectName(font) ?? "<unnamed>");
+            if (Plugin.Verbose)
+                Plugin.Logger.LogInfo($"[probe] TMP fonts ({all.Count}): {string.Join(", ", all)}");
+            var settingsType = ReflectionUtil.FindType("TMPro.TMP_Settings", "Unity.TextMeshPro");
+            var chain = settingsType is null
+                ? null
+                : ReflectionUtil.GetStaticProperty(settingsType, "fallbackFontAssets");
+            if (chain is not null)
+            {
+                var chainNames = new List<string>();
+                var count = chain.GetType().GetProperty("Count")?.GetValue(chain);
+                if (count is int length)
+                {
+                    var itemProperty = chain.GetType().GetProperty("Item");
+                    for (var i = 0; i < length; i++)
+                    {
+                        var item = itemProperty?.GetValue(chain, new object[] { i });
+                        chainNames.Add(ReflectionUtil.GetObjectName(item) ?? "<unnamed>");
+                    }
+                }
+                Plugin.Logger.LogInfo($"fallback chain: {string.Join(", ", chainNames)}");
+            }
+        }
 
         // Fonts exist but a TMP method may be inaccessible through IL2CPP reflection. Returning a
         // result with `unknown` fields is more honest than pretending that fonts were not found.

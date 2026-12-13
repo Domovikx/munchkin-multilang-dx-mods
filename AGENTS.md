@@ -50,8 +50,9 @@ npm run dev:manager
   случая. Не строить «на вырост».
 - **Один источник истины.** Требования — `docs/` + `specs/`; не дублировать в README.
 - **Приёмка проверяема.** «Работает» — не критерий; нужна команда/тест/скрин/счётчик.
-- **Файлы игры не менять.** Только `BepInEx/`, `winhttp.dll`, `doorstop_config.ini`,
-  `BepInEx/plugins/MunchkinMultilang/`; ничего в `Munchkin_Data/`.
+- **Файлы игры не менять.** Только `BepInEx/`, `dotnet/`, `winhttp.dll`,
+  `doorstop_config.ini`, `BepInEx/plugins/MunchkinMultilang/`; ничего в `Munchkin_Data/`
+  (`dotnet/` — самостоятельный рантайм CoreCLR, без него BepInEx 6 не стартует).
 - **Никаких игровых ассетов/шрифтов в релизе.** Релизные данные — `key=translation`.
 - **Лицензии едут в архив.** `LICENSE`, `LICENSE-CONTENT`, `NOTICE-FANWORK`,
   `THIRD-PARTY-NOTICES`, `LICENSES/`, `CREDITS.md`, `SOURCE-OFFER`.

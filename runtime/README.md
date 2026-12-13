@@ -108,6 +108,7 @@ already required the interop folders. Only the SelfTest project builds on a clea
 
 ```text
 <game>/
+  dotnet/          # self-contained CoreCLR shipped with BepInEx 6 IL2CPP
   winhttp.dll
   doorstop_config.ini
   BepInEx/

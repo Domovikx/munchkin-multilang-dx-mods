@@ -25,6 +25,7 @@ internal static class Program
         MergeBomAndCrLf();
         MergeMixedLineEndings();
         MergeKeepsPlaceholders();
+        MergeAppendsMissingKeys();
         LocaleMapping();
         LocaleDiscovery();
         FallbackOrdering();
@@ -74,7 +75,8 @@ internal static class Program
         var merged = TranslationTable.Merge("a=One\nb=Two\nc=Three\n", translation);
         Equal("a=Один\nb=Два\nc=Three\n", merged.Text, "merge: translated and fallback");
         Equal(2, merged.Applied, "merge: applied count");
-        Equal(3, merged.Total, "merge: total non-empty base lines");
+        Equal(2, merged.Total, "merge: total translation entries");
+        Equal(3, merged.BaseKeys, "merge: base key lines");
     }
 
     private static void MergePreservesLayout()
@@ -90,7 +92,8 @@ internal static class Program
             merged.Text,
             "layout: comments, blank lines and order preserved");
         Equal(1, merged.Applied, "layout: applied count");
-        Equal(2, merged.Total, "layout: total");
+        Equal(1, merged.Total, "layout: total");
+        Equal(2, merged.BaseKeys, "layout: base keys");
     }
 
     private static void MergeEmptyAndUnknown()
@@ -102,9 +105,13 @@ internal static class Program
             ["missing"] = "X",
         };
         var merged = TranslationTable.Merge("a=One\nb=Two\nc=\n", translation);
-        Equal("a=A\nb=Two\nc=\n", merged.Text, "empty/unknown: blank translation and unknown key ignored");
-        Equal(1, merged.Applied, "empty/unknown: only non-blank applied");
-        Equal(2, merged.Total, "empty/unknown: empty base line not in total");
+        Equal(
+            "a=A\nb=Two\nc=\nmissing=X\n",
+            merged.Text,
+            "empty/unknown: blank translation ignored, unknown key appended");
+        Equal(2, merged.Applied, "empty/unknown: two non-blank translations applied");
+        Equal(2, merged.Total, "empty/unknown: total counts non-blank entries only");
+        Equal(3, merged.BaseKeys, "empty/unknown: base keys");
     }
 
     private static void MergeBomAndCrLf()
@@ -116,7 +123,8 @@ internal static class Program
         var merged = TranslationTable.Merge("\uFEFF#_=_\r\na=One\r\nb=Two", translation);
         Equal("\uFEFF#_=_\r\na=Один\r\nb=Two", merged.Text, "bom/crlf merge: BOM and CRLF preserved, no added newline");
         Equal(1, merged.Applied, "bom/crlf merge: applied");
-        Equal(2, merged.Total, "bom/crlf merge: total");
+        Equal(1, merged.Total, "bom/crlf merge: total");
+        Equal(2, merged.BaseKeys, "bom/crlf merge: base keys");
     }
 
     private static void MergeMixedLineEndings()
@@ -132,7 +140,7 @@ internal static class Program
             merged.Text,
             "mixed: per-line terminators preserved without dropping lines");
         Equal(2, merged.Applied, "mixed: applied");
-        Equal(3, merged.Total, "mixed: total");
+        Equal(2, merged.Total, "mixed: total");
     }
 
     private static void MergeKeepsPlaceholders()
@@ -152,11 +160,32 @@ internal static class Program
             "placeholders: {0}, [name], <b> and = in value survive");
     }
 
+    private static void MergeAppendsMissingKeys()
+    {
+        var translation = new Dictionary<string, string>(StringComparer.Ordinal)
+        {
+            ["a"] = "Один",
+            ["zzz"] = "Последний",
+            ["mmm"] = "Середина",
+        };
+        var merged = TranslationTable.Merge("a=One\nb=Two", translation);
+        Equal(
+            "a=Один\nb=Two\nmmm=Середина\nzzz=Последний\n",
+            merged.Text,
+            "append: missing keys added sorted, existing line kept");
+        Equal(3, merged.Applied, "append: every non-blank translation applied");
+        Equal(3, merged.Total, "append: total");
+        Equal(2, merged.BaseKeys, "append: base keys");
+    }
+
     private static void LocaleMapping()
     {
         Equal("ru_RU", LocaleCatalog.LocaleFromFileStem("ru"), "locale: ru");
+        Equal(false, LocaleCatalog.LooksLikeLocale("UniversalDeepLink"), "locale gate: deep link is not a locale");
+        Equal(true, LocaleCatalog.LooksLikeLocale("be_BY"), "locale gate: be_BY is a locale");
         Equal("ru_RU", LocaleCatalog.LocaleFromFileStem("ru_RU"), "locale: ru_RU");
         Equal("ru_RU", LocaleCatalog.LocaleFromFileStem("ru-RU"), "locale: ru-RU");
+        Equal("be_BY", LocaleCatalog.LocaleFromFileStem("be"), "locale: be");
         Equal("pl_PL", LocaleCatalog.LocaleFromFileStem("pl"), "locale: pl");
         Equal("cs_CZ", LocaleCatalog.LocaleFromFileStem("cs"), "locale: cs");
         Equal("tr_TR", LocaleCatalog.LocaleFromFileStem("tr"), "locale: tr");

@@ -51,13 +51,14 @@ payload/
       MunchkinMultilang/
         MunchkinMultilang.dll             # required
         languages/<code>.txt              # optional: language inside the plugin
+  dotnet/                                 # self-contained CoreCLR used by BepInEx 6
   winhttp.dll                             # Doorstop proxy
   doorstop_config.ini
   languages/
     <code>.txt                            # selected language, e.g. ru.txt / de.txt / ja.txt
 ```
 
-The installer copies only `BepInEx/`, `winhttp.dll` and `doorstop_config.ini` into the game folder.
+The installer copies only `BepInEx/`, `dotnet/`, `winhttp.dll` and `doorstop_config.ini` into the game folder.
 Any other payload entry (including `Munchkin_Data/`, `Munchkin.exe`, README files) is listed as
 skipped and never copied. The selected language is copied to
 `BepInEx/plugins/MunchkinMultilang/languages/<code>.txt`; other language files in `payload/languages/`
@@ -78,7 +79,7 @@ BepInEx must already be present.
    touching the disk.
 6. Press "Установить из папки". The log shows copied files, warnings and skipped entries.
 7. To remove: "Удалить мод" removes `BepInEx/plugins/MunchkinMultilang`. Enable the purge checkbox
-   to also remove `BepInEx/`, `winhttp.dll` and `doorstop_config.ini` — refused if another plugin or
+   to also remove `BepInEx/`, `dotnet/`, `winhttp.dll` and `doorstop_config.ini` — refused if another plugin or
    patcher is present in `BepInEx/`.
 
 `buildid` different from the tested `22202510` shows a compatibility warning but does not block

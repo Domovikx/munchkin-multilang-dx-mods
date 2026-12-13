@@ -9,11 +9,14 @@
 1. Close the game.
 2. Open the manager (`npm run tauri -- dev` in development, or the release build later).
 3. Press «Найти игру»; check the detected path and buildid.
-4. Choose the payload folder (`BepInEx/`, `winhttp.dll`, `doorstop_config.ini`,
+4. Choose the payload folder (`BepInEx/`, `dotnet/`, `winhttp.dll`, `doorstop_config.ini`,
    `BepInEx/plugins/MunchkinMultilang/` with `MunchkinMultilang.dll` and `languages/ru.txt`).
 5. Choose the language and press «Dry-run» first; then «Установить».
 6. Launch the game; the first BepInEx launch may take 1–2 minutes.
 7. Select the language in the game (or use the manager).
+   For a project-only language (Belarusian `be`) the game has no slot: select any
+   non-English language in the game and set `General.Language = be` in
+   `BepInEx/config/com.domovikx.munchkinmultilang.cfg`.
 
 No files under `Munchkin_Data/` are modified. Foreign plugins in the payload are skipped.
 
@@ -29,7 +32,7 @@ No files under `Munchkin_Data/` are modified. Foreign plugins in the payload are
 
 1. Close the game.
 2. Manager → «Удалить мод» (default: only `BepInEx/plugins/MunchkinMultilang/`).
-3. Purge BepInEx (`BepInEx/`, `winhttp.dll`, `doorstop_config.ini`) is blocked if foreign plugins or
+3. Purge BepInEx (`BepInEx/`, `dotnet/`, `winhttp.dll`, `doorstop_config.ini`) is blocked if foreign plugins or
    patchers are present — remove them first or leave BepInEx installed.
 
 ## Steam "Verify integrity"

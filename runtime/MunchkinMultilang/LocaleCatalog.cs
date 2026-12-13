@@ -17,6 +17,7 @@ internal static class LocaleCatalog
     {
         ["en"] = "US",
         ["ru"] = "RU",
+        ["be"] = "BY",
         ["pl"] = "PL",
         ["it"] = "IT",
         ["cs"] = "CZ",
@@ -39,6 +40,13 @@ internal static class LocaleCatalog
 
         return name.Trim().Replace('-', '_').ToLowerInvariant();
     }
+
+    /// <summary>
+    /// True when a TextAsset name can be a localization table (<c>ru_RU</c>, <c>zh_CN</c>,
+    /// <c>en</c>). Force-language mode uses this gate so unrelated TextAssets (deep-link
+    /// configs, news payloads) are never rewritten.
+    /// </summary>
+    public static bool LooksLikeLocale(string name) => LocaleFromFileStem(name) is not null;
 
     /// <summary>English is the fallback base and is never patched from a translation file.</summary>
     public static bool IsBaseLocale(string locale)

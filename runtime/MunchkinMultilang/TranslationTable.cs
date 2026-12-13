@@ -66,16 +66,18 @@ internal static class TranslationTable
     }
 
     /// <summary>
-    /// Replace values in an original game table with non-empty translations.
-    /// Keys, key order, comments, blank lines and line endings are preserved; unknown translation
-    /// keys are ignored; missing/blank translations keep the original value. Only non-empty base
-    /// lines count towards <see cref="MergeResult.Total"/>, so <c>applied/total</c> is the table
-    /// coverage rather than a raw line count.
+    /// Merge translations into an original game table.
+    /// Keys and comments keep their order; a translated base line is replaced in place, and every
+    /// translation key the base table does not contain is appended. This matters in practice: the
+    /// shipped <c>ru_RU</c> table holds only the officially translated lines (~330), so the rest of
+    /// the text exists only in our table. Blank translations and blank base values never blank a
+    /// line: the original is kept. <see cref="MergeResult.Total"/> counts non-blank translation
+    /// entries, so <c>applied/total</c> reads as "how much of our table reached the game".
     /// </summary>
     public static MergeResult Merge(string original, IReadOnlyDictionary<string, string> translation)
     {
         if (string.IsNullOrEmpty(original) || translation.Count == 0)
-            return new MergeResult(original ?? string.Empty, 0, 0);
+            return new MergeResult(original ?? string.Empty, 0, 0, 0);
 
         var hasBom = original[0] == '\uFEFF';
         var body = hasBom ? original[1..] : original;
@@ -85,8 +87,9 @@ internal static class TranslationTable
         if (hasBom)
             output.Append('\uFEFF');
 
+        var appliedKeys = new HashSet<string>(StringComparer.Ordinal);
         var applied = 0;
-        var total = 0;
+        var seen = new HashSet<string>(StringComparer.Ordinal);
 
         for (var i = 0; i < lines.Length; i++)
         {
@@ -123,19 +126,17 @@ internal static class TranslationTable
             var key = line[..split];
             var value = line[(split + 1)..];
             var lookup = key.Trim();
-            var baseHasText = !string.IsNullOrWhiteSpace(value);
-            if (baseHasText)
-                total++;
+            if (lookup.Length > 0)
+                seen.Add(lookup);
 
             if (lookup.Length > 0
                 && translation.TryGetValue(lookup, out var translated)
                 && !string.IsNullOrWhiteSpace(translated))
             {
-                // An empty base line may still receive a translation (the Rust core does the same),
-                // but it does not inflate the applied/total coverage counter.
-                if (baseHasText)
+                // A blank base value is filled as well: the shipped tables omit whole lines, so an
+                // empty value means "not translated yet", never "must stay empty".
+                if (appliedKeys.Add(lookup))
                     applied++;
-
                 output.Append(key).Append('=').Append(translated).Append(terminator);
             }
             else
@@ -144,7 +145,38 @@ internal static class TranslationTable
             }
         }
 
-        return new MergeResult(output.ToString(), applied, total);
+        // Append the keys the shipped table does not contain at all (the common case for
+        // partially translated locales). Sorted, so the output does not depend on dictionary order.
+        var missing = new List<string>();
+        foreach (var pair in translation)
+        {
+            if (string.IsNullOrWhiteSpace(pair.Value) || seen.Contains(pair.Key))
+                continue;
+            missing.Add(pair.Key);
+        }
+
+        var total = 0;
+        foreach (var pair in translation)
+        {
+            if (!string.IsNullOrWhiteSpace(pair.Value))
+                total++;
+        }
+
+        if (missing.Count > 0)
+        {
+            missing.Sort(StringComparer.Ordinal);
+            var text = output.ToString();
+            if (text.Length > 0 && text[^1] != '\n')
+                output.Append('\n');
+
+            foreach (var key in missing)
+            {
+                output.Append(key).Append('=').Append(translation[key]).Append('\n');
+                applied++;
+            }
+        }
+
+        return new MergeResult(output.ToString(), applied, total, seen.Count);
     }
 }
 
@@ -172,19 +204,23 @@ internal sealed class ParseResult
 
 internal readonly struct MergeResult
 {
-    public MergeResult(string text, int applied, int total)
+    public MergeResult(string text, int applied, int total, int baseKeys)
     {
         Text = text;
         Applied = applied;
         Total = total;
+        BaseKeys = baseKeys;
     }
 
     /// <summary>Merged text with the original layout.</summary>
     public string Text { get; }
 
-    /// <summary>Non-empty base lines that received a translation.</summary>
+    /// <summary>Translation entries written into the table (replaced in place or appended).</summary>
     public int Applied { get; }
 
-    /// <summary>Non-empty base lines (the denominator for coverage).</summary>
+    /// <summary>Non-blank translation entries in our table (the denominator for coverage).</summary>
     public int Total { get; }
+
+    /// <summary>Key lines the shipped table contained before the merge.</summary>
+    public int BaseKeys { get; }
 }

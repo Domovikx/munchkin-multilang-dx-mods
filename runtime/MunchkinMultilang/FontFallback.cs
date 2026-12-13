@@ -63,7 +63,7 @@ internal static class FontFallback
                     : FontFallbackStatus.AlreadyPresent;
             }
             Plugin.Logger.LogInfo(
-                $"font-fallback: liberation=ok order=[{orderText}] "
+                $"font-fallback: {LastSource}=ok order=[{orderText}] "
                 + "coverage=ru/pl/cs:liberation ja:noto-jp(thin) zh/ko:gap "
                 + $"({trigger})");
             return;
@@ -109,8 +109,16 @@ internal static class FontFallback
         order = existing.Select(ReflectionUtil.GetObjectName).OfType<string>().ToList();
 
         var asset = LoadAsset(fontType);
+        var source = "liberation";
+        if (asset is null)
+        {
+            asset = CreateOsFallbackFont(fontType);
+            source = "os-font";
+        }
+
         if (asset is null)
             return InjectOutcome.AssetUnavailable;
+        LastSource = source;
 
         var target = FallbackOrder.PrependUnique(
             existing,
@@ -143,6 +151,154 @@ internal static class FontFallback
         return InjectOutcome.Injected;
     }
 
+    /// <summary>Which asset the last successful injection used (<c>liberation</c> or <c>os-font</c>).</summary>
+    public static string LastSource { get; private set; } = "none";
+
+    /// <summary>
+    /// The stock chain is Caslon → Noto JP/KR/SC and has no Belarusian/Ukrainian `і`,`ў`.
+    /// When the game's Liberation asset is not loadable through Resources, synthesize a dynamic
+    /// TMP font from an installed Windows font and put it in front of the chain. No game asset is
+    /// edited and no font file is shipped.
+    /// </summary>
+    private static object? CreateOsFallbackFont(Type fontType)
+    {
+        var osFontName = Plugin.OsFallbackFont;
+        if (string.IsNullOrWhiteSpace(osFontName))
+            return null;
+
+        try
+        {
+            var fontClass = Type.GetType("UnityEngine.Font, UnityEngine.TextRenderingModule")
+                ?? ReflectionUtil.FindType("UnityEngine.Font", "UnityEngine.TextRenderingModule");
+            if (fontClass is null)
+            {
+                Plugin.Logger.LogWarning("os-font: UnityEngine.Font type not found");
+                return null;
+            }
+
+            var createFont = fontClass.GetMethod(
+                "CreateDynamicFontFromOSFont",
+                BindingFlags.Public | BindingFlags.Static,
+                binder: null,
+                types: new[] { typeof(string), typeof(int) },
+                modifiers: null);
+            if (createFont is null)
+            {
+                Plugin.Logger.LogWarning("os-font: Font.CreateDynamicFontFromOSFont(string,int) not found");
+                return null;
+            }
+
+            var unityFont = createFont.Invoke(null, new object[] { osFontName, 32 });
+            if (unityFont is null)
+            {
+                Plugin.Logger.LogWarning($"os-font: '{osFontName}' not available on this system");
+                return null;
+            }
+
+            // The built-in LegacyRuntime font (Liberation Sans) ships with every player and has
+            // Belarusian/Ukrainian glyphs; prefer it over an OS font when it loads.
+            // Force the dynamic atlas to materialize; TMP's factory bails out on a font
+            // that has no material yet.
+            var request = fontClass.GetMethod(
+                "RequestCharactersInTexture",
+                BindingFlags.Public | BindingFlags.Instance,
+                binder: null,
+                types: new[] { typeof(string), typeof(int) },
+                modifiers: null);
+            request?.Invoke(unityFont, new object[] { "іўІЎ", 32 });
+
+            var builtin = LoadBuiltinFont(fontClass);
+            if (builtin is not null)
+            {
+                var builtinAsset = TryCreateFontAsset(fontType, fontClass, builtin);
+                if (builtinAsset is not null)
+                    return builtinAsset;
+            }
+
+            return TryCreateFontAsset(fontType, fontClass, unityFont);
+        }
+        catch (Exception error)
+        {
+            Plugin.Logger.LogWarning($"os-font failed: {error.GetType().Name}: {error.Message}");
+            return null;
+        }
+    }
+
+    /// <summary>Build a TMP font asset from a Unity <c>Font</c>, trying both factory overloads.</summary>
+    private static object? TryCreateFontAsset(Type fontType, Type fontClass, object unityFont)
+    {
+        try
+        {
+            var simple = fontType.GetMethods(BindingFlags.Public | BindingFlags.Static)
+                .FirstOrDefault(candidate =>
+                    candidate.Name == "CreateFontAsset"
+                    && candidate.GetParameters().Length == 1
+                    && candidate.GetParameters()[0].ParameterType == fontClass);
+            if (simple is not null)
+            {
+                var asset = simple.Invoke(null, new[] { unityFont });
+                if (asset is not null && fontType.IsInstanceOfType(asset))
+                    return asset;
+            }
+
+            var full = fontType.GetMethods(BindingFlags.Public | BindingFlags.Static)
+                .FirstOrDefault(candidate =>
+                    candidate.Name == "CreateFontAsset"
+                    && candidate.GetParameters().Length == 8
+                    && candidate.GetParameters()[0].ParameterType == fontClass);
+            if (full is not null)
+            {
+                var parameters = full.GetParameters();
+                var renderMode = Enum.Parse(parameters[3].ParameterType, "SDFAA");
+                var population = Enum.Parse(parameters[6].ParameterType, "Dynamic");
+                var asset = full.Invoke(
+                    null,
+                    new object[] { unityFont, 90, 9, renderMode, 1024, 1024, population, true });
+                if (asset is not null && fontType.IsInstanceOfType(asset))
+                    return asset;
+            }
+        }
+        catch (Exception error)
+        {
+            Plugin.Logger.LogWarning($"create font asset failed: {error.GetType().Name}: {error.Message}");
+        }
+
+        return null;
+    }
+
+    /// <summary>Built-in Liberation Sans that Unity keeps for every player (LegacyRuntime.ttf).</summary>
+    private static object? LoadBuiltinFont(Type fontClass)
+    {
+        try
+        {
+            var resourcesType = ReflectionUtil.FindType("UnityEngine.Resources", "UnityEngine.CoreModule");
+            if (resourcesType is null)
+                return null;
+
+            var method = resourcesType.GetMethod(
+                "GetBuiltinResource",
+                BindingFlags.Public | BindingFlags.Static,
+                binder: null,
+                types: new[] { typeof(Type), typeof(string) },
+                modifiers: null);
+            if (method is null)
+                return null;
+
+            foreach (var name in new[] { "LegacyRuntime.ttf", "Arial.ttf" })
+            {
+                var font = method.Invoke(null, new object[] { fontClass, name });
+                if (font is not null && fontClass.IsInstanceOfType(font))
+                    return font;
+            }
+        }
+        catch
+        {
+            // Optional: the built-in font may be stripped.
+        }
+
+        return null;
+    }
+
     private static object? LoadAsset(Type fontType)
     {
         try
@@ -150,6 +306,37 @@ internal static class FontFallback
             var resourcesType = ReflectionUtil.FindType("UnityEngine.Resources", "UnityEngine.CoreModule");
             if (resourcesType is null)
                 return null;
+
+            // The TMP assets live in the built-in resources.assets, but their Resources path is
+            // not guaranteed to match the stock TMP layout, so enumerate and match by name.
+            foreach (var loadedAsset in FindLoadedAssets(fontType))
+            {
+                var loadedName = ReflectionUtil.GetObjectName(loadedAsset);
+                if (loadedName is not null
+                    && loadedName.Contains("Liberation", StringComparison.OrdinalIgnoreCase))
+                {
+                    return loadedAsset;
+                }
+            }
+
+            var fromAll = LoadFromAll(fontType, resourcesType);
+            if (fromAll is not null)
+                return fromAll;
+
+            foreach (var candidate in new[]
+                     {
+                         "Fonts & Materials/LiberationSans SDF - Fallback",
+                         "LiberationSans SDF - Fallback",
+                         "Fonts/LiberationSans SDF - Fallback",
+                         "Fonts & Materials/LiberationSans SDF",
+                         "LiberationSans SDF",
+                     })
+            {
+                var typedFont = resourcesType.GetMethod("Load", new[] { typeof(string), typeof(Type) });
+                var result = typedFont?.Invoke(null, new object[] { candidate, fontType });
+                if (result is not null && fontType.IsInstanceOfType(result))
+                    return result;
+            }
 
             var typed = resourcesType.GetMethod("Load", new[] { typeof(string), typeof(Type) });
             if (typed is not null)
@@ -170,6 +357,84 @@ internal static class FontFallback
         catch
         {
             // Optional feature: Resources.Load may be stripped or fail under IL2CPP.
+        }
+
+        return null;
+    }
+
+    /// <summary>Enumerate every loaded asset of a type through the generic API (the non-generic
+    /// overload is stripped in this build). Used to find the game's own TMP font assets.</summary>
+    internal static List<object> FindLoadedAssets(Type assetType)
+    {
+        var result = new List<object>();
+        try
+        {
+            var resourcesType = ReflectionUtil.FindType("UnityEngine.Resources", "UnityEngine.CoreModule");
+            if (resourcesType is null)
+                return result;
+
+            var method = resourcesType
+                .GetMethods(BindingFlags.Public | BindingFlags.Static)
+                .FirstOrDefault(candidate =>
+                    candidate.Name == "FindObjectsOfTypeAll"
+                    && candidate.IsGenericMethodDefinition
+                    && candidate.GetParameters().Length == 0);
+            if (method is null)
+                return result;
+
+            var typed = method.MakeGenericMethod(assetType);
+            if (typed.Invoke(null, null) is not Array array)
+                return result;
+
+            foreach (var item in array)
+            {
+                if (item is not null && assetType.IsInstanceOfType(item))
+                    result.Add(item);
+            }
+        }
+        catch
+        {
+            // Optional diagnostics: a stripped build simply reports nothing.
+        }
+
+        return result;
+    }
+
+    private static object? LoadFromAll(Type fontType, Type resourcesType)
+    {
+        var loadAll = resourcesType.GetMethod(
+            "LoadAll",
+            BindingFlags.Public | BindingFlags.Static,
+            binder: null,
+            types: new[] { typeof(string), typeof(Type) },
+            modifiers: null);
+        if (loadAll is null)
+            return null;
+
+        foreach (var folder in new[] { string.Empty, "Fonts & Materials", "Fonts" })
+        {
+            try
+            {
+                var loaded = loadAll.Invoke(null, new object[] { folder, fontType });
+                if (loaded is not Array array)
+                    continue;
+
+                foreach (var item in array)
+                {
+                    if (item is null || !fontType.IsInstanceOfType(item))
+                        continue;
+                    var name = ReflectionUtil.GetObjectName(item);
+                    if (name is not null
+                        && name.Contains("LiberationSans", StringComparison.OrdinalIgnoreCase))
+                    {
+                        return item;
+                    }
+                }
+            }
+            catch
+            {
+                // Try the next folder.
+            }
         }
 
         return null;

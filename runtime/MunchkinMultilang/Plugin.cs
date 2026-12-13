@@ -49,6 +49,11 @@ public sealed class Plugin : BasePlugin
             "Verbose",
             false,
             "Log every loaded key set and cache decisions. Cache hits are never logged; the first successful merge per table is always logged once.");
+        var osFallbackFont = Config.Bind(
+            "Fonts",
+            "OsFallbackFont",
+            "Segoe UI",
+            "If the game's own LiberationSans SDF asset cannot be loaded, a dynamic TMP font is created from this installed Windows font and put in front of the fallback chain. Empty = skip. Belarusian/Ukrainian letters (і, ў) are missing from the stock chain.");
         var injectFallback = Config.Bind(
             "Fonts",
             "InjectLiberationFallback",
@@ -57,6 +62,8 @@ public sealed class Plugin : BasePlugin
 
         Verbose = verbose.Value;
         InjectLiberationFallback = injectFallback.Value;
+        OsFallbackFont = osFallbackFont.Value;
+        Enabled = enabled.Value;
         LogHealthHeader();
 
         var dataDir = ResolveDataDirectory(dataDirectory.Value);
@@ -73,19 +80,110 @@ public sealed class Plugin : BasePlugin
 
         FontProbe.Probe("startup");
 
-        Harmony.CreateAndPatchAll(typeof(TextAssetPatch));
-        Logger.LogInfo($"Harmony TextAsset.text hook installed; locales loaded={Tables.Count}");
+        // Primary path: the game resolves strings through LocalizationLookup, not
+        // through the CSV TextAssets (verified on build 22202510).
+        var harmony = new Harmony(PluginGuid);
+        LocalizerPatches.Install(harmony);
+        // Secondary path: still merge if a locale table is ever read as a TextAsset.
+        harmony.PatchAll(typeof(TextAssetPatch));
+        Logger.LogInfo($"Harmony localizer hook installed; locales loaded={Tables.Count}");
     }
 
     internal static bool Verbose { get; private set; }
 
     internal static bool InjectLiberationFallback { get; private set; } = true;
 
+    /// <summary>Installed font used to synthesize a dynamic fallback asset.</summary>
+    internal static string OsFallbackFont { get; private set; } = "Segoe UI";
+
+    internal static bool Enabled { get; private set; } = true;
+
+    /// <summary>
+    /// Set when <c>General.Language</c> names a specific file. The game has no
+    /// table for project-only locales (e.g. <c>be</c>), so that translation is
+    /// applied on top of whatever non-English locale the game selected.
+    /// </summary>
+    internal static string? ForcedLocale { get; private set; }
+
+    private static int _injectedKeys;
+    private static bool _firstInjectionLogged;
+    private static bool _firstPrefixLogged;
+
+    private static readonly HashSet<string> PatchFailures = new(StringComparer.Ordinal);
+
+    /// <summary>
+    /// Writes one translation into the live lookup dictionary right before the game
+    /// reads it. Idempotent: a key already holding our text is left untouched.
+    /// </summary>
+    internal static void InjectKey(Canis.utils.localization.LocalizationLookup lookup, string key)
+    {
+        if (!Enabled || string.IsNullOrEmpty(key) || lookup is null)
+            return;
+
+        var localeCode = LocaleProbe.CurrentLocaleCode();
+        if (string.IsNullOrEmpty(localeCode))
+            return;
+
+        var table = GetTable(localeCode);
+        if (!_firstPrefixLogged)
+        {
+            _firstPrefixLogged = true;
+            Logger.LogInfo(
+                $"[probe] localizer key='{key}' locale={localeCode} table={(table is null ? "none" : table.Count.ToString())} dict={(lookup.lookup is null ? -1 : lookup.lookup.Count)}");
+        }
+
+        if (table is null)
+            return;
+
+        if (!table.TryGetValue(key, out var value) || string.IsNullOrEmpty(value))
+            return;
+
+        var dict = lookup.lookup;
+        if (dict is null)
+            return;
+
+        if (dict.ContainsKey(key) && string.Equals(dict[key], value, StringComparison.Ordinal))
+            return;
+
+        dict[key] = value;
+
+        var count = System.Threading.Interlocked.Increment(ref _injectedKeys);
+        if (!_firstInjectionLogged)
+        {
+            _firstInjectionLogged = true;
+            Logger.LogInfo(
+                $"localizer injection active: locale={localeCode} first_key={key} dict_size={dict.Count}");
+            FontFallback.TryInject("first-injection");
+            FontProbe.Probe("first-injection");
+        }
+        else if (Verbose && count % 500 == 0)
+        {
+            Logger.LogInfo($"localizer injection: {count} keys written for {localeCode}");
+        }
+    }
+
+    internal static void NotePatchFailure(string patch, Exception error)
+    {
+        if (PatchFailures.Add(patch))
+            Logger.LogError($"localizer patch {patch} failed: {error.GetType().Name}: {error.Message}");
+    }
+
     /// <summary>Look up a translation table by the game's TextAsset name.</summary>
     internal static IReadOnlyDictionary<string, string>? GetTable(string localeName)
     {
         var normalized = LocaleCatalog.NormalizeLocale(localeName);
-        return Tables.TryGetValue(normalized, out var table) ? table : null;
+        if (Tables.TryGetValue(normalized, out var table))
+            return table;
+
+        // Force-language mode: `be` (and any future project-only locale) has no
+        // be_BY table in the game, so it replaces the selected locale's text.
+        // The name gate keeps unrelated TextAssets (deep links, news payloads) out.
+        if (ForcedLocale is not null
+            && LocaleCatalog.LooksLikeLocale(localeName)
+            && Tables.TryGetValue(ForcedLocale, out var forced))
+            return forced;
+
+        return null;
     }
 
     private static string ResolveDataDirectory(string configured)
@@ -121,6 +219,11 @@ public sealed class Plugin : BasePlugin
         }
 
         var discovery = LocaleCatalog.Discover(dataDir, languageFilter);
+        ForcedLocale = discovery.WantedLocale is null
+            ? null
+            : LocaleCatalog.NormalizeLocale(discovery.WantedLocale);
+        if (ForcedLocale is not null)
+            Logger.LogInfo($"force-language mode: '{languageFilter}' is applied on top of the game locale");
         Logger.LogInfo(
             $"data directory: {dataDir}; filter={(discovery.WantedLocale ?? "auto")}; files={discovery.Files.Count}");
 
@@ -189,6 +292,9 @@ internal static class TextAssetPatch
     /// <summary>One entry per TextAsset name; a content mismatch (CDN refresh) forces a re-merge.</summary>
     private static readonly Dictionary<string, CachedMerge> Cache = new(StringComparer.Ordinal);
 
+    /// <summary>Names already reported by the probe, so the log stays readable.</summary>
+    private static readonly HashSet<string> ProbedNames = new(StringComparer.Ordinal);
+
     [HarmonyPostfix]
     private static void Postfix(TextAsset __instance, ref string __result)
     {
@@ -198,6 +304,9 @@ internal static class TextAssetPatch
                 return;
 
             var name = __instance.name;
+            if (Plugin.Verbose && ProbedNames.Add(name ?? "<null>"))
+                Plugin.Logger.LogInfo(
+                    $"[probe] textasset name='{name}' length={__result.Length} locale={LocaleProbe.CurrentLocaleCode() ?? "null"}");
             if (string.IsNullOrEmpty(name) || LocaleCatalog.IsBaseLocale(name))
                 return;
 
@@ -220,7 +329,7 @@ internal static class TextAssetPatch
                 Cache[name] = new CachedMerge(__result, merged.Text);
                 __result = merged.Text;
                 Plugin.Logger.LogInfo(
-                    $"locale={name} applied={merged.Applied}/{merged.Total} translation_keys={table.Count}");
+                    $"locale={name} applied={merged.Applied}/{merged.Total} base_keys={merged.BaseKeys}");
                 // Fonts usually finish loading after the plugin starts; retry both here.
                 FontFallback.TryInject("first-merge");
                 FontProbe.Probe("first-merge");

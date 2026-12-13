@@ -11,7 +11,7 @@ The full scenario catalogue (what is automatic, semi-automatic and manual) is in
 
 - `install`, `uninstall` and `all` are **dry-run by default**.
 - Only `--apply` writes or deletes.
-- The whitelist is fixed: `BepInEx/`, `winhttp.dll`, `doorstop_config.ini`
+- The whitelist is fixed: `BepInEx/`, `dotnet/`, `winhttp.dll`, `doorstop_config.ini`
   (the plugin lives inside `BepInEx/plugins/MunchkinMultilang/`).
 - Nothing is ever written to `Munchkin_Data/` or to other game files.
 - `uninstall` removes only `BepInEx/plugins/MunchkinMultilang/`.

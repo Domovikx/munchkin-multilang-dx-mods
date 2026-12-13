@@ -134,7 +134,7 @@ describe("getGameStatus", () => {
       assert.equal(status.buildMatches, true);
       assert.equal(status.vanilla, true);
       assert.equal(status.bepinex.root, false);
-      assert.equal(status.ourFiles.length, 4);
+      assert.equal(status.ourFiles.length, 5);
       assert.ok(status.ourFiles.every((entry) => !entry.present));
     });
   });

@@ -4,8 +4,8 @@
  *
  * Safety model:
  * - `install` and `uninstall` are dry-run by default; `--apply` performs the change.
- * - `install` copies only `BepInEx/`, `winhttp.dll` and `doorstop_config.ini` from the
- *   payload. `Munchkin_Data/` and every other game file are never written.
+ * - `install` copies only `BepInEx/`, `dotnet/`, `winhttp.dll` and `doorstop_config.ini`
+ *   from the payload. `Munchkin_Data/` and every other game file are never written.
  * - `snapshot`/`verify` hash every game file except our added files, so "game files
  *   untouched" is checked, not assumed.
  * - UI navigation is done by a human (`all --interactive`); this tool never fakes
@@ -47,6 +47,7 @@ export const PLUGIN_SUBDIR = "BepInEx/plugins/MunchkinMultilang";
 /** Files we add to the game folder. Excluded from hash snapshots/verification. */
 export const OUR_FILES = [
   "BepInEx",
+  "dotnet",
   "winhttp.dll",
   "doorstop_config.ini",
   ".doorstop_version",
@@ -55,6 +56,7 @@ export const OUR_FILES = [
 /** Top-level entries an install payload may contain. Everything else is ignored. */
 export const PAYLOAD_ENTRIES = [
   "BepInEx",
+  "dotnet",
   "winhttp.dll",
   "doorstop_config.ini",
 ] as const;
@@ -125,7 +127,12 @@ export function isOurPath(relative: string): boolean {
   ) {
     return true;
   }
-  return norm === "BepInEx" || norm.startsWith("BepInEx/");
+  return (
+    norm === "BepInEx" ||
+    norm.startsWith("BepInEx/") ||
+    norm === "dotnet" ||
+    norm.startsWith("dotnet/")
+  );
 }
 
 function assertInside(root: string, relative: string): string {
@@ -561,7 +568,7 @@ async function collectPayloadEntry(
 
 /**
  * Build a plan without writing anything. `payloadDir` is expected to be an
- * extracted release payload: `BepInEx/`, `winhttp.dll`, `doorstop_config.ini`.
+ * extracted release payload: `BepInEx/`, `dotnet/`, `winhttp.dll`, `doorstop_config.ini`.
  */
 export async function buildInstallPlan(
   gameDirInput: string,
@@ -1164,7 +1171,7 @@ function printStatus(status: GameStatus): void {
     );
   }
   say(
-    `  vanilla (no BepInEx/winhttp/doorstop): ${status.vanilla ? "yes" : "no"}`,
+    `  vanilla (no BepInEx/dotnet/winhttp/doorstop): ${status.vanilla ? "yes" : "no"}`,
   );
   say(
     `  BepInEx: root=${status.bepinex.root ? "yes" : "no"} ` +
@@ -1409,7 +1416,7 @@ async function commandUninstall(options: CliOptions): Promise<number> {
       : "plugin directory is absent; nothing to remove",
   );
   say(
-    "BepInEx/, winhttp.dll and doorstop_config.ini were left in place; " +
+    "BepInEx/, dotnet/, winhttp.dll and doorstop_config.ini were left in place; " +
       "remove them manually if no other BepInEx mod uses this game.",
   );
   return 0;

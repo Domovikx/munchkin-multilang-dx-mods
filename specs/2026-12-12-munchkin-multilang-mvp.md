@@ -122,7 +122,7 @@
 
 - Новый репозиторий `munchkin-multilang-dx-mods`; GitHub Releases.
 - `docs/` и `specs/` — источник истины по требованиям.
-- Установка в папку игры: `BepInEx/`, `winhttp.dll`, `doorstop_config.ini`, `BepInEx/plugins/
+- Установка в папку игры: `BepInEx/`, `dotnet/`, `winhttp.dll`, `doorstop_config.ini`, `BepInEx/plugins/
 MunchkinMultilang/`; никаких записей в `Munchkin_Data/`.
 - Сайт/Steam guide/ZOG — витрины, не хостинг файлов.
 
