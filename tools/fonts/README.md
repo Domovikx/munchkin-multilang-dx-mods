@@ -1,12 +1,18 @@
 # tools/fonts — покрытие глифов и кастинг (dev-only)
 
-Два инструмента:
+Три инструмента:
 
 - `check_glyphs.mts` — ответ на вопрос «есть ли в шрифте все символы, которые
   нужны языку». Используется на извлечённых из игры TTF (только анализ) или на
   OFL-кандидатах. Не входит в мод, шрифты не копирует и не распространяет.
 - `casting_page.mts` — собирает `docs/font-casting/compare.html`: одна страница
-  со всеми кандидатами (RU/BE/PL/CJK), шрифты встроены сабсетами.
+  со всеми кандидатами (RU/BE/UK/PL/JA/ZH/KO), шрифты встроены сабсетами.
+  Если в `tmp/font-casting/game-fonts/` лежат шрифты игры, дополнительно пишет
+  локальную страницу `tmp/font-casting/compare-native.html` с нативными
+  шрифтами (в репозиторий не попадает).
+- `extract_game_fonts.mts` — выгружает шрифты игры из `resources.assets` в
+  `tmp/font-casting/game-fonts/` для сравнения. **Только локально**: игровые
+  шрифты не коммитим и не распространяем.
 
 Оба на TypeScript (проект — Rust/TS, Python не используем). Зависимости уже в
 `devDependencies`: `fontkit` (разбор cmap), `subset-font` (сабсеты через
@@ -58,6 +64,19 @@ node tools/fonts/check_glyphs.mts path/to/font.ttf --lang ru --json
 ```bash
 node tools/fonts/check_glyphs.mts fonts/ofl/*.ttf --lang ru,pl,cs,tr
 ```
+
+## Нативные шрифты игры (локально)
+
+```bash
+npm run fonts:game-fonts          # -> tmp/font-casting/game-fonts/*.ttf
+npm run fonts:page                # -> docs/font-casting/compare.html
+                                   #  + tmp/font-casting/compare-native.html
+```
+
+`compare-native.html` — та же страница плюс блок «Нативные шрифты игры»:
+Caslon Antique, Quasimodo, Liberation Sans и Noto JP/KR/SC из самой игры, с
+проверкой покрытия по каждому языку и строкой «+fb» (как это выглядит через
+игровой фолбэк). Файл лежит в `tmp/` и в git не попадает.
 
 ## Кастинг (страница сравнения)
 

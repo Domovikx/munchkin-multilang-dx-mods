@@ -453,6 +453,9 @@ node tools/fonts/check_glyphs.mts <font.ttf> --text-file tmp\ru_sample.txt
   («Выйсц□», «Увайшл□ як»). Программная проверка (`fontTools`) подтвердила:
   Noto Sans JP и Noto Sans SC этих кодпойнтов не содержат. Значит be/uk
   требуют отдельного шрифтового слоя.
+- **UK тестируется так же:** `ґ є і ї` в игровых Noto отсутствуют (проверено
+  на извлечённых TTF), поэтому украинский без нового слоя даст те же «□».
+  В кастинге у каждого кандидата есть строка UK.
 - **Инъекция в `TMP_Settings.fallbackFontAssets` не удалась:** ассет
   `LiberationSans SDF - Fallback` не грузится ни `Resources.Load` (любой из
   стандартных путей), ни `Resources.LoadAll`, ни через
