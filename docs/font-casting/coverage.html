@@ -18,7 +18,8 @@ body{padding:28px 5vw 80px}
 h1{font-family:'Yeseva One',serif;font-weight:400;color:#f3b34a;margin:0 0 6px;font-size:clamp(24px,3vw,38px)}
 p.lead{max-width:1000px;color:#cfc4b1;margin:0 0 20px}
 .card{background:#1d1913;border:1px solid #302a21;border-radius:10px;padding:14px 16px;margin:0 0 12px}
-.head{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:6px}
+.head{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.flag{width:28px;height:28px;flex:0 0 auto;border-radius:50%}
 .native{font-size:26px;color:#f3b34a}
 .meta{font-size:12px;color:#a89a83}
 code{background:#2c261d;padding:1px 5px;border-radius:3px;color:#f3b34a}
@@ -42,10 +43,12 @@ a{color:#f3b34a}
 <a href="compare.html">compare.html</a>.</p>
 <p class="legend">Текст: Alegreya (латиница/кириллица), Noto Serif JP/SC/TC/KR
 (CJK), Noto Serif Hebrew. Заголовки: Yeseva One, для CJK/иврита — тот же Noto.
+Флаги — набор circle-flags (MIT), это подсказка, а не «язык = страна».
 Всего языков: 23 (16 поддерживаемых + 7 кандидатов).</p>
 
       <section class="card">
         <header class="head">
+          <img class="flag" src="../../assets/flags/en.svg" alt="" aria-hidden="true" loading="lazy" />
           <div class="native" style="font-family:'Yeseva One'">English</div>
           <div class="meta"><code>en</code> · latin · po</div>
         </header>
@@ -57,6 +60,7 @@ a{color:#f3b34a}
       </section>
       <section class="card">
         <header class="head">
+          <img class="flag" src="../../assets/flags/ru.svg" alt="" aria-hidden="true" loading="lazy" />
           <div class="native" style="font-family:'Yeseva One'">Русский</div>
           <div class="meta"><code>ru</code> · cyrillic · po</div>
         </header>
@@ -68,6 +72,7 @@ a{color:#f3b34a}
       </section>
       <section class="card">
         <header class="head">
+          <img class="flag" src="../../assets/flags/be.svg" alt="" aria-hidden="true" loading="lazy" />
           <div class="native" style="font-family:'Yeseva One'">Беларуская</div>
           <div class="meta"><code>be</code> · cyrillic · po</div>
         </header>
@@ -79,6 +84,7 @@ a{color:#f3b34a}
       </section>
       <section class="card">
         <header class="head">
+          <img class="flag" src="../../assets/flags/uk.svg" alt="" aria-hidden="true" loading="lazy" />
           <div class="native" style="font-family:'Yeseva One'">Українська</div>
           <div class="meta"><code>uk</code> · cyrillic · po</div>
         </header>
@@ -90,6 +96,7 @@ a{color:#f3b34a}
       </section>
       <section class="card">
         <header class="head">
+          <img class="flag" src="../../assets/flags/de.svg" alt="" aria-hidden="true" loading="lazy" />
           <div class="native" style="font-family:'Yeseva One'">Deutsch</div>
           <div class="meta"><code>de</code> · latin · po</div>
         </header>
@@ -101,6 +108,7 @@ a{color:#f3b34a}
       </section>
       <section class="card">
         <header class="head">
+          <img class="flag" src="../../assets/flags/fr.svg" alt="" aria-hidden="true" loading="lazy" />
           <div class="native" style="font-family:'Yeseva One'">Français</div>
           <div class="meta"><code>fr</code> · latin · po</div>
         </header>
@@ -112,6 +120,7 @@ a{color:#f3b34a}
       </section>
       <section class="card">
         <header class="head">
+          <img class="flag" src="../../assets/flags/es.svg" alt="" aria-hidden="true" loading="lazy" />
           <div class="native" style="font-family:'Yeseva One'">Español</div>
           <div class="meta"><code>es</code> · latin · po</div>
         </header>
@@ -123,6 +132,7 @@ a{color:#f3b34a}
       </section>
       <section class="card">
         <header class="head">
+          <img class="flag" src="../../assets/flags/it.svg" alt="" aria-hidden="true" loading="lazy" />
           <div class="native" style="font-family:'Yeseva One'">Italiano</div>
           <div class="meta"><code>it</code> · latin · po</div>
         </header>
@@ -134,6 +144,7 @@ a{color:#f3b34a}
       </section>
       <section class="card">
         <header class="head">
+          <img class="flag" src="../../assets/flags/pl.svg" alt="" aria-hidden="true" loading="lazy" />
           <div class="native" style="font-family:'Yeseva One'">Polski</div>
           <div class="meta"><code>pl</code> · latin · po</div>
         </header>
@@ -145,6 +156,7 @@ a{color:#f3b34a}
       </section>
       <section class="card">
         <header class="head">
+          <img class="flag" src="../../assets/flags/cs.svg" alt="" aria-hidden="true" loading="lazy" />
           <div class="native" style="font-family:'Yeseva One'">Čeština</div>
           <div class="meta"><code>cs</code> · latin · po</div>
         </header>
@@ -156,6 +168,7 @@ a{color:#f3b34a}
       </section>
       <section class="card">
         <header class="head">
+          <img class="flag" src="../../assets/flags/pt.svg" alt="" aria-hidden="true" loading="lazy" />
           <div class="native" style="font-family:'Yeseva One'">Português</div>
           <div class="meta"><code>pt</code> · latin · po</div>
         </header>
@@ -167,6 +180,7 @@ a{color:#f3b34a}
       </section>
       <section class="card">
         <header class="head">
+          <img class="flag" src="../../assets/flags/tr.svg" alt="" aria-hidden="true" loading="lazy" />
           <div class="native" style="font-family:'Yeseva One'">Türkçe</div>
           <div class="meta"><code>tr</code> · latin · po</div>
         </header>
@@ -178,6 +192,7 @@ a{color:#f3b34a}
       </section>
       <section class="card">
         <header class="head">
+          <img class="flag" src="../../assets/flags/ja.svg" alt="" aria-hidden="true" loading="lazy" />
           <div class="native" style="font-family:'Noto Serif JP'">日本語</div>
           <div class="meta"><code>ja</code> · cjk-ja · po</div>
         </header>
@@ -189,6 +204,7 @@ a{color:#f3b34a}
       </section>
       <section class="card">
         <header class="head">
+          <img class="flag" src="../../assets/flags/zh-CN.svg" alt="" aria-hidden="true" loading="lazy" />
           <div class="native" style="font-family:'Noto Serif SC'">简体中文</div>
           <div class="meta"><code>zh-CN</code> · cjk-zh-cn · po</div>
         </header>
@@ -200,6 +216,7 @@ a{color:#f3b34a}
       </section>
       <section class="card">
         <header class="head">
+          <img class="flag" src="../../assets/flags/zh-TW.svg" alt="" aria-hidden="true" loading="lazy" />
           <div class="native" style="font-family:'Noto Serif TC'">繁體中文</div>
           <div class="meta"><code>zh-TW</code> · cjk-zh-tw · po</div>
         </header>
@@ -211,6 +228,7 @@ a{color:#f3b34a}
       </section>
       <section class="card">
         <header class="head">
+          <img class="flag" src="../../assets/flags/ko.svg" alt="" aria-hidden="true" loading="lazy" />
           <div class="native" style="font-family:'Noto Serif KR'">한국어</div>
           <div class="meta"><code>ko</code> · cjk-ko · po</div>
         </header>
@@ -222,6 +240,7 @@ a{color:#f3b34a}
       </section>
       <section class="card">
         <header class="head">
+          <img class="flag" src="../../assets/flags/pt-BR.svg" alt="" aria-hidden="true" loading="lazy" />
           <div class="native" style="font-family:'Yeseva One'">Português (Brasil)</div>
           <div class="meta"><code>pt-BR</code> · latin · manual</div>
         </header>
@@ -233,6 +252,7 @@ a{color:#f3b34a}
       </section>
       <section class="card">
         <header class="head">
+          <img class="flag" src="../../assets/flags/nl.svg" alt="" aria-hidden="true" loading="lazy" />
           <div class="native" style="font-family:'Yeseva One'">Nederlands</div>
           <div class="meta"><code>nl</code> · latin · manual</div>
         </header>
@@ -244,6 +264,7 @@ a{color:#f3b34a}
       </section>
       <section class="card">
         <header class="head">
+          <img class="flag" src="../../assets/flags/sv.svg" alt="" aria-hidden="true" loading="lazy" />
           <div class="native" style="font-family:'Yeseva One'">Svenska</div>
           <div class="meta"><code>sv</code> · latin · manual</div>
         </header>
@@ -255,6 +276,7 @@ a{color:#f3b34a}
       </section>
       <section class="card">
         <header class="head">
+          <img class="flag" src="../../assets/flags/da.svg" alt="" aria-hidden="true" loading="lazy" />
           <div class="native" style="font-family:'Yeseva One'">Dansk</div>
           <div class="meta"><code>da</code> · latin · manual</div>
         </header>
@@ -266,6 +288,7 @@ a{color:#f3b34a}
       </section>
       <section class="card">
         <header class="head">
+          <img class="flag" src="../../assets/flags/fi.svg" alt="" aria-hidden="true" loading="lazy" />
           <div class="native" style="font-family:'Yeseva One'">Suomi</div>
           <div class="meta"><code>fi</code> · latin · manual</div>
         </header>
@@ -277,6 +300,7 @@ a{color:#f3b34a}
       </section>
       <section class="card">
         <header class="head">
+          <img class="flag" src="../../assets/flags/he.svg" alt="" aria-hidden="true" loading="lazy" />
           <div class="native" style="font-family:'Noto Serif Hebrew'">עברית</div>
           <div class="meta"><code>he</code> · hebrew · manual</div>
         </header>
@@ -288,6 +312,7 @@ a{color:#f3b34a}
       </section>
       <section class="card">
         <header class="head">
+          <img class="flag" src="../../assets/flags/ca.svg" alt="" aria-hidden="true" loading="lazy" />
           <div class="native" style="font-family:'Yeseva One'">Català</div>
           <div class="meta"><code>ca</code> · latin · manual</div>
         </header>

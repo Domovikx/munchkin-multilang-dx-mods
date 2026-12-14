@@ -282,6 +282,7 @@ async function main(): Promise<number> {
       return `
       <section class="card">
         <header class="head">
+          <img class="flag" src="../../assets/flags/${item.code}.svg" alt="" aria-hidden="true" loading="lazy" />
           <div class="native" style="font-family:'${title}'">${item.nativeLabel}</div>
           <div class="meta"><code>${item.code}</code> · ${item.script} · ${item.source}</div>
         </header>
@@ -308,7 +309,8 @@ body{padding:28px 5vw 80px}
 h1{font-family:'Yeseva One',serif;font-weight:400;color:#f3b34a;margin:0 0 6px;font-size:clamp(24px,3vw,38px)}
 p.lead{max-width:1000px;color:#cfc4b1;margin:0 0 20px}
 .card{background:#1d1913;border:1px solid #302a21;border-radius:10px;padding:14px 16px;margin:0 0 12px}
-.head{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:6px}
+.head{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.flag{width:28px;height:28px;flex:0 0 auto;border-radius:50%}
 .native{font-size:26px;color:#f3b34a}
 .meta{font-size:12px;color:#a89a83}
 code{background:#2c261d;padding:1px 5px;border-radius:3px;color:#f3b34a}
@@ -332,6 +334,7 @@ a{color:#f3b34a}
 <a href="compare.html">compare.html</a>.</p>
 <p class="legend">Текст: Alegreya (латиница/кириллица), Noto Serif JP/SC/TC/KR
 (CJK), Noto Serif Hebrew. Заголовки: Yeseva One, для CJK/иврита — тот же Noto.
+Флаги — набор circle-flags (MIT), это подсказка, а не «язык = страна».
 Всего языков: ${cases.length} (${supportedCases().length} поддерживаемых + ${MANUAL.length} кандидатов).</p>
 ${cards}
 </body>

@@ -22,6 +22,12 @@ its own terms; this file does not relicense them. Full license texts are in `LIC
   follow the BepInEx-pinned runtime and include Microsoft's upstream `THIRD-PARTY-NOTICES.TXT` link
   in `LICENSES/README.md`; we do not ship a newer/older runtime without a BepInEx upgrade.
 
+## Documentation assets
+
+- **circle-flags** (`assets/flags/*.svg`) — MIT. Copyright (C) HatScripts.
+  Source: <https://github.com/HatScripts/circle-flags>. Text: `assets/flags/LICENSE.md`.
+  Flags are visual hints for languages, not claims about countries.
+
 ## Fonts
 
 Only OFL 1.1 fonts are shipped. Game fonts (`CaslonAntique`, `Quasimodo`) are **not** shipped.

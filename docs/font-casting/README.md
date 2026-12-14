@@ -16,6 +16,9 @@
   строки для Caslon Antique, Quasimodo, Liberation Sans и Noto JP/KR/SC из
   игры, с покрытием по языкам и строкой «+fb» (через игровой фолбэк). Игровые
   TTF не коммитятся и в релиз не входят.
+- **Флаги языков:** `assets/flags/<code>.svg` — набор circle-flags (MIT),
+  по одному на каждый из 23 языков; используются в `coverage.html`.
+  Флаг — подсказка, а не «язык = страна».
 - **Скриншоты:** `shot-1-literata.jpg`, `shot-2-coverage-and-titles.jpg`,
   `shot-3-body-and-ui.jpg`, `shot-4-cards-and-menu.jpg`
 - **Сборка страниц:** `npm run fonts:page` (compare.html) и
