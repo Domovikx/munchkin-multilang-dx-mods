@@ -16,7 +16,7 @@ describe("LANGUAGES", () => {
       LANGUAGES.filter((language) => !language.selectable).map(
         (language) => language.code,
       ),
-    ).toEqual(["be", "ko", "pt-PT", "uk", "zh-TW"]);
+    ).toEqual(["be", "ko", "pt", "uk", "zh-TW"]);
   });
 
   it("keeps Belarusian as a project language without a game slot", () => {

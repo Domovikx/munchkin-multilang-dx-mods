@@ -14,7 +14,7 @@ export type LanguageCode =
   | "es"
   | "tr"
   | "ko"
-  | "pt-PT"
+  | "pt"
   | "uk"
   | "zh-TW";
 
@@ -175,7 +175,7 @@ export const LANGUAGES: readonly LanguageInfo[] = [
     status: "stub",
   },
   {
-    code: "pt-PT",
+    code: "pt",
     locale: "pt-PT",
     label: "Portuguese (Portugal)",
     nativeLabel: "Português",
@@ -219,7 +219,7 @@ export const TARGET_LANGUAGES: readonly LanguageCode[] = [
   "zh-CN",
   "uk",
   "ko",
-  "pt-PT",
+  "pt",
   "zh-TW",
 ];
 

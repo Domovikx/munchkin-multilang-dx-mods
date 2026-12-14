@@ -23,7 +23,11 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
-const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..", "..");
+const ROOT = path.resolve(
+  path.dirname(fileURLToPath(import.meta.url)),
+  "..",
+  "..",
+);
 const PO_DIR = path.join(ROOT, "po");
 const TEMPLATE = path.join(PO_DIR, "template.pot");
 const WORK = path.join(ROOT, "tmp", "build");
@@ -88,7 +92,19 @@ function main(argv: string[]): number {
     const target = path.join(outDir, `${code}.txt`);
     execFileSync(
       "cargo",
-      ["run", "-q", "-p", "mlx-cli", "--", "po-compile", file, "--base", BASE, "--out", target],
+      [
+        "run",
+        "-q",
+        "-p",
+        "mlx-cli",
+        "--",
+        "po-compile",
+        file,
+        "--base",
+        BASE,
+        "--out",
+        target,
+      ],
       { cwd: ROOT, stdio: "pipe" },
     );
     compiled.set(code, target);
@@ -102,14 +118,24 @@ function main(argv: string[]): number {
     if (!fs.existsSync(po)) continue;
     if (only && only !== code) continue;
 
-    let baseTable = compiled.get(baseCode) ?? path.join(outDir, `${baseCode}.txt`);
+    let baseTable =
+      compiled.get(baseCode) ?? path.join(outDir, `${baseCode}.txt`);
     if (!fs.existsSync(baseTable)) {
       baseTable = path.join(outDir, `${baseCode}.txt`);
       execFileSync(
         "cargo",
         [
-          "run", "-q", "-p", "mlx-cli", "--", "po-compile",
-          path.join(PO_DIR, `${baseCode}.po`), "--base", BASE, "--out", baseTable,
+          "run",
+          "-q",
+          "-p",
+          "mlx-cli",
+          "--",
+          "po-compile",
+          path.join(PO_DIR, `${baseCode}.po`),
+          "--base",
+          BASE,
+          "--out",
+          baseTable,
         ],
         { cwd: ROOT, stdio: "pipe" },
       );
@@ -120,7 +146,15 @@ function main(argv: string[]): number {
     const target = path.join(outDir, `${code}.txt`);
     execFileSync(
       "node",
-      [path.join(ROOT, "tools", "po", "compile_overlay.mjs"), "--po", po, "--base", baseTable, "--out", target],
+      [
+        path.join(ROOT, "tools", "po", "compile_overlay.mjs"),
+        "--po",
+        po,
+        "--base",
+        baseTable,
+        "--out",
+        target,
+      ],
       { cwd: ROOT, stdio: "pipe" },
     );
     report(`${code} (overlay ${baseCode})`, target);
@@ -130,7 +164,10 @@ function main(argv: string[]): number {
 }
 
 function report(label: string, file: string): void {
-  const lines = fs.readFileSync(file, "utf8").split("\n").filter(Boolean).length;
+  const lines = fs
+    .readFileSync(file, "utf8")
+    .split("\n")
+    .filter(Boolean).length;
   console.log(`${label}: ${path.relative(ROOT, file)} (${lines} lines)`);
 }
 
