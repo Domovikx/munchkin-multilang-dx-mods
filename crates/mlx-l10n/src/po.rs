@@ -481,7 +481,8 @@ pub fn pot_from_table(table: &Table, categories: &Categories) -> (String, PotRep
         }
         let (category, dlc) = categories.lookup(&entry.key);
         let category = category.or_else(|| guess_category(&entry.key));
-        let mut comments = vec![format!("#. key: {}", entry.key)];
+        // `msgctxt` already carries the key: no `#. key:` comment (DRY).
+        let mut comments = Vec::new();
         if let Some(category) = category {
             comments.push(format!("#. category: {category}"));
         }
