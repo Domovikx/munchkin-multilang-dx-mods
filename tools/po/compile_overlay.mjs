@@ -23,7 +23,7 @@ const get = (name, fallback) => {
 };
 
 const poPath = get("po");
-const basePath = get("base", "languages/ru.txt");
+const basePath = get("base", "dist/languages/ru.txt");
 const outPath = get("out");
 const dry = args.includes("--dry");
 

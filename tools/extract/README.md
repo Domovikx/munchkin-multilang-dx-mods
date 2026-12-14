@@ -41,12 +41,8 @@ game's copyrighted English text. The release data contains only our translations
 ## Requirements
 
 - Windows with the Steam version of Munchkin Digital installed.
-- Python 3.10+.
-- `UnityPy` (tested with 1.25.0):
-
-```bash
-pip install UnityPy
-```
+- Node 24 (the extractor runs on TypeScript type stripping).
+- `unity-asset-reader` from `npm install` (pure-JS UnityFS reader).
 
 No administrator rights are needed. The tool only reads the game directory and
 writes under `tmp/` (or `--out`).
@@ -88,7 +84,7 @@ content for the same game build. It contains no timestamps and no network calls.
 `--self-check` extracts in memory, prints a JSON report to stdout and exits:
 
 - `0` — all checks passed;
-- `1` — a check failed, or the game/bundle/UnityPy is unavailable.
+- `1` — a check failed, or the game/bundle is unavailable.
 
 It writes no files. Checks:
 
@@ -272,9 +268,9 @@ The extractor still preserves the raw keys; do not silently strip them here.
 
 ## Risks
 
-- **UnityPy version.** Tested with 1.25.0. The API has changed across releases;
-  the script falls back to `UnityPy.load()` but a future major version may need
-  adjustment. The version is recorded in `stats.json`.
+- **Reader version.** The UnityFS reader is `unity-asset-reader` (TypeScript);
+  its version is pinned in `package.json`. A future major version may change
+  the asset API and need a small adjustment.
 - **Game updates.** The local bundle is buildid `22202510`. A Steam update can
   change keys/values; `--self-check` fails intentionally so the corpus is
   reviewed before reuse.

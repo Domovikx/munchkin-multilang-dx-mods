@@ -1,16 +1,22 @@
-# Scripts
+# scripts/
 
-Release/dev helpers planned for the MVP and Phase 2. Nothing here is implemented yet; this file
-keeps the repository layout honest.
+Repo-wide helpers that are not part of a single tool directory.
 
-Planned commands:
+- `check_no_python.mts` — guard: fails on any `.py` outside the allowlist
+  (see `AGENTS.md`). Run: `npm run check:no-python`; it is a CI step.
 
-- `package` — build the release zip/7z: BepInEx + plugin + `languages/*.txt` + license files;
-  reject any game asset or full `en_US`.
-- `manifest` — generate `manifest.json` with `modVersion`, `gameBuildMin/Max`, `sha256`, `size`.
-- `sign` — sign the manifest (Ed25519/minisign) for Phase 2 auto-update.
-- `verify` — check archive hashes, license files, no game assets, no `en_US`.
-- `release` — create a GitHub Release and attach the archive.
+## Related commands (outside this folder)
 
-Until they exist, the MVP uses manual install (`README-INSTALL.md`) and `mlx-cli` for table
-merge/QA.
+- `npm run build:lang` — compile `po/*.po` into `dist/languages/*.txt`
+  (`tools/build/compile_languages.mts`).
+- `npm run fonts:check` / `fonts:page` / `fonts:coverage` — font tooling
+  (`tools/fonts/`).
+- `npm run i18n:languages` — language + flag registry check (`--list` for the
+  table); read-only, dry by default.
+- `npm run translate:po -- --lang be` / `--all` — local translation queue
+  (`tools/translate/`), resumable.
+- `npm run test:qa` — PO/table QA harness (`tools/qa/`).
+- `npm run e2e` / `test:e2e:dry` — live/dry E2E (`tools/e2e/`).
+
+Release packaging (archive + manifest + signature) is still planned; until it
+exists the MVP uses `README-INSTALL.md` and `mlx-cli`.

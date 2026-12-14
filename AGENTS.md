@@ -7,7 +7,7 @@
 
 - `docs/` — ресёрч, БТ, нейминг, лицензии, системный анализ. Источник требований.
 - `docs/translation/languages.md` — точный список языков, приоритет и порядок
-  расширения (источник истины; UI-порядок — `config/language-priority.json`).
+  расширения (источник истины; UI-порядок — `LANGUAGE_REGISTRY`).
 - `specs/` — SDD-спеки: один контракт = один файл; статусы `DRAFT → APPROVED → IMPLEMENTING → DONE`.
 - `crates/mlx-l10n` — Rust-ядро: таблицы `key=value`, merge, QA.
 - `crates/mlx-cli` — CLI пайплайна.

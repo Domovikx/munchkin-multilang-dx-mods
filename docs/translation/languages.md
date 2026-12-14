@@ -7,7 +7,7 @@
   разбивка zh-Hans/zh-Hant и es-ES/es-LatAm — из ресёрча `indie-ops`,
   `tasks/2026-11-12-marketing-demand-measurement.md`)
 - **Наличие в игре:** таблицы и Locale-ассеты бандла (build `22202510`)
-- **Машиночитаемые списки:** `config/language-priority.json` (UI-порядок),
+- **Машиночитаемые списки:** `LANGUAGE_REGISTRY` (UI-порядок),
   `packages/core/src/index.ts` — `LANGUAGES` (имена/покрытие),
   `LANGUAGE_ROADMAP` (доля Steam, стадия, приоритет, нужна ли локаль/шрифт),
   `workQueue()` / `landingLanguages()` / `installerLanguages()`;
@@ -115,7 +115,7 @@ PO для них уже созданы (пустые): `po/pt-BR.po`, `po/nl.po`
 
 ## 5. Два порядка — и почему они разные
 
-- **UI-порядок** (`config/language-priority.json`) — по доле Steam:
+- **UI-порядок** (`LANGUAGE_REGISTRY`) — по доле Steam:
   `en, zh-CN, ru, es, pt, de, ja, fr, pl, tr, ko, zh-TW, it, uk, cs, be`.
   Его используют менеджер и любые списки языков.
 - **Порядок работ** — этапы выше; официальные языки не требуют перевода,
@@ -140,7 +140,7 @@ PO для них уже созданы (пустые): `po/pt-BR.po`, `po/nl.po`
 Состав не финальный: любой язык добавляется **по запросу пользователей**.
 Чек-лист нового языка:
 
-1. `config/language-priority.json` — вставить код по доле Steam.
+1. `packages/core/src/languages.mts` → `LANGUAGE_REGISTRY` — вставить код по доле Steam.
 2. `packages/core/src/index.ts` — `LANGUAGES` + `TARGET_LANGUAGES`.
 3. `po/<lang>.po` — `cargo run -q -p mlx-cli -- po-init po/template.pot --lang <lang> --out po/<lang>.po`.
 4. Батчи: `node tools/po/split_batches.mjs --pot po/template.pot --lang <lang>`.
