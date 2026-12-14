@@ -32,11 +32,13 @@ node tools/po/split_batches.mjs --pot po/template.pot --lang be
 cargo run -q -p mlx-cli -- po-qa po/template.pot tmp/batches/be/be_ui.po --present-only
 node tools/po/merge_batches.mjs --base po/be.po
 
-# Скомпилировать таблицу для игры
-cargo run -q -p mlx-cli -- po-compile po/ru.po --base tmp/extract/en_US.txt --out languages/ru.txt
+# Скомпилировать таблицы для игры (артефакт сборки, в git не лежит)
+npm run build:lang                 # -> dist/languages/<lang>.txt
+# то же вручную:
+cargo run -q -p mlx-cli -- po-compile po/ru.po --base tmp/extract-ts/en_US.txt --out dist/languages/ru.txt
 
 # Языки без Locale-ассета в игре (be): overlay поверх русского
-node tools/po/compile_overlay.mjs --po po/be.po --base languages/ru.txt --out languages/be.txt
+node tools/po/compile_overlay.mjs --po po/be.po --base dist/languages/ru.txt --out dist/languages/be.txt
 
 # Полный QA-харнесс
 npm run test:qa

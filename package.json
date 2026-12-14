@@ -25,7 +25,8 @@
     "check:no-python": "node scripts/check_no_python.mts",
     "fonts:check": "node tools/fonts/check_glyphs.mts",
     "fonts:page": "node tools/fonts/casting_page.mts",
-    "fonts:game-fonts": "node tools/fonts/extract_game_fonts.mts"
+    "fonts:game-fonts": "node tools/fonts/extract_game_fonts.mts",
+    "build:lang": "node tools/build/compile_languages.mts"
   },
   "devDependencies": {
     "@types/node": "^26.6.12",

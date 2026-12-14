@@ -1,7 +1,7 @@
 # Russian translation progress
 
 - **Source:** `po/template.pot` (3 069 entries after skipping 61 empty values and 1 identical duplicate; eula.* excluded from batches).
-- **Target:** `po/ru.po` and `languages/ru.txt`
+- **Target:** `po/ru.po` and `dist/languages/ru.txt`
 - **Rule:** one batch = one file; no direct edits to `po/ru.po` by translators.
 
 | Batch               | Entries | Status | Notes                                           |
@@ -32,7 +32,7 @@
 
 1. Merge into `po/ru.po` by `msgctxt`.
 2. `po-qa po/template.pot po/ru.po` → 0 missing/empty.
-3. `po-compile` → `languages/ru.txt`.
+3. `po-compile` → `dist/languages/ru.txt`.
 4. Glyph test + E2E screenshots (RU).
 5. Human sample review ≥30 lines per category.
 
@@ -40,17 +40,17 @@
 
 - 14/14 batches filled; 3 065/3 065 translatable entries translated (4 `eula.*` intentionally skipped).
 - `po-qa po/template.pot po/ru.po --allowlist po/qa-allowlist.txt` → **0 issues**.
-- `languages/ru.txt` → **3 066 lines** (header + 3 065 `key=translation`); `mlx-cli qa` against `en_US` → **0 issues**.
+- `dist/languages/ru.txt` → **3 066 lines** (header + 3 065 `key=translation`); `mlx-cli qa` against `en_US` → **0 issues**.
 - E2E/live game and human sample review are still pending.
 
 # Belarusian translation progress
 
-- **Source:** `po/template.pot` (3 069 entries), target `po/be.po` → `languages/be.txt`.
+- **Source:** `po/template.pot` (3 069 entries), target `po/be.po` → `dist/languages/be.txt`.
 - **Batches:** `tmp/batches/be/` (one folder per language; `merge_batches.mjs` never
   mixes languages).
 - **Status 2026-12-13:** infra + first pass of the UI batch (170/487 entries:
   кнопки, меню, логин, лобби, мультиплеер). Остальные батчи пустые.
-- **Release table:** `languages/be.txt` собрана как overlay поверх `languages/ru.txt`
+- **Release table:** `dist/languages/be.txt` собрана как overlay поверх `dist/languages/ru.txt`
   (`tools/po/compile_overlay.mjs`): непереведённые строки остаются русскими,
   поэтому язык сразу играбелен, а не показывает сырые ключи.
 - **Known limitation:** шрифт игры не содержит `і`/`ў` — две буквы дают «тофу».

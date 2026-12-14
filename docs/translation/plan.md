@@ -1,7 +1,7 @@
 # План реализации переводов (RU MVP)
 
 - **Статус:** DRAFT, оркестрация запущена 2026-12-12.
-- **Цель:** полный русский перевод базы и 4 DLC (3 071 непустая строка, ~34,6 тыс. слов) в `po/ru.po`, затем `languages/ru.txt` (`key=translation`) и проверка в игре.
+- **Цель:** полный русский перевод базы и 4 DLC (3 071 непустая строка, ~34,6 тыс. слов) в `po/ru.po`, затем `dist/languages/ru.txt` (`key=translation`) и проверка в игре.
 - **Не входит:** другие языки, озвучка, автообновление (Phase 2).
 
 ## Экспертные роли
@@ -58,7 +58,7 @@
 1. `po/ru.po` = `template.pot` + все батчи (по `msgctxt`).
 2. `po-qa template.pot ru.po` → 0 missing/empty; допустимые `msgstr == msgid` — бренды/имена из allowlist.
 3. Механический QA: плейсхолдеры, теги, реальные переносы, контаминация алфавитов, CAPS.
-4. `po-compile ru.po --base en_US.txt --out languages/ru.txt`.
+4. `po-compile ru.po --base en_US.txt --out dist/languages/ru.txt`.
 5. Выборочная вычитка носителем/владельцем; флаги — в `po/QA-REPORT.md`.
 
 ## Коммиты
@@ -68,7 +68,7 @@
 - `feat: translation pipeline + extracted corpus` — extraction + Rust PO + glossary.
 - `feat: runtime plugin` — C# + README.
 - `feat: manager installer` — Tauri + tests.
-- `feat: russian translation (base + DLC)` — все батчи + merge + QA report + `languages/ru.txt`.
+- `feat: russian translation (base + DLC)` — все батчи + merge + QA report + `dist/languages/ru.txt`.
 - `chore: release packaging` — позже.
 
 ## Приёмка перевода
@@ -77,7 +77,7 @@
 - 0 потерянных плейсхолдеров/тегов; 0 реальных переносов строк.
 - Глоссарий применён; CAPS-карты; бренды не переведены.
 - `po-qa` — 0 missing/empty; `msgstr == msgid` только allowlist.
-- `languages/ru.txt` собирается и проходит `mlx-cli qa` против `en_US`.
+- `dist/languages/ru.txt` собирается и проходит `mlx-cli qa` против `en_US`.
 - Выборочная вычитка: не менее 30 строк на категорию.
 
 ## E2E-приёмка (живая игра)

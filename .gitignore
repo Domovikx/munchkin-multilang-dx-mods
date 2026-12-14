@@ -2,7 +2,8 @@
 node_modules/
 target/
 dist/
-build/
+/build/
+/languages/
 *.tsbuildinfo
 
 # Env / secrets
