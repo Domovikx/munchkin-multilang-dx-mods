@@ -49,6 +49,11 @@ public sealed class Plugin : BasePlugin
             "Verbose",
             false,
             "Log every loaded key set and cache decisions. Cache hits are never logged; the first successful merge per table is always logged once.");
+        var customFont = Config.Bind(
+            "Fonts",
+            "CustomFont",
+            "Alegreya.ttf",
+            "OFL TTF under <plugin>/fonts/ that becomes a dynamic TMP fallback (Alegreya). Empty = off. Requires a game restart.");
         var osFallbackFont = Config.Bind(
             "Fonts",
             "OsFallbackFont",
@@ -63,6 +68,7 @@ public sealed class Plugin : BasePlugin
         Verbose = verbose.Value;
         InjectLiberationFallback = injectFallback.Value;
         OsFallbackFont = osFallbackFont.Value;
+        CustomFont = customFont.Value;
         Enabled = enabled.Value;
         LogHealthHeader();
 
@@ -74,6 +80,7 @@ public sealed class Plugin : BasePlugin
         }
 
         LoadTables(dataDir, language.Value);
+        TryCustomFont("startup");
         FontFallback.TryInject("startup");
         if (!InjectLiberationFallback)
             Logger.LogInfo("font-fallback: disabled by config (Fonts.InjectLiberationFallback=false)");
@@ -95,6 +102,33 @@ public sealed class Plugin : BasePlugin
 
     /// <summary>Installed font used to synthesize a dynamic fallback asset.</summary>
     internal static string OsFallbackFont { get; private set; } = "Segoe UI";
+
+    /// <summary>TTF file name under &lt;plugin&gt;/fonts that becomes a dynamic TMP fallback.</summary>
+    internal static string CustomFont { get; private set; } = "Alegreya.ttf";
+
+    /// <summary>Build the dynamic TMP fallback and preload the glyphs our tables use.</summary>
+    internal static void TryCustomFont(string trigger)
+    {
+        if (string.IsNullOrWhiteSpace(CustomFont))
+            return;
+        try
+        {
+            var file = Path.Combine(PluginDirectory, "fonts", CustomFont.Trim());
+            var text = new System.Text.StringBuilder();
+            foreach (var table in Tables.Values)
+            {
+                foreach (var value in table.Values)
+                    text.Append(value);
+                foreach (var key in table.Keys)
+                    text.Append(key);
+            }
+            TmpFonts.Ensure(file, text.ToString());
+        }
+        catch (Exception error)
+        {
+            Logger.LogWarning($"[font] custom font ({trigger}) failed: {error.GetType().Name}: {error.Message}");
+        }
+    }
 
     internal static bool Enabled { get; private set; } = true;
 
@@ -331,6 +365,7 @@ internal static class TextAssetPatch
                 Plugin.Logger.LogInfo(
                     $"locale={name} applied={merged.Applied}/{merged.Total} base_keys={merged.BaseKeys}");
                 // Fonts usually finish loading after the plugin starts; retry both here.
+                Plugin.TryCustomFont("first-merge");
                 FontFallback.TryInject("first-merge");
                 FontProbe.Probe("first-merge");
             }
