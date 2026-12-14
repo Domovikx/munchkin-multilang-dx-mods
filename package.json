@@ -29,7 +29,8 @@
     "build:lang": "node tools/build/compile_languages.mts",
     "stats:reviews": "node tools/stats/steam_reviews_languages.mts",
     "test:stats": "node --test tools/stats/steam_reviews_languages.test.mts",
-    "fonts:coverage": "node tools/fonts/coverage_demo.mts"
+    "fonts:coverage": "node tools/fonts/coverage_demo.mts",
+    "translate:po": "node tools/translate/translate_po.mts"
   },
   "devDependencies": {
     "@types/node": "^26.6.12",

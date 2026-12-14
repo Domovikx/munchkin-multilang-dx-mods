@@ -106,6 +106,9 @@ Steam сигнал спроса; подробности и оговорки — 
 | Иврит                    | `he`    | не подтверждён     | RTL-текст, отдельный шрифт и вёрстка           |
 | Каталанский              | `ca`    | не подтверждён     | локали в игре нет                              |
 
+PO для них уже созданы (пустые): `po/pt-BR.po`, `po/nl.po`, `po/sv.po`,
+`po/da.po`, `po/fi.po`, `po/he.po`, `po/ca.po`.
+
 Машинный список — `CANDIDATE_LANGUAGES` в `packages/core/src/index.ts`
 (поля: `publisher`, `wikipedia`, `blocker`). В `TARGET_LANGUAGES` их нет:
 сначала текущая очередь, потом решение по каждому кандидату.
