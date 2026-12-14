@@ -6,9 +6,9 @@ Use this brief for each translator subagent. One batch = one PO file in `po/batc
 ## Inputs
 
 - `po/batches/<lang>/<lang>_<batch>.po` — entries copied from `po/template.pot` with empty `msgstr`.
-- `po/GLOSSARY.md` — approved terms; do not invent alternatives.
-- `po/STYLE.md` — tone, CAPS, placeholders, humor.
-- `po/TRANSLATION_PLAN.md` — batch map and acceptance.
+- `docs/translation/glossary.md` — approved terms; do not invent alternatives.
+- `docs/translation/style.md` — tone, CAPS, placeholders, humor.
+- `docs/translation/plan.md` — batch map and acceptance.
 
 ## Output
 

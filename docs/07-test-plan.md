@@ -3,7 +3,7 @@
 - **Статус:** DRAFT
 - **Дата:** 2026-12-12
 - **Связанные:** `docs/05-sa.md`, `docs/04-license.md`,
-  `specs/2026-12-12-munchkin-multilang-mvp.md`, `po/TRANSLATION_PLAN.md`,
+  `specs/2026-12-12-munchkin-multilang-mvp.md`, `docs/translation/plan.md`,
   `docs/08-e2e.md` (E2E-контур), `tools/e2e/`.
 - **Границы документа:** unit/CLI/форматные гейты переводов и языков, менеджер,
   runtime-логика, release/legal. Живая игра, скриншоты и «тофу» — в
@@ -140,7 +140,7 @@ npm run test:e2e:dry
 
 | ID   | Проверка                                         | Команда/шаг                           | Ожидание                                           | Доказательство            | Статус |
 | ---- | ------------------------------------------------ | ------------------------------------- | -------------------------------------------------- | ------------------------- | ------ |
-| L-01 | 10 целевых / 11 selectable / 4 table-only        | `npm test`                            | состав совпадает с `po/TRANSLATION_PLAN.md`        | лог vitest                | есть   |
+| L-01 | 10 целевых / 11 selectable / 4 table-only        | `npm test`                            | состав совпадает с `docs/translation/plan.md`      | лог vitest                | есть   |
 | L-02 | Наличие всех 10 целевых кодов                    | `npm test`                            | `de es fr it ja ko pl pt ru zh` присутствуют       | —                         | нужно  |
 | L-03 | `ru/pl/de/ja/zh` не ломают формат таблицы        | `test:qa` → `locales/format-*`        | 3/3, точный round-trip значений                    | `tmp/qa/merge-<lang>.txt` | есть   |
 | L-04 | `cs/tr/ko` (диакритика/скрипт) не ломают формат  | `test:qa` → `locales/format-cs/tr/ko` | 3/3, точный round-trip                             | `tmp/qa/merge-<lang>.txt` | есть   |

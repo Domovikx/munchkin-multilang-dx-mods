@@ -8,7 +8,7 @@
 
 - **Unity extraction** — дамп `Localization/win/localization`, `tmp/extract/en_US.txt`, stats/categories.
 - **Rust PO pipeline** — PO/POT, `po-init`, `po-compile`, `po-qa`, CLI.
-- **Domain/glossary** — `po/GLOSSARY.md`, `po/STYLE.md`, официальная терминология Munchkin.
+- **Domain/glossary** — `docs/translation/glossary.md`, `docs/translation/style.md`, официальная терминология Munchkin.
 - **Translators (4–5)** — батчи по категориям, отдельные файлы `po/batches/<lang>/<lang>_*.po`
   (RU живёт в `po/batches/ru/`; папка на язык, чтобы `merge` не смешал языки).
 - **Merge/QA** — слияние батчей в `po/ru.po`, механический QA, отчёт покрытия.
@@ -40,11 +40,11 @@
 
 Каждый файл — самостоятельный PO с теми же `msgctxt`/`msgid`, что в `po/template.pot`; перевод только в `msgstr`.
 
-Фактическая нарезка — **14 файлов ≤280 записей** (`ru_cards_a_1/_2`, `ru_cards_b_1/_2`, `ru_messages_a_1/_2/_3`, `ru_messages_b_1/_2/_3`, `ru_ui_1/_2`, `ru_tutorial_rules`, `ru_misc`); статусы и числа — `po/PROGRESS.md`.
+Фактическая нарезка — **14 файлов ≤280 записей** (`ru_cards_a_1/_2`, `ru_cards_b_1/_2`, `ru_messages_a_1/_2/_3`, `ru_messages_b_1/_2/_3`, `ru_ui_1/_2`, `ru_tutorial_rules`, `ru_misc`); статусы и числа — `docs/translation/progress.md`.
 
 ## Правила переводчика
 
-- Читать `po/GLOSSARY.md` и `po/STYLE.md`; сомнительные термины — в отчёт, не выдумывать.
+- Читать `docs/translation/glossary.md` и `docs/translation/style.md`; сомнительные термины — в отчёт, не выдумывать.
 - Не менять `msgctxt`/`msgid`; не добавлять/удалять записи.
 - Сохранять `{0}`, `[name]`, `[card]`, `[cardlist]`, `<b>`, `<i>`, `<br>`, `<size=…>`, `\n` — 1:1.
 - CAPS-названия карт — CAPS по-русски; не переводить бренды (`Munchkin`, `Pathfinder` — решение глоссария).
