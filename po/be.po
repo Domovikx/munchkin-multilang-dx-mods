@@ -1596,61 +1596,61 @@ msgstr ""
 #. dlc: base
 msgctxt "prompt.chooseplayer.header"
 msgid "Choose Player"
-msgstr ""
+msgstr "Выберы гульца"
 
 #. category: messages
 #. dlc: base
 msgctxt "prompt.confirmation.challengerestart"
 msgid "Are you sure you want to lose all progress in this challenge and restart it?"
-msgstr ""
+msgstr "Ці вы ўпэўненыя, што хочаце страціць увесь прагрэс у гэтым выпрабаванні і пачаць яго спачатку?"
 
 #. category: messages
 #. dlc: base
 msgctxt "prompt.continuesaved.buttonnewgame"
 msgid "New Game"
-msgstr ""
+msgstr "Новая гульня"
 
 #. category: messages
 #. dlc: base
 msgctxt "prompt.continuesaved.desc"
 msgid "You have a saved game in progress. Would you like to continue that game or delete it and start a new one?"
-msgstr ""
+msgstr "У вас ёсць захаваная гульня на паўдаробку. Хочаце працягнуць яе ці выдаліць і пачаць новую?"
 
 #. category: messages
 #. dlc: base
 msgctxt "prompt.continuesaved.desc.tutorial"
 msgid "You have a saved tutorial game in progress. Would you like to continue that game or delete it and start a new one?"
-msgstr ""
+msgstr "У вас ёсць захаваная гульня-вучэлка на паўдаробку. Хочаце працягнуць яе ці выдаліць і пачаць новую?"
 
 #. category: messages
 #. dlc: base
 msgctxt "prompt.continuesaved.title"
 msgid "Continue Game"
-msgstr ""
+msgstr "Працягнуць гульню"
 
 #. category: messages
 #. dlc: base
 msgctxt "prompt.continuesaved.title.tutorial"
 msgid "Continue Tutorial Game"
-msgstr ""
+msgstr "Працягнуць гульню-вучэлку"
 
 #. category: messages
 #. dlc: base
 msgctxt "prompt.controllersupport.enable"
 msgid "Enable Controller Support?"
-msgstr ""
+msgstr "Уключыць падтрымку кантролера?"
 
 #. category: messages
 #. dlc: base
 msgctxt "prompt.dailychallenge.confirmresign"
 msgid "Resigning a game counts towards one of your three allowed attempts for a top score. You will not receive a score for this game. Are you sure you want to resign?"
-msgstr ""
+msgstr "Адмова ад гульні залічваецца ў адну з трох дазволеных спроб паставіць рэкорд. За гэтую гульню вы не атрымаеце ачкоў. Ці вы ўпэўненыя, што хочаце адмовіцца?"
 
 #. category: messages
 #. dlc: base
 msgctxt "prompt.dailychallenge.continuegame.body"
 msgid "Continue saved game or start a new attempt?"
-msgstr ""
+msgstr "Працягнуць захаваную гульню ці пачаць новую спробу?"
 
 #. category: messages
 #. dlc: base
@@ -18421,4 +18421,3 @@ msgstr ""
 msgctxt "marketing.pathfinder.6"
 msgid "10 new Challenges, including the new Draft Challenge!<br>18 new Achievements!<br>12 new Avatars!"
 msgstr ""
-

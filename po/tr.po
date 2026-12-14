@@ -30,7 +30,7 @@ msgstr "Ekran adınız 5 ila 24 karakter arasında olmalıdır ve özel karakter
 #. dlc: base
 msgctxt "authError.screenNameProfanityCheck"
 msgid "Account name violates the rules."
-msgstr ""
+msgstr "\"Hesap adı kuralları ihlal ediyor.\""
 
 #. category: ui
 #. dlc: base
@@ -126,7 +126,7 @@ msgstr "Reddet"
 #. dlc: base
 msgctxt "button.dismiss"
 msgid "Dismiss"
-msgstr ""
+msgstr "Geri At"
 
 #. category: ui
 #. dlc: base
@@ -144,7 +144,7 @@ msgstr "Davranış"
 #. dlc: base
 msgctxt "button.endturn"
 msgid "End Turn"
-msgstr ""
+msgstr "Turu Bitir"
 
 #. category: ui
 #. dlc: base
@@ -162,7 +162,7 @@ msgstr "Genişlet"
 #. dlc: base
 msgctxt "button.hold"
 msgid "Hold"
-msgstr ""
+msgstr "Tut"
 
 #. category: ui
 #. dlc: base
@@ -192,7 +192,7 @@ msgstr "Oyuna Katıl"
 #. dlc: base
 msgctxt "button.learnmore"
 msgid "Learn More"
-msgstr ""
+msgstr "Daha Fazla Bilgi Al"
 
 #. category: ui
 #. dlc: base
@@ -204,7 +204,7 @@ msgstr "Ana Menü"
 #. dlc: base
 msgctxt "button.menu"
 msgid "Menu"
-msgstr ""
+msgstr "Menü"
 
 #. category: ui
 #. dlc: base
@@ -240,13 +240,13 @@ msgstr "Tamam"
 #. dlc: base
 msgctxt "button.play"
 msgid "Play"
-msgstr ""
+msgstr "Oyna"
 
 #. category: ui
 #. dlc: base
 msgctxt "button.playagain"
 msgid "Play Again"
-msgstr ""
+msgstr "Tekrar Oyna"
 
 #. category: ui
 #. dlc: base
@@ -264,7 +264,7 @@ msgstr "Oyundan Çık"
 #. dlc: base
 msgctxt "button.quitgame"
 msgid "Quit"
-msgstr ""
+msgstr "Çıkış Yap"
 
 #. category: ui
 #. dlc: base
@@ -288,7 +288,7 @@ msgstr "Yeniden Oyna"
 #. dlc: base
 msgctxt "button.restart"
 msgid "Restart"
-msgstr ""
+msgstr "Yeniden Başlat"
 
 #. category: ui
 #. dlc: base
@@ -18421,4 +18421,3 @@ msgstr "Mücadeleler ve Başarılar"
 msgctxt "marketing.pathfinder.6"
 msgid "10 new Challenges, including the new Draft Challenge!<br>18 new Achievements!<br>12 new Avatars!"
 msgstr "Yeni, El Oluşturma Mücadelesi de dâhil olmak üzere 10 yeni Mücadele!<br>18 yeni Başarı!<br>12 yeni Avatar!"
-

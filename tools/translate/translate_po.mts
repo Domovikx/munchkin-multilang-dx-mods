@@ -280,7 +280,8 @@ async function chat(
 function parseTsv(text: string, ids: Set<number>): Map<number, string> {
   const result = new Map<number, string>();
   for (const line of text.split(/\r?\n/)) {
-    const match = /^\s*(\d+)\s*[.)\-: \t]\s*(.+)$/.exec(line);
+    const wrapped = /^<\s*(\d+)\s*><TAB><(.*)>$/.exec(line.trim());
+    const match = wrapped ?? /^\s*(\d+)\s*[.)\-: \t]\s*(.+)$/.exec(line);
     if (!match) continue;
     const id = Number(match[1]);
     const value = (match[2] ?? "").trim();
@@ -302,8 +303,12 @@ async function translateBatch(
     `You are a professional localizer of the board game Munchkin. Translate from English into ${langName}. ` +
     `Keep the humor, tone and meaning. Keep placeholders like {0}, [name], tags like <b>, ` +
     `the same number of line breaks, and ALL-CAPS style. ` +
-    `Reply with exactly one line per id in the form: <id><TAB><translation>. ` +
-    `Use a real TAB between the id and the text. No JSON, no quotes around the line, no markdown, no explanations.`;
+    `Reply with one line per id. Each line: the id, then a real TAB character, then the translation. ` +
+    `Example:
+1	Bonjour
+2	Au revoir
+` +
+    `No JSON, no angle brackets, no quotes around the line, no markdown, no explanations.`;
 
   const before = contextBefore
     .map((item) => `EN: ${item.source}\n${langName}: ${item.target}`)
@@ -328,7 +333,11 @@ async function translateBatch(
     );
     parsed = parseTsv(reply, ids);
   }
-  if (parsed.size === 0) throw new Error("model returned no usable lines");
+  if (parsed.size === 0) {
+    throw new Error(
+      `model returned no usable lines; raw=${JSON.stringify(reply.slice(0, 300))}`,
+    );
+  }
 
   const result = new Map<number, string>();
   for (const [id, target] of parsed) {
