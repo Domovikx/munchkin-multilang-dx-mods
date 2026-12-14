@@ -1,5 +1,5 @@
 # Generated artifacts: rebuilding is the source of truth, not formatting.
-docs/font-casting/presentation.html
+docs/font-casting/compare.html
 package-lock.json
 Cargo.lock
 target/
