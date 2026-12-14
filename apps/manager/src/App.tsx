@@ -349,13 +349,15 @@ export default function App() {
             onClick={() => setShowAllLanguages((value) => !value)}
             disabled={busy}
           >
-            {showAllLanguages ? "Только цели (10)" : "Все 15 локалей игры"}
+            {showAllLanguages
+              ? `Только цели (${TARGET_LANGUAGES.length})`
+              : `Все локали (${LANGUAGES.length})`}
           </button>
         </div>
         <p className="hint">
           {showAllLanguages
-            ? "Все локали игры: 11 выбираемых в меню + 4 таблицы без Locale-ассета. Это каталог игры, а не список целей перевода."
-            : "10 целевых языков проекта. de/fr/es уже официальные; ru — MVP; остальные требуют перевода/добора. en и ещё 4 локали — вне scope."}
+            ? "Каталог игры: 11 выбираемых в меню + 4 таблицы без Locale-ассета + be с force-language. Это не список целей перевода."
+            : `Рабочие языки проекта (${TARGET_LANGUAGES.length}). de/fr/es/tr уже официальные и сюда не входят; en — база. Полный список и приоритет — docs/translation/languages.md.`}
         </p>
         <div className="language-grid">
           {visibleLanguages.map((item) => (

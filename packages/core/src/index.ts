@@ -204,21 +204,23 @@ export const LANGUAGES: readonly LanguageInfo[] = [
 ];
 
 /**
- * The 10 languages of the project scope. `de/fr/es` are already official and
- * complete; `ru` is the MVP; the rest are partial or table-only.
+ * Languages the project actually translates (work set), in work order.
+ * `de/fr/es/tr` are official in the game and are not here; they remain
+ * available under "all game locales". `be` has no table in the game and is
+ * applied via force-language. Full table: docs/translation/languages.md.
  */
 export const TARGET_LANGUAGES: readonly LanguageCode[] = [
-  "be",
-  "de",
-  "es",
-  "fr",
-  "it",
-  "ja",
-  "ko",
-  "pl",
-  "pt-PT",
   "ru",
+  "be",
+  "pl",
+  "it",
+  "cs",
+  "ja",
   "zh-CN",
+  "uk",
+  "ko",
+  "pt-PT",
+  "zh-TW",
 ];
 
 /** The only language shipped in the MVP. */

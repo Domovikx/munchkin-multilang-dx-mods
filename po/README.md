@@ -48,6 +48,7 @@ npm run test:qa
 
 ## Документация
 
+- `docs/translation/languages.md` — точный список языков, приоритет и порядок расширения.
 - `docs/translation/plan.md` — стратегия, батчи, приёмка.
 - `docs/translation/progress.md` — что сделано по языкам и батчам.
 - `docs/translation/glossary.md` — термины и имена.
