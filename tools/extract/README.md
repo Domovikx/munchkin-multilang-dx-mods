@@ -3,9 +3,15 @@
 Extracts the Munchkin Digital localization table from the game's Unity AssetBundle
 into a dev corpus under `tmp/extract/`.
 
-This folder is **not part of the shipped product**. Python is used only here because
-UnityPy is the most direct way to read UnityFS `TextAsset` data. The production
-pipeline stays TypeScript/Rust.
+This folder is **not part of the shipped product**. The extractor is TypeScript
+(`extract_localization.mts`) on top of `unity-asset-reader` — it reads UnityFS
+`TextAsset` data directly, no UnityPy/Python. Run it with Node 24:
+
+```bash
+node tools/extract/extract_localization.mts
+node tools/extract/extract_localization.mts --game "D:\Games\Munchkin Digital" --out tmp/extract
+node tools/extract/extract_localization.mts --self-check
+```
 
 ## What it reads and writes
 
@@ -56,22 +62,22 @@ C:\Program Files (x86)\Steam\steamapps\common\Munchkin Digital
 Override it with `--game` or the `MUNCHKIN_DIR` environment variable:
 
 ```bash
-python tools/extract/extract_localization.py
-python tools/extract/extract_localization.py --game "D:\Games\Munchkin Digital"
-MUNCHKIN_DIR="D:\Games\Munchkin Digital" python tools/extract/extract_localization.py
+node tools/extract/extract_localization.mts
+node tools/extract/extract_localization.mts --game "D:\Games\Munchkin Digital"
+MUNCHKIN_DIR="D:\Games\Munchkin Digital" node tools/extract/extract_localization.mts
 ```
 
 Other options:
 
 ```bash
 # Direct bundle path (skips the default Munchkin_Data/... layout)
-python tools/extract/extract_localization.py --bundle "D:\dump\localization"
+node tools/extract/extract_localization.mts --bundle "D:\dump\localization"
 
 # Custom output directory
-python tools/extract/extract_localization.py --out tmp/my-extract
+node tools/extract/extract_localization.mts --out tmp/my-extract
 
 # QA/CI gate: JSON report, no writes, exit 1 on mismatch
-python tools/extract/extract_localization.py --self-check
+node tools/extract/extract_localization.mts --self-check
 ```
 
 The tool is idempotent: repeated runs overwrite the same files with the same

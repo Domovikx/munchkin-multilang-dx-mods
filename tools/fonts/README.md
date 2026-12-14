@@ -1,77 +1,88 @@
-# tools/fonts — проверка покрытия глифов (dev-only)
+# tools/fonts — покрытие глифов и кастинг (dev-only)
 
-Инструмент для ответа на вопрос «есть ли в шрифте все символы, которые нужны
-языку». Он **не входит** в мод, не копирует и не распространяет шрифты.
-Используется на извлечённых из игры TTF (только анализ) или на OFL-шрифтах —
-кандидатах в fallback-цепочку.
+Два инструмента:
 
-Требуется Python 3.9+ и `fontTools`:
+- `check_glyphs.mts` — ответ на вопрос «есть ли в шрифте все символы, которые
+  нужны языку». Используется на извлечённых из игры TTF (только анализ) или на
+  OFL-кандидатах. Не входит в мод, шрифты не копирует и не распространяет.
+- `casting_page.mts` — собирает `docs/font-casting/compare.html`: одна страница
+  со всеми кандидатами (RU/BE/PL/CJK), шрифты встроены сабсетами.
 
-```powershell
-python -m pip install fonttools
-```
+Оба на TypeScript (проект — Rust/TS, Python не используем). Зависимости уже в
+`devDependencies`: `fontkit` (разбор cmap), `subset-font` (сабсеты через
+harfbuzz wasm).
 
-## Быстрый старт
+## Проверка покрытия
 
-```powershell
+```bash
 # Один шрифт, один язык
-python tools/fonts/check_glyphs.py path/to/font.ttf --lang ru
+node tools/fonts/check_glyphs.mts path/to/font.ttf --lang ru
 
 # Директория со шрифтами, четыре языка
-python tools/fonts/check_glyphs.py C:\temp\game-fonts --lang ru,pl,cs,tr
+node tools/fonts/check_glyphs.mts C:\temp\game-fonts --lang ru,pl,cs,tr
 
 # Все пресеты (ru, pl, cs, tr, ja, zh, ko, de, fr, es, it, pt, uk, sk)
-python tools/fonts/check_glyphs.py path/to/font.ttf
+node tools/fonts/check_glyphs.mts path/to/font.ttf
 
 # Своя строка (пунктуация, тестовый корпус)
-python tools/fonts/check_glyphs.py path/to/font.ttf --text "«»—…№"
-python tools/fonts/check_glyphs.py path/to/font.ttf --text-file tmp\sample_ru.txt
+node tools/fonts/check_glyphs.mts path/to/font.ttf --text "«»—…№"
+node tools/fonts/check_glyphs.mts path/to/font.ttf --text-file tmp/sample_ru.txt
 
 # Кодовые точки / диапазоны
-python tools/fonts/check_glyphs.py path/to/font.ttf --cps "U+0400-04FF,U+2116"
+node tools/fonts/check_glyphs.mts path/to/font.ttf --cps "U+0400-04FF,U+2116"
 
-# Показать все отсутствующие символы и их Unicode-имена
-python tools/fonts/check_glyphs.py path/to/font.ttf --lang pl --full --names
+# Все отсутствующие символы и Unicode-коды
+node tools/fonts/check_glyphs.mts path/to/font.ttf --lang pl --full --names
+
+# JSON для скриптов
+node tools/fonts/check_glyphs.mts path/to/font.ttf --lang ru --json
 ```
+
+Или через npm-скрипт: `npm run fonts:check -- path/to/font.ttf --lang ru`.
 
 ## Что печатает
 
 ```text
-ttf_CaslonAntique-Bold.ttf  [Caslon Antique Bold]
-  glyphs=274 unicodes=257
-  ru             MISSING 66/66: Ё А Б В ...   [U+0401 U+0410 U+0411 ...]  (+26 more, use --full)
-  pl             MISSING 12/18: Ą ą Ę ę Ń ń ...   [U+0104 U+0105 U+0118 ...]
+  ru             MISSING 66/66: Ё А Б В ...   [U+0401 U+0410 U+0411 ...]
   tr             OK        13/13
 ```
 
-- `glyphs` — число глифов в шрифте, `unicodes` — число Unicode-кодов в `cmap`.
 - `OK` — все символы пресета есть.
 - `MISSING k/n` — сколько из `n` уникальных символов отсутствует.
-- Для отсутствующих печатаются сами символы и кодовые точки (по умолчанию до
-  40; `--full` — все, `--names` — ещё и Unicode-имена).
+- Для отсутствующих печатаются символы и кодовые точки (по умолчанию до 40;
+  `--full` — все, `--names` — ещё и коды).
 
 Код возврата: `0` — всё покрыто, `1` — есть пропуски, `2` — ошибка ввода/чтения
-шрифта. Удобно для CI/гейта:
+шрифта. Годится как CI-гейт:
 
-```powershell
-python tools/fonts/check_glyphs.py fonts\ofl\*.ttf --lang ru,pl,cs,tr
-if ($LASTEXITCODE -ne 0) { throw "font coverage gate failed" }
+```bash
+node tools/fonts/check_glyphs.mts fonts/ofl/*.ttf --lang ru,pl,cs,tr
 ```
+
+## Кастинг (страница сравнения)
+
+```bash
+node tools/fonts/casting_page.mts   # -> docs/font-casting/compare.html
+```
+
+Нужны TTF кандидатов в `tmp/font-casting/fonts/` (скачиваются с Google Fonts,
+в git не попадают). Страница самодостаточна: шрифты встроены WOFF2-сабсетами,
+открывается офлайн.
 
 ## Формат TTC/OTC
 
 Для коллекций выбирается одно лицо:
 
-```powershell
-python tools/fonts/check_glyphs.py font.ttc --ttc-index 1 --lang ja
+```bash
+node tools/fonts/check_glyphs.mts font.ttc --ttc-index 1 --lang ja
 ```
 
 ## Где взять TTF для анализа
 
-Игровые шрифты лежат в `Munchkin_Data/resources.assets`. Их можно извлечь
+Игровые шрифты лежат в `Munchkin_Data/resources.assets`; извлекаются
 UnityPy-скриптом (см. `docs/06-fonts.md`, раздел «Проверка»). Извлечённые файлы
-кладутся **только во временную папку** (`tmp/`, `%TEMP%`), в git не попадают
-и в дистрибутив не уходят.
+кладутся **только во временную папку** (`tmp/`, `%TEMP%`), в git не попадают и в
+дистрибутив не уходят.
 
 ## Чего инструмент НЕ делает
 
@@ -84,4 +95,5 @@ UnityPy-скриптом (см. `docs/06-fonts.md`, раздел «Провер�
 
 - `docs/06-fonts.md` — фактическое покрытие, fallback-цепочка, безопасный путь
   для MVP и следующих языков.
+- `docs/font-casting/README.md` — кастинг, рекомендации, живая проверка.
 - `docs/01-research.md` §2.7, `docs/05-sa.md` §4.4.

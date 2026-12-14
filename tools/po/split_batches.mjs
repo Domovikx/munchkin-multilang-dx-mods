@@ -73,7 +73,6 @@ function pick(entry) {
   const key = field(entry, "key") || msgctxt(entry);
   const prefix = (name) => `${lang}_${name}`;
   const category = field(entry, "category").toLowerCase();
-  const dlc = field(entry, "dlc").toLowerCase();
 
   if (key.startsWith("eula.") || category === "eula") return null;
 

@@ -3,7 +3,7 @@
 - **Статус:** DRAFT
 - **Дата:** 2026-12-12
 - **Связанные:** `01-research.md` §2.7, `05-sa.md` §4.4, `specs/2026-12-12-munchkin-multilang-mvp.md`
-- **Инструмент проверки:** `tools/fonts/check_glyphs.py` (dev-only)
+- **Инструмент проверки:** `tools/fonts/check_glyphs.mts` (dev-only)
 
 ## 1. Краткий вывод
 
@@ -393,9 +393,9 @@ foreach (var t in Resources.FindObjectsOfTypeAll<TMP_Text>()) {
 Проверка TTF (dev-only, шрифты — во временной папке, не в репо):
 
 ```powershell
-python tools/fonts/check_glyphs.py <fonts-dir> --lang ru,pl,cs,tr
-python tools/fonts/check_glyphs.py <fonts-dir> --lang ja,zh,ko
-python tools/fonts/check_glyphs.py <fonts-dir> --lang de,fr,es,it,pt
+node tools/fonts/check_glyphs.mts <fonts-dir> --lang ru,pl,cs,tr
+node tools/fonts/check_glyphs.mts <fonts-dir> --lang ja,zh,ko
+node tools/fonts/check_glyphs.mts <fonts-dir> --lang de,fr,es,it,pt
 ```
 
 Ожидаемые результаты для шрифтов этой установки:
@@ -409,8 +409,8 @@ python tools/fonts/check_glyphs.py <fonts-dir> --lang de,fr,es,it,pt
 Проверка конкретной строки/пунктуации:
 
 ```powershell
-python tools/fonts/check_glyphs.py <font.ttf> --text "«»—…№"
-python tools/fonts/check_glyphs.py <font.ttf> --text-file tmp\ru_sample.txt
+node tools/fonts/check_glyphs.mts <font.ttf> --text "«»—…№"
+node tools/fonts/check_glyphs.mts <font.ttf> --text-file tmp\ru_sample.txt
 ```
 
 Как получены данные по TMP (для повторной проверки после апдейта игры):

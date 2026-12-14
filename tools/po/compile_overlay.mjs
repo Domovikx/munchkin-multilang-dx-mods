@@ -87,7 +87,6 @@ for (const line of lines) {
     continue;
   }
   const key = line.slice(0, split);
-  const value = line.slice(split + 1);
   baseKeys += 1;
   seen.add(key);
   const translated = translations.get(key);

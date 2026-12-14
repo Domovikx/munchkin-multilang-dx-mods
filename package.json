@@ -10,9 +10,9 @@
     "packages/*"
   ],
   "scripts": {
-    "lint": "oxlint apps packages tools/e2e",
-    "lint:fix": "oxlint --fix apps packages tools/e2e",
-    "typecheck": "tsc -b && tsc -p tools/e2e/tsconfig.json",
+    "lint": "oxlint apps packages tools scripts",
+    "lint:fix": "oxlint --fix apps packages tools scripts",
+    "typecheck": "tsc -b && tsc -p tools/e2e/tsconfig.json && tsc -p tsconfig.tools.json",
     "test": "vitest run",
     "test:e2e:dry": "node --test tools/e2e/e2e.test.mts",
     "e2e": "node tools/e2e/e2e.mts",
@@ -21,13 +21,19 @@
     "dev:manager": "npm --workspace @munchkin-multilang/manager run dev",
     "tauri": "npm --workspace @munchkin-multilang/manager run tauri",
     "format": "prettier --write .",
-    "format:check": "prettier --check ."
+    "format:check": "prettier --check .",
+    "check:no-python": "node scripts/check_no_python.mts",
+    "fonts:check": "node tools/fonts/check_glyphs.mts",
+    "fonts:page": "node tools/fonts/casting_page.mts"
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
+    "fontkit": "^3.0.0",
     "oxlint": "^1.97.0",
     "prettier": "^3.10.2",
+    "subset-font": "^2.10.0",
     "typescript": "^7.0.2",
+    "unity-asset-reader": "^2.0.0",
     "vitest": "^5.1.2"
   },
   "engines": {
