@@ -645,7 +645,7 @@ pub fn qa_po_present(pot: &str, po: &str) -> Result<Vec<QaIssue>, PoError> {
 
 /// Drop `untranslated` issues for exact keys that are allowed to stay identical
 /// (brands, proper names, markup-only strings). Load the list from
-/// `po/qa-allowlist.txt`.
+/// `tests/fixtures/qa-allowlist.txt`.
 pub fn filter_untranslated_allowlist(
     issues: Vec<QaIssue>,
     allowed_keys: &HashSet<String>,

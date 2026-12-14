@@ -1,13 +1,13 @@
-# PO hub — данные перевода
+# PO-хаб — данные перевода
 
-Здесь только данные. Правила, глоссарий, план и статус — в `docs/translation/`.
-Ничего из этой папки в релизный архив не входит.
+Как устроен `po/`: только данные (`.po` и `template.pot`), без README и
+служебных файлов. Правила, глоссарий, план и статус — в `docs/translation/`.
+Ничего из `po/` в релизный архив не входит.
 
 ```text
 po/
   template.pot        # msgctxt = стабильный ключ, msgid = английский текст
   <lang>.po           # переводы: msgstr = релизный текст (ru, be, …)
-  qa-allowlist.txt    # строки, которым разрешено совпадать с английским
 ```
 
 Батчей здесь нет: они рабочие и генерируются в `tmp/batches/<lang>/`
@@ -53,7 +53,7 @@ po/
 
 ```bash
 # QA всего языка (0 missing/empty — гейт)
-cargo run -q -p mlx-cli -- po-qa po/template.pot po/ru.po --allowlist po/qa-allowlist.txt
+cargo run -q -p mlx-cli -- po-qa po/template.pot po/ru.po --allowlist tests/fixtures/qa-allowlist.txt
 
 # Нарезать батчи (в tmp/batches/be/) и слить обратно
 node tools/po/split_batches.mjs --pot po/template.pot --lang be
@@ -72,13 +72,14 @@ node tools/po/compile_overlay.mjs --po po/be.po --base dist/languages/ru.txt --o
 npm run test:qa
 ```
 
-`qa-allowlist.txt` — 7 ключей, где `msgstr == msgid` допустим (бренд
+`tests/fixtures/qa-allowlist.txt` — 6 ключей, где `msgstr == msgid` допустим (бренд
 «Pathfinder», имена в `set.name.*`/`store.product.*`). Без него `po-qa`
 считает такие строки непереведёнными.
 
 ## Документация
 
 - `docs/translation/languages.md` — точный список языков, приоритет и порядок расширения.
+- `docs/translation/demand.md` — спрос: что публично, замер языка отзывов.
 - `docs/translation/plan.md` — стратегия, батчи, приёмка.
 - `docs/translation/progress.md` — что сделано по языкам и батчам.
 - `docs/translation/glossary.md` — термины и имена.

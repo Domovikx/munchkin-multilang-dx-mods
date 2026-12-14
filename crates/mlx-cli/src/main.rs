@@ -170,7 +170,7 @@ fn read_table(path: &str) -> Result<Table, String> {
 }
 
 /// Write via `<path>.part` -> rename so an interrupted run cannot leave a
-/// truncated artifact (same rule as the PO hub, `po/README.md`).
+/// truncated artifact (same rule as the PO hub, `docs/translation/po.md`).
 fn write_atomic(path: &Path, text: &str) -> Result<(), String> {
     let mut temporary = path.as_os_str().to_os_string();
     temporary.push(".part");

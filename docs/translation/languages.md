@@ -2,7 +2,8 @@
 
 - **Дата:** 2026-12-14
 - **Статус:** источник истины по составу и порядку языков
-- **Спрос:** Steam Hardware Survey, **октябрь 2026** (`store.steampowered.com/hwsurvey`;
+- **Спрос и замеры:** `docs/translation/demand.md` (что публично, что платно,
+  как снять язык отзывов); ниже — Steam Hardware Survey, **октябрь 2026** (`store.steampowered.com/hwsurvey`;
   разбивка zh-Hans/zh-Hant и es-ES/es-LatAm — из ресёрча `indie-ops`,
   `tasks/2026-11-12-marketing-demand-measurement.md`)
 - **Наличие в игре:** таблицы и Locale-ассеты бандла (build `22202510`)

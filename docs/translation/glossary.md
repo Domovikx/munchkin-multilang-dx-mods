@@ -172,7 +172,7 @@
 - **«Манчкин 3: Клирические ошибки»:** обзор <https://madcube.ru/obzor-dopolneniya-k-nastolnoj-igre-manchkin-manchkin-3-kliricheskie-oshibki-munchkin-3-clerical-errors/> — гномы и барды; FAQ Hobby World — «не путать с дварфами».
 - **«Манчкин Pathfinder Deluxe», правила:** <https://igromaster.by/content/Pravila_igr/MPD_rulebook.pdf> — алхимик, некромант, заклинатель, колдун; обзор <https://igravdom.ru/obzor-manchkin-pathfinder-delyuks/> — фракции.
 - **«Манчкин в осаде», правила:** <https://www.mosigra.ru/image/data/mosigra.product.other/539/708/munchkin_v_osade_rules.pdf> — «Газебо», «Плутониевый дракон», «Башмаки могучего пенделя», «Бензопила кровавого расчленения».
-- **Внутренние:** `docs/01-research.md` (3 132 ключа, плейсхолдеры, CAPS, DLC), `docs/02-brd.md` (юмор, глоссарий-кандидат), `po/README.md` (PO-хаб).
+- **Внутренние:** `docs/01-research.md` (3 132 ключа, плейсхолдеры, CAPS, DLC), `docs/02-brd.md` (юмор, глоссарий-кандидат), `docs/translation/po.md` (PO-хаб).
 - **Вводные владельца:** список терминов цифровой локализации («пакости», «искать проблемы»); подлежит сверке со строками `ru_RU` (см. §11).
 
 ## 13. Термины из батчей (на ревью, применять единообразно)

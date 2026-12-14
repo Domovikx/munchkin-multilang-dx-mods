@@ -26,7 +26,9 @@
     "fonts:check": "node tools/fonts/check_glyphs.mts",
     "fonts:page": "node tools/fonts/casting_page.mts",
     "fonts:game-fonts": "node tools/fonts/extract_game_fonts.mts",
-    "build:lang": "node tools/build/compile_languages.mts"
+    "build:lang": "node tools/build/compile_languages.mts",
+    "stats:reviews": "node tools/stats/steam_reviews_languages.mts",
+    "test:stats": "node --test tools/stats/steam_reviews_languages.test.mts"
   },
   "devDependencies": {
     "@types/node": "^26.6.12",

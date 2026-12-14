@@ -39,7 +39,7 @@
 ## Result (2026-12-12)
 
 - 14/14 batches filled; 3 065/3 065 translatable entries translated (4 `eula.*` intentionally skipped).
-- `po-qa po/template.pot po/ru.po --allowlist po/qa-allowlist.txt` → **0 issues**.
+- `po-qa po/template.pot po/ru.po --allowlist tests/fixtures/qa-allowlist.txt` → **0 issues**.
 - `dist/languages/ru.txt` → **3 066 lines** (header + 3 065 `key=translation`); `mlx-cli qa` against `en_US` → **0 issues**.
 - E2E/live game and human sample review are still pending.
 

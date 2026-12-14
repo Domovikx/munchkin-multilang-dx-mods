@@ -46,7 +46,7 @@ uncertain lines: key — why
 After filling the batch, run (when available):
 
 ```bash
-cargo run -q -p mlx-cli -- po-qa po/template.pot tmp/batches/<lang>/<batch>.po --present-only --allowlist po/qa-allowlist.txt
+cargo run -q -p mlx-cli -- po-qa po/template.pot tmp/batches/<lang>/<batch>.po --present-only --allowlist tests/fixtures/qa-allowlist.txt
 ```
 
 `--present-only` checks only entries in the batch, so other batches are not reported as missing.
