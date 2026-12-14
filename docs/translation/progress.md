@@ -46,7 +46,7 @@
 # Belarusian translation progress
 
 - **Source:** `po/template.pot` (3 069 entries), target `po/be.po` → `languages/be.txt`.
-- **Batches:** `po/batches/be/` (one folder per language; `merge_batches.mjs` never
+- **Batches:** `tmp/batches/be/` (one folder per language; `merge_batches.mjs` never
   mixes languages).
 - **Status 2026-12-13:** infra + first pass of the UI batch (170/487 entries:
   кнопки, меню, логин, лобби, мультиплеер). Остальные батчи пустые.

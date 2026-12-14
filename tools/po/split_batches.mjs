@@ -6,7 +6,7 @@
  *
  * Usage:
  *   node tools/po/split_batches.mjs --pot po/template.pot --lang ru
- *   # -> po/batches/ru/ru_*.po (one folder per language)
+ *   # -> tmp/batches/ru/ru_*.po (one folder per language, gitignored)
  *   node tools/po/split_batches.mjs --pot po/template.pot --dry
  */
 import fs from "node:fs";
@@ -19,7 +19,7 @@ const get = (name, fallback) => {
 };
 const potPath = get("pot", "po/template.pot");
 const lang = get("lang", "ru");
-const outDir = get("out", path.join("po", "batches", lang));
+const outDir = get("out", path.join("tmp", "batches", lang));
 const maxEntries = Number(get("max-entries", "0"));
 const dry = args.includes("--dry");
 

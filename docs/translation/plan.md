@@ -9,8 +9,8 @@
 - **Unity extraction** — дамп `Localization/win/localization`, `tmp/extract/en_US.txt`, stats/categories.
 - **Rust PO pipeline** — PO/POT, `po-init`, `po-compile`, `po-qa`, CLI.
 - **Domain/glossary** — `docs/translation/glossary.md`, `docs/translation/style.md`, официальная терминология Munchkin.
-- **Translators (4–5)** — батчи по категориям, отдельные файлы `po/batches/<lang>/<lang>_*.po`
-  (RU живёт в `po/batches/ru/`; папка на язык, чтобы `merge` не смешал языки).
+- **Translators (4–5)** — батчи по категориям, отдельные файлы `tmp/batches/<lang>/<lang>_*.po`
+  (RU живёт в `tmp/batches/ru/`; папка на язык, чтобы `merge` не смешал языки).
 - **Merge/QA** — слияние батчей в `po/ru.po`, механический QA, отчёт покрытия.
 - **C# runtime** — per-locale hook, cache, health-check.
 - **Tauri manager** — безопасная установка/удаление, статус.

@@ -3,7 +3,7 @@
  * Merge translated batch POs into po/<lang>.po by msgctxt.
  * Dev-only helper. Translators never edit po/<lang>.po directly.
  *
- * Batches are per language: `po/batches/<lang>/*.po`. A flat `po/batches/*.po`
+ * Batches are per language: `tmp/batches/<lang>/*.po` (generated, gitignored).
  * layout is still accepted but only files named `<lang>_*.po` are merged, so
  * one language can never leak into another.
  *
@@ -23,7 +23,7 @@ const get = (name, fallback) => {
 const basePath = get("base", "po/ru.po");
 const outPath = get("out", basePath);
 const lang = get("lang", path.basename(basePath).replace(/\.po$/i, ""));
-const batchesRoot = get("batches", path.join("po", "batches"));
+const batchesRoot = get("batches", path.join("tmp", "batches"));
 const batchesDir = fs.existsSync(path.join(batchesRoot, lang))
   ? path.join(batchesRoot, lang)
   : batchesRoot;

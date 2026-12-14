@@ -8,8 +8,10 @@ po/
   template.pot        # msgctxt = стабильный ключ, msgid = английский текст
   <lang>.po           # переводы: msgstr = релизный текст (ru, be, …)
   qa-allowlist.txt    # строки, которым разрешено совпадать с английским
-  batches/<lang>/     # рабочие батчи языка; после merge их можно удалять
 ```
+
+Батчей здесь нет: они рабочие и генерируются в `tmp/batches/<lang>/`
+(gitignored). После merge в `<lang>.po` их можно удалить.
 
 ## Как это работает
 
@@ -25,12 +27,10 @@ po/
 # QA всего языка (0 missing/empty — гейт)
 cargo run -q -p mlx-cli -- po-qa po/template.pot po/ru.po --allowlist po/qa-allowlist.txt
 
-# QA одного батча (--present-only: чужие батчи не считаются пропущенными)
-cargo run -q -p mlx-cli -- po-qa po/template.pot po/batches/be/be_ui.po --present-only
-
-# Нарезать батчи и слить обратно
+# Нарезать батчи (в tmp/batches/be/) и слить обратно
 node tools/po/split_batches.mjs --pot po/template.pot --lang be
-node tools/po/merge_batches.mjs --base po/ru.po
+cargo run -q -p mlx-cli -- po-qa po/template.pot tmp/batches/be/be_ui.po --present-only
+node tools/po/merge_batches.mjs --base po/be.po
 
 # Скомпилировать таблицу для игры
 cargo run -q -p mlx-cli -- po-compile po/ru.po --base tmp/extract/en_US.txt --out languages/ru.txt
@@ -41,6 +41,10 @@ node tools/po/compile_overlay.mjs --po po/be.po --base languages/ru.txt --out la
 # Полный QA-харнесс
 npm run test:qa
 ```
+
+`qa-allowlist.txt` — 7 ключей, где `msgstr == msgid` допустим (бренд
+«Pathfinder», имена в `set.name.*`/`store.product.*`). Без него `po-qa`
+считает такие строки непереведёнными.
 
 ## Документация
 
