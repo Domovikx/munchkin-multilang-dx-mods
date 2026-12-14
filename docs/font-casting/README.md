@@ -6,6 +6,11 @@
   кандидаты подряд, у каждого подписано имя; строки RU / BE / UK / PL / JA / ZH / KO,
   затем заголовки, мелкий UI и раздел иероглифических шрифтов (Noto JP/SC/KR).
   Шрифты встроены сабсетами, работает офлайн.
+- **Демо покрытия по языкам:** `coverage.html` — 23 карточки (16 рабочих +
+  7 кандидатов): реальная строка из `po/<lang>.po` в Alegreya / Noto Serif
+  JP/SC/TC/KR / Noto Serif Hebrew, название языка — в заголовочном шрифте.
+  Бейджи считаются по cmap, а не по фолбэку браузера. Пересборка:
+  `npm run fonts:coverage`.
 - **Нативные шрифты игры (локально):** `npm run fonts:game-fonts`, затем
   `npm run fonts:page` → `tmp/font-casting/compare-native.html`. Там те же
   строки для Caslon Antique, Quasimodo, Liberation Sans и Noto JP/KR/SC из

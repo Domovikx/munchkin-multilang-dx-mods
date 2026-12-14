@@ -10,6 +10,8 @@
   Если в `tmp/font-casting/game-fonts/` лежат шрифты игры, дополнительно пишет
   локальную страницу `tmp/font-casting/compare-native.html` с нативными
   шрифтами (в репозиторий не попадает).
+- `coverage_demo.mts` — собирает `docs/font-casting/coverage.html`: карточка
+  на каждый язык (23), реальная строка из `po/`, покрытие по cmap.
 - `extract_game_fonts.mts` — выгружает шрифты игры из `resources.assets` в
   `tmp/font-casting/game-fonts/` для сравнения. **Только локально**: игровые
   шрифты не коммитим и не распространяем.
