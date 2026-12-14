@@ -272,20 +272,22 @@ async function chat(
   return data.choices?.[0]?.message?.content ?? "";
 }
 
-function parseJsonArray(text: string): Array<{ i: number; t: string }> {
-  const start = text.indexOf("[");
-  const end = text.lastIndexOf("]");
-  if (start < 0 || end <= start) throw new Error("no JSON array in reply");
-  const parsed = JSON.parse(text.slice(start, end + 1)) as Array<{
-    i?: number;
-    t?: string;
-  }>;
-  return parsed
-    .filter(
-      (item): item is { i: number; t: string } =>
-        typeof item.i === "number" && typeof item.t === "string",
-    )
-    .map((item) => ({ i: item.i, t: item.t }));
+/**
+ * The model breaks JSON on quotes/newlines inside translations, so the wire
+ * format is one `<id>\t<translation>` line per entry. Tabs are rare in game
+ * text and survive unescaped quotes.
+ */
+function parseTsv(text: string, ids: Set<number>): Map<number, string> {
+  const result = new Map<number, string>();
+  for (const line of text.split(/\r?\n/)) {
+    const match = /^\s*(\d+)\s*[.)\-: \t]\s*(.+)$/.exec(line);
+    if (!match) continue;
+    const id = Number(match[1]);
+    const value = (match[2] ?? "").trim();
+    if (!ids.has(id) || !value) continue;
+    result.set(id, value);
+  }
+  return result;
 }
 
 async function translateBatch(
@@ -300,7 +302,8 @@ async function translateBatch(
     `You are a professional localizer of the board game Munchkin. Translate from English into ${langName}. ` +
     `Keep the humor, tone and meaning. Keep placeholders like {0}, [name], tags like <b>, ` +
     `the same number of line breaks, and ALL-CAPS style. ` +
-    `Return ONLY a JSON array of objects {"i": <id>, "t": "<translation>"} with no markdown, no comments.`;
+    `Reply with exactly one line per id in the form: <id><TAB><translation>. ` +
+    `Use a real TAB between the id and the text. No JSON, no quotes around the line, no markdown, no explanations.`;
 
   const before = contextBefore
     .map((item) => `EN: ${item.source}\n${langName}: ${item.target}`)
@@ -312,37 +315,31 @@ async function translateBatch(
     `Translate these ${batch.length} line(s):\n${JSON.stringify(payload)}\n` +
     `${after ? `\n${after}` : ""}`;
 
-  let reply = await chat(
-    options,
-    system,
-    user,
-    Math.max(512, batch.length * 160),
-  );
-  let parsed: Array<{ i: number; t: string }>;
-  try {
-    parsed = parseJsonArray(reply);
-  } catch {
+  const ids = new Set(batch.map((item) => item.n));
+  const maxTokens = Math.max(512, batch.length * 160);
+  let reply = await chat(options, system, user, maxTokens);
+  let parsed = parseTsv(reply, ids);
+  if (parsed.size === 0) {
     reply = await chat(
       options,
-      `${system}\nYour previous answer was not valid JSON. Reply with JSON only.`,
+      `${system}\nYour previous answer had no usable lines. Reply again, one "<id><TAB><translation>" line per id, nothing else.`,
       user,
-      Math.max(512, batch.length * 160),
+      maxTokens,
     );
-    parsed = parseJsonArray(reply);
+    parsed = parseTsv(reply, ids);
   }
+  if (parsed.size === 0) throw new Error("model returned no usable lines");
 
   const result = new Map<number, string>();
-  for (const item of parsed) {
-    const source = batch.find((line) => line.n === item.i)?.source;
+  for (const [id, target] of parsed) {
+    const source = batch.find((line) => line.n === id)?.source;
     if (source === undefined) continue;
-    const target = item.t.trim();
-    if (!target) continue;
     if (!samePlaceholders(source, target)) continue;
     if (
       (source.match(/\n/g) ?? []).length !== (target.match(/\n/g) ?? []).length
     )
       continue;
-    result.set(item.i, target);
+    result.set(id, target);
   }
   return result;
 }

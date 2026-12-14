@@ -414,223 +414,223 @@ msgstr "З-за памылкі сеткі не ўдалося выдаліць �
 #. dlc: base
 msgctxt "dialogmessages.acceptfriend.failure"
 msgid "Error accepting friend invitation."
-msgstr ""
+msgstr "Памылка пры прыёме запрашэння ў сябры."
 
 #. category: messages
 #. dlc: base
 msgctxt "dialogmessages.addfriend.accountnotfound"
 msgid "Error sending friend invitation: Account Not Found."
-msgstr ""
+msgstr "Памылка пры адпраўцы запрашэння ў сябры: акаўнт не знайдзены."
 
 #. category: messages
 #. dlc: base
 msgctxt "dialogmessages.addfriend.inviteexists"
 msgid "Invite already sent to this user."
-msgstr ""
+msgstr "Запрашэнне ўжо адправлена гэтаму карыстальніку."
 
 #. category: messages
 #. dlc: base
 msgctxt "dialogmessages.addfriend.invitefailure"
 msgid "Error sending friend invitation."
-msgstr ""
+msgstr "Памылка пры адпраўцы запрашэння ў сябры."
 
 #. category: messages
 #. dlc: base
 msgctxt "dialogmessages.aitakeover"
 msgid "You ran out of time to make a move, so your turn was taken by an AI. Make your next move in the allowed time or you will be removed from the game."
-msgstr ""
+msgstr "У вас скончыўся час на ход, таму ваш ход выканаў ШІ. Зрабіце наступны ход у дазволены тэрмін, інакш вас выдаляць з гульні."
 
 #. category: messages
 #. dlc: base
 msgctxt "dialogmessages.cancelfriendrequest.failure"
 msgid "Error cancelling friend request."
-msgstr ""
+msgstr "Памылка пры адкліканні запыту ў сябры."
 
 #. category: messages
 #. dlc: base
 msgctxt "dialogmessages.changepassword.success"
 msgid "Successfully Changed Your Password."
-msgstr ""
+msgstr "Пароль паспяхова зменены."
 
 #. category: messages
 #. dlc: base
 msgctxt "dialogmessages.continuegame.failure"
 msgid "Couldn't connect to game. Error: {0}"
-msgstr ""
+msgstr "Не ўдалося падключыцца да гульні. Памылка: {0}"
 
 #. category: messages
 #. dlc: base
 msgctxt "dialogmessages.continuegame.failure.gameended"
 msgid "Game has ended for having no remaining human players"
-msgstr ""
+msgstr "Гульня скончана, бо не засталося людскіх гульцоў"
 
 #. category: messages
 #. dlc: base
 msgctxt "dialogmessages.declinefriend.failure"
 msgid "Error declining friend request."
-msgstr ""
+msgstr "Памылка пры адхіленні запыту ў сябры."
 
 #. category: messages
 #. dlc: base
 msgctxt "dialogmessages.feedback.success"
 msgid "Thank you for the feedback."
-msgstr ""
+msgstr "Дзякуй за водгук."
 
 #. category: messages
 #. dlc: base
 msgctxt "dialogmessages.feedback.timeout"
 msgid "There was an error sending your feedback."
-msgstr ""
+msgstr "Падчас адпраўкі вашага водгуку ўзнікла памылка."
 
 #. category: messages
 #. dlc: base
 msgctxt "dialogmessages.invitefriend.failure"
 msgid "Could not send invitation, please try again later."
-msgstr ""
+msgstr "Не ўдалося адправіць запрашэнне, спробуйце пазней."
 
 #. category: messages
 #. dlc: base
 msgctxt "dialogmessages.invitefriend.success"
 msgid "Invitation sent!"
-msgstr ""
+msgstr "Закрашэнне адправлена!"
 
 #. category: messages
 #. dlc: base
 msgctxt "dialogmessages.leaderboard.failure"
 msgid "Couldn't retrieve Leaderboards at this time."
-msgstr ""
+msgstr "У гэты момант не ўдалося атрымаць рэйтынгі лідараў."
 
 #. category: messages
 #. dlc: base
 msgctxt "dialogmessages.lobbyended.message"
 msgid "The lobby you were viewing no longer exists."
-msgstr ""
+msgstr "Лобі, якое вы праглядалі, больш не існуе."
 
 #. category: messages
 #. dlc: base
 msgctxt "dialogmessages.login.errors.banned"
 msgid "You have been banned from online activity. If you think this ban is in error please contact Support@DireWolfDigital.com for more information."
-msgstr ""
+msgstr "Вам забаронена ўдзельнічаць у анлайн-актыўнасці. Калі вы лічыце, што гэтая забарона з'яўляецца памылкай, звярніцеся па дадатковую інфармацыю на адрас Support@DireWolfDigital.com."
 
 #. category: messages
 #. dlc: base
 msgctxt "dialogmessages.login.errors.couldnotconnect"
 msgid "Could not connect to authorization server, please try again later."
-msgstr ""
+msgstr "Не ўдалося падключыцца да сервера аўтэнтыфікацыі, спробуйце пазней."
 
 #. category: messages
 #. dlc: base
 msgctxt "dialogmessages.login.errors.default"
 msgid "Could not log in at this time."
-msgstr ""
+msgstr "У гэты момант не ўдалося ўвайсці."
 
 #. category: messages
 #. dlc: base
 msgctxt "dialogmessages.login.errors.gatewaydown"
 msgid "Could not connect to gateway."
-msgstr ""
+msgstr "Не ўдалося падключыцца да шлюзу."
 
 #. category: messages
 #. dlc: base
 msgctxt "dialogmessages.login.errors.invalidlogin"
 msgid "Invalid email or password."
-msgstr ""
+msgstr "Няправільны адрас электроннай пошты ці пароль."
 
 #. category: messages
 #. dlc: base
 msgctxt "dialogmessages.login.errors.ipbanned"
 msgid "Could not connect from this IP."
-msgstr ""
+msgstr "Не ўдалося падключыцца з гэтага IP-адраса."
 
 #. category: messages
 #. dlc: base
 msgctxt "dialogmessages.login.errors.maintenance"
 msgid "Could not connect, server is in maintenance."
-msgstr ""
+msgstr "Не ўдалося падключыцца: сервер знаходзіцца на тэхнічным абслугоўванні."
 
 #. category: messages
 #. dlc: base
 msgctxt "dialogmessages.login.errors.serverfull"
 msgid "Could not connect, servers are full at this time."
-msgstr ""
+msgstr "Не ўдалося падключыцца: у гэты момант усе серверы занятыя."
 
 #. category: messages
 #. dlc: base
 msgctxt "dialogmessages.login.errors.upgradeclient"
 msgid "Unable to log in, please make sure your client is up to date"
-msgstr ""
+msgstr "Нельга ўвайсці. Калі ласка, пераканайцеся, што ваш кліент абноўлены."
 
 #. category: messages
 #. dlc: base
 msgctxt "dialogmessages.passwordpolicy"
 msgid "Your password must be at least 6 characters, have a capitalized letter, and contain both letters and numbers."
-msgstr ""
+msgstr "Ваш пароль павінен складаць не менш за 6 сімвалаў, утрымліваць вялікую літару, а таксама змяшаць літары і лічбы."
 
 #. category: messages
 #. dlc: base
 msgctxt "dialogmessages.registration.failure"
 msgid "Could not create account:\\n {0}"
-msgstr ""
+msgstr "Не ўдалося стварыць рахунак:\\n {0}"
 
 #. category: messages
 #. dlc: base
 msgctxt "dialogmessages.registration.noInternet"
 msgid "No Internet Access"
-msgstr ""
+msgstr "Доступ да інтэрнэту адсутнічае"
 
 #. category: messages
 #. dlc: base
 msgctxt "dialogmessages.registration.thanksnewaccount"
 msgid "Thank you for registering!"
-msgstr ""
+msgstr "Дзякуй за рэгістрацыю!"
 
 #. category: messages
 #. dlc: base
 msgctxt "dialogmessages.registration.toomanyrequests"
 msgid "Too many requests, please try again in 15 minutes."
-msgstr ""
+msgstr "Занадта шмат запытаў. Калі ласка, паспрабуйце зноў праз 15 хвілін."
 
 #. category: messages
 #. dlc: base
 msgctxt "dialogmessages.removefriend.failure"
 msgid "Error removing friend."
-msgstr ""
+msgstr "Памылка пры выдалянні сябра."
 
 #. category: messages
 #. dlc: base
 msgctxt "dialogmessages.resetpassword.info"
 msgid "Check your email for further instructions."
-msgstr ""
+msgstr "Праверце сваю электронную пошту, каб атрымаць далейшыя інструкцыі."
 
 #. category: messages
 #. dlc: base
 msgctxt "dialogmessages.resignfromgame.failure"
 msgid "Unable to resign from game. Check your network connection."
-msgstr ""
+msgstr "Нельга адмовіцца ад гульні. Праверце сеткавае злучэнне."
 
 #. category: other
 #. dlc: base
 msgctxt "direbytes.header"
 msgid "Dire Wolf News"
-msgstr ""
+msgstr "Навіны Dire Wolf"
 
 #. category: other
 #. dlc: base
 msgctxt "direbytes.link"
 msgid "Link"
-msgstr ""
+msgstr "Спасылка"
 
 #. category: other
 #. dlc: base
 msgctxt "direbytes.none"
 msgid "No Dire Wolf News"
-msgstr ""
+msgstr "Навінаў Dire Wolf няма"
 
 #. category: other
 #. dlc: base
 msgctxt "direbytes.store"
 msgid "Store"
-msgstr ""
+msgstr "Крама"
 
 #. category: ui
 #. dlc: base
@@ -666,7 +666,7 @@ msgstr "Злучэнне спынілася"
 #. dlc: base
 msgctxt "dwd.referral.email.error.alreadyInvited"
 msgid "You have already invited this user."
-msgstr ""
+msgstr "Вы ўжо запрашалі гэтага карыстальніка."
 
 #. category: eula
 #. dlc: base
@@ -846,13 +846,13 @@ msgstr "Асінхронна"
 #. dlc: base
 msgctxt "gen.one"
 msgid "One"
-msgstr ""
+msgstr "Адзін"
 
 #. category: other
 #. dlc: base
 msgctxt "gen.three"
 msgid "Three"
-msgstr ""
+msgstr "Тры"
 
 #. category: other
 #. dlc: base
@@ -1356,181 +1356,181 @@ msgstr ""
 #. dlc: base
 msgctxt "name.ai.hard"
 msgid "AI (Hard)"
-msgstr ""
+msgstr "ШІ (складаны)"
 
 #. category: terms
 #. dlc: base
 msgctxt "name.ai.medium"
 msgid "AI (Medium)"
-msgstr ""
+msgstr "ШІ (сярэдні)"
 
 #. category: ui
 #. dlc: base
 msgctxt "network.checkConnection"
 msgid "Check your network connection."
-msgstr ""
+msgstr "Праверце злучэнне з сеткай."
 
 #. category: ui
 #. dlc: base
 msgctxt "network.errors.generic"
 msgid "An error occurred. Please try again."
-msgstr ""
+msgstr "Узнікла памылка. Паспрабуйце яшчэ раз."
 
 #. category: other
 #. dlc: base
 msgctxt "nsa.accountRequired"
 msgid "Authentication required"
-msgstr ""
+msgstr "Патрабуецца аўтэнтыфікацыя"
 
 #. category: other
 #. dlc: base
 msgctxt "nso.accountRequired"
 msgid "A Nintendo Switch Online membership is required to access online features."
-msgstr ""
+msgstr "Для доступу да анлайн-магчымасцей патрэбна ўдзеланне ў Nintendo Switch Online."
 
 #. category: ui
 #. dlc: base
 msgctxt "online.lobbypassword.enter"
 msgid "Enter Lobby Password"
-msgstr ""
+msgstr "Увядзіце пароль у хол"
 
 #. category: ui
 #. dlc: base
 msgctxt "passandplay.defaultplayer1.name"
 msgid "Player 1"
-msgstr ""
+msgstr "Гулец 1"
 
 #. category: ui
 #. dlc: base
 msgctxt "passandplay.defaultplayer2.name"
 msgid "Player 2"
-msgstr ""
+msgstr "Гулец 2"
 
 #. category: ui
 #. dlc: base
 msgctxt "passandplay.defaultplayer3.name"
 msgid "Player 3"
-msgstr ""
+msgstr "Гулец 3"
 
 #. category: ui
 #. dlc: base
 msgctxt "passandplay.defaultplayer4.name"
 msgid "Player 4"
-msgstr ""
+msgstr "Гулец 4"
 
 #. category: terms
 #. dlc: base
 msgctxt "placement.1st"
 msgid "1st"
-msgstr ""
+msgstr "1-ы"
 
 #. category: terms
 #. dlc: base
 msgctxt "placement.2nd"
 msgid "2nd"
-msgstr ""
+msgstr "2-і"
 
 #. category: terms
 #. dlc: base
 msgctxt "placement.3rd"
 msgid "3rd"
-msgstr ""
+msgstr "3-ці"
 
 #. category: terms
 #. dlc: base
 msgctxt "placement.4th"
 msgid "4th"
-msgstr ""
+msgstr "4-ы"
 
 #. category: terms
 #. dlc: base
 msgctxt "placement.5th"
 msgid "5th"
-msgstr ""
+msgstr "5-ы"
 
 #. category: terms
 #. dlc: base
 msgctxt "placement.6th"
 msgid "6th"
-msgstr ""
+msgstr "6-і"
 
 #. category: ui
 #. dlc: base
 msgctxt "player.defaultName"
 msgid "Player"
-msgstr ""
+msgstr "Гулец"
 
 #. category: ui
 #. dlc: base
 msgctxt "player.name.self"
 msgid "You"
-msgstr ""
+msgstr "Вы"
 
 #. category: ui
 #. dlc: base
 msgctxt "player.unsetperson"
 msgid "Waiting for player..."
-msgstr ""
+msgstr "Чакаем гульца..."
 
 #. category: ui
 #. dlc: base
 msgctxt "playonline.async.description"
 msgid "<size=125%><b>Async</b></size><br>Best for those who want to play a game over multiple days. Players have 3 days to complete a turn in an Async game. If a player exceeds that time, they are removed from the game and replaced by an AI."
-msgstr ""
+msgstr "<size=125%><b>Асінхронны рэжым</b></size><br>Ідэальна для тых, хто хоча гуляць у некалькі дзён. У асінхроннай гульні ў гульца ёсць 3 дні, каб завяршыць свой ход. Калі гулец перавысіць гэты тэрмін, яго выдалюць з гульні і замяняць ШІ."
 
 #. category: ui
 #. dlc: base
 msgctxt "playonline.availablegames.game"
 msgid "{0}'s Game"
-msgstr ""
+msgstr "Гульня {0}"
 
 #. category: ui
 #. dlc: base
 msgctxt "playonline.confirmresign"
 msgid "Are you sure you want to resign from this match?"
-msgstr ""
+msgstr "Вы ўпэўненыя, што хочаце адмовіцца ад гэтага матчу?"
 
 #. category: ui
 #. dlc: base
 msgctxt "playonline.cpuplayer.label"
 msgid "AI"
-msgstr ""
+msgstr "ШІ"
 
 #. category: ui
 #. dlc: base
 msgctxt "playonline.error.banned"
 msgid "You have been removed from this game and banned from online activity. If you think this ban is in error please contact Support@DireWolfDigital.com for more information."
-msgstr ""
+msgstr "Вас выдалілі з гэтай гульні і забаранілі далейшую анлайн-дзейнасць. Калі вы лічыце, што гэтая забарона была ўведзена памылкова, звярніцеся па дадатковую інфармацыю на адрас Support@DireWolfDigital.com."
 
 #. category: ui
 #. dlc: base
 msgctxt "playonline.error.cannotcreateasyncgame"
 msgid "You are already waiting in another async game lobby."
-msgstr ""
+msgstr "Вы ўжо чакаеце ў лобі іншай асінхроннай гульні."
 
 #. category: ui
 #. dlc: base
 msgctxt "playonline.error.cannotjoingame"
 msgid "You are already waiting on another game to start."
-msgstr ""
+msgstr "Вы ўжо чакаеце пачатку іншай гульні."
 
 #. category: ui
 #. dlc: base
 msgctxt "playonline.error.gamefull"
 msgid "This game is full."
-msgstr ""
+msgstr "Гэтая гульня поўная."
 
 #. category: ui
 #. dlc: base
 msgctxt "playonline.error.waitingoncasual"
 msgid "You are already waiting on another async game to start."
-msgstr ""
+msgstr "Вы ўжо чакаеце пачатку іншай асінхроннай гульні."
 
 #. category: ui
 #. dlc: base
 msgctxt "playonline.error.wrongpassword"
 msgid "Password Incorrect"
-msgstr ""
+msgstr "Неправільны пароль"
 
 #. category: ui
 #. dlc: base
@@ -18421,3 +18421,4 @@ msgstr ""
 msgctxt "marketing.pathfinder.6"
 msgid "10 new Challenges, including the new Draft Challenge!<br>18 new Achievements!<br>12 new Avatars!"
 msgstr ""
+

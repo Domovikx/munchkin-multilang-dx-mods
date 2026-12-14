@@ -750,19 +750,19 @@ msgstr "E-posta veya Arkadaş Kodu"
 #. dlc: base
 msgctxt "friends.game.invite.nocrossplay"
 msgid "You must enable cross play in Xbox settings to play with this friend."
-msgstr ""
+msgstr "Bu arkadaşla oynamak için Xbox ayarlarından çapraz oyunu etkinleştirmelisiniz."
 
 #. category: ui
 #. dlc: base
 msgctxt "friends.game.invite.privacyerror"
 msgid "Either you or your friend must adjust their Xbox privacy settings to send Game Invitations."
-msgstr ""
+msgstr "Oyun Davetleri göndermek için ya siz ya da arkadaşınız Xbox gizlilik ayarlarını değiştirmeli."
 
 #. category: ui
 #. dlc: base
 msgctxt "friends.invitelearn"
 msgid "Invite a friend to learn about the game."
-msgstr ""
+msgstr "Oyun hakkında bilgi edinmek için bir arkadaşınızı davet edin."
 
 #. category: ui
 #. dlc: base
@@ -816,13 +816,13 @@ msgstr "Oyun Oluştur"
 #. dlc: base
 msgctxt "gameoptions.password.label"
 msgid "Password (Optional)"
-msgstr ""
+msgstr "Şifre (İsteğe bağlı)"
 
 #. category: ui
 #. dlc: base
 msgctxt "gameoptions.password.placeholder"
 msgid "Optional Password"
-msgstr ""
+msgstr "İsteğe Bağlı Şifre"
 
 #. category: ui
 #. dlc: base
@@ -888,13 +888,13 @@ msgstr "Sadece Arkadaşlar"
 #. dlc: base
 msgctxt "leaderboards.gamescore"
 msgid "Sort by Game Score"
-msgstr ""
+msgstr "Oyun Skoruna Göre Sırala"
 
 #. category: ui
 #. dlc: base
 msgctxt "leaderboards.seasonscore"
 msgid "Sort by Season Score"
-msgstr ""
+msgstr "Sezon Skoruna Göre Sırala"
 
 #. category: ui
 #. dlc: base
@@ -924,7 +924,7 @@ msgstr "{0}dk"
 #. dlc: base
 msgctxt "loc.timeout"
 msgid "Connection timed out during initialization. You may experience errors."
-msgstr ""
+msgstr "Bağlantı başlatma sırasında zaman aştı. Hatalarla karşılaşabilirsiniz."
 
 #. category: ui
 #. dlc: base
@@ -972,7 +972,7 @@ msgstr "Hata: Parolalar eşleşmiyor"
 #. dlc: base
 msgctxt "login.error.usernametooshort"
 msgid "Username must be at least five characters."
-msgstr ""
+msgstr "Kullanıcı adı en az beş karakterden oluşmalıdır."
 
 #. category: ui
 #. dlc: base
@@ -1044,7 +1044,7 @@ msgstr "Çevrimiçi Oyun"
 #. dlc: base
 msgctxt "mainmenu.playerstats"
 msgid "Player Stats"
-msgstr ""
+msgstr "Oyuncu İstatistikleri"
 
 #. category: ui
 #. dlc: base
@@ -1242,7 +1242,7 @@ msgstr "{0}, {1}, {2}, {3} ve {4} ile olan eşleşmeden çekildin."
 #. dlc: base
 msgctxt "multiplayer.nocrossplaywarning"
 msgid "Cross play is blocked in your Xbox Account settings. To increase the number of available games, please select Allow cross play in your Xbox Account settings."
-msgstr ""
+msgstr "Xbox Hesap ayarlarınızda çapraz oyun engellenmiş durumda. Mevcut oyun sayısını artırmak için lütfen Xbox Hesap ayarlarınızdan Çapraz Oyuna İzin Ver seçeneğini belirleyin."
 
 #. category: ui
 #. dlc: base
@@ -1254,7 +1254,7 @@ msgstr "Yanındakiyle Paylaşımlı Oynama"
 #. dlc: base
 msgctxt "multiplayer.reconnect"
 msgid "You have been reconnected to the server. Would you like to resume your game?"
-msgstr ""
+msgstr "Sunucuya yeniden bağlandınız. Oyununuza devam etmek ister misiniz?"
 
 #. category: ui
 #. dlc: base
@@ -1326,7 +1326,7 @@ msgstr "Varyantlar"
 #. dlc: base
 msgctxt "multiplayer.yourTurn.1"
 msgid "Looks like it's your turn in a match. Go to that match now?"
-msgstr ""
+msgstr "Görünüşe göre bir maçta sıra sizde. Şimdi o maça gitmek ister misiniz?"
 
 #. category: ui
 #. dlc: base
@@ -1338,13 +1338,13 @@ msgstr "Oynama sırası sende!"
 #. dlc: base
 msgctxt "multiplayer.yourTurn.3"
 msgid "Looks like it's your turn in a match with {0} and {1}. Go to that match now?"
-msgstr ""
+msgstr "Görünüşe göre {0} ve {1} ile olan maçta sıra sizde. Şimdi o maça gitmek ister misiniz?"
 
 #. category: ui
 #. dlc: base
 msgctxt "multiplayer.yourTurn.4"
 msgid "Looks like it's your turn in a match with {0}, {1}, and {2}. Go to that match now?"
-msgstr ""
+msgstr "Görünüşe göre {0}, {1} ve {2} ile olan maçta sıra sizde. Şimdi o maça gitmek ister misiniz?"
 
 #. category: terms
 #. dlc: base
@@ -1374,19 +1374,19 @@ msgstr "Ağ bağlantını kontrol et."
 #. dlc: base
 msgctxt "network.errors.generic"
 msgid "An error occurred. Please try again."
-msgstr ""
+msgstr "Bir hata oluştu. Lütfen tekrar deneyin."
 
 #. category: other
 #. dlc: base
 msgctxt "nsa.accountRequired"
 msgid "Authentication required"
-msgstr ""
+msgstr "Kimlik doğrulama gerekli"
 
 #. category: other
 #. dlc: base
 msgctxt "nso.accountRequired"
 msgid "A Nintendo Switch Online membership is required to access online features."
-msgstr ""
+msgstr "Çevrimiçi özelliklere erişmek için bir Nintendo Switch Online üyeliği gereklidir."
 
 #. category: ui
 #. dlc: base
@@ -1398,13 +1398,13 @@ msgstr "Lobi Parolası Gir"
 #. dlc: base
 msgctxt "passandplay.defaultplayer1.name"
 msgid "Player 1"
-msgstr ""
+msgstr "Oyuncu 1"
 
 #. category: ui
 #. dlc: base
 msgctxt "passandplay.defaultplayer2.name"
 msgid "Player 2"
-msgstr ""
+msgstr "Oyuncu 2"
 
 #. category: ui
 #. dlc: base
@@ -1782,7 +1782,7 @@ msgstr "Sıra"
 #. dlc: base
 msgctxt "prompt.leaderboard.recentrank.label"
 msgid "Recent Rank"
-msgstr ""
+msgstr "Son Sıra"
 
 #. category: messages
 #. dlc: base
@@ -1794,31 +1794,31 @@ msgstr "Puan"
 #. dlc: base
 msgctxt "prompt.leaderboard.silverrank.label"
 msgid "Silver"
-msgstr ""
+msgstr "Gümüş"
 
 #. category: messages
 #. dlc: base
 msgctxt "prompt.leaderboard.yourscore"
 msgid "Your Score"
-msgstr ""
+msgstr "Skorunuz"
 
 #. category: messages
 #. dlc: base
 msgctxt "prompt.observers.confirmkick"
 msgid "Remove all players observing you?\\n{0}"
-msgstr ""
+msgstr "Sizi gözlemleyen tüm oyuncuları kaldır mısınız?\\n{0}"
 
 #. category: messages
 #. dlc: base
 msgctxt "prompt.observers.opponent"
 msgid "({0}) Players Observing {1}"
-msgstr ""
+msgstr "({0}) Oyuncu {1}'i Gözlemliyor"
 
 #. category: messages
 #. dlc: base
 msgctxt "prompt.observers.you"
 msgid "({0}) Players Observing You"
-msgstr ""
+msgstr "({0}) Oyuncu Sizi Gözlemliyor"
 
 #. category: messages
 #. dlc: base
@@ -1836,7 +1836,7 @@ msgstr "Oynanan"
 #. dlc: base
 msgctxt "prompt.playerhistory"
 msgid "Player History"
-msgstr ""
+msgstr "Oyuncu Geçmişi"
 
 #. category: messages
 #. dlc: base
@@ -1890,7 +1890,7 @@ msgstr "Bağlantın zaman aşımına uğradı. Lütfen internet bağlantını ko
 #. dlc: base
 msgctxt "settings.allowobservers"
 msgid "Allow Observers"
-msgstr ""
+msgstr "Gözlemcilere İzin Ver"
 
 #. category: ui
 #. dlc: base
@@ -1902,7 +1902,7 @@ msgstr "Kullanıcı Arayüzü Ölçeği"
 #. dlc: base
 msgctxt "settings.android.uiscale.0"
 msgid "Medium"
-msgstr ""
+msgstr "Orta"
 
 #. category: ui
 #. dlc: base
@@ -1968,7 +1968,7 @@ msgstr "支配者マップ"
 #. dlc: base
 msgctxt "settings.devices"
 msgid "Input Devices"
-msgstr ""
+msgstr "Giriş Cihazları"
 
 #. category: ui
 #. dlc: base
@@ -2352,25 +2352,25 @@ msgstr ""
 #. dlc: base
 msgctxt "prompt.playerstats.gamehistory.tabheader"
 msgid "Game History"
-msgstr ""
+msgstr "Oyun Geçmişi"
 
 #. category: messages
 #. dlc: base
 msgctxt "prompt.playerstats.mode"
 msgid "Mode"
-msgstr ""
+msgstr "Mod"
 
 #. category: messages
 #. dlc: base
 msgctxt "prompt.playerstats.finish"
 msgid "Finish"
-msgstr ""
+msgstr "Bitir"
 
 #. category: messages
 #. dlc: base
 msgctxt "prompt.playerstats.opponents"
 msgid "Opponents"
-msgstr ""
+msgstr "Rakipler"
 
 #. category: ui
 #. dlc: base
@@ -9864,7 +9864,7 @@ msgstr "Çalınacak en büyük bonusa sahip bir Eşya seç."
 #. dlc: clericalerrors
 msgctxt "kin.ce.door.freudianslippers.choose"
 msgid "Choose a sex to become."
-msgstr ""
+msgstr "Dönüşmek için bir cinsiyet seç."
 
 #. category: messages
 #. dlc: clericalerrors
@@ -10038,7 +10038,7 @@ msgstr "Kırmızı Peygamberdevesi Suikastçıları Kullanamaz"
 #. dlc: base
 msgctxt "kin.item.requirements.notfactionduringtimerange.pathfinder"
 msgid "Unusable by Pathfinders."
-msgstr ""
+msgstr "Yol Bulucular tarafından kullanılamaz."
 
 #. category: messages
 #. dlc: base
@@ -13308,7 +13308,7 @@ msgstr "Bir kart çal."
 #. dlc: base
 msgctxt "kin.base.door.hippogriff.steal.opponent"
 msgid "Waiting for players to determine choices for Bad Stuff."
-msgstr ""
+msgstr "Kötü Şeyler için seçimleri belirlemek üzere oyuncular bekleniyor."
 
 #. category: messages
 #. dlc: base
@@ -13842,7 +13842,7 @@ msgstr "Papağana dönüştürmek için bir canavar seç."
 #. dlc: base
 msgctxt "kin.core.play.killhireling"
 msgid "Choose the Hireling to kill"
-msgstr ""
+msgstr "Öldürülecek Hizmetkarı seç"
 
 #. category: messages
 #. dlc: base
@@ -13962,7 +13962,7 @@ msgstr "Bir zar at ve tercihine göre elindeki bir sürü eşya veya kartı kayb
 #. dlc: base
 msgctxt "kin.base.door.hireling.item"
 msgid "Choose an Item for the Hireling to carry"
-msgstr ""
+msgstr "Hizmetkarın taşıması için bir Eşya seç"
 
 #. category: messages
 #. dlc: base
@@ -14514,7 +14514,7 @@ msgstr "Zar atışından +{0} Güç!"
 #. dlc: base
 msgctxt "kin.core.play.wandofdousing.pickcard.opponent"
 msgid "Opponent is choosing a card to draw with Wand of Dowsing."
-msgstr ""
+msgstr "Rakip, Su İşaretleme Asası ile çekmek için bir kart seçiyor."
 
 #. category: messages
 #. dlc: base
@@ -18421,3 +18421,4 @@ msgstr "Mücadeleler ve Başarılar"
 msgctxt "marketing.pathfinder.6"
 msgid "10 new Challenges, including the new Draft Challenge!<br>18 new Achievements!<br>12 new Avatars!"
 msgstr "Yeni, El Oluşturma Mücadelesi de dâhil olmak üzere 10 yeni Mücadele!<br>18 yeni Başarı!<br>12 yeni Avatar!"
+

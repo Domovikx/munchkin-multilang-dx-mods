@@ -264,7 +264,7 @@ msgstr "Spiel beenden"
 #. dlc: base
 msgctxt "button.quitgame"
 msgid "Quit"
-msgstr ""
+msgstr "Beenden"
 
 #. category: ui
 #. dlc: base
@@ -1674,19 +1674,19 @@ msgstr "Datum"
 #. dlc: base
 msgctxt "prompt.devices.devicename"
 msgid "Device"
-msgstr ""
+msgstr "Gerät"
 
 #. category: messages
 #. dlc: base
 msgctxt "prompt.devices.disable.confirm"
 msgid "Are you sure you want to disable all input from {0}?"
-msgstr ""
+msgstr "Bist du sicher, dass du alle Eingaben von {0} deaktivieren möchtest?"
 
 #. category: messages
 #. dlc: base
 msgctxt "prompt.devices.status"
 msgid "Enabled"
-msgstr ""
+msgstr "Aktiviert"
 
 #. category: messages
 #. dlc: base
@@ -1716,7 +1716,7 @@ msgstr "{0} hat deine Spieleinladung abgelehnt. Dein Spiel wurde aufgrund zu wen
 #. dlc: base
 msgctxt "prompt.friend.gameinvite.failed"
 msgid "Your game invite to {0} failed."
-msgstr ""
+msgstr "Deine Spiel-Einladung an {0} ist fehlgeschlagen."
 
 #. category: messages
 #. dlc: base
@@ -1968,7 +1968,7 @@ msgstr "Controller-Belegung"
 #. dlc: base
 msgctxt "settings.devices"
 msgid "Input Devices"
-msgstr ""
+msgstr "Eingabegeräte"
 
 #. category: ui
 #. dlc: base
@@ -2346,25 +2346,25 @@ msgstr "Limit für Zugzeit: {0}"
 #. dlc: base
 msgctxt "prompt.playerstats.playerstats.tabheader"
 msgid "Statistics"
-msgstr ""
+msgstr "Statistiken"
 
 #. category: messages
 #. dlc: base
 msgctxt "prompt.playerstats.gamehistory.tabheader"
 msgid "Game History"
-msgstr ""
+msgstr "Spielverlauf"
 
 #. category: messages
 #. dlc: base
 msgctxt "prompt.playerstats.mode"
 msgid "Mode"
-msgstr ""
+msgstr "Modus"
 
 #. category: messages
 #. dlc: base
 msgctxt "prompt.playerstats.finish"
 msgid "Finish"
-msgstr ""
+msgstr "Fertig"
 
 #. category: messages
 #. dlc: base
@@ -18264,7 +18264,7 @@ msgstr "Suche in Munchkin nach Ärger. Hey, irgendwann wird jeder mal geröstet 
 #. dlc: base
 msgctxt "marketing.15"
 msgid "Kill the monsters & grab the loot in the classic card game!"
-msgstr ""
+msgstr "Töte die Monster und schnapp dir die Beute im klassischen Kartenspiel!"
 
 #. category: ui
 #. dlc: clericalerrors
@@ -18421,3 +18421,4 @@ msgstr "Herausforderungen und Errungenschaften"
 msgctxt "marketing.pathfinder.6"
 msgid "10 new Challenges, including the new Draft Challenge!<br>18 new Achievements!<br>12 new Avatars!"
 msgstr "10 neue Herausforderungen, einschließlich der neuen Zieh-Herausforderung!<br>18 neue Errungenschaften!<br>12 neue Avatare!"
+

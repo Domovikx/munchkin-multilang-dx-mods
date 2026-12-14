@@ -2352,25 +2352,25 @@ msgstr ""
 #. dlc: base
 msgctxt "prompt.playerstats.gamehistory.tabheader"
 msgid "Game History"
-msgstr ""
+msgstr "Historial de la partida"
 
 #. category: messages
 #. dlc: base
 msgctxt "prompt.playerstats.mode"
 msgid "Mode"
-msgstr ""
+msgstr "Modo"
 
 #. category: messages
 #. dlc: base
 msgctxt "prompt.playerstats.finish"
 msgid "Finish"
-msgstr ""
+msgstr "Finalizar"
 
 #. category: messages
 #. dlc: base
 msgctxt "prompt.playerstats.opponents"
 msgid "Opponents"
-msgstr ""
+msgstr "Oponentes"
 
 #. category: ui
 #. dlc: base
@@ -9864,7 +9864,7 @@ msgstr "Elige un objeto con la bonificación más alta para robar."
 #. dlc: clericalerrors
 msgctxt "kin.ce.door.freudianslippers.choose"
 msgid "Choose a sex to become."
-msgstr ""
+msgstr "Elige un sexo para convertirte."
 
 #. category: messages
 #. dlc: clericalerrors
@@ -10038,7 +10038,7 @@ msgstr "No pueden usarlo los Asesinos Mantis Rojos"
 #. dlc: base
 msgctxt "kin.item.requirements.notfactionduringtimerange.pathfinder"
 msgid "Unusable by Pathfinders."
-msgstr ""
+msgstr "No puede ser usado por los Buscadores de Caminos."
 
 #. category: messages
 #. dlc: base
@@ -13308,7 +13308,7 @@ msgstr "Roba una carta."
 #. dlc: base
 msgctxt "kin.base.door.hippogriff.steal.opponent"
 msgid "Waiting for players to determine choices for Bad Stuff."
-msgstr ""
+msgstr "Esperando a que los jugadores determinen sus elecciones para las Cosas Malas."
 
 #. category: messages
 #. dlc: base
@@ -13842,7 +13842,7 @@ msgstr "Elige un monstruo para convertir en loro."
 #. dlc: base
 msgctxt "kin.core.play.killhireling"
 msgid "Choose the Hireling to kill"
-msgstr ""
+msgstr "Elige al Mercenario para matar"
 
 #. category: messages
 #. dlc: base
@@ -13962,7 +13962,7 @@ msgstr "Tira un dado y pierde esa cantidad de objetos o de cartas de tu mano. T�
 #. dlc: base
 msgctxt "kin.base.door.hireling.item"
 msgid "Choose an Item for the Hireling to carry"
-msgstr ""
+msgstr "Elige un Objeto para que el Mercenario lo lleve"
 
 #. category: messages
 #. dlc: base
@@ -14514,7 +14514,7 @@ msgstr "¡+{0} de fuerza por la tirada de dados!"
 #. dlc: base
 msgctxt "kin.core.play.wandofdousing.pickcard.opponent"
 msgid "Opponent is choosing a card to draw with Wand of Dowsing."
-msgstr ""
+msgstr "El oponente está eligiendo una carta para robar con la Varita de Prospección."
 
 #. category: messages
 #. dlc: base
@@ -18421,3 +18421,4 @@ msgstr "Desafíos y logros"
 msgctxt "marketing.pathfinder.6"
 msgid "10 new Challenges, including the new Draft Challenge!<br>18 new Achievements!<br>12 new Avatars!"
 msgstr "¡10 nuevos desafíos, incluyendo el nuevo desafío de reclutamiento!<br>¡18 nuevos logros!<br>¡12 nuevos avatares!"
+
