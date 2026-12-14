@@ -490,6 +490,92 @@ function orderByRoadmap(languages: readonly LanguageInfo[]): LanguageInfo[] {
   });
 }
 
+/**
+ * Languages the board game is officially published in, but the digital game
+ * does not support at all (no table, no Locale asset). They are planned
+ * candidates: each needs its own locale, font layer and a full translation.
+ * See docs/translation/demand.md.
+ */
+export type CandidateLanguageCode =
+  "pt-BR" | "nl" | "sv" | "da" | "fi" | "he" | "ca";
+
+export interface CandidateLanguage {
+  readonly code: CandidateLanguageCode;
+  readonly nativeLabel: string;
+  readonly label: string;
+  /** Publisher of the board game edition, when known. */
+  readonly publisher: string | null;
+  /** Wikipedia has an article about Munchkin in this language. */
+  readonly wikipedia: boolean;
+  /** Why it is not shippable yet. */
+  readonly blocker: string;
+}
+
+export const CANDIDATE_LANGUAGES: readonly CandidateLanguage[] = [
+  {
+    code: "pt-BR",
+    nativeLabel: "Português (Brasil)",
+    label: "Portuguese (Brazil)",
+    publisher: "Galápagos Jogos",
+    wikipedia: true,
+    blocker: "в игре только pt_PT — нужна отдельная локаль pt-BR",
+  },
+  {
+    code: "nl",
+    nativeLabel: "Nederlands",
+    label: "Dutch",
+    publisher: "White Goblin Games",
+    wikipedia: true,
+    blocker: "нет таблицы и Locale-ассета — локаль с нуля",
+  },
+  {
+    code: "sv",
+    nativeLabel: "Svenska",
+    label: "Swedish",
+    publisher: "Alga",
+    wikipedia: true,
+    blocker: "нет таблицы и Locale-ассета — локаль с нуля",
+  },
+  {
+    code: "da",
+    nativeLabel: "Dansk",
+    label: "Danish",
+    publisher: null,
+    wikipedia: true,
+    blocker: "издатель не подтверждён, локали в игре нет",
+  },
+  {
+    code: "fi",
+    nativeLabel: "Suomi",
+    label: "Finnish",
+    publisher: null,
+    wikipedia: true,
+    blocker: "издатель не подтверждён, локали в игре нет",
+  },
+  {
+    code: "he",
+    nativeLabel: "עברית",
+    label: "Hebrew",
+    publisher: null,
+    wikipedia: true,
+    blocker: "RTL-текст, отдельный шрифт и вёрстка — локаль с нуля",
+  },
+  {
+    code: "ca",
+    nativeLabel: "Català",
+    label: "Catalan",
+    publisher: null,
+    wikipedia: true,
+    blocker: "нет таблицы и Locale-ассета — локаль с нуля",
+  },
+];
+
+export function candidateLanguage(
+  code: CandidateLanguageCode,
+): CandidateLanguage | undefined {
+  return CANDIDATE_LANGUAGES.find((entry) => entry.code === code);
+}
+
 export interface GameInfo {
   readonly path: string;
   readonly buildId: string | null;

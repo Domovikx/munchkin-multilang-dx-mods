@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import {
+  CANDIDATE_LANGUAGES,
   LANGUAGES,
   LANGUAGE_ROADMAP,
   formatPercent,
@@ -31,6 +32,16 @@ describe("LANGUAGES", () => {
     expect(priorities).toEqual(
       Array.from({ length: priorities.length }, (_, i) => i + 1),
     );
+  });
+
+  it("keeps candidate languages unique and explained", () => {
+    const codes = CANDIDATE_LANGUAGES.map((entry) => entry.code);
+    expect(new Set(codes).size).toBe(codes.length);
+    expect(codes).toEqual(["pt-BR", "nl", "sv", "da", "fi", "he", "ca"]);
+    expect(
+      CANDIDATE_LANGUAGES.every((entry) => entry.blocker.length > 10),
+    ).toBe(true);
+    expect(CANDIDATE_LANGUAGES.every((entry) => entry.wikipedia)).toBe(true);
   });
 
   it("orders landing languages by Steam share, fan languages last", () => {
