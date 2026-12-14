@@ -1,7 +1,9 @@
 import { describe, expect, it } from "vitest";
 import {
   LANGUAGES,
+  LANGUAGE_ROADMAP,
   formatPercent,
+  landingLanguages,
   isSupportedGameBuild,
   languageByCode,
   selectableLanguages,
@@ -17,6 +19,25 @@ describe("LANGUAGES", () => {
         (language) => language.code,
       ),
     ).toEqual(["be", "ko", "pt", "uk", "zh-TW"]);
+  });
+
+  it("has a roadmap entry for every language, priorities unique", () => {
+    expect(LANGUAGE_ROADMAP.map((entry) => entry.code).sort()).toEqual(
+      LANGUAGES.map((language) => language.code).sort(),
+    );
+    const priorities = LANGUAGE_ROADMAP.filter((entry) => entry.priority > 0)
+      .map((entry) => entry.priority)
+      .sort((a, b) => a - b);
+    expect(priorities).toEqual(
+      Array.from({ length: priorities.length }, (_, i) => i + 1),
+    );
+  });
+
+  it("orders landing languages by Steam share, fan languages last", () => {
+    const order = landingLanguages().map((language) => language.code);
+    expect(order[0]).toBe("en");
+    expect(order[1]).toBe("zh-CN");
+    expect(order.at(-1)).toBe("be");
   });
 
   it("keeps Belarusian as a project language without a game slot", () => {

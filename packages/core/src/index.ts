@@ -234,6 +234,262 @@ export function targetLanguages(): readonly LanguageInfo[] {
   return LANGUAGES.filter((language) => isTargetLanguage(language.code));
 }
 
+/**
+ * Roadmap for every language the project knows about. Names, native labels and
+ * coverage come from `LANGUAGES`; this table adds planning facts only, so the
+ * landing page and the installer can render one list without duplicating data.
+ *
+ * `steamShare` — Steam Hardware Survey, October 2026 (percent).
+ * `priority` — work order (1 = next); 0 = not in the translation queue.
+ */
+export type LanguageStage =
+  "base" | "official" | "released" | "in-progress" | "planned";
+
+export interface LanguageRoadmapEntry {
+  readonly code: LanguageCode;
+  readonly steamShare: number | null;
+  readonly stage: LanguageStage;
+  readonly priority: number;
+  /** The game ships a translation table for this language. */
+  readonly gameTable: boolean;
+  /** The game has a Locale asset, so the language is selectable in its menu. */
+  readonly localeAsset: boolean;
+  /** A Locale asset must be registered before the language can be selected. */
+  readonly needsLocale: boolean;
+  /** An extra font layer is required (Cyrillic ext / Latin ext / dynamic CJK). */
+  readonly needsFont: boolean;
+  /** Official translation has gaps we may top up. */
+  readonly topUp: boolean;
+  /** Owner-requested language without Steam demand (be, uk). */
+  readonly fan: boolean;
+}
+
+export const LANGUAGE_ROADMAP: readonly LanguageRoadmapEntry[] = [
+  {
+    code: "en",
+    steamShare: 39.04,
+    stage: "base",
+    priority: 0,
+    gameTable: true,
+    localeAsset: true,
+    needsLocale: false,
+    needsFont: false,
+    topUp: false,
+    fan: false,
+  },
+  {
+    code: "zh-CN",
+    steamShare: 22.0,
+    stage: "planned",
+    priority: 7,
+    gameTable: true,
+    localeAsset: true,
+    needsLocale: false,
+    needsFont: true,
+    topUp: false,
+    fan: false,
+  },
+  {
+    code: "ru",
+    steamShare: 10.14,
+    stage: "released",
+    priority: 1,
+    gameTable: true,
+    localeAsset: true,
+    needsLocale: false,
+    needsFont: false,
+    topUp: false,
+    fan: false,
+  },
+  {
+    code: "es",
+    steamShare: 5.72,
+    stage: "official",
+    priority: 0,
+    gameTable: true,
+    localeAsset: true,
+    needsLocale: false,
+    needsFont: false,
+    topUp: true,
+    fan: false,
+  },
+  {
+    code: "pt",
+    steamShare: 4.65,
+    stage: "planned",
+    priority: 10,
+    gameTable: true,
+    localeAsset: false,
+    needsLocale: true,
+    needsFont: false,
+    topUp: false,
+    fan: false,
+  },
+  {
+    code: "de",
+    steamShare: 2.89,
+    stage: "official",
+    priority: 0,
+    gameTable: true,
+    localeAsset: true,
+    needsLocale: false,
+    needsFont: false,
+    topUp: true,
+    fan: false,
+  },
+  {
+    code: "ja",
+    steamShare: 2.47,
+    stage: "planned",
+    priority: 6,
+    gameTable: true,
+    localeAsset: true,
+    needsLocale: false,
+    needsFont: false,
+    topUp: false,
+    fan: false,
+  },
+  {
+    code: "fr",
+    steamShare: 2.41,
+    stage: "official",
+    priority: 0,
+    gameTable: true,
+    localeAsset: true,
+    needsLocale: false,
+    needsFont: false,
+    topUp: true,
+    fan: false,
+  },
+  {
+    code: "pl",
+    steamShare: 1.73,
+    stage: "planned",
+    priority: 3,
+    gameTable: true,
+    localeAsset: true,
+    needsLocale: false,
+    needsFont: true,
+    topUp: false,
+    fan: false,
+  },
+  {
+    code: "tr",
+    steamShare: 1.5,
+    stage: "official",
+    priority: 0,
+    gameTable: true,
+    localeAsset: true,
+    needsLocale: false,
+    needsFont: false,
+    topUp: true,
+    fan: false,
+  },
+  {
+    code: "ko",
+    steamShare: 1.36,
+    stage: "planned",
+    priority: 9,
+    gameTable: true,
+    localeAsset: false,
+    needsLocale: true,
+    needsFont: true,
+    topUp: false,
+    fan: false,
+  },
+  {
+    code: "zh-TW",
+    steamShare: 1.3,
+    stage: "planned",
+    priority: 11,
+    gameTable: true,
+    localeAsset: false,
+    needsLocale: true,
+    needsFont: true,
+    topUp: false,
+    fan: false,
+  },
+  {
+    code: "it",
+    steamShare: 0.64,
+    stage: "planned",
+    priority: 4,
+    gameTable: true,
+    localeAsset: true,
+    needsLocale: false,
+    needsFont: true,
+    topUp: false,
+    fan: false,
+  },
+  {
+    code: "uk",
+    steamShare: 0.4,
+    stage: "planned",
+    priority: 8,
+    gameTable: true,
+    localeAsset: false,
+    needsLocale: true,
+    needsFont: true,
+    topUp: false,
+    fan: true,
+  },
+  {
+    code: "cs",
+    steamShare: 0.3,
+    stage: "planned",
+    priority: 5,
+    gameTable: true,
+    localeAsset: true,
+    needsLocale: false,
+    needsFont: true,
+    topUp: false,
+    fan: false,
+  },
+  {
+    code: "be",
+    steamShare: null,
+    stage: "in-progress",
+    priority: 2,
+    gameTable: false,
+    localeAsset: false,
+    needsLocale: true,
+    needsFont: true,
+    topUp: false,
+    fan: true,
+  },
+];
+
+export function roadmapEntry(
+  code: LanguageCode,
+): LanguageRoadmapEntry | undefined {
+  return LANGUAGE_ROADMAP.find((entry) => entry.code === code);
+}
+
+/** Languages in the order a landing page should show them (Steam share, fan last). */
+export function landingLanguages(): readonly LanguageInfo[] {
+  return orderByRoadmap(LANGUAGES);
+}
+
+/** Languages in the order an installer should list them. */
+export function installerLanguages(): readonly LanguageInfo[] {
+  return orderByRoadmap(LANGUAGES);
+}
+
+/** Translation queue only, in work order. */
+export function workQueue(): readonly LanguageRoadmapEntry[] {
+  return LANGUAGE_ROADMAP.filter((entry) => entry.priority > 0).sort(
+    (left, right) => left.priority - right.priority,
+  );
+}
+
+function orderByRoadmap(languages: readonly LanguageInfo[]): LanguageInfo[] {
+  return [...languages].sort((left, right) => {
+    const a = roadmapEntry(left.code)?.steamShare ?? -1;
+    const b = roadmapEntry(right.code)?.steamShare ?? -1;
+    return b - a;
+  });
+}
+
 export interface GameInfo {
   readonly path: string;
   readonly buildId: string | null;

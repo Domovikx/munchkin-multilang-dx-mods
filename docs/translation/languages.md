@@ -7,8 +7,10 @@
   `tasks/2026-11-12-marketing-demand-measurement.md`)
 - **Наличие в игре:** таблицы и Locale-ассеты бандла (build `22202510`)
 - **Машиночитаемые списки:** `config/language-priority.json` (UI-порядок),
-  `packages/core/src/index.ts` (`LANGUAGES`, `TARGET_LANGUAGES`),
-  `po/<lang>.po`
+  `packages/core/src/index.ts` — `LANGUAGES` (имена/покрытие),
+  `LANGUAGE_ROADMAP` (доля Steam, стадия, приоритет, нужна ли локаль/шрифт),
+  `workQueue()` / `landingLanguages()` / `installerLanguages()`;
+  `po/<lang>.po` — данные перевода
 
 > Steam-доля — это прокси, а не гарантия: язык ОС ≠ страна и ≠ желаемый язык
 > интерфейса. Это стартовый рейтинг, дальше его правят замеры (Nexus-аналитика,
@@ -89,7 +91,21 @@
 - **Порядок работ** — этапы выше; официальные языки не требуют перевода,
   поэтому в работе они стоят «пакетом» на этапе 1, а не по месту в рейтинге.
 
-## 5. Список можно расширять
+## 5. Лендинг и инсталлер
+
+Единый источник для UI — `LANGUAGE_ROADMAP` в `packages/core`:
+
+- `landingLanguages()` — порядок по доле Steam (`en, zh-CN, ru, es, pt, …`),
+  фановые (`be`, `uk`) в конце;
+- `installerLanguages()` — тот же порядок для менеджера;
+- `workQueue()` — только очередь перевода в порядке работ;
+- у каждой записи есть `stage` (`base/official/released/in-progress/planned`),
+  `needsLocale`, `needsFont`, `topUp`, `fan` и `steamShare`.
+
+Имена, родные подписи и покрытие берутся из `LANGUAGES` — дублировать их в
+лендинге или инсталлере не нужно.
+
+## 6. Список можно расширять
 
 Состав не финальный: любой язык добавляется **по запросу пользователей**.
 Чек-лист нового языка:
