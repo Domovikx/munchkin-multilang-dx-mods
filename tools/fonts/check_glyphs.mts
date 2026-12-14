@@ -26,6 +26,7 @@ const FONT_SUFFIXES = new Set([".ttf", ".otf", ".ttc", ".otc"]);
 /** Alphabets that must render for a full translation (upper and lower listed on purpose). */
 export const LANG_PRESETS: Record<string, string> = {
   ru: "абвгдеёжзийклмнопрстуфхцчшщъыьэюя" + "АБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯ",
+  be: "абвгдеёжзійклмнопрстуўфхцчшыьэюя" + "АБВГДЕЁЖЗІЙКЛМНОПРСТУЎФХЦЧШЫЬЭЮЯ",
   uk: "абвгґдеєжзиіїйклмнопрстуфхцчшщьюя" + "АБВГҐДЕЄЖЗИІЇЙКЛМНОПРСТУФХЦЧШЩЬЮЯ",
   pl: "ąćęłńóśźżĄĆĘŁŃÓŚŹŻ",
   cs: "áčďéěíňóřšťúůýžÁČĎÉĚÍŇÓŘŠŤÚŮÝŽ",
@@ -53,6 +54,7 @@ export const LANG_PRESETS: Record<string, string> = {
 
 export const LANG_ORDER = [
   "ru",
+  "be",
   "pl",
   "cs",
   "tr",
