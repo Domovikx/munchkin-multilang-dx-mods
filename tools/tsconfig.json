@@ -1,5 +1,5 @@
 {
-  "extends": "./tsconfig.base.json",
+  "extends": "../tsconfig.base.json",
   "compilerOptions": {
     "module": "NodeNext",
     "moduleResolution": "NodeNext",
@@ -8,5 +8,6 @@
     "noEmit": true,
     "allowImportingTsExtensions": true
   },
-  "include": ["scripts/**/*.mts", "tools/**/*.mts", "tools/**/*.d.ts"]
+  "include": ["**/*.mts", "**/*.d.ts"],
+  "exclude": ["e2e"]
 }
