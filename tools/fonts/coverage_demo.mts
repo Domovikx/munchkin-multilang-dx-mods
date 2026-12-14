@@ -319,6 +319,7 @@ code{background:#2c261d;padding:1px 5px;border-radius:3px;color:#f3b34a}
 .badge.ok{color:#8fd18f;border-color:#3c5c3c}
 .badge.no{color:#e07070;border-color:#5c3c3c}
 .legend{color:#a89a83;font-size:13px;max-width:1000px}
+a{color:#f3b34a}
 </style>
 </head>
 <body>
@@ -327,6 +328,8 @@ code{background:#2c261d;padding:1px 5px;border-radius:3px;color:#f3b34a}
 (или ручной образец для кандидатов) в планируемом шрифте текста и название языка
 в заголовочном. Бейджи считаются по cmap самого шрифта, а не по тому, что
 подставил браузер.</p>
+<p class="legend">Сравнение шрифтов-кандидатов между собой:
+<a href="compare.html">compare.html</a>.</p>
 <p class="legend">Текст: Alegreya (латиница/кириллица), Noto Serif JP/SC/TC/KR
 (CJK), Noto Serif Hebrew. Заголовки: Yeseva One, для CJK/иврита — тот же Noto.
 Всего языков: ${cases.length} (${supportedCases().length} поддерживаемых + ${MANUAL.length} кандидатов).</p>

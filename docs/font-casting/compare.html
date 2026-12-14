@@ -39,6 +39,7 @@ nav.toc{position:sticky;top:0;z-index:5;background:#141109f2;padding:10px 0;
   margin:18px 0 6px;display:flex;gap:14px;flex-wrap:wrap;border-bottom:1px solid #302a21}
 nav.toc a{color:#f3b34a;text-decoration:none;font-size:14px}
 nav.toc a:hover{text-decoration:underline}
+a{color:#f3b34a}
 h2{font-family:'Yeseva One',serif;font-weight:400;color:#f3b34a;
   font-size:clamp(20px,2vw,26px);margin:34px 0 10px;border-bottom:1px solid #302a21;
   padding-bottom:6px}
@@ -64,11 +65,13 @@ h2{font-family:'Yeseva One',serif;font-weight:400;color:#f3b34a;
 </style>
 </head>
 <body>
-<h1>Сравнение шрифтов</h1>
+<h1>Сравнение шрифтов-кандидатов</h1>
 <p class="lead">Все кандидаты подряд, один и тот же текст: русский, белорусский,
 польский и иероглифическая строка через фолбэк Noto (так это и работает в игре:
 основной шрифт + запасной слой для CJK). Шрифты встроены в файл, интернет не
 нужен.</p>
+<p class="legend">Тест покрытия по всем 23 языкам проекта:
+<a href="coverage.html">coverage.html</a> — реальные строки из PO и проверка cmap.</p>
 <p class="legend">Лицензии: все семейства — SIL OFL 1.1 (Google Fonts).
 Игровые шрифты и атласы не используются. Покрытие проверено:
 кириллица 66/66, белорусские Ў ў І і 4/4, латинская диакритика 14/14.</p>
@@ -78,6 +81,7 @@ h2{font-family:'Yeseva One',serif;font-weight:400;color:#f3b34a;
   <a href="#titles">Заголовки</a>
   <a href="#ui">Мелкий UI</a>
   <a href="#cjk">Иероглифические языки</a>
+  <a href="coverage.html">Покрытие по 23 языкам →</a>
 </nav>
 
 <h2 id="text">Текст карт (20 px)</h2>
