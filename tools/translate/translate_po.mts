@@ -20,6 +20,12 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { setTimeout as sleep } from "node:timers/promises";
+import {
+  countLineBreaks,
+  escapePo,
+  normalizeTableValue,
+  unescapePo,
+} from "../po/po_escapes.mts";
 
 const ROOT = path.resolve(
   path.dirname(fileURLToPath(import.meta.url)),
@@ -144,36 +150,6 @@ function parseArgs(argv: string[]): Options {
   return options;
 }
 
-function unquote(value: string): string {
-  let result = "";
-  for (let i = 0; i < value.length; i += 1) {
-    if (value[i] !== "\\" || i + 1 >= value.length) {
-      result += value[i];
-      continue;
-    }
-    const next = value[i + 1] ?? "";
-    const map: Record<string, string> = {
-      n: "\n",
-      r: "\r",
-      t: "\t",
-      '"': '"',
-      "\\": "\\",
-    };
-    result += map[next] ?? `\\${next}`;
-    i += 1;
-  }
-  return result;
-}
-
-function escapePo(value: string): string {
-  return value
-    .replace(/\\/g, "\\\\")
-    .replace(/"/g, '\\"')
-    .replace(/\r/g, "\\r")
-    .replace(/\t/g, "\\t")
-    .replace(/\n/g, "\\n");
-}
-
 interface Entry {
   key: string;
   msgid: string;
@@ -190,14 +166,14 @@ function parsePo(file: string): { header: string; entries: Entry[] } {
     const key = /^msgctxt "(.*)"$/m.exec(block)?.[1];
     const id = /^msgid "(.*)"$/m.exec(block)?.[1];
     if (key === undefined || id === undefined) return;
-    entries.push({ key, msgid: unquote(id), raw: block, index });
+    entries.push({ key, msgid: unescapePo(id), raw: block, index });
   });
   return { header, entries };
 }
 
 function msgstrOf(raw: string): string {
   const match = /^msgstr "(.*)"$/m.exec(raw)?.[1];
-  return match === undefined ? "" : unquote(match);
+  return match === undefined ? "" : unescapePo(match);
 }
 
 function isEmpty(raw: string): boolean {
@@ -302,7 +278,9 @@ async function translateBatch(
   const system =
     `You are a professional localizer of the board game Munchkin. Translate from English into ${langName}. ` +
     `Keep the humor, tone and meaning. Keep placeholders like {0}, [name], tags like <b>, ` +
-    `the same number of line breaks, and ALL-CAPS style. ` +
+    `ALL-CAPS style, and the game line-break markup: the literal two-character sequence \\n ` +
+    `(one backslash + n), exactly as many times as the source has it. ` +
+    `Do not escape quotes or write doubled backslashes. ` +
     `Reply with one line per id. Each line: the id, then a real TAB character, then the translation. ` +
     `Example:
 1	Bonjour
@@ -314,10 +292,14 @@ async function translateBatch(
     .map((item) => `EN: ${item.source}\n${langName}: ${item.target}`)
     .join("\n");
   const after = contextAfter ? `Next line (source only): ${contextAfter}` : "";
-  const payload = batch.map((item) => ({ i: item.n, src: item.source }));
+  // Raw TSV keeps `\n` visible as two characters instead of JSON's `\\n`,
+  // and spaces out real tabs so they do not split the id/source column.
+  const sourceLines = batch
+    .map((item) => `${item.n}\t${item.source.replace(/\t/g, " ")}`)
+    .join("\n");
   const user =
     `${before ? `Context, already translated:\n${before}\n\n` : ""}` +
-    `Translate these ${batch.length} line(s):\n${JSON.stringify(payload)}\n` +
+    `Translate these ${batch.length} line(s) (id<TAB>English):\n${sourceLines}\n` +
     `${after ? `\n${after}` : ""}`;
 
   const ids = new Set(batch.map((item) => item.n));
@@ -340,14 +322,12 @@ async function translateBatch(
   }
 
   const result = new Map<number, string>();
-  for (const [id, target] of parsed) {
+  for (const [id, rawTarget] of parsed) {
     const source = batch.find((line) => line.n === id)?.source;
     if (source === undefined) continue;
+    const target = normalizeTableValue(rawTarget);
     if (!samePlaceholders(source, target)) continue;
-    if (
-      (source.match(/\n/g) ?? []).length !== (target.match(/\n/g) ?? []).length
-    )
-      continue;
+    if (countLineBreaks(source) !== countLineBreaks(target)) continue;
     result.set(id, target);
   }
   return result;

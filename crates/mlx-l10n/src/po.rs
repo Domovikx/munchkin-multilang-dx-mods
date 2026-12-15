@@ -860,6 +860,18 @@ mod tests {
     }
 
     #[test]
+    fn qa_po_flags_double_escaped_and_literal_tab() {
+        let pot = "msgid \"\"\nmsgstr \"\"\n\nmsgctxt \"a\"\nmsgid \"Line one\\\\nLine two\"\nmsgstr \"\"\n";
+        let po = "msgid \"\"\nmsgstr \"\"\n\nmsgctxt \"a\"\nmsgid \"Line one\\\\nLine two\"\nmsgstr \"Line one\\\\\\\\nLine two\\\\t\"\n";
+        let issues = qa_po(pot, po).unwrap();
+        assert!(
+            issues
+                .iter()
+                .any(|issue| issue.key == "a" && issue.class == crate::QaClass::Escape)
+        );
+    }
+
+    #[test]
     fn keys_and_values_with_equals_quotes_and_unicode_round_trip() {
         // A table cannot carry `=` in a key (the first `=` splits), but a PO
         // key can: verify both the table path and a direct PO round-trip.

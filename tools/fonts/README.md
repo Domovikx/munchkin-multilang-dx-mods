@@ -118,3 +118,14 @@ UnityPy-скриптом (см. `docs/06-fonts.md`, раздел «Провер�
   для MVP и следующих языков.
 - `docs/font-casting/README.md` — кастинг, рекомендации, живая проверка.
 - `docs/01-research.md` §2.7, `docs/05-sa.md` §4.4.
+
+## Runtime chain audit
+
+- `tools/fonts/build_cjk_subsets.mts` (`npm run fonts:cjk`) — build
+  `runtime/MunchkinMultilang/fonts/NotoSerif{JP,SC,TC,KR}.cjk.ttf` from the local
+  Noto TTF sources, compiled tables (`dist/languages`) and game base tables
+  (`tmp/extract-ts`, optional).
+- `tools/fonts/audit_runtime_fonts.mts` (`npm run fonts:audit`) — verify that
+  Alegreya + the per-script CJK subset covers every character of every compiled
+  table; exits non-zero on a gap. `tmp/extract-ts` is optional; in CI only
+  `dist/languages` is checked.

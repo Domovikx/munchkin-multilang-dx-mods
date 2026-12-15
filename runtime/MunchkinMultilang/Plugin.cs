@@ -38,7 +38,7 @@ public sealed class Plugin : BasePlugin
             "General",
             "Language",
             "auto",
-            "Translation to apply: 'auto' loads every languages/*.txt, otherwise a code such as 'ru' or 'ru_RU'. Requires a game restart.");
+            "Translation to apply at startup: 'auto' follows the game locale; a code such as 'ru' or 'be' overlays that table. All tables are loaded so the in-game dropdown can switch live. Requires a game restart.");
         var dataDirectory = Config.Bind(
             "General",
             "DataDirectory",
@@ -49,6 +49,11 @@ public sealed class Plugin : BasePlugin
             "Verbose",
             false,
             "Log every loaded key set and cache decisions. Cache hits are never logged; the first successful merge per table is always logged once.");
+        var addExtraLocales = Config.Bind(
+            "General",
+            "AddExtraLocales",
+            true,
+            "Append the project languages (ru, be, pl, it, cs, ja, zh-CN, uk, ko, pt, zh-TW) to the game's own language dropdown.");
         var customFont = Config.Bind(
             "Fonts",
             "CustomFont",
@@ -65,10 +70,12 @@ public sealed class Plugin : BasePlugin
             true,
             "Insert the game's own 'LiberationSans SDF - Fallback' before Noto in TMP_Settings.fallbackFontAssets. Read-only: no game files, fonts or atlases are modified. Requires a game restart.");
 
+        _languageConfig = language;
         Verbose = verbose.Value;
         InjectLiberationFallback = injectFallback.Value;
         OsFallbackFont = osFallbackFont.Value;
         CustomFont = customFont.Value;
+        AddExtraLocales = addExtraLocales.Value;
         Enabled = enabled.Value;
         LogHealthHeader();
 
@@ -79,8 +86,15 @@ public sealed class Plugin : BasePlugin
             return;
         }
 
-        LoadTables(dataDir, language.Value);
-        TryCustomFont("startup");
+        var configured = language.Value?.Trim();
+        ConfiguredLanguage = string.IsNullOrEmpty(configured)
+            || configured.Equals("auto", StringComparison.OrdinalIgnoreCase)
+            ? null
+            : configured;
+        LoadTables(dataDir, configured ?? "auto");
+        // Font preloading happens on the first TextAsset merge, not here:
+        // during Plugin.Load the game is still initialising its own fonts and
+        // FontEngine's global face can change under us (AccessViolation).
         FontFallback.TryInject("startup");
         if (!InjectLiberationFallback)
             Logger.LogInfo("font-fallback: disabled by config (Fonts.InjectLiberationFallback=false)");
@@ -90,6 +104,7 @@ public sealed class Plugin : BasePlugin
         // Primary path: the game resolves strings through LocalizationLookup, not
         // through the CSV TextAssets (verified on build 22202510).
         var harmony = new Harmony(PluginGuid);
+        ExtraLocales.Install(harmony);
         LocalizerPatches.Install(harmony);
         // Secondary path: still merge if a locale table is ever read as a TextAsset.
         harmony.PatchAll(typeof(TextAssetPatch));
@@ -103,8 +118,58 @@ public sealed class Plugin : BasePlugin
     /// <summary>Installed font used to synthesize a dynamic fallback asset.</summary>
     internal static string OsFallbackFont { get; private set; } = "Segoe UI";
 
+    /// <summary>Add table-only locales to the game's language dropdown.</summary>
+    internal static bool AddExtraLocales { get; private set; } = true;
+
     /// <summary>TTF file name under &lt;plugin&gt;/fonts that becomes a dynamic TMP fallback.</summary>
     internal static string CustomFont { get; private set; } = "Alegreya.ttf";
+
+    private static readonly Dictionary<string, string[]> CjkLocaleFonts = new(StringComparer.OrdinalIgnoreCase)
+    {
+        ["ja_jp"] = new[] { "NotoSerifJP.cjk.ttf" },
+        ["ja"] = new[] { "NotoSerifJP.cjk.ttf" },
+        ["zh_cn"] = new[] { "NotoSerifSC.cjk.ttf" },
+        ["zh_tw"] = new[] { "NotoSerifTC.cjk.ttf", "NotoSerifSC.cjk.ttf" },
+        ["ko_kr"] = new[] { "NotoSerifKR.cjk.ttf" },
+        ["ko"] = new[] { "NotoSerifKR.cjk.ttf" },
+    };
+
+    /// <summary>Font files (under fonts/), in fallback order, covering this game locale.</summary>
+    internal static string[]? CjkFontsForLocale(string? localeName)
+    {
+        if (string.IsNullOrWhiteSpace(localeName))
+            return null;
+        var key = LocaleCatalog.NormalizeLocale(localeName);
+        return CjkLocaleFonts.TryGetValue(key, out var files) ? files : null;
+    }
+
+    /// <summary>Build/attach the CJK fallback asset for a locale table and audit its glyphs.</summary>
+    internal static void EnsureLocaleFonts(string localeName, string tableText, IReadOnlyDictionary<string, string> table)
+    {
+        try
+        {
+            var files = CjkFontsForLocale(localeName);
+            if (files is not null)
+            {
+                foreach (var file in files)
+                    TmpFonts.EnsureGlobal(Path.Combine(PluginDirectory, "fonts", file), tableText);
+                TmpFonts.ArrangeGlobal(files[0]);
+            }
+            else
+            {
+                TmpFonts.ArrangeGlobal(null);
+            }
+
+            var audit = new System.Text.StringBuilder();
+            foreach (var value in table.Values)
+                audit.Append(value);
+            TmpFonts.Audit(LocaleCatalog.NormalizeLocale(localeName), audit.ToString());
+        }
+        catch (Exception error)
+        {
+            Logger.LogWarning($"[font] locale fonts ({localeName}) failed: {error.GetType().Name}: {error.Message}");
+        }
+    }
 
     /// <summary>Build the dynamic TMP fallback and preload the glyphs our tables use.</summary>
     internal static void TryCustomFont(string trigger)
@@ -138,6 +203,55 @@ public sealed class Plugin : BasePlugin
     /// applied on top of whatever non-English locale the game selected.
     /// </summary>
     internal static string? ForcedLocale { get; private set; }
+
+    /// <summary>Language code picked from the in-game dropdown this session.</summary>
+    internal static string? ActiveLanguage { get; private set; }
+
+    /// <summary>Language value from the config file ('auto' is stored as null).</summary>
+    internal static string? ConfiguredLanguage { get; private set; }
+
+    private static BepInEx.Configuration.ConfigEntry<string>? _languageConfig;
+
+    /// <summary>Apply our table for <paramref name="code"/> and remember it in the config.</summary>
+    internal static void SetActiveLanguage(string code)
+    {
+        ActiveLanguage = code;
+        ConfiguredLanguage = code;
+        var locale = LocaleCatalog.LocaleFromFileStem(code);
+        ForcedLocale = locale is null ? null : LocaleCatalog.NormalizeLocale(locale);
+        if (_languageConfig is not null)
+        {
+            _languageConfig.Value = code;
+            try
+            {
+                _languageConfig.ConfigFile.Save();
+            }
+            catch (Exception error)
+            {
+                Logger.LogWarning($"config save failed: {error.Message}");
+            }
+        }
+    }
+
+    /// <summary>Back to stock locales: drop our overlay and return to auto mode.</summary>
+    internal static void ClearActiveLanguage()
+    {
+        ActiveLanguage = null;
+        ConfiguredLanguage = null;
+        ForcedLocale = null;
+        if (_languageConfig is not null)
+        {
+            _languageConfig.Value = "auto";
+            try
+            {
+                _languageConfig.ConfigFile.Save();
+            }
+            catch (Exception error)
+            {
+                Logger.LogWarning($"config save failed: {error.Message}");
+            }
+        }
+    }
 
     private static int _injectedKeys;
     private static bool _firstInjectionLogged;
@@ -205,6 +319,15 @@ public sealed class Plugin : BasePlugin
     /// <summary>Look up a translation table by the game's TextAsset name.</summary>
     internal static IReadOnlyDictionary<string, string>? GetTable(string localeName)
     {
+        // Dropdown choice wins over whatever game locale is active.
+        if (ActiveLanguage is not null && LocaleCatalog.LooksLikeLocale(localeName))
+        {
+            var activeLocale = LocaleCatalog.LocaleFromFileStem(ActiveLanguage);
+            if (activeLocale is not null
+                && Tables.TryGetValue(LocaleCatalog.NormalizeLocale(activeLocale), out var active))
+                return active;
+        }
+
         var normalized = LocaleCatalog.NormalizeLocale(localeName);
         if (Tables.TryGetValue(normalized, out var table))
             return table;
@@ -252,14 +375,15 @@ public sealed class Plugin : BasePlugin
             return;
         }
 
-        var discovery = LocaleCatalog.Discover(dataDir, languageFilter);
-        ForcedLocale = discovery.WantedLocale is null
-            ? null
-            : LocaleCatalog.NormalizeLocale(discovery.WantedLocale);
+        var wanted = LocaleCatalog.ResolveFilter(languageFilter);
+        ForcedLocale = wanted is null ? null : LocaleCatalog.NormalizeLocale(wanted);
         if (ForcedLocale is not null)
             Logger.LogInfo($"force-language mode: '{languageFilter}' is applied on top of the game locale");
+        // Always load every shipped table: the dropdown switches languages live
+        // and needs the other tables already in memory.
+        var discovery = LocaleCatalog.Discover(dataDir, null);
         Logger.LogInfo(
-            $"data directory: {dataDir}; filter={(discovery.WantedLocale ?? "auto")}; files={discovery.Files.Count}");
+            $"data directory: {dataDir}; filter={(wanted ?? "auto")}; files={discovery.Files.Count}");
 
         foreach (var ignored in discovery.Ignored)
             Logger.LogWarning($"ignoring {Path.GetFileName(ignored)}: file name is not a locale code");
@@ -267,7 +391,7 @@ public sealed class Plugin : BasePlugin
         foreach (var skipped in discovery.BaseSkipped)
             Logger.LogInfo($"ignoring {Path.GetFileName(skipped)}: English base is never translated from a file");
 
-        if (discovery.WantedLocale is not null && discovery.Files.Count == 0)
+        if (wanted is not null && discovery.Files.Count == 0)
         {
             Logger.LogWarning(
                 $"language '{languageFilter}' selected but no matching <locale>.txt in {dataDir}; originals stay");
@@ -341,7 +465,11 @@ internal static class TextAssetPatch
             if (Plugin.Verbose && ProbedNames.Add(name ?? "<null>"))
                 Plugin.Logger.LogInfo(
                     $"[probe] textasset name='{name}' length={__result.Length} locale={LocaleProbe.CurrentLocaleCode() ?? "null"}");
-            if (string.IsNullOrEmpty(name) || LocaleCatalog.IsBaseLocale(name))
+            if (string.IsNullOrEmpty(name))
+                return;
+            // English is never translated by a file on its own, but it is the
+            // base we overlay project-only locales onto (be has no game locale).
+            if (LocaleCatalog.IsBaseLocale(name) && Plugin.ActiveLanguage is null && Plugin.ForcedLocale is null)
                 return;
 
             var table = Plugin.GetTable(name);
@@ -354,18 +482,21 @@ internal static class TextAssetPatch
                     && string.Equals(cached.Original, __result, StringComparison.Ordinal))
                 {
                     __result = cached.Merged;
+                    Plugin.EnsureLocaleFonts(name, cached.Original + " " + cached.Merged, table);
                     if (Plugin.Verbose)
                         Plugin.Logger.LogDebug($"locale={name} cache hit keys={table.Count}");
                     return;
                 }
 
-                var merged = TranslationTable.Merge(__result, table);
-                Cache[name] = new CachedMerge(__result, merged.Text);
+                var original = __result;
+                var merged = TranslationTable.Merge(original, table);
+                Cache[name] = new CachedMerge(original, merged.Text);
                 __result = merged.Text;
                 Plugin.Logger.LogInfo(
                     $"locale={name} applied={merged.Applied}/{merged.Total} base_keys={merged.BaseKeys}");
                 // Fonts usually finish loading after the plugin starts; retry both here.
                 Plugin.TryCustomFont("first-merge");
+                Plugin.EnsureLocaleFonts(name, original + " " + merged.Text, table);
                 FontFallback.TryInject("first-merge");
                 FontProbe.Probe("first-merge");
             }

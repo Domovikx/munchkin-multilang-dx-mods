@@ -21,6 +21,8 @@ jobs:
       - run: npm run typecheck
       - run: npm test
       - run: npm run test:stats
+      - run: npm run test:fonts
+      - run: npm run test:po
       - run: npm run test:e2e:dry
       - run: npm run build
   rust:

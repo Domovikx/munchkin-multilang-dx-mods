@@ -197,6 +197,7 @@ pub enum QaClass {
     Placeholder,
     Tag,
     Newline,
+    Escape,
 }
 
 #[derive(Debug, Clone, PartialEq, Eq, Serialize)]
@@ -246,6 +247,13 @@ pub fn qa_table(base: &Table, translation: &Table) -> Vec<QaIssue> {
                 message: "translation contains a real newline".to_string(),
             });
         }
+        if let Some(bad) = malformed_escape(target) {
+            issues.push(QaIssue {
+                key: entry.key.clone(),
+                class: QaClass::Escape,
+                message: format!("translation contains malformed escape {bad:?}"),
+            });
+        }
 
         let source_tokens = extract_tokens(&entry.value);
         let target_tokens = extract_tokens(target);
@@ -270,6 +278,27 @@ pub fn qa_table(base: &Table, translation: &Table) -> Vec<QaIssue> {
         }
     }
     issues
+}
+
+/// Return the first backslash sequence that is not the table's literal `\n`
+/// line-break marker (`\\n`, `\t`, `\"` are malformed in a table value).
+fn malformed_escape(value: &str) -> Option<String> {
+    let chars: Vec<char> = value.chars().collect();
+    let mut i = 0;
+    while i < chars.len() {
+        if chars[i] == '\\' {
+            match chars.get(i + 1) {
+                Some('n') => {
+                    i += 2;
+                    continue;
+                }
+                Some(next) => return Some(format!("\\{next}")),
+                None => return Some("\\".to_string()),
+            }
+        }
+        i += 1;
+    }
+    None
 }
 
 fn token_class(token: &str) -> QaClass {
@@ -380,6 +409,26 @@ mod tests {
                 .iter()
                 .any(|issue| issue.class == QaClass::Placeholder)
         );
+    }
+
+    #[test]
+    fn qa_flags_malformed_escapes() {
+        let base = table("a=Line one\\nLine two\nb=Name\t\n");
+        let translation = table("a=Строка один\\\\nСтрока два\nb=Имя\\t\n");
+        let issues = qa_table(&base, &translation);
+        assert!(
+            issues
+                .iter()
+                .any(|issue| issue.key == "a" && issue.class == QaClass::Escape)
+        );
+        assert!(
+            issues
+                .iter()
+                .any(|issue| issue.key == "b" && issue.class == QaClass::Escape)
+        );
+
+        let canonical = table("a=Строка один\\nСтрока два\nb=Имя\t\n");
+        assert!(qa_table(&base, &canonical).is_empty());
     }
 
     #[test]

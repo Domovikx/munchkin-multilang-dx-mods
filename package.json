@@ -31,7 +31,12 @@
     "test:stats": "node --test tools/stats/steam_reviews_languages.test.mts",
     "fonts:coverage": "node tools/fonts/coverage_demo.mts",
     "translate:po": "node tools/translate/translate_po.mts",
-    "i18n:languages": "node tools/i18n/languages.mts"
+    "i18n:languages": "node tools/i18n/languages.mts",
+    "fonts:cjk": "node tools/fonts/build_cjk_subsets.mts",
+    "fonts:audit": "node tools/fonts/audit_runtime_fonts.mts",
+    "test:fonts": "node --test tools/fonts/*.test.mts",
+    "test:po": "node --test tools/po/*.test.mts",
+    "po:normalize-escapes": "node tools/po/normalize_escapes.mts"
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
