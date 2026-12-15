@@ -2025,7 +2025,7 @@ dependencies = [
 
 [[package]]
 name = "mlx-manager"
-version = "2026.12.15-t1627"
+version = "2026.12.15-t1856"
 dependencies = [
  "chrono",
  "reqwest 0.12.28",
