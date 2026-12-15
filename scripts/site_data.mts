@@ -61,7 +61,6 @@ export const REPO_URL = `https://github.com/${REPO_OWNER}/${REPO_NAME}`;
 export const STEAM_URL =
   "https://store.steampowered.com/app/1722860/Munchkin_Digital/";
 export const BOOSTY_URL = "https://boosty.to/domovikx";
-export const KOFI_URL = "https://ko-fi.com/domovikx";
 export const CONTACT_EMAIL = "domovikx@gmail.com";
 
 export const GENERATED_HEADER =
@@ -430,7 +429,6 @@ export function buildSiteData(
       licenseContent: `${REPO_URL}/blob/main/LICENSE-CONTENT`,
       thirdParty: `${REPO_URL}/blob/main/THIRD-PARTY-NOTICES.md`,
       boosty: BOOSTY_URL,
-      kofi: KOFI_URL,
       steamGuide: legalGo ? steamGuideUrl : null,
     },
     contactEmail: CONTACT_EMAIL,

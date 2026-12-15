@@ -22,11 +22,10 @@ export const SITE_DATA: SiteData = {
     thirdParty:
       "https://github.com/Domovikx/munchkin-multilang-dx-mods/blob/main/THIRD-PARTY-NOTICES.md",
     boosty: "https://boosty.to/domovikx",
-    kofi: "https://ko-fi.com/domovikx",
     steamGuide: null,
   },
   contactEmail: "domovikx@gmail.com",
-  legalGo: false,
+  legalGo: true,
   release: null,
   languages: [
     {
@@ -140,10 +139,10 @@ export const SITE_DATA: SiteData = {
       needsFont: true,
       fan: false,
       po: {
-        translated: 2485,
+        translated: 3004,
         total: 3069,
       },
-      coverage: 0.8097100032583904,
+      coverage: 0.9788204626914304,
       table: {
         lines: 2485,
         translated: 2485,
@@ -165,10 +164,10 @@ export const SITE_DATA: SiteData = {
       needsFont: true,
       fan: false,
       po: {
-        translated: 2695,
+        translated: 2975,
         total: 3069,
       },
-      coverage: 0.8781362007168458,
+      coverage: 0.9693711306614532,
       table: {
         lines: 2695,
         translated: 2695,
@@ -190,10 +189,10 @@ export const SITE_DATA: SiteData = {
       needsFont: false,
       fan: false,
       po: {
-        translated: 2752,
+        translated: 3055,
         total: 3069,
       },
-      coverage: 0.8967090257412839,
+      coverage: 0.9954382535027696,
       table: {
         lines: 2752,
         translated: 2752,
@@ -215,10 +214,10 @@ export const SITE_DATA: SiteData = {
       needsFont: true,
       fan: false,
       po: {
-        translated: 2870,
+        translated: 3023,
         total: 3069,
       },
-      coverage: 0.9351580319322255,
+      coverage: 0.9850114043662431,
       table: {
         lines: 2870,
         translated: 2870,
@@ -315,10 +314,10 @@ export const SITE_DATA: SiteData = {
       needsFont: false,
       fan: false,
       po: {
-        translated: 3060,
+        translated: 3064,
         total: 3069,
       },
-      coverage: 0.9970674486803519,
+      coverage: 0.9983708048224177,
       table: {
         lines: 3060,
         translated: 3060,
@@ -365,10 +364,10 @@ export const SITE_DATA: SiteData = {
       needsFont: false,
       fan: false,
       po: {
-        translated: 2639,
+        translated: 2957,
         total: 3069,
       },
-      coverage: 0.8598892147279245,
+      coverage: 0.963506028022157,
       table: {
         lines: 2639,
         translated: 2639,
@@ -415,10 +414,10 @@ export const SITE_DATA: SiteData = {
       needsFont: true,
       fan: false,
       po: {
-        translated: 2846,
+        translated: 3041,
         total: 3069,
       },
-      coverage: 0.9273378950798306,
+      coverage: 0.9908765070055393,
       table: {
         lines: 2846,
         translated: 2846,
@@ -440,10 +439,10 @@ export const SITE_DATA: SiteData = {
       needsFont: false,
       fan: false,
       po: {
-        translated: 2678,
+        translated: 2969,
         total: 3069,
       },
-      coverage: 0.8725969371130662,
+      coverage: 0.9674160964483545,
       table: {
         lines: 2678,
         translated: 2678,
@@ -465,10 +464,10 @@ export const SITE_DATA: SiteData = {
       needsFont: false,
       fan: false,
       po: {
-        translated: 2541,
+        translated: 2915,
         total: 3069,
       },
-      coverage: 0.8279569892473119,
+      coverage: 0.9498207885304659,
       table: {
         lines: 2541,
         translated: 2541,
@@ -490,10 +489,10 @@ export const SITE_DATA: SiteData = {
       needsFont: false,
       fan: false,
       po: {
-        translated: 2394,
+        translated: 2929,
         total: 3069,
       },
-      coverage: 0.7800586510263929,
+      coverage: 0.9543825350276963,
       table: {
         lines: 2394,
         translated: 2394,
@@ -515,10 +514,10 @@ export const SITE_DATA: SiteData = {
       needsFont: false,
       fan: false,
       po: {
-        translated: 2525,
+        translated: 2930,
         total: 3069,
       },
-      coverage: 0.8227435646790485,
+      coverage: 0.9547083740632127,
       table: {
         lines: 2525,
         translated: 2525,
@@ -540,10 +539,10 @@ export const SITE_DATA: SiteData = {
       needsFont: false,
       fan: false,
       po: {
-        translated: 2528,
+        translated: 2950,
         total: 3069,
       },
-      coverage: 0.8237210817855979,
+      coverage: 0.9612251547735419,
       table: {
         lines: 2528,
         translated: 2528,
@@ -565,10 +564,10 @@ export const SITE_DATA: SiteData = {
       needsFont: true,
       fan: false,
       po: {
-        translated: 2749,
+        translated: 3014,
         total: 3069,
       },
-      coverage: 0.8957315086347344,
+      coverage: 0.982078853046595,
       table: {
         lines: 2749,
         translated: 2749,
@@ -590,10 +589,10 @@ export const SITE_DATA: SiteData = {
       needsFont: false,
       fan: false,
       po: {
-        translated: 2674,
+        translated: 2932,
         total: 3069,
       },
-      coverage: 0.8712935809710003,
+      coverage: 0.9553600521342457,
       table: {
         lines: 2674,
         translated: 2674,

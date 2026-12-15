@@ -97,7 +97,6 @@ export interface SiteData {
     readonly licenseContent: string;
     readonly thirdParty: string;
     readonly boosty: string;
-    readonly kofi: string;
     readonly steamGuide: string | null;
   };
   readonly contactEmail: string;

@@ -31,6 +31,7 @@ export function Header() {
           <div {...stylex.props(styles.inner)}>
             <a
               href="#top"
+              aria-label="Munchkin Multilang"
               data-testid={`${ROOT}--brand`}
               {...stylex.props(
                 styles.brand,

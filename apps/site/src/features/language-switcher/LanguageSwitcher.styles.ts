@@ -21,7 +21,7 @@ export const styles = stylex.create({
     gap: spacing.sm,
     minHeight: sizes.tapTarget,
     paddingBlock: spacing.xs,
-    paddingInline: spacing.md,
+    paddingInline: spacing.sm,
     borderRadius: radii.md,
     borderWidth: sizes.borderWidth,
     borderStyle: "solid",
@@ -40,7 +40,7 @@ export const styles = stylex.create({
     },
   },
   currentName: {
-    maxWidth: "10ch",
+    maxWidth: "16ch",
     overflow: "hidden",
     textOverflow: "ellipsis",
     whiteSpace: "nowrap",

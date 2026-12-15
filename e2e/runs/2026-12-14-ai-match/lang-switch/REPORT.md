@@ -10,11 +10,11 @@
 
 | Шаг                         | Что проверено                                | Результат                                                             | Доказательства                                                               |
 | --------------------------- | -------------------------------------------- | --------------------------------------------------------------------- | ---------------------------------------------------------------------------- |
-| RU → BE                     | панель настроек, фон, caption, флаги         | PASS: всё белорусское, флаги цветные, `localizers refreshed: text=95` | `final03-switch1-be.png`, лог                                                |
-| BE → stock English          | угловой случай `SavedLocale=en_US` + overlay | PASS: overlay снят, принудительный reload en_US, полный английский UI | `final04-switch2-en.png`, `extra locales: forcing stock locale reload en_US` |
-| English → RU                | возврат на наш язык                          | PASS: полный русский UI, панель обновлена                             | `final05-switch3-ru.png`                                                     |
-| RU → stock French → RU      | stock-локаль после overlay                   | PASS: fr_FR загружен, localizers refreshed, возврат на RU             | `11-switch4-stock-fr.png`, `12-fr-to-ru.png`, лог                            |
-| RU → BE → JA                | CJK live switch                              | PASS: глобальный CJK-ассет собран, тофу нет, панель японская          | `final06-ru-to-be.png`, `final07-be-to-ja.png`, лог                          |
+| RU → BE                     | панель настроек, фон, caption, флаги         | PASS: всё белорусское, флаги цветные, `localizers refreshed: text=95` | `final03-switch1-be.jpg`, лог                                                |
+| BE → stock English          | угловой случай `SavedLocale=en_US` + overlay | PASS: overlay снят, принудительный reload en_US, полный английский UI | `final04-switch2-en.jpg`, `extra locales: forcing stock locale reload en_US` |
+| English → RU                | возврат на наш язык                          | PASS: полный русский UI, панель обновлена                             | `final05-switch3-ru.jpg`                                                     |
+| RU → stock French → RU      | stock-локаль после overlay                   | PASS: fr_FR загружен, localizers refreshed, возврат на RU             | `11-switch4-stock-fr.jpg`, `12-fr-to-ru.jpg`, лог                            |
+| RU → BE → JA                | CJK live switch                              | PASS: глобальный CJK-ассет собран, тофу нет, панель японская          | `final06-ru-to-be.jpg`, `final07-be-to-ja.jpg`, лог                          |
 | Флаги после 3+ переключений | BUG-0003                                     | PASS: цветные, белых квадратов нет                                    | все final-скрины                                                             |
 
 ## Лог (ключевые строки)

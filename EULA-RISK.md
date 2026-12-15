@@ -4,9 +4,11 @@
 
 ## Status
 
-- **Decision:** PENDING OWNER (go / no-go).
+- **Decision:** GO OWNER — public release and landing allowed (2026-12-15).
 - **Date opened:** 2026-12-12.
 - **Project:** Munchkin Multilang (Munchkin Digital fan translation).
+
+2026-12-15 — GO — DomovikX (owner)
 
 ## Quotes
 
@@ -51,8 +53,7 @@ Source: <https://www.sjgames.com/general/online_policy.html> (updated 2026-08-12
 ## Takedown runbook
 
 1. Acknowledge the request within 72 hours (domovikx@gmail.com / GitHub Issues).
-2. Remove the release archives and any mirrors we control (GitHub Releases, landing, Boosty/Ko-fi
-   posts with files).
+2. Remove the release archives and any mirrors we control (GitHub Releases, landing, Boosty posts with files).
 3. Keep only code/tooling if it does not contain the requested material.
 4. Do not argue publicly; do not re-upload to mirror sites.
 5. Record the request and action in this file.

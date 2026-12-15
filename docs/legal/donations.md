@@ -5,7 +5,7 @@ The project is **free**. Donations are voluntary thanks, not payment for files, 
 ## Allowed
 
 - A short "support the project" link in the README/landing and in the manager's About window.
-- Boosty / Ko-fi / Patreon links in the repository, landing and posts.
+- Boosty link in the repository, landing and posts (Patreon private draft only; Ko-fi not available for BY).
 - A clear statement: "all files are free and will never be gated behind a donation".
 
 ## Not allowed
@@ -21,7 +21,7 @@ The project is **free**. Donations are voluntary thanks, not payment for files, 
   showcase: landing/tech links only, no donation link in the main info (owner's rule).
 - **Nexus:** external donation links are allowed, but no paid mods and no "donate for updates"; AI
   content must be tagged. See `indie-ops/skills/nexus-ops/MAP.md`.
-- **Boosty/Ko-fi:** files stay free; a subscription must not gate the mod.
+- **Boosty:** files stay free; a subscription must not gate the mod.
 
 ## Wording
 

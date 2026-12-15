@@ -161,23 +161,6 @@ export function Footer() {
                   <Icon name="external" size={15} />
                 </a>
               </li>
-              <li>
-                <a
-                  href={links.kofi}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  data-testid={`${ROOT}--kofi`}
-                  {...stylex.props(
-                    styles.link,
-                    focusRing.ring,
-                    reducedMotion.safe,
-                  )}
-                >
-                  <Icon name="heart" size={16} />
-                  Ko-fi
-                  <Icon name="external" size={15} />
-                </a>
-              </li>
             </ul>
           </div>
 

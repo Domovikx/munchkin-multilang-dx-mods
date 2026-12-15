@@ -41,10 +41,6 @@ dump/
 *.assets
 *.resS
 
-# E2E raw artifacts (large PNGs stay local; reports/README are committed)
-e2e/runs/**/shots/
-e2e/runs/**/*.png
-
 # Playwright outputs
 test-results/
 playwright-report/

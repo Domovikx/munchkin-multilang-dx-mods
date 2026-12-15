@@ -75,6 +75,18 @@ describe("site catalog", () => {
     }
   });
 
+  it("keeps corrected non-landing release/checksum terms", () => {
+    expect(SITE_MESSAGES["Main archive"].he).toBe("הארכיון הראשי");
+    expect(SITE_MESSAGES["Main archive"].nl).toBe("Hoofdarchief");
+    expect(SITE_MESSAGES["Main archive"].pt).toBe("Arquivo principal");
+    expect(SITE_MESSAGES["SHA-256 checksums"].it).toBe(
+      "Somme di controllo SHA-256",
+    );
+    expect(SITE_MESSAGES["SHA-256 checksums"].pt).toBe(
+      "Somas de verificação SHA-256",
+    );
+  });
+
   it("shared common strings used by the site exist for all 23 locales", () => {
     for (const key of [
       "Language",

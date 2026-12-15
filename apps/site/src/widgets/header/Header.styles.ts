@@ -44,10 +44,11 @@ export const styles = stylex.create({
     display: "flex",
     alignItems: "center",
     justifyContent: "space-between",
-    gap: spacing.lg,
+    gap: spacing.md,
     minHeight: "64px",
   },
   brand: {
+    flexShrink: 0,
     display: "inline-flex",
     alignItems: "center",
     gap: spacing.sm,
@@ -81,11 +82,17 @@ export const styles = stylex.create({
     "@media (max-width: 560px)": {
       display: "none",
     },
+    // With the nav visible but not enough room for the longest locales,
+    // keep only the brand mark instead of shrinking it into the nav.
+    "@media (min-width: 960px) and (max-width: 1119px)": {
+      display: "none",
+    },
   },
   nav: {
+    flexShrink: 0,
     display: "none",
     alignItems: "center",
-    gap: spacing.xl,
+    gap: "clamp(10px, 1.2vw, 14px)",
     "@media (min-width: 960px)": {
       display: "flex",
     },
@@ -108,6 +115,7 @@ export const styles = stylex.create({
     },
   },
   actions: {
+    flexShrink: 0,
     display: "flex",
     alignItems: "center",
     gap: spacing.sm,
