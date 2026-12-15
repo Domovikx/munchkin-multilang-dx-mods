@@ -2370,7 +2370,7 @@ msgstr "Fertig"
 #. dlc: base
 msgctxt "prompt.playerstats.opponents"
 msgid "Opponents"
-msgstr ""
+msgstr "Gegner"
 
 #. category: ui
 #. dlc: base
@@ -8118,7 +8118,7 @@ msgstr "DU STOLPERST ÜBER DEINE EIGENE TRUHE"
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.302cc7e8-9af9-4414-ba89-d8fe0e228d4b.text"
 msgid "Starting with the player to your right, everyone but you may draw a Treasure card."
-msgstr ""
+msgstr "Beginnend mit dem Spieler rechts von dir darf jeder außer dir eine Schatzkarte ziehen."
 
 #. category: cards
 #. dlc: clericalerrors
@@ -9864,7 +9864,7 @@ msgstr "Wähle einen Gegenstand mit dem höchsten Bonus zum Stehlen."
 #. dlc: clericalerrors
 msgctxt "kin.ce.door.freudianslippers.choose"
 msgid "Choose a sex to become."
-msgstr ""
+msgstr "Wähle ein Geschlecht, zu dem du werden möchtest."
 
 #. category: messages
 #. dlc: clericalerrors
@@ -10038,7 +10038,7 @@ msgstr "Nicht von Assassinen der Roten Mantis nutzbar"
 #. dlc: base
 msgctxt "kin.item.requirements.notfactionduringtimerange.pathfinder"
 msgid "Unusable by Pathfinders."
-msgstr ""
+msgstr "Für Pfadfinder unbrauchbar."
 
 #. category: messages
 #. dlc: base
@@ -13308,7 +13308,7 @@ msgstr "Stiehl eine Karte."
 #. dlc: base
 msgctxt "kin.base.door.hippogriff.steal.opponent"
 msgid "Waiting for players to determine choices for Bad Stuff."
-msgstr ""
+msgstr "Warten darauf, dass die Spieler ihre Entscheidungen für Schlechte Sachen treffen."
 
 #. category: messages
 #. dlc: base
@@ -13842,7 +13842,7 @@ msgstr "Wähle ein monster aus, das zu einem Papagei werden soll."
 #. dlc: base
 msgctxt "kin.core.play.killhireling"
 msgid "Choose the Hireling to kill"
-msgstr ""
+msgstr "Wähle den Söldner zum Töten"
 
 #. category: messages
 #. dlc: base
@@ -13962,7 +13962,7 @@ msgstr "Wirf einen Würfel und verliere so viele Gegenstände oder Karten auf de
 #. dlc: base
 msgctxt "kin.base.door.hireling.item"
 msgid "Choose an Item for the Hireling to carry"
-msgstr ""
+msgstr "Wähle einen Gegenstand, den der Söldner tragen soll"
 
 #. category: messages
 #. dlc: base
@@ -14514,7 +14514,7 @@ msgstr "+{0} Stärke durch den Würfelwurf!"
 #. dlc: base
 msgctxt "kin.core.play.wandofdousing.pickcard.opponent"
 msgid "Opponent is choosing a card to draw with Wand of Dowsing."
-msgstr ""
+msgstr "Der Gegner wählt eine Karte aus, die er mit dem Wasserwaage-Stab ziehen möchte."
 
 #. category: messages
 #. dlc: base
@@ -15144,7 +15144,7 @@ msgstr "Klerikale Fehler"
 #. dlc: base
 msgctxt "prompt.draw.from.discard"
 msgid "Take a card from the discards."
-msgstr ""
+msgstr "Nimm eine Karte vom Ablagestapel."
 
 #. category: messages
 #. dlc: base
@@ -15264,7 +15264,7 @@ msgstr "Der Gegner bereitet einen Fluch vor."
 #. dlc: base
 msgctxt "prompt.lamashtu.add.opponent"
 msgid "Opponents are adding monsters."
-msgstr ""
+msgstr "Die Gegner fügen Monster hinzu."
 
 #. category: messages
 #. dlc: base
@@ -18421,4 +18421,3 @@ msgstr "Herausforderungen und Errungenschaften"
 msgctxt "marketing.pathfinder.6"
 msgid "10 new Challenges, including the new Draft Challenge!<br>18 new Achievements!<br>12 new Avatars!"
 msgstr "10 neue Herausforderungen, einschließlich der neuen Zieh-Herausforderung!<br>18 neue Errungenschaften!<br>12 neue Avatare!"
-

@@ -252,7 +252,7 @@ msgstr "Tekrar Oyna"
 #. dlc: base
 msgctxt "button.purchase"
 msgid "Purchase"
-msgstr "구매"
+msgstr "Satın Al"
 
 #. category: ui
 #. dlc: base
@@ -294,13 +294,13 @@ msgstr "Yeniden Başlat"
 #. dlc: base
 msgctxt "button.resume"
 msgid "Resume"
-msgstr ""
+msgstr "Devam Et"
 
 #. category: ui
 #. dlc: base
 msgctxt "button.retry"
 msgid "Retry"
-msgstr ""
+msgstr "Yeniden Dene"
 
 #. category: ui
 #. dlc: base
@@ -342,13 +342,13 @@ msgstr "Eğitim"
 #. dlc: base
 msgctxt "button.undo"
 msgid "Undo"
-msgstr ""
+msgstr "Geri Al"
 
 #. category: ui
 #. dlc: base
 msgctxt "button.viewresults"
 msgid "View Results"
-msgstr ""
+msgstr "Sonuçları Görüntüle"
 
 #. category: ui
 #. dlc: base
@@ -390,7 +390,7 @@ msgstr "Ekran Adı"
 #. dlc: base
 msgctxt "date.today"
 msgid "Today"
-msgstr "本日"
+msgstr "Bugün"
 
 #. category: ui
 #. dlc: base
@@ -510,7 +510,7 @@ msgstr "Görüntülediğin lobi artık mevcut değil."
 #. dlc: base
 msgctxt "dialogmessages.login.errors.banned"
 msgid "You have been banned from online activity. If you think this ban is in error please contact Support@DireWolfDigital.com for more information."
-msgstr ""
+msgstr "Çevrimiçi etkinliklerden yasaklandınız. Bu yasağın bir hata olduğunu düşünüyorsanız, daha fazla bilgi için lütfen Support@DireWolfDigital.com ile iletişime geçin."
 
 #. category: messages
 #. dlc: base
@@ -648,13 +648,13 @@ msgstr "Uzun süre hiçbir işlem yapmadığın için bağlantın kesildi. Hiçb
 #. dlc: base
 msgctxt "disconnect.idleTimeout.firstTurn"
 msgid "You were removed from this game for exceeding your first turn's timer."
-msgstr ""
+msgstr "İlk turunuzdaki zaman aşımlarını geçtiğiniz için bu oyundan çıkarıldınız."
 
 #. category: ui
 #. dlc: base
 msgctxt "disconnect.observedPlayerLeft"
 msgid "You have been removed from observing because the player you were watching is no longer in the game."
-msgstr ""
+msgstr "Gözlem yapmaktan çıkarıldınız çünkü izlediğiniz oyuncu artık oyunda değil."
 
 #. category: ui
 #. dlc: base
@@ -666,7 +666,7 @@ msgstr "Bağlantı Zaman Aşımı"
 #. dlc: base
 msgctxt "dwd.referral.email.error.alreadyInvited"
 msgid "You have already invited this user."
-msgstr ""
+msgstr "Bu kullanıcıyı zaten davet ettiniz."
 
 #. category: eula
 #. dlc: base
@@ -696,7 +696,7 @@ msgstr "Son Kullanıcı Lisans Anlaşması"
 #. dlc: base
 msgctxt "friend.invite"
 msgid "Share with {0}?"
-msgstr ""
+msgstr "{0} ile paylaşılacak mı?"
 
 #. category: ui
 #. dlc: base
@@ -738,7 +738,7 @@ msgstr "Çevrimiçi"
 #. dlc: base
 msgctxt "friends.chat"
 msgid "Friend Chat"
-msgstr ""
+msgstr "Dost Sohbeti"
 
 #. category: ui
 #. dlc: base
@@ -1050,19 +1050,19 @@ msgstr "Oyuncu İstatistikleri"
 #. dlc: base
 msgctxt "mainmenu.playhistory"
 msgid "Play History"
-msgstr ""
+msgstr "Oynama Geçmişi"
 
 #. category: ui
 #. dlc: base
 msgctxt "match.observe.kicked"
 msgid "You have been removed from viewing this game."
-msgstr ""
+msgstr "Bu oyunu görüntülemekten çıkarıldınız."
 
 #. category: ui
 #. dlc: base
 msgctxt "match.observe.maxobservers"
 msgid "This game cannot be observed at this time."
-msgstr ""
+msgstr "Bu oyun şu anda izlenemez."
 
 #. category: ui
 #. dlc: base
@@ -1110,7 +1110,7 @@ msgstr "Zamanlayıcı"
 #. dlc: base
 msgctxt "multiplayer.friendgame"
 msgid "Create Friend Match"
-msgstr ""
+msgstr "Dost Maçı Oluştur"
 
 #. category: ui
 #. dlc: base
@@ -1152,7 +1152,7 @@ msgstr "{0}, {1}, {2}, {3}, {4} ve {5} ile oyunun tamamlandı. Sonuçları görm
 #. dlc: base
 msgctxt "multiplayer.gamecompletedtitle"
 msgid "Game Complete"
-msgstr ""
+msgstr "Oyun Tamamlandı"
 
 #. category: ui
 #. dlc: base
@@ -1170,7 +1170,7 @@ msgstr "Oyuna Git"
 #. dlc: base
 msgctxt "multiplayer.live.matchResigned"
 msgid "You've been removed from this match due to inactivity."
-msgstr ""
+msgstr "Etkin olmadığınız için bu maçtan çıkarıldınız."
 
 #. category: ui
 #. dlc: base
@@ -1182,25 +1182,25 @@ msgstr "Eşleşme Sohbeti"
 #. dlc: base
 msgctxt "multiplayer.matchCreated"
 msgid "Your game has started. Go to that match now?"
-msgstr ""
+msgstr "Oyununuz başladı. Şimdi o maça gitmek ister misiniz?"
 
 #. category: ui
 #. dlc: base
 msgctxt "multiplayer.matchCreated.2"
 msgid "Your game with {0} has begun. Join the game, or press Back to join later."
-msgstr ""
+msgstr "{0} ile olan oyununuz başladı. Oyuna katılın veya daha sonra katılmak için Geri'ye basın."
 
 #. category: ui
 #. dlc: base
 msgctxt "multiplayer.matchCreated.3"
 msgid "Your game with {0} and {1} has begun. Join the game, or press Back to join later."
-msgstr ""
+msgstr "{0} ve {1} ile olan oyununuz başladı. Oyuna katılın veya daha sonra katılmak için Geri'ye basın."
 
 #. category: ui
 #. dlc: base
 msgctxt "multiplayer.matchCreated.4"
 msgid "Your game with {0}, {1} and {2} has begun. Join the game, or press Back to join later."
-msgstr ""
+msgstr "{0}, {1} ve {2} ile olan oyununuz başladı. Oyuna katılın veya daha sonra katılmak için Geri'ye basın."
 
 #. category: ui
 #. dlc: base
@@ -1410,13 +1410,13 @@ msgstr "Oyuncu 2"
 #. dlc: base
 msgctxt "passandplay.defaultplayer3.name"
 msgid "Player 3"
-msgstr ""
+msgstr "Oyuncu 3"
 
 #. category: ui
 #. dlc: base
 msgctxt "passandplay.defaultplayer4.name"
 msgid "Player 4"
-msgstr ""
+msgstr "Oyuncu 4"
 
 #. category: terms
 #. dlc: base
@@ -1476,7 +1476,7 @@ msgstr "Oyuncu bekleniyor..."
 #. dlc: base
 msgctxt "playonline.async.description"
 msgid "<size=125%><b>Async</b></size><br>Best for those who want to play a game over multiple days. Players have 3 days to complete a turn in an Async game. If a player exceeds that time, they are removed from the game and replaced by an AI."
-msgstr ""
+msgstr "<size=125%><b>Asenkron</b></size><br>Birden fazla gün boyunca oyun oynamak isteyenler için en iyisi. Asenkron bir oyunda oyuncuların bir turu tamamlamak için 3 günü vardır. Bir oyuncu bu süreyi aşarsa, oyundan çıkarılır ve yerine bir yapay zeka konulur."
 
 #. category: ui
 #. dlc: base
@@ -1500,7 +1500,7 @@ msgstr "Yapay Zeka"
 #. dlc: base
 msgctxt "playonline.error.banned"
 msgid "You have been removed from this game and banned from online activity. If you think this ban is in error please contact Support@DireWolfDigital.com for more information."
-msgstr ""
+msgstr "Bu oyundan çıkarıldınız ve çevrimiçi faaliyetlerden yasaklandınız. Bu yasağın hatalı olduğunu düşünüyorsanız daha fazla bilgi için Support@DireWolfDigital.com ile iletişime geçin."
 
 #. category: ui
 #. dlc: base
@@ -1536,13 +1536,13 @@ msgstr "Parola Hatalı"
 #. dlc: base
 msgctxt "playonline.friendplayer.label"
 msgid "Friend"
-msgstr ""
+msgstr "Dost"
 
 #. category: ui
 #. dlc: base
 msgctxt "playonline.friendplayer.nofriendonline"
 msgid "No Friends Online"
-msgstr ""
+msgstr "Çevrimiçi Dost Yok"
 
 #. category: ui
 #. dlc: base
@@ -1554,13 +1554,13 @@ msgstr "Aç"
 #. dlc: base
 msgctxt "playonline.live.description"
 msgid "<size=125%><b>Live</b></size><br>Best for those who want to play a game in a single session. Players have 3 minutes to complete a turn in a Live game. If a player exceeds that time, their turn is taken by an AI. If an AI takes a turn for a player two times in a row or a player does not take the first move of the game for themselves, that player is permanently replaced by the AI."
-msgstr ""
+msgstr "<size=125%><b>Canlı</b></size><br>Tek bir oturumda oyun oynamak isteyenler için en iyisi. Canlı bir oyunda oyuncuların bir turu tamamlamak için 3 dakikası vardır. Bir oyuncu bu süreyi aşarsa, turu bir yapay zeka alır. Eğer bir yapay zeka bir oyuncunun yerine art arda iki kez tur alırsa veya bir oyuncu oyunun ilk hamlesini kendisi yapmazsa, o oyuncu kalıcı olarak yapay zeka ile değiştirilir."
 
 #. category: ui
 #. dlc: base
 msgctxt "playonline.matchFound"
 msgid "Match Found:"
-msgstr ""
+msgstr "Maç Bulundu:"
 
 #. category: ui
 #. dlc: base
@@ -1602,7 +1602,7 @@ msgstr "Oyuncu Seç"
 #. dlc: base
 msgctxt "prompt.confirmation.challengerestart"
 msgid "Are you sure you want to lose all progress in this challenge and restart it?"
-msgstr ""
+msgstr "Bu meydan okumadaki tüm ilerlemenizi kaybedip yeniden başlatmak istediğinizden emin misiniz?"
 
 #. category: messages
 #. dlc: base
@@ -1620,7 +1620,7 @@ msgstr "Devam eden bir oyunu kaydettin. O oyuna devam etmek mi yoksa onu silip y
 #. dlc: base
 msgctxt "prompt.continuesaved.desc.tutorial"
 msgid "You have a saved tutorial game in progress. Would you like to continue that game or delete it and start a new one?"
-msgstr ""
+msgstr "Kaydedilmiş bir öğretici oyununuz devam ediyor. Bu oyuna devam etmek mi istersiniz, yoksa onu silip yenisine başlamak mı istersiniz?"
 
 #. category: messages
 #. dlc: base
@@ -1632,43 +1632,43 @@ msgstr "Oyuna Devam Et"
 #. dlc: base
 msgctxt "prompt.continuesaved.title.tutorial"
 msgid "Continue Tutorial Game"
-msgstr ""
+msgstr "Oyununa Devam Et"
 
 #. category: messages
 #. dlc: base
 msgctxt "prompt.controllersupport.enable"
 msgid "Enable Controller Support?"
-msgstr "コントローラーサポートを有効にしますか？"
+msgstr "Kontrol cihazı desteğini etkinleştirmek istiyor musunuz?"
 
 #. category: messages
 #. dlc: base
 msgctxt "prompt.dailychallenge.confirmresign"
 msgid "Resigning a game counts towards one of your three allowed attempts for a top score. You will not receive a score for this game. Are you sure you want to resign?"
-msgstr ""
+msgstr "Oyundan çekilmek, en yüksek skor için izin verilen üç denemenizden birine sayılır. Bu oyun için herhangi bir skor alamayacaksınız. Gerçekten oyundan çekilmek istiyor musunuz?"
 
 #. category: messages
 #. dlc: base
 msgctxt "prompt.dailychallenge.continuegame.body"
 msgid "Continue saved game or start a new attempt?"
-msgstr ""
+msgstr "Kayıtlı oyuna devam etmek mi yoksa yeni bir denemeye başlamak mı istiyorsunuz?"
 
 #. category: messages
 #. dlc: base
 msgctxt "prompt.dailychallenge.timeremaining.long"
 msgid "Time Remaining: {0:%d}d, {0:%h}h, {0:%m}m"
-msgstr ""
+msgstr "Geriye Kalan Süre: {0:%d}g, {0:%h}s, {0:%m}dk"
 
 #. category: messages
 #. dlc: base
 msgctxt "prompt.dailychallenge.timeremaining.short"
 msgid "Time Remaining: {0:%s}s"
-msgstr ""
+msgstr "Geriye Kalan Süre: {0:%s}s"
 
 #. category: messages
 #. dlc: base
 msgctxt "prompt.date"
 msgid "Date"
-msgstr ""
+msgstr "Tarih"
 
 #. category: messages
 #. dlc: base
@@ -1710,25 +1710,25 @@ msgstr ""
 #. dlc: base
 msgctxt "prompt.friend.gameinvite.declined"
 msgid "{0} declined your game invite."
-msgstr ""
+msgstr "{0} oyun davetini reddetti."
 
 #. category: messages
 #. dlc: base
 msgctxt "prompt.friend.gameinvite.failed"
 msgid "Your game invite to {0} failed."
-msgstr ""
+msgstr "{0}'a gönderdiğin oyun daveti başarısız oldu."
 
 #. category: messages
 #. dlc: base
 msgctxt "prompt.friend.gameinvite.header"
 msgid "Game Invite"
-msgstr ""
+msgstr "Oyun Daveti"
 
 #. category: messages
 #. dlc: base
 msgctxt "prompt.friend.gameinvite.recieved"
 msgid "You received an invitation to a game from {0}! Would you like to join?"
-msgstr ""
+msgstr "{0}'dan bir oyun daveti aldın! Katılmak ister misin?"
 
 #. category: messages
 #. dlc: base
@@ -1740,37 +1740,37 @@ msgstr "veya"
 #. dlc: base
 msgctxt "prompt.hotkeys.command"
 msgid "Command"
-msgstr ""
+msgstr "Komut"
 
 #. category: messages
 #. dlc: base
 msgctxt "prompt.hotkeys.hotkey"
 msgid "Hotkey"
-msgstr ""
+msgstr "Kısayol Tuşu"
 
 #. category: messages
 #. dlc: base
 msgctxt "prompt.leaderboard.bronzerank.label"
 msgid "Bronze"
-msgstr ""
+msgstr "Bronz"
 
 #. category: messages
 #. dlc: base
 msgctxt "prompt.leaderboard.finish.label"
 msgid "Finish"
-msgstr ""
+msgstr "Bitir"
 
 #. category: messages
 #. dlc: base
 msgctxt "prompt.leaderboard.goldrank.label"
 msgid "Gold"
-msgstr ""
+msgstr "Altın"
 
 #. category: messages
 #. dlc: base
 msgctxt "prompt.leaderboard.platinumrank.label"
 msgid "Platinum"
-msgstr ""
+msgstr "Platin"
 
 #. category: messages
 #. dlc: base
@@ -1962,7 +1962,7 @@ msgstr "İstemci Sürümü:"
 #. dlc: base
 msgctxt "settings.controllermap"
 msgid "Controller Map"
-msgstr "支配者マップ"
+msgstr "Kumanda eşlemesi"
 
 #. category: ui
 #. dlc: base
@@ -1974,7 +1974,7 @@ msgstr "Giriş Cihazları"
 #. dlc: base
 msgctxt "settings.disablewarnings"
 msgid "Disable Warnings"
-msgstr ""
+msgstr "Uyarıları Devre Dışı Bırak"
 
 #. category: ui
 #. dlc: base
@@ -1986,7 +1986,7 @@ msgstr "SKLA"
 #. dlc: base
 msgctxt "settings.faq"
 msgid "FAQ"
-msgstr ""
+msgstr "SSS"
 
 #. category: ui
 #. dlc: base
@@ -2046,7 +2046,7 @@ msgstr ""
 #. dlc: base
 msgctxt "settings.gameplay.animationspeed.label"
 msgid "Animation Speed"
-msgstr ""
+msgstr "Animasyon Hızı"
 
 #. category: ui
 #. dlc: base
@@ -2064,7 +2064,7 @@ msgstr "Genel"
 #. dlc: base
 msgctxt "settings.hotkeys"
 msgid "Hotkeys"
-msgstr ""
+msgstr "Kısayollar"
 
 #. category: ui
 #. dlc: base
@@ -2142,7 +2142,7 @@ msgstr "Ayarlar"
 #. dlc: base
 msgctxt "settings.toggle.warnings"
 msgid "Gameplay Warnings"
-msgstr ""
+msgstr "Oynanış Uyarıları"
 
 #. category: ui
 #. dlc: base
@@ -2166,31 +2166,31 @@ msgstr "Video"
 #. dlc: base
 msgctxt "shop.error"
 msgid "Shop failed to load. Please check your connection and try again later."
-msgstr ""
+msgstr "Dükkan yüklenemedi. Lütfen bağlantınızı kontrol edin ve daha sonra tekrar deneyin."
 
 #. category: ui
 #. dlc: base
 msgctxt "shop.expansions"
 msgid "Expansions"
-msgstr ""
+msgstr "Genişletmeler"
 
 #. category: ui
 #. dlc: base
 msgctxt "shop.featured"
 msgid "Featured"
-msgstr ""
+msgstr "Öne Çıkanlar"
 
 #. category: ui
 #. dlc: base
 msgctxt "shop.noitems"
 msgid "Items coming soon!"
-msgstr ""
+msgstr "Yakında gelecek ürünler!"
 
 #. category: ui
 #. dlc: base
 msgctxt "shop.offline.title"
 msgid "Shop Unavailable"
-msgstr ""
+msgstr "Dükkan Mevcut Değil"
 
 #. category: ui
 #. dlc: base
@@ -2232,7 +2232,7 @@ msgstr "Tek Kişilik Oyun"
 #. dlc: base
 msgctxt "solooptions.vsai"
 msgid "Vs AI"
-msgstr ""
+msgstr "Yapay Zekaya Karşı"
 
 #. category: ui
 #. dlc: base
@@ -2244,13 +2244,13 @@ msgstr "Bir hata oluştu. Lütfen internet bağlantını kontrol edip tekrar den
 #. dlc: base
 msgctxt "tooltip.challengefriend"
 msgid "Challenge your friend to a match."
-msgstr ""
+msgstr "Dostunuzu bir maça davet edin."
 
 #. category: terms
 #. dlc: base
 msgctxt "tooltip.observe"
 msgid "Observe"
-msgstr ""
+msgstr "Gözlemle"
 
 #. category: terms
 #. dlc: base
@@ -2262,19 +2262,19 @@ msgstr "Abrir bate-papo"
 #. dlc: base
 msgctxt "tooltip.privategame"
 msgid "Password Required"
-msgstr ""
+msgstr "Şifre Gerekli"
 
 #. category: terms
 #. dlc: base
 msgctxt "tooltip.removeobservers"
 msgid "Remove Your Observers"
-msgstr ""
+msgstr "Gözlemcilerinizi Kaldırın"
 
 #. category: terms
 #. dlc: base
 msgctxt "tooltip.totalObservers"
 msgid "({0}) Total Observers"
-msgstr ""
+msgstr "({0}) Toplam Gözlemci"
 
 #. category: tutorial
 #. dlc: base
@@ -2286,37 +2286,37 @@ msgstr "Gelişmiş Eğitimler"
 #. dlc: base
 msgctxt "uiscale.checkboxlabel.large"
 msgid "<size=120%>Large</size><br>For small devices with landscape or widescreen formats where legibility may be an issue"
-msgstr ""
+msgstr "<size=120%>Büyük</size><br>Okunabilirliğin sorun olabileceği yatay veya geniş ekranlı küçük cihazlar için"
 
 #. category: ui
 #. dlc: base
 msgctxt "uiscale.checkboxlabel.medium"
 msgid "<size=120%>Medium</size><br>For tablets and monitors that have a square format."
-msgstr ""
+msgstr "<size=120%>Orta</size><br>Kare formatta olan tabletler ve monitörler için."
 
 #. category: ui
 #. dlc: base
 msgctxt "uiscale.checkboxlabel.small"
 msgid "<size=120%>Small</size><br>For large displays with a landscape or widescreen format."
-msgstr ""
+msgstr "<size=120%>Küçük</size><br>Yatay veya geniş ekranlı büyük ekranlar için."
 
 #. category: ui
 #. dlc: base
 msgctxt "uiscale.header"
 msgid "Select the UI scale that best suits your device."
-msgstr ""
+msgstr "Cihazınıza en uygun kullanıcı arayüzü ölçeğini seçin."
 
 #. category: ui
 #. dlc: base
 msgctxt "uiscale.subheader"
 msgid "This option can be changed later in the Video section of the settings menu."
-msgstr ""
+msgstr "Bu seçenek daha sonra ayarlar menüsünün Video bölümünden değiştirilebilir."
 
 #. category: ui
 #. dlc: base
 msgctxt "waitingforplayer.pendingfriend"
 msgid "Waiting on {0} to join"
-msgstr ""
+msgstr "{0}'ın katılmasını bekleniyor"
 
 #. category: ui
 #. dlc: base
@@ -2328,13 +2328,13 @@ msgstr "Yapay Zeka Zorluk Seviyesi: {0}"
 #. dlc: base
 msgctxt "waitingforplayers.joinconfirmation"
 msgid "Game Joined! Use the back button to leave this screen and be notified when your game begins!"
-msgstr ""
+msgstr "Oyuna Katıldınız! Bu ekrandan çıkmak ve oyununuz başladığında bilgilendirilmek için geri düğmesini kullanın!"
 
 #. category: ui
 #. dlc: base
 msgctxt "waitingforplayers.password.label"
 msgid "Password protected"
-msgstr ""
+msgstr "Şifreyle korunan"
 
 #. category: ui
 #. dlc: base
@@ -2346,7 +2346,7 @@ msgstr "Sınırı değiştir: {0}"
 #. dlc: base
 msgctxt "prompt.playerstats.playerstats.tabheader"
 msgid "Statistics"
-msgstr ""
+msgstr "İstatistikler"
 
 #. category: messages
 #. dlc: base
@@ -15144,7 +15144,7 @@ msgstr "Keşiş Hataları"
 #. dlc: base
 msgctxt "prompt.draw.from.discard"
 msgid "Take a card from the discards."
-msgstr ""
+msgstr "Atık desteden bir kart al."
 
 #. category: messages
 #. dlc: base
@@ -15264,7 +15264,7 @@ msgstr "Rakip bir büyü hazırlıyor"
 #. dlc: base
 msgctxt "prompt.lamashtu.add.opponent"
 msgid "Opponents are adding monsters."
-msgstr ""
+msgstr "Rakipler canavar ekliyor."
 
 #. category: messages
 #. dlc: base
@@ -18264,7 +18264,7 @@ msgstr "Munchkin'de belanı aramaya devam et. Ne de olsa sonuçta hepimiz kızar
 #. dlc: base
 msgctxt "marketing.15"
 msgid "Kill the monsters & grab the loot in the classic card game!"
-msgstr ""
+msgstr "Klasik kart oyununda canavarları öldür ve ganimetleri kap!"
 
 #. category: ui
 #. dlc: clericalerrors
@@ -18421,3 +18421,4 @@ msgstr "Mücadeleler ve Başarılar"
 msgctxt "marketing.pathfinder.6"
 msgid "10 new Challenges, including the new Draft Challenge!<br>18 new Achievements!<br>12 new Avatars!"
 msgstr "Yeni, El Oluşturma Mücadelesi de dâhil olmak üzere 10 yeni Mücadele!<br>18 yeni Başarı!<br>12 yeni Avatar!"
+

@@ -50,6 +50,10 @@ po/
 - Ключ строки — `msgctxt` (стабильный), английский оригинал — `msgid`.
 - В релиз едет только `key=translation` (компилятор PO → таблица); английский
   `msgid` в релизные данные не попадает.
+- Экранирование таблицы: перенос строки — литеральные `\n` (в PO `\\n`),
+  таб — настоящий TAB (в PO `\t`), кавычка — `"` (в PO `\"`). Секундарное
+  экранирование (`\\\\n`, `\\t`, `\\\"`) — дефект: его ловит `po-qa` (класс
+  `escape`) и чинит `npm run po:normalize-escapes` (`--check` для гейта).
 - Батчи — временные файлы по 200–600 строк. Язык живёт в своей папке, чтобы
   merge не смешал ru и be.
 
@@ -63,6 +67,10 @@ cargo run -q -p mlx-cli -- po-qa po/template.pot po/ru.po --allowlist tests/fixt
 node tools/po/split_batches.mjs --pot po/template.pot --lang be
 cargo run -q -p mlx-cli -- po-qa po/template.pot tmp/batches/be/be_ui.po --present-only
 node tools/po/merge_batches.mjs --base po/be.po
+
+# Проверить/нормализовать экранирование в po/*.po (атомарно)
+npm run po:normalize-escapes -- --check
+npm run po:normalize-escapes
 
 # Скомпилировать таблицы для игры (артефакт сборки, в git не лежит)
 npm run build:lang                 # -> dist/languages/<lang>.txt

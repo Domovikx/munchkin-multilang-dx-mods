@@ -642,7 +642,7 @@ msgstr "Te has desconectado de la partida en línea. Comprueba tu conexión a in
 #. dlc: base
 msgctxt "disconnect.idleTimeout"
 msgid "You were disconnected due to inactivity. Players who go three action windows without responding will be removed from the game and replaced with an AI."
-msgstr ""
+msgstr "Fuiste desconectado por inactividad. Los jugadores que pasen tres ventanas de acción sin responder serán eliminados del juego y reemplazados por una IA."
 
 #. category: ui
 #. dlc: base
@@ -1332,7 +1332,7 @@ msgstr "Parece que es tu turno en una partida. ¿Quieres ir a esa partida ahora?
 #. dlc: base
 msgctxt "multiplayer.yourTurn.2"
 msgid "It's your turn to play!"
-msgstr ""
+msgstr "¡Es tu turno de jugar!"
 
 #. category: ui
 #. dlc: base
@@ -1512,7 +1512,7 @@ msgstr "Ya estás esperando en otra sala de juego asíncrona."
 #. dlc: base
 msgctxt "playonline.error.cannotjoingame"
 msgid "You are already waiting on another game to start."
-msgstr ""
+msgstr "Ya estás esperando a que comience otra partida."
 
 #. category: ui
 #. dlc: base
@@ -1572,7 +1572,7 @@ msgstr "Cerrado"
 #. dlc: base
 msgctxt "playonline.waitingplayer.label"
 msgid "<color=#858585>Waiting for player</color>"
-msgstr ""
+msgstr "<color=#858585>Esperando jugador</color>"
 
 #. category: ui
 #. dlc: base
@@ -1674,19 +1674,19 @@ msgstr "Fecha"
 #. dlc: base
 msgctxt "prompt.devices.devicename"
 msgid "Device"
-msgstr ""
+msgstr "Dispositivo"
 
 #. category: messages
 #. dlc: base
 msgctxt "prompt.devices.disable.confirm"
 msgid "Are you sure you want to disable all input from {0}?"
-msgstr ""
+msgstr "¿Estás seguro de que quieres desactivar toda la entrada desde {0}?"
 
 #. category: messages
 #. dlc: base
 msgctxt "prompt.devices.status"
 msgid "Enabled"
-msgstr ""
+msgstr "Habilitado"
 
 #. category: messages
 #. dlc: base
@@ -1716,7 +1716,7 @@ msgstr "{0} ha rechazado tu invitación, así que tu partida ha dejado de estar 
 #. dlc: base
 msgctxt "prompt.friend.gameinvite.failed"
 msgid "Your game invite to {0} failed."
-msgstr ""
+msgstr "Tu invitación al juego para {0} falló."
 
 #. category: messages
 #. dlc: base
@@ -1968,7 +1968,7 @@ msgstr "Configuración de botones"
 #. dlc: base
 msgctxt "settings.devices"
 msgid "Input Devices"
-msgstr ""
+msgstr "Dispositivos de entrada"
 
 #. category: ui
 #. dlc: base
@@ -2346,7 +2346,7 @@ msgstr "Límite de tiempo del turno: {0}"
 #. dlc: base
 msgctxt "prompt.playerstats.playerstats.tabheader"
 msgid "Statistics"
-msgstr ""
+msgstr "Estadísticas"
 
 #. category: messages
 #. dlc: base
@@ -15144,7 +15144,7 @@ msgstr "Pifias Clericales"
 #. dlc: base
 msgctxt "prompt.draw.from.discard"
 msgid "Take a card from the discards."
-msgstr ""
+msgstr "Toma una carta de los descartes."
 
 #. category: messages
 #. dlc: base
@@ -15264,7 +15264,7 @@ msgstr "El oponente está preparando un hechizo."
 #. dlc: base
 msgctxt "prompt.lamashtu.add.opponent"
 msgid "Opponents are adding monsters."
-msgstr ""
+msgstr "¡Los oponentes están añadiendo monstruos!"
 
 #. category: messages
 #. dlc: base
@@ -18264,7 +18264,7 @@ msgstr "Es hora de buscar problemas en Munchkin. Porque, al fin y al cabo, a tod
 #. dlc: base
 msgctxt "marketing.15"
 msgid "Kill the monsters & grab the loot in the classic card game!"
-msgstr ""
+msgstr "¡Mata a los monstruos y agarra el botín en este clásico juego de cartas!"
 
 #. category: ui
 #. dlc: clericalerrors
@@ -18421,4 +18421,3 @@ msgstr "Desafíos y logros"
 msgctxt "marketing.pathfinder.6"
 msgid "10 new Challenges, including the new Draft Challenge!<br>18 new Achievements!<br>12 new Avatars!"
 msgstr "¡10 nuevos desafíos, incluyendo el nuevo desafío de reclutamiento!<br>¡18 nuevos logros!<br>¡12 nuevos avatares!"
-

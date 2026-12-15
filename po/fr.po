@@ -1674,19 +1674,19 @@ msgstr "Date"
 #. dlc: base
 msgctxt "prompt.devices.devicename"
 msgid "Device"
-msgstr ""
+msgstr "Disque"
 
 #. category: messages
 #. dlc: base
 msgctxt "prompt.devices.disable.confirm"
 msgid "Are you sure you want to disable all input from {0}?"
-msgstr ""
+msgstr "Etes-vous sûr de vouloir désactiver toutes les entrées en provenance de {0} ?"
 
 #. category: messages
 #. dlc: base
 msgctxt "prompt.devices.status"
 msgid "Enabled"
-msgstr ""
+msgstr "Activé"
 
 #. category: messages
 #. dlc: base
@@ -1716,7 +1716,7 @@ msgstr "{0} a décliné votre invitation à jouer, retirant ainsi votre partie d
 #. dlc: base
 msgctxt "prompt.friend.gameinvite.failed"
 msgid "Your game invite to {0} failed."
-msgstr ""
+msgstr "Votre invitation à jouer avec {0} a échoué."
 
 #. category: messages
 #. dlc: base
@@ -1968,7 +1968,7 @@ msgstr "Commandes de la manette"
 #. dlc: base
 msgctxt "settings.devices"
 msgid "Input Devices"
-msgstr ""
+msgstr "Discs d'entrée"
 
 #. category: ui
 #. dlc: base
@@ -2346,13 +2346,13 @@ msgstr "Durée maximale des tours : {0}"
 #. dlc: base
 msgctxt "prompt.playerstats.playerstats.tabheader"
 msgid "Statistics"
-msgstr ""
+msgstr "Statistiques"
 
 #. category: messages
 #. dlc: base
 msgctxt "prompt.playerstats.gamehistory.tabheader"
 msgid "Game History"
-msgstr ""
+msgstr "Historique des parties"
 
 #. category: messages
 #. dlc: base
@@ -2364,13 +2364,13 @@ msgstr ""
 #. dlc: base
 msgctxt "prompt.playerstats.finish"
 msgid "Finish"
-msgstr ""
+msgstr "Fini"
 
 #. category: messages
 #. dlc: base
 msgctxt "prompt.playerstats.opponents"
 msgid "Opponents"
-msgstr ""
+msgstr "Opposants"
 
 #. category: ui
 #. dlc: base
@@ -9864,7 +9864,7 @@ msgstr "Choisissez un objet avec le meilleur bonus à voler."
 #. dlc: clericalerrors
 msgctxt "kin.ce.door.freudianslippers.choose"
 msgid "Choose a sex to become."
-msgstr ""
+msgstr "Choisissez un sexe pour devenir."
 
 #. category: messages
 #. dlc: clericalerrors
@@ -10038,7 +10038,7 @@ msgstr "Inutilisable par les Assassins des Mantes rouges"
 #. dlc: base
 msgctxt "kin.item.requirements.notfactionduringtimerange.pathfinder"
 msgid "Unusable by Pathfinders."
-msgstr ""
+msgstr "Impossible à utiliser par les Exploreurs."
 
 #. category: messages
 #. dlc: base
@@ -13308,7 +13308,7 @@ msgstr "Volez une carte."
 #. dlc: base
 msgctxt "kin.base.door.hippogriff.steal.opponent"
 msgid "Waiting for players to determine choices for Bad Stuff."
-msgstr ""
+msgstr "En attente que les joueurs déterminent leurs choix pour les Mauvaises Choses."
 
 #. category: messages
 #. dlc: base
@@ -13842,7 +13842,7 @@ msgstr "Choisissez un monstre à transformer en perroquet."
 #. dlc: base
 msgctxt "kin.core.play.killhireling"
 msgid "Choose the Hireling to kill"
-msgstr ""
+msgstr "Choisissez le Mercenaire à tuer"
 
 #. category: messages
 #. dlc: base
@@ -13962,7 +13962,7 @@ msgstr "Lancez un dé et perdez autant d'objets ou de cartes dans votre main. À
 #. dlc: base
 msgctxt "kin.base.door.hireling.item"
 msgid "Choose an Item for the Hireling to carry"
-msgstr ""
+msgstr "Choisissez un Objet que le Mercenaire portera"
 
 #. category: messages
 #. dlc: base
@@ -14514,7 +14514,7 @@ msgstr "+{0} en force grâce au jet de dé !"
 #. dlc: base
 msgctxt "kin.core.play.wandofdousing.pickcard.opponent"
 msgid "Opponent is choosing a card to draw with Wand of Dowsing."
-msgstr ""
+msgstr "L’adversaire choisit une carte à piocher avec la Baguette de Divination."
 
 #. category: messages
 #. dlc: base
@@ -15144,7 +15144,7 @@ msgstr "Clerc et (pas) net"
 #. dlc: base
 msgctxt "prompt.draw.from.discard"
 msgid "Take a card from the discards."
-msgstr ""
+msgstr "Prenez une carte dans les défausses."
 
 #. category: messages
 #. dlc: base
@@ -15264,7 +15264,7 @@ msgstr "L'adversaire prépare un sortilège"
 #. dlc: base
 msgctxt "prompt.lamashtu.add.opponent"
 msgid "Opponents are adding monsters."
-msgstr ""
+msgstr "Les adversaires ajoutent des monstres."
 
 #. category: messages
 #. dlc: base
@@ -18264,7 +18264,7 @@ msgstr "Allez chercher la bagarre dans Munchkin. Après tout, on finira tous rô
 #. dlc: base
 msgctxt "marketing.15"
 msgid "Kill the monsters & grab the loot in the classic card game!"
-msgstr ""
+msgstr "Tuez les monstres & récupérez le butin comme dans le jeu de cartes classique !"
 
 #. category: ui
 #. dlc: clericalerrors
@@ -18421,3 +18421,4 @@ msgstr "Défis et succès"
 msgctxt "marketing.pathfinder.6"
 msgid "10 new Challenges, including the new Draft Challenge!<br>18 new Achievements!<br>12 new Avatars!"
 msgstr "10 nouveaux défis, y compris le nouveau défi Sélection !<br>18 nouveaux succès !<br>12 nouveaux avatars !"
+
