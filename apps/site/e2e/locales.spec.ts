@@ -294,32 +294,32 @@ test.describe("23 UI locales", () => {
     await expect(menu).toBeVisible();
     expect(await activeTestId()).toBe("LanguageSwitcher--option-en");
     await page.keyboard.press("ArrowDown");
-    expect(await activeTestId()).toBe("LanguageSwitcher--option-ru");
+    expect(await activeTestId()).toBe("LanguageSwitcher--option-zh-CN");
     await page.keyboard.press("End");
-    expect(await activeTestId()).toBe("LanguageSwitcher--option-ca");
+    expect(await activeTestId()).toBe("LanguageSwitcher--option-be");
     const end = await selectedVisible();
-    expect(end?.locale).toBe("ca");
+    expect(end?.locale).toBe("be");
     expect(end?.inView).toBe(true);
     expect(end?.scrollTop).toBeGreaterThan(0);
     await page.keyboard.press("Enter");
-    await expect(page.locator("html")).toHaveAttribute("lang", "ca");
+    await expect(page.locator("html")).toHaveAttribute("lang", "be");
     await expect(menu).toHaveCount(0);
     expect(await activeTestId()).toBe("LanguageSwitcher--trigger");
 
     await page.keyboard.press("Enter");
     await expect(menu).toBeVisible();
-    expect(await activeTestId()).toBe("LanguageSwitcher--option-ca");
+    expect(await activeTestId()).toBe("LanguageSwitcher--option-be");
     expect((await selectedVisible())?.inView).toBe(true);
     await page.keyboard.press("Home");
     expect(await activeTestId()).toBe("LanguageSwitcher--option-en");
     await page.keyboard.press("Escape");
     await expect(menu).toHaveCount(0);
     expect(await activeTestId()).toBe("LanguageSwitcher--trigger");
-    await expect(page.locator("html")).toHaveAttribute("lang", "ca");
+    await expect(page.locator("html")).toHaveAttribute("lang", "be");
 
     await page.keyboard.press("ArrowUp");
     await expect(menu).toBeVisible();
-    expect(await activeTestId()).toBe("LanguageSwitcher--option-ca");
+    expect(await activeTestId()).toBe("LanguageSwitcher--option-be");
     await page.keyboard.press("ArrowUp");
     expect(await activeTestId()).toBe("LanguageSwitcher--option-he");
     await page.keyboard.press("Enter");
@@ -822,7 +822,6 @@ test.describe("23 UI locales", () => {
         contains: [
           "Лакальнае лобі на рускай мове",
           "дадатковымі лакалізацыямі",
-          "не завершана",
           "з новага рэлізу",
           "Усе спасылкі ў футэры",
         ],

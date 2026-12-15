@@ -19,11 +19,10 @@ test.describe("manager install/update/verify/uninstall flows (mock)", () => {
     );
     await expect(page.getByTestId("ActionPanel--play")).toHaveCount(0);
 
-    // Default translation language is the first manifest language (ru).
-    await expect(page.getByTestId("LanguageGrid--option-ru")).toHaveAttribute(
-      "aria-checked",
-      "true",
-    );
+    // Default translation language is the top-demand manifest language (zh-CN).
+    await expect(
+      page.getByTestId("LanguageGrid--option-zh-CN"),
+    ).toHaveAttribute("aria-checked", "true");
     await page.getByTestId("ActionPanel--primary").click();
     await expect(page.getByTestId("ProgressPanel")).toBeVisible();
     await expect(page.getByTestId("GameCard--mod-status")).toHaveText(
@@ -36,7 +35,7 @@ test.describe("manager install/update/verify/uninstall flows (mock)", () => {
       "v2026.12.15-1430",
     );
     await expect(page.getByTestId("GameCard--active-language")).toHaveText(
-      "ru",
+      "zh-CN",
     );
     await expect(page.getByTestId("ActionPanel--play")).toBeVisible();
     await expect(page.getByTestId("LogPanel")).toContainText(

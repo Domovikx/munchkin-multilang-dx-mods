@@ -41,6 +41,7 @@ export const styles = stylex.create({
   stepTop: {
     display: "flex",
     alignItems: "center",
+    justifyContent: "space-between",
     gap: spacing.md,
   },
   stepIcon: {
@@ -57,11 +58,12 @@ export const styles = stylex.create({
     flexShrink: 0,
   },
   stepNumber: {
-    fontFamily: "var(--site-font-ui, sans-serif)",
-    fontSize: fontSizes.xs,
-    letterSpacing: "0.12em",
-    textTransform: "uppercase",
-    color: colors.textSubtle,
+    fontFamily: "var(--site-font-title, serif)",
+    fontSize: fontSizes.xxl,
+    lineHeight: 1,
+    letterSpacing: "0.04em",
+    color: colors.accentText,
+    fontVariantNumeric: "tabular-nums",
   },
   stepTitle: {
     margin: 0,
@@ -80,9 +82,12 @@ export const styles = stylex.create({
   },
   advantages: {
     display: "grid",
-    gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))",
+    gridTemplateColumns: "minmax(0, 1fr)",
     gap: spacing.lg,
     marginTop: spacing.xxl,
+    "@media (min-width: 760px)": {
+      gridTemplateColumns: "repeat(2, minmax(0, 1fr))",
+    },
   },
   advantage: {
     display: "flex",

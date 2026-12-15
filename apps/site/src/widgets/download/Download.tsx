@@ -48,11 +48,6 @@ export function Download() {
                 </div>
                 <ul {...stylex.props(styles.metaList)}>
                   <li>
-                    {t("Version {version}", {
-                      version: release.manager.version,
-                    })}
-                  </li>
-                  <li>
                     {t("Released {date}", {
                       date: formatDate(locale, release.date),
                     })}
@@ -64,6 +59,26 @@ export function Download() {
                       })}
                     </li>
                   ) : null}
+                </ul>
+                <ul {...stylex.props(styles.featureList)}>
+                  <li {...stylex.props(styles.featureItem)}>
+                    <span
+                      aria-hidden="true"
+                      {...stylex.props(styles.featureIcon)}
+                    >
+                      <Icon name="shield" size={16} />
+                    </span>
+                    {t("Game files stay untouched")}
+                  </li>
+                  <li {...stylex.props(styles.featureItem)}>
+                    <span
+                      aria-hidden="true"
+                      {...stylex.props(styles.featureIcon)}
+                    >
+                      <Icon name="refresh" size={16} />
+                    </span>
+                    {t("Survives game updates")}
+                  </li>
                 </ul>
                 <div {...stylex.props(styles.cardActions)}>
                   <LinkButton

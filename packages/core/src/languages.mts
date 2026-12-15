@@ -237,8 +237,9 @@ export function targetLanguages(): readonly LanguageInfo[] {
  * coverage come from `LANGUAGES`; this table adds planning facts only, so the
  * landing page and the installer can render one list without duplicating data.
  *
- * `steamShare` — Steam Hardware Survey, October 2026 (percent).
- * `priority` — work order (1 = next); 0 = not in the translation queue.
+ * `steamShare` — Steam Hardware Survey, November 2026 (percent), the public
+ * demand proxy used for ordering language lists. `priority` — work order
+ * (1 = next); 0 = not in the translation queue.
  */
 export type LanguageStage =
   "base" | "official" | "released" | "in-progress" | "planned";
@@ -265,7 +266,7 @@ export interface LanguageRoadmapEntry {
 export const LANGUAGE_ROADMAP: readonly LanguageRoadmapEntry[] = [
   {
     code: "en",
-    steamShare: 39.04,
+    steamShare: 39.5,
     stage: "base",
     priority: 0,
     gameTable: true,
@@ -277,7 +278,7 @@ export const LANGUAGE_ROADMAP: readonly LanguageRoadmapEntry[] = [
   },
   {
     code: "zh-CN",
-    steamShare: 22.0,
+    steamShare: 21.9,
     stage: "planned",
     priority: 7,
     gameTable: true,
@@ -289,7 +290,7 @@ export const LANGUAGE_ROADMAP: readonly LanguageRoadmapEntry[] = [
   },
   {
     code: "ru",
-    steamShare: 10.14,
+    steamShare: 10.22,
     stage: "released",
     priority: 1,
     gameTable: true,
@@ -301,7 +302,7 @@ export const LANGUAGE_ROADMAP: readonly LanguageRoadmapEntry[] = [
   },
   {
     code: "es",
-    steamShare: 5.72,
+    steamShare: 4.68,
     stage: "official",
     priority: 0,
     gameTable: true,
@@ -313,7 +314,7 @@ export const LANGUAGE_ROADMAP: readonly LanguageRoadmapEntry[] = [
   },
   {
     code: "pt",
-    steamShare: 4.65,
+    steamShare: 0.37,
     stage: "planned",
     priority: 10,
     gameTable: true,
@@ -337,7 +338,7 @@ export const LANGUAGE_ROADMAP: readonly LanguageRoadmapEntry[] = [
   },
   {
     code: "ja",
-    steamShare: 2.47,
+    steamShare: 2.27,
     stage: "planned",
     priority: 6,
     gameTable: true,
@@ -349,7 +350,7 @@ export const LANGUAGE_ROADMAP: readonly LanguageRoadmapEntry[] = [
   },
   {
     code: "fr",
-    steamShare: 2.41,
+    steamShare: 2.44,
     stage: "official",
     priority: 0,
     gameTable: true,
@@ -361,7 +362,7 @@ export const LANGUAGE_ROADMAP: readonly LanguageRoadmapEntry[] = [
   },
   {
     code: "pl",
-    steamShare: 1.73,
+    steamShare: 1.78,
     stage: "planned",
     priority: 3,
     gameTable: true,
@@ -373,7 +374,7 @@ export const LANGUAGE_ROADMAP: readonly LanguageRoadmapEntry[] = [
   },
   {
     code: "tr",
-    steamShare: 1.5,
+    steamShare: 1.28,
     stage: "official",
     priority: 0,
     gameTable: true,
@@ -385,7 +386,7 @@ export const LANGUAGE_ROADMAP: readonly LanguageRoadmapEntry[] = [
   },
   {
     code: "ko",
-    steamShare: 1.36,
+    steamShare: 1.3,
     stage: "planned",
     priority: 9,
     gameTable: true,
@@ -397,7 +398,7 @@ export const LANGUAGE_ROADMAP: readonly LanguageRoadmapEntry[] = [
   },
   {
     code: "zh-TW",
-    steamShare: 1.3,
+    steamShare: 1.27,
     stage: "planned",
     priority: 11,
     gameTable: true,
@@ -409,7 +410,7 @@ export const LANGUAGE_ROADMAP: readonly LanguageRoadmapEntry[] = [
   },
   {
     code: "it",
-    steamShare: 0.64,
+    steamShare: 0.66,
     stage: "planned",
     priority: 4,
     gameTable: true,
@@ -421,7 +422,7 @@ export const LANGUAGE_ROADMAP: readonly LanguageRoadmapEntry[] = [
   },
   {
     code: "uk",
-    steamShare: 0.4,
+    steamShare: 0.77,
     stage: "planned",
     priority: 8,
     gameTable: true,
@@ -433,7 +434,7 @@ export const LANGUAGE_ROADMAP: readonly LanguageRoadmapEntry[] = [
   },
   {
     code: "cs",
-    steamShare: 0.3,
+    steamShare: 0.59,
     stage: "planned",
     priority: 5,
     gameTable: true,
@@ -625,7 +626,35 @@ export interface LanguageRegistryEntry {
   readonly fan: boolean;
 }
 
-export const LANGUAGE_REGISTRY: readonly LanguageRegistryEntry[] = [
+/**
+ * Steam Hardware Survey shares for candidate languages that are still served
+ * by a different game locale (pt-BR uses the Portuguese-Brazil row) or have
+ * no table/locale in the game yet. Null = below the survey's reporting cutoff.
+ */
+const CANDIDATE_STEAM_SHARE: Readonly<
+  Partial<Record<CandidateLanguageCode, number>>
+> = {
+  "pt-BR": 4.34,
+  nl: 0.26,
+  sv: 0.27,
+  da: 0.22,
+  fi: 0.15,
+};
+
+function registryDemand(
+  left: LanguageRegistryEntry,
+  right: LanguageRegistryEntry,
+): number {
+  const a = left.steamShare ?? -1;
+  const b = right.steamShare ?? -1;
+  if (a !== b) return b - a;
+  // Below the Steam survey threshold: keep the owner's fan language last.
+  if (left.code === "be") return 1;
+  if (right.code === "be") return -1;
+  return left.code.localeCompare(right.code);
+}
+
+const REGISTRY_UNSORTED: readonly LanguageRegistryEntry[] = [
   ...LANGUAGES.map((language): LanguageRegistryEntry => {
     const road = LANGUAGE_ROADMAP.find((entry) => entry.code === language.code);
     return {
@@ -652,7 +681,7 @@ export const LANGUAGE_REGISTRY: readonly LanguageRegistryEntry[] = [
     script: SCRIPT_BY_CODE[entry.code] ?? "latin",
     stage: "candidate",
     priority: 0,
-    steamShare: null,
+    steamShare: CANDIDATE_STEAM_SHARE[entry.code] ?? null,
     gameTable: false,
     localeAsset: false,
     needsLocale: true,
@@ -660,6 +689,16 @@ export const LANGUAGE_REGISTRY: readonly LanguageRegistryEntry[] = [
     fan: false,
   })),
 ];
+
+/**
+ * Both apps and the landing page list languages in Steam demand order:
+ * measured November 2026 survey share, then unmeasured candidates and the
+ * owner's Belarusian fan locale last. UI order is not the translation work
+ * queue — that is `workQueue()`.
+ */
+export const LANGUAGE_REGISTRY: readonly LanguageRegistryEntry[] = [
+  ...REGISTRY_UNSORTED,
+].sort(registryDemand);
 
 export function registryEntry(code: string): LanguageRegistryEntry | undefined {
   return LANGUAGE_REGISTRY.find((entry) => entry.code === code);

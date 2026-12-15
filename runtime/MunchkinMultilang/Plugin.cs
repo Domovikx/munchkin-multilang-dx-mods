@@ -53,7 +53,7 @@ public sealed class Plugin : BasePlugin
             "General",
             "AddExtraLocales",
             true,
-            "Append the project languages (ru, be, pl, it, cs, ja, zh-CN, uk, ko, pt, zh-TW) to the game's own language dropdown.");
+            "Append the project languages (zh-CN, ru, ja, pl, ko, zh-TW, uk, it, cs, pt, be) to the game's own language dropdown.");
         var customFont = Config.Bind(
             "Fonts",
             "CustomFont",

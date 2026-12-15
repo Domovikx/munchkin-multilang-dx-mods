@@ -17,14 +17,14 @@ export const styles = stylex.create({
   },
   grid: {
     display: "grid",
-    gridTemplateColumns: "repeat(auto-fill, minmax(232px, 1fr))",
-    gap: spacing.lg,
+    gridTemplateColumns: "repeat(auto-fill, minmax(220px, 1fr))",
+    gap: spacing.md,
   },
   card: {
     display: "flex",
     flexDirection: "column",
-    gap: spacing.md,
-    padding: spacing.xl,
+    gap: spacing.sm,
+    padding: spacing.lg,
     borderRadius: radii.lg,
     borderWidth: 1,
     borderStyle: "solid",
@@ -52,7 +52,7 @@ export const styles = stylex.create({
   nativeName: {
     margin: 0,
     fontFamily: "var(--site-font-body, serif)",
-    fontSize: fontSizes.xl,
+    fontSize: fontSizes.lg,
     fontWeight: fontWeights.semibold,
     lineHeight: lineHeights.snug,
     color: colors.text,
@@ -67,7 +67,7 @@ export const styles = stylex.create({
     color: colors.textMuted,
   },
   bar: {
-    height: "7px",
+    height: "6px",
     borderRadius: radii.pill,
     backgroundColor: colors.bgSunken,
     overflow: "hidden",

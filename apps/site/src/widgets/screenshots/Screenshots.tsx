@@ -25,7 +25,7 @@ export function Screenshots() {
           )}
         />
         <div data-testid={`${ROOT}--gallery`} {...stylex.props(styles.gallery)}>
-          {SITE_DATA.screenshots.map((shot, index) => {
+          {SITE_DATA.screenshots.map((shot) => {
             const altKey =
               SCREENSHOT_ALT_KEYS[shot.id] ?? "Main menu in Russian";
             const alt = t(altKey);
@@ -41,7 +41,6 @@ export function Screenshots() {
                   width={shot.width}
                   height={shot.height}
                   alt={alt}
-                  loading={index === 0 ? "eager" : "lazy"}
                   decoding="async"
                 />
                 <figcaption {...stylex.props(styles.caption)}>{alt}</figcaption>

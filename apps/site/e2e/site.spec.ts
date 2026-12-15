@@ -182,7 +182,10 @@ test.describe("landing shell", () => {
 
     const panelText = await page.getByTestId("Download--release").innerText();
     expect(panelText).toContain(release.tag);
-    expect(panelText).toContain(release.manager.version);
+    expect(panelText).toContain("Portable .exe");
+    expect(panelText).toContain(
+      formatFileSize("en", release.manager.size ?? 0),
+    );
     expect(panelText).toContain(formatFileSize("en", release.archive.size));
     expect(panelText).toContain(release.archive.sha256);
     await expect(page.getByTestId("Download--coming-soon")).toHaveCount(0);
@@ -257,6 +260,32 @@ test.describe("landing shell", () => {
       path: path.join(shotsDir, "site-zh-CN-768.png"),
       fullPage: true,
     });
+  });
+
+  test("language grid follows Steam demand order from the shared registry", async ({
+    page,
+  }) => {
+    await page.goto("/");
+    const codes = await page
+      .locator('[data-testid^="Languages--card-"]')
+      .evaluateAll((nodes) =>
+        nodes.map((node) =>
+          (node.getAttribute("data-testid") ?? "").replace(
+            "Languages--card-",
+            "",
+          ),
+        ),
+      );
+    expect(codes).toEqual(SITE_DATA.languages.map((entry) => entry.code));
+    expect(codes.slice(0, 6)).toEqual([
+      "en",
+      "zh-CN",
+      "ru",
+      "es",
+      "pt-BR",
+      "de",
+    ]);
+    expect(codes.at(-1)).toBe("be");
   });
 
   test("language matrix 360/768/1440 (ru, be, ja, zh-CN, ko, he, de, fr) without overflow", async ({

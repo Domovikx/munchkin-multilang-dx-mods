@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import {
   CANDIDATE_LANGUAGES,
   LANGUAGES,
+  LANGUAGE_REGISTRY,
   LANGUAGE_ROADMAP,
   formatPercent,
   landingLanguages,
@@ -48,7 +49,36 @@ describe("LANGUAGES", () => {
     const order = landingLanguages().map((language) => language.code);
     expect(order[0]).toBe("en");
     expect(order[1]).toBe("zh-CN");
+    expect(order.slice(0, 5)).toEqual(["en", "zh-CN", "ru", "es", "de"]);
     expect(order.at(-1)).toBe("be");
+  });
+
+  it("orders the shared registry by November 2026 Steam demand", () => {
+    expect(LANGUAGE_REGISTRY.map((entry) => entry.code)).toEqual([
+      "en",
+      "zh-CN",
+      "ru",
+      "es",
+      "pt-BR",
+      "de",
+      "fr",
+      "ja",
+      "pl",
+      "ko",
+      "tr",
+      "zh-TW",
+      "uk",
+      "it",
+      "cs",
+      "pt",
+      "sv",
+      "nl",
+      "da",
+      "fi",
+      "ca",
+      "he",
+      "be",
+    ]);
   });
 
   it("keeps Belarusian as a project language without a game slot", () => {

@@ -29,20 +29,21 @@ internal static class ExtraLocales
 {
     private sealed record ExtraLanguage(string Code, string Label, TextLocalization.Locale? Locale);
 
-    // Order follows LANGUAGE_ROADMAP in packages/core/src/languages.mts.
+    // Order follows LANGUAGE_REGISTRY (Steam demand, November 2026): the
+    // stock dropdown already has en/fr/de/es/tr, so only extras are listed.
     private static readonly ExtraLanguage[] Languages =
     {
+        new("zh-CN", "简体中文", TextLocalization.Locale.zh_CN),
         new("ru", "Русский", TextLocalization.Locale.ru_RU),
-        new("be", "Беларуская", null),
+        new("ja", "日本語", TextLocalization.Locale.ja_JP),
         new("pl", "Polski", TextLocalization.Locale.pl_PL),
+        new("ko", "한국어", TextLocalization.Locale.ko_KR),
+        new("zh-TW", "繁體中文", TextLocalization.Locale.zh_TW),
+        new("uk", "Українська", TextLocalization.Locale.uk_UA),
         new("it", "Italiano", TextLocalization.Locale.it_IT),
         new("cs", "Čeština", TextLocalization.Locale.cs_CZ),
-        new("ja", "日本語", TextLocalization.Locale.ja_JP),
-        new("zh-CN", "简体中文", TextLocalization.Locale.zh_CN),
-        new("uk", "Українська", TextLocalization.Locale.uk_UA),
-        new("ko", "한국어", TextLocalization.Locale.ko_KR),
         new("pt", "Português", TextLocalization.Locale.pt_PT),
-        new("zh-TW", "繁體中文", TextLocalization.Locale.zh_TW),
+        new("be", "Беларуская", null),
     };
 
     // Stock options in the game's order; flags match assets/flags/*.svg.

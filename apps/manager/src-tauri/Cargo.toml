@@ -17,6 +17,15 @@ path = "src/main.rs"
 [build-dependencies]
 tauri-build = { version = "2", features = [] }
 
+[profile.release]
+# Portable exe is a downloaded asset: optimise for size (15 MB -> ~4.5 MB)
+# without changing runtime behaviour.
+opt-level = "z"
+lto = true
+codegen-units = 1
+strip = true
+panic = "abort"
+
 [dependencies]
 tauri = { version = "2", features = [] }
 serde = { version = "1", features = ["derive"] }

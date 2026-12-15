@@ -32,7 +32,7 @@ test.describe("keyboard and focus behaviour", () => {
             ) ?? null,
         ),
       )
-      .toBe("ru");
+      .toBe("zh-CN");
     await page.keyboard.press("ArrowDown");
     await expect
       .poll(() =>
@@ -43,9 +43,9 @@ test.describe("keyboard and focus behaviour", () => {
             ) ?? null,
         ),
       )
-      .toBe("be");
+      .toBe("ru");
     await page.keyboard.press("Enter");
-    await expect(page.locator("html")).toHaveAttribute("lang", "be");
+    await expect(page.locator("html")).toHaveAttribute("lang", "ru");
     await expect(page.getByTestId("LanguageSwitcher--menu")).toHaveCount(0);
     await expect
       .poll(() =>
@@ -62,7 +62,7 @@ test.describe("keyboard and focus behaviour", () => {
     await expect(page.getByTestId("LanguageSwitcher--menu")).toBeVisible();
     await page.keyboard.press("Escape");
     await expect(page.getByTestId("LanguageSwitcher--menu")).toHaveCount(0);
-    await expect(page.locator("html")).toHaveAttribute("lang", "be");
+    await expect(page.locator("html")).toHaveAttribute("lang", "ru");
     await expect
       .poll(() =>
         page.evaluate(

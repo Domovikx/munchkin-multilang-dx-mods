@@ -76,8 +76,8 @@ describe("language selection flow", () => {
     const manifest = manifestWith(["ja", "ru", "de"]);
     expect(availableLanguages(manifest).map((entry) => entry.code)).toEqual([
       "ru",
-      "ja",
       "de",
+      "ja",
     ]);
     expect(availableLanguages(null)).toEqual([]);
     expect(isLanguageAvailable("ru", manifest)).toBe(true);
@@ -102,7 +102,7 @@ describe("language selection flow", () => {
       ),
     ).toBe("ru");
     expect(resolveSelectedLanguage(null, null, null, manifest)).toBe("ru");
-    expect(resolveSelectedLanguage(null, null, null, null)).toBe("ru");
+    expect(resolveSelectedLanguage(null, null, null, null)).toBe("zh-CN");
     const installedOnly = status({ language: "de", configuredLanguage: null });
     expect(resolveSelectedLanguage(null, null, installedOnly, null)).toBe("de");
   });

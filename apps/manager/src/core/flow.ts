@@ -112,7 +112,7 @@ export function resolveSelectedLanguage(
   for (const candidate of candidates) {
     if (isLanguageAvailable(candidate, manifest)) return candidate;
   }
-  // No manifest (offline payload / network error): preselect the first
+  // No manifest (offline payload / network error): preselect the top-demand
   // non-English registry language so the user can still install from a folder.
   return LANGUAGE_REGISTRY.find((entry) => entry.code !== "en")?.code ?? null;
 }
