@@ -39,6 +39,7 @@ jobs:
           if [ -n "$tag" ]; then
             mkdir -p dist/release/latest
             gh release download "$tag" --repo "$GITHUB_REPOSITORY" --pattern manifest.json --dir dist/release/latest
+            gh release download "$tag" --repo "$GITHUB_REPOSITORY" --pattern "*.exe" --dir dist/release/latest
           fi
       - name: Build landing
         run: npm run build:site
