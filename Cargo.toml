@@ -1,6 +1,6 @@
 [workspace]
 resolver = "2"
-members = ["crates/mlx-l10n", "crates/mlx-cli"]
+members = ["crates/mlx-l10n", "crates/mlx-cli", "crates/mlx-manager"]
 exclude = ["apps/manager/src-tauri"]
 
 [workspace.package]

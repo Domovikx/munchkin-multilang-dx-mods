@@ -1,0 +1,41 @@
+{
+  "name": "@munchkin-multilang/site",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Landing page for Munchkin Multilang — release downloads, 23 UI languages and install guide",
+  "license": "MIT",
+  "scripts": {
+    "predev": "node ../../scripts/site_data.mts --write",
+    "dev": "vite",
+    "prebuild": "node ../../scripts/site_data.mts --write",
+    "build": "tsc --noEmit && vite build",
+    "prepreview": "node ../../scripts/site_data.mts --write",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "data": "node ../../scripts/site_data.mts --write",
+    "data:check": "node ../../scripts/site_data.mts --check",
+    "test": "vitest run",
+    "test:data": "node --test ../../scripts/site_data.test.mts",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "@munchkin-multilang/ui": "*",
+    "@stylexjs/stylex": "^0.19.1",
+    "i18next": "^25.10.10",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-i18next": "^16.6.6"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "typescript": "^7.0.2",
+    "unplugin": "^2.3.11",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2"
+  }
+}

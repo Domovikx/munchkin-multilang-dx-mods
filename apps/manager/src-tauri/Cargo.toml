@@ -10,6 +10,10 @@ license = "MIT"
 name = "app_lib"
 crate-type = ["staticlib", "cdylib", "rlib"]
 
+[[bin]]
+name = "munchkin-multilang-manager"
+path = "src/main.rs"
+
 [build-dependencies]
 tauri-build = { version = "2", features = [] }
 
@@ -17,3 +21,6 @@ tauri-build = { version = "2", features = [] }
 tauri = { version = "2", features = [] }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
+mlx-manager = { path = "../../../crates/mlx-manager" }
+open = "5"
+rfd = { version = "0.17", default-features = false }

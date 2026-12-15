@@ -1,0 +1,73 @@
+/* Global reset + dark dungeon base. Component styles live in *.styles.ts (StyleX). */
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  background: #14100c;
+  scroll-behavior: smooth;
+  /* Keep anchor targets clear of the sticky header (64px + breathing room). */
+  scroll-padding-top: 80px;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: #14100c;
+  background-image:
+    radial-gradient(
+      55% 45% at 12% 0%,
+      rgba(59, 102, 104, 0.32),
+      transparent 70%
+    ),
+    radial-gradient(
+      45% 45% at 88% 100%,
+      rgba(232, 147, 58, 0.1),
+      transparent 70%
+    );
+  background-attachment: fixed;
+  color: #f3e8d2;
+  font-family: var(--site-font-body, Georgia, "Times New Roman", serif);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+img {
+  max-width: 100%;
+}
+
+::selection {
+  background: #2e5558;
+  color: #f3e8d2;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

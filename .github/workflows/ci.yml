@@ -23,8 +23,12 @@ jobs:
       - run: npm run test:stats
       - run: npm run test:fonts
       - run: npm run test:po
+      - run: npm run test:release
+      - run: npm run test:site:data
       - run: npm run test:e2e:dry
       - run: npm run build
+      - run: npm run e2e:manager
+      - run: npm run e2e:site
   rust:
     runs-on: ubuntu-latest
     steps:

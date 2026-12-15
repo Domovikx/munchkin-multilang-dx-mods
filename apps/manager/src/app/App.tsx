@@ -1,0 +1,527 @@
+import { useCallback, useEffect, useReducer, useRef, useState } from "react";
+import * as stylex from "@stylexjs/stylex";
+import { detectLocale, type LocaleCode } from "@munchkin-multilang/ui/locales";
+import type { ManagerBackend } from "../platform";
+import {
+  availableLanguages,
+  buildInstallLog,
+  buildUninstallLog,
+  buildVerifyLog,
+  fallbackLanguages,
+  type ErrorAction,
+  type OperationKind,
+} from "../core/flow";
+import { appReducer, initialState, primaryActionKind } from "../core/state";
+import { parseApiError } from "../shared/api/errors";
+import type { LogEntryDraft } from "../shared/api/log";
+import {
+  I18nProvider,
+  readStoredLocale,
+  resolveUiLocale,
+  useI18n,
+} from "../shared/i18n";
+import { rootTestId } from "../shared/ui/testid";
+import { ErrorBanner } from "../features/error-banner";
+import { LogPanel } from "../features/log-panel";
+import { ProgressPanel } from "../features/progress-panel";
+import { ActionPanel } from "../widgets/action-panel";
+import { ConfirmDialog } from "../widgets/confirm-dialog";
+import { GameCard } from "../widgets/game-card";
+import { LanguageGrid } from "../widgets/language-grid";
+import { LanguageSwitcher } from "../widgets/language-switcher";
+import { TopBar } from "../widgets/top-bar";
+import { styles } from "./App.styles";
+
+export const ROOT = "ManagerApp";
+
+export interface AppProps {
+  readonly backend: ManagerBackend;
+}
+
+export function App({ backend }: AppProps) {
+  const [locale, setLocale] = useState<LocaleCode>(
+    () => readStoredLocale() ?? detectLocale(),
+  );
+  const touchedRef = useRef<boolean>(readStoredLocale() !== null);
+
+  useEffect(() => {
+    if (touchedRef.current) return;
+    let active = true;
+    backend
+      .getSystemLocale()
+      .then((tag) => {
+        if (!active || touchedRef.current) return;
+        const browserTags =
+          typeof navigator !== "undefined" ? (navigator.languages ?? []) : [];
+        setLocale(resolveUiLocale(null, tag, browserTags));
+      })
+      .catch(() => {});
+    return () => {
+      active = false;
+    };
+  }, [backend]);
+
+  const changeLocale = useCallback((next: LocaleCode) => {
+    touchedRef.current = true;
+    setLocale(next);
+  }, []);
+
+  return (
+    <I18nProvider locale={locale} onLocaleChange={changeLocale}>
+      <ManagerApp backend={backend} />
+    </I18nProvider>
+  );
+}
+
+function ManagerApp({ backend }: AppProps) {
+  const { t } = useI18n();
+  const [state, dispatch] = useReducer(appReducer, initialState);
+  const stateRef = useRef(state);
+  stateRef.current = state;
+  const bootedRef = useRef(false);
+
+  useEffect(() => {
+    const unsubscribe = backend.onProgress((event) => {
+      dispatch({ type: "operationProgress", event });
+    });
+    return unsubscribe;
+  }, [backend]);
+
+  const refreshStatus = useCallback(async () => {
+    if (!stateRef.current.game?.detected) return;
+    dispatch({ type: "operationStarted", kind: "status" });
+    try {
+      const status = await backend.getStatus(stateRef.current.selectedLanguage);
+      dispatch({ type: "statusLoaded", status });
+      dispatch({ type: "operationFinished", kind: "status" });
+    } catch (error) {
+      dispatch({
+        type: "operationFailed",
+        error: parseApiError(error),
+        context: "status",
+      });
+    }
+  }, [backend]);
+
+  const refreshAfterChange = useCallback(
+    async (language: string) => {
+      try {
+        const status = await backend.getStatus(language);
+        dispatch({ type: "statusLoaded", status });
+        try {
+          const update = await backend.checkUpdate(status.language ?? language);
+          dispatch({ type: "updateLoaded", update });
+        } catch {
+          // Update metadata may be unavailable offline; the status is enough.
+        }
+      } catch {
+        // Keep the last known status if refresh fails after an operation.
+      }
+    },
+    [backend],
+  );
+
+  const runDetect = useCallback(async () => {
+    dispatch({ type: "operationStarted", kind: "detect" });
+    try {
+      const game = await backend.detectGame();
+      if (!game.detected) {
+        dispatch({ type: "gameLoaded", game, status: null, update: null });
+        dispatch({
+          type: "operationFailed",
+          error: {
+            code: "game_not_found",
+            message: "Munchkin Digital was not found",
+          },
+          context: "detect",
+        });
+        return;
+      }
+      const preferred = stateRef.current.selectedLanguage;
+      const status = await backend.getStatus(preferred);
+      let update = null;
+      let updateError: unknown = null;
+      try {
+        update = await backend.checkUpdate(status.language ?? preferred);
+      } catch (error) {
+        updateError = error;
+      }
+      const logs: LogEntryDraft[] = [
+        {
+          kind: "success",
+          key: "Game found: {path}",
+          vars: { path: game.path },
+        },
+      ];
+      if (update) {
+        logs.push({
+          kind: "info",
+          key: "Loaded release {tag}",
+          vars: { tag: update.manifest.tag },
+        });
+      }
+      dispatch({ type: "gameLoaded", game, status, update, log: logs });
+      dispatch({ type: "operationFinished", kind: "detect" });
+      if (updateError) {
+        dispatch({
+          type: "operationFailed",
+          error: parseApiError(updateError),
+          context: "check-update",
+        });
+      }
+    } catch (error) {
+      dispatch({
+        type: "operationFailed",
+        error: parseApiError(error),
+        context: "detect",
+      });
+    }
+  }, [backend]);
+
+  useEffect(() => {
+    if (bootedRef.current) return;
+    bootedRef.current = true;
+    void runDetect();
+  }, [runDetect]);
+
+  const runCheckUpdate = useCallback(async () => {
+    if (!stateRef.current.game?.detected) return;
+    dispatch({ type: "operationStarted", kind: "check-update" });
+    try {
+      const update = await backend.checkUpdate(
+        stateRef.current.selectedLanguage,
+      );
+      dispatch({
+        type: "updateLoaded",
+        update,
+        log: [
+          {
+            kind: "info",
+            key: "Loaded release {tag}",
+            vars: { tag: update.manifest.tag },
+          },
+        ],
+      });
+      dispatch({ type: "operationFinished", kind: "check-update" });
+    } catch (error) {
+      dispatch({
+        type: "operationFailed",
+        error: parseApiError(error),
+        context: "check-update",
+      });
+    }
+  }, [backend]);
+
+  const runInstall = useCallback(
+    async (kind: "install" | "update", force = false) => {
+      const current = stateRef.current;
+      const language = current.selectedLanguage;
+      if (!current.game?.detected || !language) return;
+      dispatch({ type: "operationStarted", kind });
+      const request = {
+        language,
+        dryRun: current.dryRun,
+        payloadDir: current.offlinePayloadDir.trim() || null,
+        force,
+      };
+      try {
+        const report =
+          kind === "update"
+            ? await backend.updateMod(request)
+            : await backend.installMod(request);
+        dispatch({
+          type: "operationFinished",
+          kind,
+          log: buildInstallLog(report),
+        });
+        if (!report.dryRun) {
+          await refreshAfterChange(language);
+        }
+      } catch (error) {
+        dispatch({
+          type: "operationFailed",
+          error: parseApiError(error),
+          context: kind,
+        });
+      }
+    },
+    [backend, refreshAfterChange],
+  );
+
+  const runVerify = useCallback(async () => {
+    if (!stateRef.current.game?.detected) return;
+    dispatch({ type: "operationStarted", kind: "verify" });
+    try {
+      const report = await backend.verifyMod(stateRef.current.selectedLanguage);
+      dispatch({ type: "verifyLoaded", report });
+      dispatch({
+        type: "operationFinished",
+        kind: "verify",
+        log: buildVerifyLog(report),
+      });
+    } catch (error) {
+      dispatch({
+        type: "operationFailed",
+        error: parseApiError(error),
+        context: "verify",
+      });
+    }
+  }, [backend]);
+
+  const runUninstall = useCallback(
+    async (purge: boolean) => {
+      const current = stateRef.current;
+      if (!current.game?.detected) return;
+      dispatch({ type: "dialogChanged", dialog: "none" });
+      dispatch({ type: "operationStarted", kind: "uninstall" });
+      try {
+        const report = await backend.uninstallMod({
+          purgeBepInEx: purge,
+          dryRun: current.dryRun,
+        });
+        dispatch({
+          type: "operationFinished",
+          kind: "uninstall",
+          log: buildUninstallLog(report),
+        });
+        dispatch({ type: "dialogChanged", dialog: "none" });
+        if (!report.dryRun) {
+          await refreshAfterChange(current.selectedLanguage ?? "");
+        }
+      } catch (error) {
+        dispatch({
+          type: "operationFailed",
+          error: parseApiError(error),
+          context: "uninstall",
+        });
+      }
+    },
+    [backend, refreshAfterChange],
+  );
+
+  const selectPayloadFolder = useCallback(async () => {
+    try {
+      const folder = await backend.selectFolder();
+      if (folder) {
+        dispatch({ type: "payloadDirChanged", value: folder });
+        const input = document.getElementById("offline-payload");
+        input?.focus();
+      }
+    } catch (error) {
+      dispatch({
+        type: "operationFailed",
+        error: parseApiError(error),
+        context: "status",
+      });
+    }
+  }, [backend]);
+
+  const openUrl = useCallback(
+    async (url: string) => {
+      try {
+        await backend.openUrl(url);
+      } catch (error) {
+        dispatch({
+          type: "operationFailed",
+          error: parseApiError(error),
+          context: "status",
+        });
+      }
+    },
+    [backend],
+  );
+
+  const playGame = useCallback(async () => {
+    try {
+      await backend.launchGame();
+    } catch (error) {
+      dispatch({
+        type: "operationFailed",
+        error: parseApiError(error),
+        context: "status",
+      });
+    }
+  }, [backend]);
+
+  const openLog = useCallback(() => {
+    dispatch({ type: "logExpandedChanged", expanded: true });
+    const panel = document.getElementById("manager-log");
+    const reduceMotion =
+      typeof window !== "undefined" &&
+      typeof window.matchMedia === "function" &&
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    panel?.scrollIntoView({
+      behavior: reduceMotion ? "auto" : "smooth",
+      block: "start",
+    });
+    panel?.focus?.();
+  }, []);
+
+  const handleErrorAction = useCallback(
+    (action: ErrorAction) => {
+      const current = stateRef.current;
+      if (action === "dismiss") {
+        dispatch({ type: "errorCleared" });
+        return;
+      }
+      if (action === "open-log") {
+        openLog();
+        return;
+      }
+      if (action === "offline" || action === "select-folder") {
+        void selectPayloadFolder();
+        return;
+      }
+      if (action === "install-anyway") {
+        dispatch({ type: "errorCleared" });
+        void runInstall(
+          current.errorContext === "update" ? "update" : "install",
+          true,
+        );
+        return;
+      }
+      const context: OperationKind = current.errorContext ?? "detect";
+      dispatch({ type: "errorCleared" });
+      switch (context) {
+        case "check-update":
+          void runCheckUpdate();
+          break;
+        case "install":
+          void runInstall("install");
+          break;
+        case "update":
+          void runInstall("update");
+          break;
+        case "verify":
+          void runVerify();
+          break;
+        case "uninstall":
+          void runUninstall(current.purgeBepInEx);
+          break;
+        case "status":
+          void refreshStatus();
+          break;
+        default:
+          void runDetect();
+          break;
+      }
+    },
+    [
+      openLog,
+      refreshStatus,
+      runCheckUpdate,
+      runDetect,
+      runInstall,
+      runUninstall,
+      runVerify,
+      selectPayloadFolder,
+    ],
+  );
+
+  const manifestLanguages = availableLanguages(state.update?.manifest ?? null);
+  const languages =
+    manifestLanguages.length > 0
+      ? manifestLanguages
+      : state.game?.detected === true
+        ? fallbackLanguages()
+        : [];
+  const busyKind = state.busy?.kind ?? null;
+  const primaryKind = primaryActionKind(state);
+  const canInstall =
+    state.game?.detected === true &&
+    state.busy === null &&
+    state.selectedLanguage !== null;
+
+  return (
+    <div {...rootTestId(ROOT)} {...stylex.props(styles.page)}>
+      <div {...stylex.props(styles.shell)}>
+        <TopBar onOpenUrl={(url) => void openUrl(url)}>
+          <LanguageSwitcher />
+        </TopBar>
+        <main {...stylex.props(styles.main)}>
+          {state.error ? (
+            <ErrorBanner error={state.error} onAction={handleErrorAction} />
+          ) : null}
+          <GameCard
+            game={state.game}
+            status={state.status}
+            update={state.update}
+            loading={busyKind === "detect" || busyKind === "boot"}
+            onRefresh={() => void refreshStatus()}
+          />
+          <div {...stylex.props(styles.columns)}>
+            <div {...stylex.props(styles.column)}>
+              <LanguageGrid
+                languages={languages}
+                selected={state.selectedLanguage}
+                installedLanguages={state.status?.installedLanguages ?? []}
+                disabled={state.busy !== null}
+                onSelect={(code) =>
+                  dispatch({ type: "languageSelected", language: code })
+                }
+              />
+            </div>
+            <div {...stylex.props(styles.column)}>
+              <ActionPanel
+                status={state.status}
+                update={state.update}
+                offlinePayloadDir={state.offlinePayloadDir}
+                dryRun={state.dryRun}
+                busy={busyKind}
+                canInstall={canInstall}
+                primaryKind={primaryKind}
+                lastVerify={state.lastVerify}
+                onPrimary={() => void runInstall(primaryKind)}
+                onVerify={() => void runVerify()}
+                onUninstall={() =>
+                  dispatch({
+                    type: "dialogChanged",
+                    dialog: "confirm-uninstall",
+                  })
+                }
+                onPlay={() => void playGame()}
+                onCheckUpdate={() => void runCheckUpdate()}
+                onPayloadDirChange={(value) =>
+                  dispatch({ type: "payloadDirChanged", value })
+                }
+                onSelectPayloadFolder={() => void selectPayloadFolder()}
+                onDryRunChange={(value) =>
+                  dispatch({ type: "dryRunChanged", value })
+                }
+                onOpenLog={openLog}
+              />
+              {state.busy ? (
+                <ProgressPanel
+                  kind={state.busy.kind}
+                  progress={state.progress}
+                />
+              ) : null}
+            </div>
+          </div>
+          <LogPanel
+            entries={state.log}
+            expanded={state.logExpanded}
+            onClear={() => dispatch({ type: "logCleared" })}
+          />
+        </main>
+        <footer {...stylex.props(styles.footer)}>
+          <p {...stylex.props(styles.footerText)}>
+            {t(
+              "Munchkin Multilang is an unofficial fan translation. Requires a purchased copy of Munchkin Digital.",
+            )}
+          </p>
+        </footer>
+      </div>
+      <ConfirmDialog
+        open={state.dialog === "confirm-uninstall"}
+        purge={state.purgeBepInEx}
+        busy={state.busy !== null}
+        onPurgeChange={(value) => dispatch({ type: "purgeChanged", value })}
+        onCancel={() => {
+          if (!state.busy) dispatch({ type: "dialogChanged", dialog: "none" });
+        }}
+        onConfirm={() => void runUninstall(state.purgeBepInEx)}
+      />
+    </div>
+  );
+}

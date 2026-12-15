@@ -1,0 +1,71 @@
+name: release
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag vYYYY.MM.DD-HHMM (UTC)"
+        required: true
+        type: string
+      publish:
+        description: "Publish tag and GitHub Release (requires GO line in EULA-RISK.md)"
+        required: false
+        default: false
+        type: boolean
+      build_manager:
+        description: "Build the Tauri manager exe on the runner"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release-${{ inputs.tag }}
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 6.0.x
+      - run: npm ci
+      - name: Release unit tests
+        shell: bash
+        run: node --test tools/release/*.test.mts
+      - name: Verify version sources
+        shell: bash
+        run: node tools/release/version.mts --expect "${{ inputs.tag }}"
+      - name: Legal gate (publish only)
+        if: ${{ inputs.publish }}
+        shell: bash
+        run: node tools/release/legal.mts --file EULA-RISK.md --require-go
+      - name: Build staging (dry-run)
+        if: ${{ !inputs.publish }}
+        shell: bash
+        run: |
+          node tools/release/build_release.mts \
+            --tag "${{ inputs.tag }}" \
+            --dry \
+            ${{ inputs.build_manager && '--build-manager' || '' }}
+      - name: Publish release (manual, gated by GO)
+        if: ${{ inputs.publish }}
+        shell: bash
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          node tools/release/build_release.mts \
+            --tag "${{ inputs.tag }}" \
+            --publish \
+            ${{ inputs.build_manager && '--build-manager' || '' }}

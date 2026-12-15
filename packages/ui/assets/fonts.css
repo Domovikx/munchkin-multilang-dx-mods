@@ -1,0 +1,70 @@
+/*
+ * Local OFL webfonts for @munchkin-multilang/ui.
+ * No CDN/Google Fonts requests: all files live in ./fonts next to this file.
+ * Import once in the app entry: import "@munchkin-multilang/ui/fonts.css";
+ */
+
+@font-face {
+  font-family: "Alegreya";
+  src: url("./fonts/Alegreya.ttf") format("truetype");
+  font-weight: 400 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Yeseva One";
+  src: url("./fonts/YesevaOne-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "PT Sans";
+  src: url("./fonts/PTSans-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Noto Serif Hebrew";
+  src: url("./fonts/NotoSerifHebrew.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Per-script Noto Serif CJK subsets (OFL, weight 600 instance). */
+@font-face {
+  font-family: "Noto Serif JP";
+  src: url("./fonts/NotoSerifJP.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Noto Serif KR";
+  src: url("./fonts/NotoSerifKR.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Noto Serif SC";
+  src: url("./fonts/NotoSerifSC.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Noto Serif TC";
+  src: url("./fonts/NotoSerifTC.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

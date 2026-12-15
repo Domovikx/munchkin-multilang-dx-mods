@@ -1,0 +1,95 @@
+import * as stylex from "@stylexjs/stylex";
+import {
+  colors,
+  fontSizes,
+  fontWeights,
+  lineHeights,
+  radii,
+  spacing,
+} from "@munchkin-multilang/ui/tokens.stylex";
+
+export const styles = stylex.create({
+  section: {
+    paddingBlock: "clamp(48px, 7vw, 88px)",
+    borderBottomWidth: 1,
+    borderBottomStyle: "solid",
+    borderBottomColor: colors.border,
+  },
+  grid: {
+    display: "grid",
+    gridTemplateColumns: "repeat(auto-fill, minmax(232px, 1fr))",
+    gap: spacing.lg,
+  },
+  card: {
+    display: "flex",
+    flexDirection: "column",
+    gap: spacing.md,
+    padding: spacing.xl,
+    borderRadius: radii.lg,
+    borderWidth: 1,
+    borderStyle: "solid",
+    borderColor: colors.border,
+    backgroundColor: colors.bgElevated,
+    transitionProperty: "border-color, background-color",
+    transitionDuration: "120ms",
+    ":hover": {
+      borderColor: colors.borderStrong,
+      backgroundColor: colors.bgRaised,
+    },
+  },
+  head: {
+    display: "flex",
+    alignItems: "center",
+    gap: spacing.md,
+    minWidth: 0,
+  },
+  names: {
+    display: "flex",
+    flexDirection: "column",
+    gap: "2px",
+    minWidth: 0,
+  },
+  nativeName: {
+    margin: 0,
+    fontFamily: "var(--site-font-body, serif)",
+    fontSize: fontSizes.xl,
+    fontWeight: fontWeights.semibold,
+    lineHeight: lineHeights.snug,
+    color: colors.text,
+    overflowWrap: "anywhere",
+  },
+  coverageRow: {
+    display: "flex",
+    alignItems: "center",
+    gap: spacing.sm,
+    fontFamily: "var(--site-font-ui, sans-serif)",
+    fontSize: fontSizes.sm,
+    color: colors.textMuted,
+  },
+  bar: {
+    height: "7px",
+    borderRadius: radii.pill,
+    backgroundColor: colors.bgSunken,
+    overflow: "hidden",
+    borderWidth: "1px",
+    borderStyle: "solid",
+    borderColor: colors.border,
+  },
+  barFill: {
+    height: "100%",
+    borderRadius: radii.pill,
+    backgroundColor: colors.accent,
+  },
+  chips: {
+    display: "flex",
+    flexWrap: "wrap",
+    gap: spacing.xs,
+  },
+  note: {
+    margin: 0,
+    marginTop: spacing.xl,
+    fontFamily: "var(--site-font-ui, sans-serif)",
+    fontSize: fontSizes.sm,
+    color: colors.textSubtle,
+  },
+});

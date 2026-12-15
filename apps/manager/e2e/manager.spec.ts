@@ -1,0 +1,363 @@
+import { expect, test } from "@playwright/test";
+import {
+  openApp,
+  selectUiLocale,
+  selectTranslationLanguage,
+  waitForGameLoaded,
+} from "./helpers";
+
+test.describe("manager install/update/verify/uninstall flows (mock)", () => {
+  test("full cycle: install -> verify -> uninstall", async ({ page }) => {
+    await openApp(page);
+    await waitForGameLoaded(page);
+    await expect(page.getByTestId("GameCard--build")).toHaveText("22202510");
+    await expect(page.getByTestId("GameCard--compatibility")).toHaveText(
+      "Compatible",
+    );
+    await expect(page.getByTestId("GameCard--mod-status")).toHaveText(
+      "Not installed",
+    );
+    await expect(page.getByTestId("ActionPanel--play")).toHaveCount(0);
+
+    // Default translation language is the first manifest language (ru).
+    await expect(page.getByTestId("LanguageGrid--option-ru")).toHaveAttribute(
+      "aria-checked",
+      "true",
+    );
+    await page.getByTestId("ActionPanel--primary").click();
+    await expect(page.getByTestId("ProgressPanel")).toBeVisible();
+    await expect(page.getByTestId("GameCard--mod-status")).toHaveText(
+      "Installed",
+      {
+        timeout: 10_000,
+      },
+    );
+    await expect(page.getByTestId("GameCard--version")).toHaveText(
+      "v2026.12.15-1430",
+    );
+    await expect(page.getByTestId("GameCard--active-language")).toHaveText(
+      "ru",
+    );
+    await expect(page.getByTestId("ActionPanel--play")).toBeVisible();
+    await expect(page.getByTestId("LogPanel")).toContainText(
+      "Installed: 8 files",
+    );
+
+    await page.getByTestId("ActionPanel--verify").click();
+    await expect(
+      page.getByTestId("ActionPanel--verify-result"),
+    ).toHaveAttribute("data-ok", "true");
+    await expect(page.getByTestId("ActionPanel--verify-result")).toContainText(
+      "Integrity check passed",
+    );
+    await expect(page.getByTestId("LogPanel")).toContainText(
+      "Integrity check passed",
+    );
+
+    await page.getByTestId("ActionPanel--uninstall").click();
+    await expect(page.getByTestId("ConfirmDialog")).toBeVisible();
+    await page.getByTestId("ConfirmDialog--confirm").click();
+    await expect(page.getByTestId("GameCard--mod-status")).toHaveText(
+      "Not installed",
+    );
+    await expect(page.getByTestId("ActionPanel--play")).toHaveCount(0);
+    await expect(page.getByTestId("LogPanel")).toContainText("Mod removed");
+    const snapshot = await page.evaluate(() =>
+      (
+        window as unknown as {
+          __managerMock?: { snapshot: () => { installed: boolean } };
+        }
+      ).__managerMock?.snapshot(),
+    );
+    expect(snapshot?.installed).toBe(false);
+  });
+
+  test("update flow: selects the installed language, updates and reports up to date", async ({
+    page,
+  }) => {
+    await openApp(page, "update");
+    await waitForGameLoaded(page);
+    await expect(page.getByTestId("GameCard--mod-status")).toHaveText(
+      "Installed",
+    );
+    await expect(page.getByTestId("ActionPanel--update-badge")).toHaveText(
+      "Update available",
+    );
+    await expect(page.getByTestId("ActionPanel--primary")).toHaveText(
+      "Update mod",
+    );
+    await expect(page.getByTestId("LanguageGrid--option-ru")).toHaveAttribute(
+      "aria-checked",
+      "true",
+    );
+
+    await page.getByTestId("ActionPanel--primary").click();
+    await expect(page.getByTestId("ActionPanel--update-badge")).toHaveText(
+      "Up to date",
+      { timeout: 10_000 },
+    );
+    await expect(page.getByTestId("GameCard--version")).toHaveText(
+      "v2026.12.15-1430",
+    );
+    await expect(page.getByTestId("LogPanel")).toContainText(
+      "Updated: 2 files",
+    );
+    await expect(page.getByTestId("ActionPanel--primary")).toHaveText(
+      "Install mod",
+    );
+
+    await page.getByTestId("ActionPanel--verify").click();
+    await expect(
+      page.getByTestId("ActionPanel--verify-result"),
+    ).toHaveAttribute("data-ok", "true");
+  });
+
+  test("language grid shows only manifest languages and installs the selected one", async ({
+    page,
+  }) => {
+    await openApp(page, "limited");
+    await waitForGameLoaded(page);
+    const options = page.locator('[data-testid^="LanguageGrid--option-"]');
+    await expect(options).toHaveCount(3);
+    await expect(page.getByTestId("LanguageGrid--option-ru")).toBeVisible();
+    await expect(page.getByTestId("LanguageGrid--option-de")).toBeVisible();
+    await expect(page.getByTestId("LanguageGrid--option-ja")).toBeVisible();
+    await expect(page.getByTestId("LanguageGrid--option-en")).toHaveCount(0);
+    await expect(page.getByTestId("LanguageGrid--option-fr")).toHaveCount(0);
+
+    await selectTranslationLanguage(page, "de");
+    await expect(page.getByTestId("LanguageGrid--option-de")).toHaveAttribute(
+      "aria-checked",
+      "true",
+    );
+    await page.getByTestId("ActionPanel--primary").click();
+    await expect(page.getByTestId("GameCard--mod-status")).toHaveText(
+      "Installed",
+      {
+        timeout: 10_000,
+      },
+    );
+    await expect(page.getByTestId("GameCard--active-language")).toHaveText(
+      "de",
+    );
+  });
+
+  test("dry run reports a plan without changing the game", async ({ page }) => {
+    await openApp(page);
+    await waitForGameLoaded(page);
+    await page.getByTestId("ActionPanel--dry-run").check();
+    await page.getByTestId("ActionPanel--primary").click();
+    await expect(page.getByTestId("LogPanel")).toContainText(
+      "Dry run finished: no files were changed.",
+      { timeout: 10_000 },
+    );
+    await expect(page.getByTestId("GameCard--mod-status")).toHaveText(
+      "Not installed",
+    );
+    const snapshot = await page.evaluate(() =>
+      (
+        window as unknown as {
+          __managerMock?: { snapshot: () => { installed: boolean } };
+        }
+      ).__managerMock?.snapshot(),
+    );
+    expect(snapshot?.installed).toBe(false);
+  });
+
+  test("offline payload works when GitHub is unreachable", async ({ page }) => {
+    await openApp(page, "no-network");
+    await waitForGameLoaded(page);
+    await expect(page.getByTestId("ErrorBanner")).toBeVisible();
+    await expect(page.getByTestId("ErrorBanner--message")).toContainText(
+      "Could not connect to GitHub",
+    );
+    await expect(page.getByTestId("ErrorBanner--action-retry")).toBeVisible();
+    await expect(page.getByTestId("ErrorBanner--action-offline")).toBeVisible();
+    await expect(
+      page.getByTestId("ErrorBanner--action-open-log"),
+    ).toBeVisible();
+
+    await page.getByTestId("ErrorBanner--action-offline").click();
+    await expect(page.getByTestId("ActionPanel--payload-input")).toHaveValue(
+      "C:\\Downloads\\munchkin-payload",
+    );
+    await page.getByTestId("ActionPanel--primary").click();
+    await expect(page.getByTestId("GameCard--mod-status")).toHaveText(
+      "Installed",
+      {
+        timeout: 10_000,
+      },
+    );
+  });
+
+  test("browse button fills the offline payload folder", async ({ page }) => {
+    await openApp(page);
+    await waitForGameLoaded(page);
+    await page.getByTestId("ActionPanel--payload-browse").click();
+    await expect(page.getByTestId("ActionPanel--payload-input")).toHaveValue(
+      "C:\\Downloads\\munchkin-payload",
+    );
+    const calls = await page.evaluate(
+      () =>
+        (
+          window as unknown as {
+            __managerMock?: { calls: Array<{ name: string }> };
+          }
+        ).__managerMock?.calls.map((call) => call.name) ?? [],
+    );
+    expect(calls).toContain("select_folder");
+  });
+});
+
+test.describe("manager error scenarios and recovery actions", () => {
+  test("no game installed shows a human-readable state and retry action", async ({
+    page,
+  }) => {
+    await openApp(page, "no-game");
+    await expect(page.getByTestId("GameCard--not-found")).toBeVisible({
+      timeout: 10_000,
+    });
+    await expect(page.getByTestId("GameCard--not-found")).toContainText(
+      "Game not found",
+    );
+    await expect(page.getByTestId("ErrorBanner")).toBeVisible();
+    await expect(page.getByTestId("ErrorBanner--message")).toHaveText(
+      "The game was not found. Install it in Steam or select the game folder manually.",
+    );
+    await expect(page.getByTestId("ErrorBanner--action-retry")).toBeVisible();
+    // No raw Rust/English developer strings leak into the banner.
+    await expect(page.getByTestId("ErrorBanner--message")).not.toContainText(
+      "MUNCHKIN_DIR",
+    );
+  });
+
+  test("network error retries and keeps a readable message", async ({
+    page,
+  }) => {
+    await openApp(page, "no-network");
+    await waitForGameLoaded(page);
+    await expect(page.getByTestId("ErrorBanner")).toBeVisible();
+    await expect(page.getByTestId("ErrorBanner--message")).toHaveText(
+      "Could not connect to GitHub. Check your internet connection or use an offline payload.",
+    );
+    await page.getByTestId("ErrorBanner--details-toggle").click();
+    await expect(page.getByTestId("ErrorBanner--details")).toBeVisible();
+    await page.getByTestId("ErrorBanner--action-retry").click();
+    await expect(page.getByTestId("ErrorBanner")).toBeVisible();
+    const calls = await page.evaluate(
+      () =>
+        (
+          window as unknown as {
+            __managerMock?: { calls: Array<{ name: string }> };
+          }
+        ).__managerMock?.calls.filter((call) => call.name === "check_update")
+          .length ?? 0,
+    );
+    expect(calls).toBeGreaterThanOrEqual(2);
+  });
+
+  test("locked file shows the close-the-game message and retry", async ({
+    page,
+  }) => {
+    await openApp(page, "locked");
+    await waitForGameLoaded(page);
+    await page.getByTestId("ActionPanel--primary").click();
+    await expect(page.getByTestId("ErrorBanner--message")).toHaveText(
+      "A game file is locked. Close Munchkin Digital and try again.",
+    );
+    await expect(page.getByTestId("ErrorBanner--action-retry")).toBeVisible();
+    await expect(page.getByTestId("GameCard--mod-status")).toHaveText(
+      "Not installed",
+    );
+  });
+
+  test("incompatible build blocks install until Install anyway is chosen", async ({
+    page,
+  }) => {
+    await openApp(page, "build-mismatch");
+    await waitForGameLoaded(page);
+    await expect(page.getByTestId("GameCard--compatibility")).toHaveText(
+      "Incompatible build",
+    );
+    await expect(page.getByTestId("GameCard--compat-warning")).toContainText(
+      "does not match the tested build 22202510",
+    );
+    await page.getByTestId("ActionPanel--primary").click();
+    await expect(page.getByTestId("ErrorBanner--message")).toHaveText(
+      "This mod release is not tested with your game build.",
+    );
+    await expect(
+      page.getByTestId("ErrorBanner--action-install-anyway"),
+    ).toBeVisible();
+    await page.getByTestId("ErrorBanner--action-install-anyway").click();
+    await expect(page.getByTestId("GameCard--mod-status")).toHaveText(
+      "Installed",
+      {
+        timeout: 10_000,
+      },
+    );
+  });
+
+  test("corrupt manifest is reported with details", async ({ page }) => {
+    await openApp(page, "corrupt-manifest");
+    await waitForGameLoaded(page);
+    await expect(page.getByTestId("ErrorBanner--message")).toHaveText(
+      "The release manifest is invalid or corrupted.",
+    );
+    await page.getByTestId("ErrorBanner--details-toggle").click();
+    await expect(page.getByTestId("ErrorBanner--details")).toContainText(
+      "manifest.tag",
+    );
+  });
+
+  test("hash mismatch offers offline payload or retry", async ({ page }) => {
+    await openApp(page, "hash-fail");
+    await waitForGameLoaded(page);
+    await page.getByTestId("ActionPanel--primary").click();
+    await expect(page.getByTestId("ErrorBanner--message")).toHaveText(
+      "The downloaded archive failed the SHA-256 integrity check. Please try again.",
+    );
+    await expect(page.getByTestId("ErrorBanner--action-offline")).toBeVisible();
+    await expect(page.getByTestId("ErrorBanner--action-retry")).toBeVisible();
+  });
+
+  test("verify failure details are localized in the log (ru)", async ({
+    page,
+  }) => {
+    await openApp(page, "verify-failed");
+    await waitForGameLoaded(page);
+    await selectUiLocale(page, "ru");
+    await page.getByTestId("ActionPanel--verify").click();
+    await expect(
+      page.getByTestId("ActionPanel--verify-result"),
+    ).toHaveAttribute("data-ok", "false");
+    const log = page.getByTestId("LogPanel");
+    await expect(log).toContainText("Проверка целостности не удалась");
+    await expect(log).toContainText(
+      "Изменено: BepInEx/plugins/MunchkinMultilang/languages/ru.txt",
+    );
+    await expect(log).toContainText(
+      "Вне списка: BepInEx/plugins/MunchkinMultilang/extra.bin",
+    );
+    await expect(log).not.toContainText("modified:");
+    await expect(log).not.toContainText("unlisted:");
+  });
+
+  test("verify failures show modified and unlisted paths", async ({ page }) => {
+    await openApp(page, "verify-failed");
+    await waitForGameLoaded(page);
+    await page.getByTestId("ActionPanel--verify").click();
+    await expect(
+      page.getByTestId("ActionPanel--verify-result"),
+    ).toHaveAttribute("data-ok", "false");
+    await expect(page.getByTestId("ActionPanel--verify-result")).toContainText(
+      "Integrity check failed",
+    );
+    await expect(page.getByTestId("ActionPanel--verify-paths")).toContainText(
+      "BepInEx/plugins/MunchkinMultilang/languages/ru.txt",
+    );
+    await expect(page.getByTestId("ActionPanel--verify-paths")).toContainText(
+      "BepInEx/plugins/MunchkinMultilang/extra.bin",
+    );
+  });
+});

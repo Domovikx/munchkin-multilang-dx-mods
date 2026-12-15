@@ -1,134 +1,157 @@
-# Manager (Tauri 2 + React + TS)
+# Manager v2 (Tauri 2 + React 19 + StyleX)
 
-Desktop manager for installing/updating the Munchkin Multilang runtime and per-language data.
-The manager is deliberately thin: it never downloads anything and never modifies game files under
-`Munchkin_Data/`.
+Desktop manager for installing, updating, verifying and removing the Munchkin
+Multilang runtime and per-language data. It installs only the whitelisted mod
+files and never writes to `Munchkin_Data/`, `Munchkin.exe` or other game files.
+
+## Architecture
+
+- **Pure Rust core — `crates/mlx-manager` (no Tauri):**
+  - game detection (`MUNCHKIN_DIR`, Steam `libraryfolders.vdf` + registry roots,
+    `appmanifest_1722860.acf` buildid);
+  - release manifest v1 (`schemaVersion`, `tag`, `gameBuildMin/Max`,
+    `mainArchive{url,size,sha256}`, `manager{asset,version}`, `languages[]`,
+    `notes`) parsing + schema validation;
+  - safe downloads through trait `Downloader` (HTTP implementation: reqwest +
+    rustls): retry/resume, `download-progress` byte callbacks, size + SHA-256
+    verification before extraction; manifest cache fallback;
+  - safe 7z extraction (`sevenz-rust`): path validation (no `..`/absolute/drive
+    paths, no symlinks/reparse points, duplicate entry check), top-level
+    whitelist, extract into temp dir → rename;
+  - install/update/verify/uninstall/purge with atomic file copies and plugin
+    folder swap, `install-manifest.json` v1, stale-file cleanup on update,
+    unlisted-file detection on verify;
+  - payload cache in `%LOCALAPPDATA%\MunchkinMultilang\` (`payload-<tag>/`,
+    `manifest-cache.json`, `downloads/<tag>/main.7z`; override with
+    `MLX_CACHE_DIR` for tests);
+  - typed errors with stable codes (`game_not_found`, `file_locked`,
+    `network_error`, `manifest_invalid`, `incompatible_build`, `hash_mismatch`,
+    `purge_refused`, …) that the UI maps to localized catalog keys;
+  - `--selftest` full cycle on a temporary fake game folder.
+- **Thin Tauri layer — `apps/manager/src-tauri`:** commands `detect_game`,
+  `get_status`, `system_locale`, `check_update`, `get_manifest_info`,
+  `install_mod`, `update_mod`, `verify_mod`, `uninstall_mod`, `launch_game`
+  (`steam://rungameid/1722860`), `open_url`, `open_folder`, `select_folder`,
+  `read_manifest_file`; events `download-progress` and `install-progress`.
+  The same exe runs in CLI mode when started with flags: `--status`,
+  `--install`, `--update`, `--verify`, `--uninstall`, `--manifest-info`,
+  `--selftest` (see `mlx-manager --help`).
+- **UI — `apps/manager/src` (React 19 + Vite 8 + StyleX + FSD):**
+  - `app/`, `widgets/`, `features/`, `core/`, `platform/`, `shared/`;
+  - shared tokens/flags/fonts and 23-locale i18n engine from
+    `@munchkin-multilang/ui`; app catalog
+    `src/shared/i18n/locales.ts` (key = English text, 22 translations);
+  - `platform/tauri.ts` + `platform/mock.ts` (browser mock backend for UI
+    development and Playwright scenarios);
+  - pure reducer/flow in `core/state.ts` / `core/flow.ts`.
+
+## Payload and safety
+
+The release payload (`main.7z`, Nexus-clean) extracts to `BepInEx/`, `dotnet/`,
+`winhttp.dll`, `doorstop_config.ini` plus license/notice files. Only the first
+four are copied into the game folder:
+
+```text
+BepInEx/core/...                              # BepInEx 6 (IL2CPP) core
+BepInEx/plugins/MunchkinMultilang/
+  MunchkinMultilang.dll                       # required
+  fonts/... flags/...
+  languages/<code>.txt                        # only languages listed in manifest
+  install-manifest.json                       # v1: files path/size/sha256, tag, language, installedAt
+  version.txt                                 # release tag
+dotnet/...                                    # self-contained CoreCLR
+winhttp.dll                                   # Doorstop proxy
+doorstop_config.ini
+```
+
+- The selected language is written to `General.Language` of
+  `BepInEx/config/com.domovikx.munchkinmultilang.cfg` (the in-game dropdown stays
+  available; when the plugin saves a new language, `get_status` reflects it).
+- Offline payloads are supported with the payload folder input / `Select folder`
+  or CLI `--payload <dir>` (a `manifest.json` next to/inside the payload is used
+  automatically when present; `--manifest <file>` overrides it).
+- `Check only (dry run)` / `--dry-run` plans the install/update/uninstall
+  without touching the game folder.
+- Foreign plugins in the payload are skipped; uninstall removes only our plugin
+  folder by default. `Uninstall with BepInEx` (`--purge`) also removes `BepInEx/`,
+  `dotnet/`, `winhttp.dll` and `doorstop_config.ini`, and is refused when other
+  plugins or patchers exist.
+- Locked files (game running) return `file_locked`; install/update are refused
+  for an incompatible buildid unless forced (`Install anyway` / `--force`).
+- Manifest fetch tries `releases/latest/download/manifest.json`, falls back to
+  the GitHub API latest-release lookup, then to the cached manifest offline.
 
 ## Scripts
-
-```bash
-npm run dev          # Vite dev server (browser preview)
-npm run build        # tsc + Vite production build
-npm run tauri -- dev    # Tauri dev window
-npm run tauri -- build  # Tauri bundle (Windows)
-```
 
 From the repository root:
 
 ```bash
-npm run typecheck
-npm test
-npm run build
-cd apps/manager/src-tauri && cargo test && cargo check
+cargo test -p mlx-manager
+cargo clippy -p mlx-manager --all-targets -- -D warnings
+cargo run -p mlx-manager -- --selftest
+
+cd apps/manager/src-tauri && cargo test && cargo clippy --all-targets -- -D warnings
+
+npm run build -w @munchkin-multilang/manager     # tsc -b --force && vite build
+npx vitest run apps/manager                      # TS core/catalog/formatter tests
+npx playwright test -c apps/manager/playwright.config.ts   # mock E2E + guards
+npm --workspace @munchkin-multilang/manager run dev        # Vite dev (mock unless in Tauri)
+npm run tauri -- --workspace @munchkin-multilang/manager -- build  # portable exe
 ```
 
-## What works now
+Local checks used while developing:
 
-- `detect_game` — finds the game from `MUNCHKIN_DIR` or Steam:
-  - checks `ProgramFiles`/`ProgramFiles(x86)` (plus conventional paths) for a Steam root;
-  - parses `steamapps/libraryfolders.vdf` (modern `"path"` and legacy numeric entries), so games in
-    extra libraries on other drives are found;
-  - reads `buildid` from `steamapps/appmanifest_1722860.acf`.
-- `get_status` — per-language status from `BepInEx/plugins/MunchkinMultilang/`:
-  - plugin installed, optional `version.txt`, installed `languages/*.txt`, translated line count for
-    the selected language, total lines (3071), and a "runtime loaded" hint from `BepInEx/LogOutput.log`.
-- `install_mod(payloadDir, language, dryRun)` — installs from a local payload folder.
-- `uninstall_mod(purgeBepInEx)` — removes only our plugin folder by default.
-
-All 15 locales from `@munchkin-multilang/core` are selectable in the UI; nothing is hard-coded to
-`ru`. Whether a locale appears in the game's own menu still depends on its `Locale` asset
-(`selectable` in the shared catalogue).
-
-## Payload layout
-
-The payload is a local folder that mirrors the game installation:
-
-```text
-payload/
-  BepInEx/
-    core/...                              # BepInEx 6 (IL2CPP) core files
-    plugins/
-      MunchkinMultilang/
-        MunchkinMultilang.dll             # required
-        languages/<code>.txt              # optional: language inside the plugin
-  dotnet/                                 # self-contained CoreCLR used by BepInEx 6
-  winhttp.dll                             # Doorstop proxy
-  doorstop_config.ini
-  languages/
-    <code>.txt                            # selected language, e.g. ru.txt / de.txt / ja.txt
+```bash
+cd apps/manager
+npx tsc --noEmit && npx vite build
+npm run e2e        # playwright test -c playwright.config.ts
 ```
 
-The installer copies only `BepInEx/`, `dotnet/`, `winhttp.dll` and `doorstop_config.ini` into the game folder.
-Any other payload entry (including `Munchkin_Data/`, `Munchkin.exe`, README files) is listed as
-skipped and never copied. The selected language is copied to
-`BepInEx/plugins/MunchkinMultilang/languages/<code>.txt`; other language files in `payload/languages/`
-are ignored, so install one language at a time.
+Playwright artifacts (failure traces, visual review screenshots) go to
+`tmp/e2e/manager/` (gitignored, never committed). The mock backend scenario is
+selected by URL query: `?scenario=no-game|no-network|locked|build-mismatch|update|installed|verify-failed|corrupt-manifest|hash-fail|limited`,
+plus `&systemLocale=de-DE` for locale auto-detection tests.
 
-`MunchkinMultilang.dll` is required; a payload without it is rejected before anything is written.
-`BepInEx/core` is recommended — if missing, the run warns that only the plugin is installed and
-BepInEx must already be present.
+## UI states
 
-## Using the UI
+- boot/detect → game card (path, buildid, compatibility range, mod/language/
+  runtime status) → translation language grid (manifest/installed languages
+  only, flags, coverage/lines) → install/update with progress, dry-run, offline
+  payload → verify integrity (missing/modified/unlisted) → uninstall with
+  confirmation + optional BepInEx purge;
+- human-readable error banner with actions (`Retry`, `Use offline payload` /
+  `Select folder`, `Open log`, `Install anyway`, `Dismiss`) and expandable
+  details;
+- 23-language switcher with native names + local SVG flags, `localStorage`
+  persistence, Windows locale auto-detection (`system_locale`) and `en`
+  fallback; `he` renders RTL;
+- dark dungeon/parchment/teal theme from `@munchkin-multilang/ui` tokens,
+  responsive 800–1400 px, ≥40 px tap targets, visible focus rings, keyboard
+  menu navigation, modal focus trap and `prefers-reduced-motion`.
 
-1. Close the game: `winhttp.dll` and `MunchkinMultilang.dll` are locked while it runs.
-2. Start the app; it detects the game automatically. If detection fails, set `MUNCHKIN_DIR` to the
-   game folder (the folder with `Munchkin.exe` and `Munchkin_Data/`) and press "Найти игру".
-3. Pick a language in the grid (all 15 locales, coverage from the shared audit).
-4. Paste the payload folder path into the field.
-5. Optional: enable "только проверить (dry-run)" and press the button to see the plan without
-   touching the disk.
-6. Press "Установить из папки". The log shows copied files, warnings and skipped entries.
-7. To remove: "Удалить мод" removes `BepInEx/plugins/MunchkinMultilang`. Enable the purge checkbox
-   to also remove `BepInEx/`, `dotnet/`, `winhttp.dll` and `doorstop_config.ini` — refused if another plugin or
-   patcher is present in `BepInEx/`.
+## Tauri config
 
-`buildid` different from the tested `22202510` shows a compatibility warning but does not block
-installation.
+`tauri.conf.json`: portable Windows exe (`bundle.active: false`, system WebView2
+via `webviewInstallMode: skip`), window 1040×760, minimum 800×600, identifier
+`com.domovikx.munchkinmultilang`. No admin elevation, no installer service.
 
-## Fonts
+## Known limitations
 
-The manager does not ship, copy or patch fonts. The game's font must cover the chosen script; the
-status card shows a per-locale hint:
+- No auto-update or code signing of the manager exe (manual download of a new
+  executable, separate decision).
+- Windows only; no macOS/Linux support.
+- No file picker for the game folder in Tauri (detection uses `MUNCHKIN_DIR` /
+  Steam libraries); the folder picker is used for the offline payload.
+- `manifest.json`/artifacts are read from GitHub Releases; publishing is gated
+  by the legal decision (`EULA-RISK.md`) and the release script.
+- Antivirus may flag `winhttp.dll` (Doorstop/BepInEx) — false positive of the
+  proxy loader.
 
-- **RU / UK** — Cyrillic; needs a TMP fallback with Cyrillic glyphs (otherwise "tofu" boxes).
-- **PL / CS / TR** — Latin diacritics (`ą`, `č`, `ğ`, …) must exist in the font.
-- **JA / ZH-CN / ZH-TW / KO** — CJK; needs a Japanese/Chinese/Korean TMP fallback.
-- **EN / DE / FR / ES / IT / PT-PT** — base Latin coverage of the game.
+## Legal footer
 
-Font fallback is a runtime (`MunchkinMultilang.dll`) concern, not a manager feature.
-
-## Safety and failure behaviour
-
-- Never writes to `Munchkin_Data/`, `Munchkin.exe`, `GameAssembly.dll` or bundles.
-- Whitelist-only copy; relative paths from the payload are validated (no `..`, no absolute paths,
-  symlinks are skipped).
-- Files are copied through a temporary neighbour and renamed; the plugin folder is staged and swapped
-  atomically, with the old folder restored if the swap fails.
-- Installation refuses a folder that does not look like the game (needs `Munchkin.exe` +
-  `Munchkin_Data/`).
-- Foreign plugin folders inside `payload/BepInEx/plugins/` are skipped, never copied over an
-  existing mod.
-- Deleting BepInEx is refused when other plugins or patchers are installed.
-- Steam "Verify integrity" may remove `winhttp.dll`; reinstall the payload. The manager cannot
-  restore it automatically yet.
-
-## Known limitations (not implemented)
-
-- No download, release manifest, sha256 check, signature or auto-update (Phase 2).
-- No file-picker dialog: the payload path is a text field (keeps dependencies minimal).
-- No backup of replaced files; only the atomic rename/rollback for the plugin folder.
-- No Steam registry lookup (libraryfolders + environment variables only).
-- No game version detection (`version` is shown as "—").
-- No macOS/Linux support; Windows only.
-- No admin elevation. If the game folder is protected (for example under `Program Files`), the OS
-  may reject writes; the log shows the error and the user must fix permissions.
-- Antivirus may quarantine `winhttp.dll` (Doorstop/BepInEx): this is a false positive of the proxy
-  loader; verify the file source before allowing it.
-- The real plugin/runtime is developed separately; status works against any payload that follows the
-  layout above.
-
-## Release TODOs
-
-- Replace `app.security.csp: null` with a strict CSP before a public release.
-- Add the real release manifest/update flow and test on a clean Windows 10/11 machine.
-- Keep the `icons/` set generated by `tauri icon` (multi-size `.ico` included).
+Unofficial fan work, not affiliated with or endorsed by Dire Wolf Digital or
+Steve Jackson Games. Munchkin is a registered trademark of Steve Jackson Games.
+Requires a purchased copy of the game. No game assets are distributed. Provided
+"as is", without warranty; authors are not liable for damages, data loss or
+account issues. Takedown: open an issue or email domovikx@gmail.com. Files are
+free; donations are optional and never gate access.

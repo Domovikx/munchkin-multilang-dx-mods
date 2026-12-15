@@ -1,0 +1,112 @@
+import * as stylex from "@stylexjs/stylex";
+import {
+  colors,
+  fontSizes,
+  fontWeights,
+  lineHeights,
+  radii,
+  shadows,
+  spacing,
+} from "@munchkin-multilang/ui/tokens.stylex";
+
+export const styles = stylex.create({
+  section: {
+    position: "relative",
+    paddingBlock: "clamp(48px, 8vw, 96px)",
+    borderBottomWidth: 1,
+    borderBottomStyle: "solid",
+    borderBottomColor: colors.border,
+    backgroundImage:
+      "radial-gradient(60% 60% at 15% 0%, rgba(59, 102, 104, 0.42), transparent 70%), radial-gradient(50% 50% at 90% 80%, rgba(232, 147, 58, 0.14), transparent 70%)",
+    overflow: "hidden",
+  },
+  grid: {
+    display: "grid",
+    gap: "clamp(32px, 5vw, 56px)",
+    gridTemplateColumns: "minmax(0, 1fr)",
+    alignItems: "center",
+    "@media (min-width: 920px)": {
+      gridTemplateColumns: "minmax(0, 1.05fr) minmax(0, 0.95fr)",
+    },
+  },
+  copy: {
+    display: "flex",
+    flexDirection: "column",
+    gap: spacing.xl,
+    minWidth: 0,
+  },
+  title: {
+    margin: 0,
+    fontFamily: "var(--site-font-title, serif)",
+    fontSize: "clamp(2.5rem, 6vw, 4.5rem)",
+    fontWeight: fontWeights.regular,
+    lineHeight: 1.05,
+    letterSpacing: "0.005em",
+    color: colors.text,
+    textWrap: "balance",
+  },
+  lead: {
+    margin: 0,
+    maxWidth: "60ch",
+    fontFamily: "var(--site-font-body, serif)",
+    fontSize: "clamp(1.0625rem, 2vw, 1.375rem)",
+    lineHeight: lineHeights.relaxed,
+    color: colors.textMuted,
+  },
+  badges: {
+    display: "flex",
+    flexWrap: "wrap",
+    gap: spacing.sm,
+  },
+  actions: {
+    display: "flex",
+    flexWrap: "wrap",
+    gap: spacing.md,
+  },
+  media: {
+    margin: 0,
+    borderRadius: radii.xl,
+    borderWidth: "2px",
+    borderStyle: "solid",
+    borderColor: colors.borderStrong,
+    backgroundColor: colors.bgElevated,
+    boxShadow: shadows.raised,
+    overflow: "hidden",
+  },
+  mediaImg: {
+    display: "block",
+    width: "100%",
+    height: "auto",
+  },
+  stats: {
+    display: "grid",
+    gridTemplateColumns: "repeat(auto-fit, minmax(150px, 1fr))",
+    gap: spacing.lg,
+    marginTop: "clamp(32px, 5vw, 56px)",
+  },
+  stat: {
+    display: "flex",
+    flexDirection: "column",
+    alignItems: "flex-start",
+    paddingInlineStart: spacing.lg,
+    borderInlineStartWidth: "2px",
+    borderInlineStartStyle: "solid",
+    borderInlineStartColor: colors.accent,
+  },
+  statValue: {
+    margin: 0,
+    fontFamily: "var(--site-font-title, serif)",
+    fontSize: fontSizes.xxl,
+    fontWeight: fontWeights.regular,
+    lineHeight: lineHeights.snug,
+    color: colors.text,
+  },
+  statLabel: {
+    margin: 0,
+    marginTop: spacing.xs,
+    fontFamily: "var(--site-font-ui, sans-serif)",
+    fontSize: fontSizes.md,
+    color: colors.textSubtle,
+    lineHeight: lineHeights.normal,
+  },
+});

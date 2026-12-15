@@ -1,0 +1,81 @@
+:root {
+  color-scheme: dark;
+  --mlx-bg: #14100c;
+  --mlx-bg-deep: #0d0a07;
+  --mlx-parchment: #f3e8d2;
+  --mlx-accent: #e8933a;
+  --mlx-focus: #9be7e2;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+}
+
+body {
+  background-color: var(--mlx-bg);
+  background-image:
+    radial-gradient(
+      ellipse 80% 55% at 50% -10%,
+      rgba(121, 208, 204, 0.14),
+      transparent 60%
+    ),
+    radial-gradient(
+      ellipse 70% 50% at 100% 100%,
+      rgba(232, 147, 58, 0.1),
+      transparent 55%
+    ),
+    linear-gradient(
+      180deg,
+      #1b1510 0%,
+      var(--mlx-bg) 45%,
+      var(--mlx-bg-deep) 100%
+    );
+  background-attachment: fixed;
+  color: var(--mlx-parchment);
+  font-family: "Alegreya", Georgia, "Times New Roman", serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+@keyframes mlx-progress-slide {
+  0% {
+    transform: translateX(-120%);
+  }
+  100% {
+    transform: translateX(300%);
+  }
+}
+
+button,
+input {
+  font: inherit;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}

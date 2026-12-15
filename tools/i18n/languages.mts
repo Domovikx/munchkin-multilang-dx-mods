@@ -16,7 +16,11 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { LANGUAGE_REGISTRY } from "../../packages/core/src/languages.mts";
 
-const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..", "..");
+const ROOT = path.resolve(
+  path.dirname(fileURLToPath(import.meta.url)),
+  "..",
+  "..",
+);
 const args = process.argv.slice(2);
 const has = (flag: string): boolean => args.includes(flag);
 
@@ -76,7 +80,10 @@ function check(): void {
       if (!name.endsWith(".svg")) continue;
       const file = path.resolve(flagDir, name);
       if (!referenced.has(file)) {
-        problems.push({ level: "warn", message: `orphan flag: assets/flags/${name}` });
+        problems.push({
+          level: "warn",
+          message: `orphan flag: assets/flags/${name}`,
+        });
       }
     }
   }
@@ -122,7 +129,9 @@ if (has("--json")) {
   console.log(`\n${LANGUAGE_REGISTRY.length} languages.`);
 } else {
   for (const problem of problems) {
-    console.log(`${problem.level === "error" ? "FAIL" : "warn"} ${problem.message}`);
+    console.log(
+      `${problem.level === "error" ? "FAIL" : "warn"} ${problem.message}`,
+    );
   }
   const errors = problems.filter((problem) => problem.level === "error").length;
   console.log(
@@ -136,4 +145,6 @@ if (has("--apply")) {
   console.log("no mutating actions are implemented; --apply is a no-op");
 }
 
-process.exitCode = problems.some((problem) => problem.level === "error") ? 1 : 0;
+process.exitCode = problems.some((problem) => problem.level === "error")
+  ? 1
+  : 0;

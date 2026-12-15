@@ -9,10 +9,13 @@
     "build": "tsc -b --force && vite build",
     "preview": "vite preview",
     "tauri": "tauri",
-    "test": "vitest run"
+    "test": "vitest run",
+    "e2e": "playwright test -c playwright.config.ts"
   },
   "dependencies": {
     "@munchkin-multilang/core": "*",
+    "@munchkin-multilang/ui": "*",
+    "@stylexjs/stylex": "^0.19.1",
     "@tauri-apps/api": "^2.13.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"

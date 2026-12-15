@@ -1,0 +1,350 @@
+import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+import { expect, test } from "@playwright/test";
+import { SITE_DATA } from "../src/shared/config/site.generated";
+import type { SiteData, SiteRelease } from "../src/shared/config/site.types";
+import { formatFileSize } from "../src/shared/lib/format";
+
+const siteDir = path.resolve(
+  path.dirname(fileURLToPath(import.meta.url)),
+  "..",
+);
+const repoRoot = path.resolve(siteDir, "..", "..");
+const shotsDir = path.join(repoRoot, "tmp", "e2e", "site");
+const SITE_URL =
+  process.env.SITE_E2E_URL ??
+  `http://127.0.0.1:4173${process.env.VITE_BASE ?? "/munchkin-multilang-dx-mods/"}`;
+const SITE_ORIGIN = new URL(SITE_URL).origin;
+
+test.use({ locale: "en-US" });
+
+function noRelease(): SiteData {
+  return { ...SITE_DATA, release: null };
+}
+
+function manifestFixture(): SiteRelease {
+  const tag = "v2026.12.15-1430";
+  const version = "2026.12.15-t1430";
+  const repo = SITE_DATA.repo.url;
+  return {
+    tag,
+    version,
+    date: "2026-12-15T14:30:00Z",
+    pageUrl: `${repo}/releases/tag/${tag}`,
+    notes: "fixture release",
+    manager: {
+      asset: `MunchkinMultilang-Manager-${tag}.exe`,
+      version,
+      url: `${repo}/releases/download/${tag}/MunchkinMultilang-Manager-${tag}.exe`,
+      size: 12_345_678,
+    },
+    archive: {
+      name: "main.7z",
+      url: `${repo}/releases/download/${tag}/main.7z`,
+      size: 98_765_432,
+      sha256: "a".repeat(64),
+    },
+    manifestUrl: `${repo}/releases/download/${tag}/manifest.json`,
+    checksumsUrl: `${repo}/releases/download/${tag}/SHA256SUMS.txt`,
+    languages: [],
+    gameBuildMin: "22202510",
+    gameBuildMax: "22202510",
+  };
+}
+
+test.describe("landing shell", () => {
+  test("loads without external requests or 404s and keeps images local", async ({
+    page,
+  }) => {
+    const external: string[] = [];
+    const failed: string[] = [];
+    page.on("request", (request) => {
+      const url = request.url();
+      if (url.startsWith("data:") || url.startsWith("blob:")) return;
+      if (new URL(url).origin !== SITE_ORIGIN) {
+        external.push(url);
+      }
+    });
+    page.on("response", (response) => {
+      if (response.status() >= 400)
+        failed.push(`${response.status()} ${response.url()}`);
+    });
+
+    await page.addInitScript((data) => {
+      window.__SITE_DATA_OVERRIDE__ = data;
+    }, noRelease());
+    await page.goto("/");
+    await expect(page.getByTestId("Hero--title")).toBeVisible();
+
+    await page.evaluate(async () => {
+      document.documentElement.style.scrollBehavior = "auto";
+      for (const img of document.images) {
+        (img as HTMLImageElement).loading = "eager";
+        void img.decode?.().catch(() => undefined);
+      }
+      window.scrollTo(0, document.body.scrollHeight);
+      await new Promise((resolve) => setTimeout(resolve, 400));
+      await Promise.all(
+        [...document.images].map((img) =>
+          img.complete
+            ? Promise.resolve()
+            : new Promise<void>((resolve) => {
+                img.addEventListener("load", () => resolve(), { once: true });
+                img.addEventListener("error", () => resolve(), { once: true });
+              }),
+        ),
+      );
+      window.scrollTo(0, 0);
+    });
+
+    const brokenImages = await page.evaluate(() =>
+      [...document.images]
+        .filter((img) => !img.complete || img.naturalWidth === 0)
+        .map((img) => img.src),
+    );
+    expect(brokenImages).toEqual([]);
+    expect(failed).toEqual([]);
+    expect(external).toEqual([]);
+
+    const urls = await page.evaluate(() =>
+      [
+        ...document.querySelectorAll<HTMLElement>(
+          "script[src], link[href], img[src]",
+        ),
+      ].map(
+        (node) => node.getAttribute("src") ?? node.getAttribute("href") ?? "",
+      ),
+    );
+    for (const url of urls) {
+      expect(url).not.toMatch(/fonts\.googleapis|cdn\.|unpkg|jsdelivr/i);
+    }
+  });
+
+  test("no release: honest coming-soon state without broken download links", async ({
+    page,
+  }) => {
+    await page.addInitScript((data) => {
+      window.__SITE_DATA_OVERRIDE__ = data;
+    }, noRelease());
+    await page.goto("/");
+
+    await expect(page.getByTestId("Download--coming-soon")).toBeVisible();
+    await expect(page.getByTestId("Download--release")).toHaveCount(0);
+    await expect(page.getByTestId("Download--coming-soon")).toContainText(
+      "Coming soon",
+    );
+    const hrefs = await page
+      .locator('a[href*="/releases/download/"]')
+      .evaluateAll((nodes) => nodes.map((node) => node.getAttribute("href")));
+    expect(hrefs).toEqual([]);
+    await expect(page.getByTestId("Hero--download")).toHaveAttribute(
+      "href",
+      "#download",
+    );
+    await expect(page.getByTestId("Download--watch-releases")).toHaveAttribute(
+      "href",
+      SITE_DATA.links.releases,
+    );
+  });
+
+  test("manifest fixture: version, sizes and release links match the manifest", async ({
+    page,
+  }) => {
+    const release = manifestFixture();
+    const data: SiteData = { ...SITE_DATA, release };
+    await page.addInitScript((override) => {
+      window.__SITE_DATA_OVERRIDE__ = override;
+    }, data);
+    await page.goto("/");
+
+    await expect(page.getByTestId("Download--release")).toBeVisible();
+    await expect(page.getByTestId("Download--manager-link")).toHaveAttribute(
+      "href",
+      release.manager.url,
+    );
+    await expect(page.getByTestId("Download--archive-link")).toHaveAttribute(
+      "href",
+      release.archive.url,
+    );
+    await expect(page.getByTestId("Download--manifest")).toHaveAttribute(
+      "href",
+      release.manifestUrl,
+    );
+    await expect(page.getByTestId("Download--checksums")).toHaveAttribute(
+      "href",
+      release.checksumsUrl,
+    );
+    await expect(page.getByTestId("Hero--download")).toHaveAttribute(
+      "href",
+      release.manager.url,
+    );
+
+    const panelText = await page.getByTestId("Download--release").innerText();
+    expect(panelText).toContain(release.tag);
+    expect(panelText).toContain(release.manager.version);
+    expect(panelText).toContain(formatFileSize("en", release.archive.size));
+    expect(panelText).toContain(release.archive.sha256);
+    await expect(page.getByTestId("Download--coming-soon")).toHaveCount(0);
+  });
+
+  test("visual screenshots 360/768/1440 (en, he, zh-CN) without overflow", async ({
+    page,
+  }) => {
+    fs.mkdirSync(shotsDir, { recursive: true });
+    const widths = [360, 768, 1440];
+    for (const width of widths) {
+      await page.setViewportSize({ width, height: width === 360 ? 780 : 900 });
+      await page.goto("/");
+      await page.evaluate(async () => {
+        document.documentElement.style.scrollBehavior = "auto";
+        await document.fonts.ready;
+        for (const img of document.images) {
+          (img as HTMLImageElement).loading = "eager";
+          void img.decode?.().catch(() => undefined);
+        }
+        window.scrollTo(0, document.body.scrollHeight);
+        await new Promise((resolve) => setTimeout(resolve, 400));
+        await Promise.all(
+          [...document.images].map((img) =>
+            img.complete
+              ? Promise.resolve()
+              : new Promise<void>((resolve) => {
+                  img.addEventListener("load", () => resolve(), { once: true });
+                  img.addEventListener("error", () => resolve(), {
+                    once: true,
+                  });
+                }),
+          ),
+        );
+        window.scrollTo(0, 0);
+      });
+      const overflow = await page.evaluate(
+        () => document.documentElement.scrollWidth - window.innerWidth,
+      );
+      expect(overflow, `horizontal overflow at ${width}px`).toBeLessThanOrEqual(
+        1,
+      );
+      await page.screenshot({
+        path: path.join(shotsDir, `site-en-${width}.png`),
+        fullPage: true,
+      });
+    }
+
+    await page.setViewportSize({ width: 360, height: 780 });
+    await page.goto("/");
+    await page.getByTestId("LanguageSwitcher--trigger").click();
+    await page.getByTestId("LanguageSwitcher--option-he").click();
+    await expect(page.locator("html")).toHaveAttribute("dir", "rtl");
+    const heOverflow = await page.evaluate(
+      () => document.documentElement.scrollWidth - window.innerWidth,
+    );
+    expect(heOverflow).toBeLessThanOrEqual(1);
+    await page.screenshot({
+      path: path.join(shotsDir, "site-he-360.png"),
+      fullPage: true,
+    });
+
+    await page.setViewportSize({ width: 768, height: 900 });
+    await page.goto("/");
+    await page.getByTestId("LanguageSwitcher--trigger").click();
+    await page.getByTestId("LanguageSwitcher--option-zh-CN").click();
+    const zhOverflow = await page.evaluate(
+      () => document.documentElement.scrollWidth - window.innerWidth,
+    );
+    expect(zhOverflow).toBeLessThanOrEqual(1);
+    await page.screenshot({
+      path: path.join(shotsDir, "site-zh-CN-768.png"),
+      fullPage: true,
+    });
+  });
+
+  test("language matrix 360/768/1440 (ru, be, ja, zh-CN, ko, he, de, fr) without overflow", async ({
+    page,
+  }) => {
+    fs.mkdirSync(shotsDir, { recursive: true });
+    const widths = [360, 768, 1440];
+    const locales = ["ru", "be", "ja", "zh-CN", "ko", "he", "de", "fr"];
+    await page.goto("/");
+    for (const locale of locales) {
+      for (const width of widths) {
+        await page.setViewportSize({
+          width,
+          height: width === 360 ? 780 : 900,
+        });
+        await page.evaluate((code) => {
+          localStorage.setItem("munchkin-multilang.site.locale", code);
+        }, locale);
+        await page.reload();
+        await page.evaluate(async () => {
+          document.documentElement.style.scrollBehavior = "auto";
+          await document.fonts.ready;
+          for (const img of document.images) {
+            (img as HTMLImageElement).loading = "eager";
+            void img.decode?.().catch(() => undefined);
+          }
+        });
+        await expect(page.locator("html")).toHaveAttribute("lang", locale);
+        const overflow = await page.evaluate(
+          () => document.documentElement.scrollWidth - window.innerWidth,
+        );
+        expect(
+          overflow,
+          `horizontal overflow: ${locale} at ${width}px`,
+        ).toBeLessThanOrEqual(1);
+        await page.screenshot({
+          path: path.join(shotsDir, `site-${locale}-${width}.png`),
+          fullPage: true,
+        });
+      }
+    }
+  });
+
+  test("hero stats stack value above label and anchors clear the sticky header", async ({
+    page,
+  }) => {
+    await page.setViewportSize({ width: 360, height: 780 });
+    await page.goto("/");
+    const stacked = await page.getByTestId("Hero").evaluate((root) => {
+      const spans = [...root.querySelectorAll("span")];
+      const value = spans.find((node) => node.textContent?.trim() === "23");
+      const label = spans.find(
+        (node) => node.textContent === "Interface languages",
+      );
+      if (!value || !label) return { ok: false, reason: "stats missing" };
+      const valueRect = value.getBoundingClientRect();
+      const labelRect = label.getBoundingClientRect();
+      return {
+        ok: labelRect.top >= valueRect.bottom - 1,
+        gap: labelRect.top - valueRect.bottom,
+      };
+    });
+    expect(stacked.ok, JSON.stringify(stacked)).toBe(true);
+
+    await page.evaluate(() => {
+      document.documentElement.style.scrollBehavior = "auto";
+    });
+    await page.getByTestId("Hero--download").click();
+    await page.waitForFunction(() => {
+      const header = document
+        .querySelector('[data-testid="Header"]')
+        ?.getBoundingClientRect();
+      const heading = document
+        .querySelector("#download h2")
+        ?.getBoundingClientRect();
+      return Boolean(header && heading && heading.top >= header.bottom + 4);
+    });
+  });
+
+  test("reduced-motion preference disables smooth scrolling", async ({
+    page,
+  }) => {
+    await page.emulateMedia({ reducedMotion: "reduce" });
+    await page.goto("/");
+    expect(
+      await page.evaluate(
+        () => getComputedStyle(document.documentElement).scrollBehavior,
+      ),
+    ).toBe("auto");
+  });
+});

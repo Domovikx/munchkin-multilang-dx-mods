@@ -1,8 +1,9 @@
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
+import stylex from "@stylexjs/unplugin";
 
 export default defineConfig({
-  plugins: [react()],
+  plugins: [stylex.vite({ devMode: "full" }), react()],
   clearScreen: false,
   server: {
     port: 1420,
