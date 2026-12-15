@@ -26,7 +26,190 @@ export const SITE_DATA: SiteData = {
   },
   contactEmail: "domovikx@gmail.com",
   legalGo: true,
-  release: null,
+  release: {
+    tag: "v2026.12.15-1627",
+    version: "2026.12.15-t1627",
+    date: "2026-12-15T16:27:00Z",
+    pageUrl:
+      "https://github.com/Domovikx/munchkin-multilang-dx-mods/releases/tag/v2026.12.15-1627",
+    notes:
+      "Munchkin Multilang v2026.12.15-1627: free unofficial fan translation (see manifest.json for languages and hashes).",
+    manager: {
+      asset: "MunchkinMultilang-Manager-v2026.12.15-1627.exe",
+      version: "2026.12.15-t1627",
+      url: "https://github.com/Domovikx/munchkin-multilang-dx-mods/releases/download/v2026.12.15-1627/MunchkinMultilang-Manager-v2026.12.15-1627.exe",
+      size: 15414784,
+    },
+    archive: {
+      name: "main.7z",
+      url: "https://github.com/Domovikx/munchkin-multilang-dx-mods/releases/download/v2026.12.15-1627/main.7z",
+      size: 26608372,
+      sha256:
+        "9f4d929ea5eeb830e3010685117704314a9b8e293278686911dff2382cb83e80",
+    },
+    manifestUrl:
+      "https://github.com/Domovikx/munchkin-multilang-dx-mods/releases/download/v2026.12.15-1627/manifest.json",
+    checksumsUrl:
+      "https://github.com/Domovikx/munchkin-multilang-dx-mods/releases/download/v2026.12.15-1627/SHA256SUMS.txt",
+    languages: [
+      {
+        code: "ru",
+        lines: 3065,
+        translated: 3065,
+        sha256:
+          "11399f32fcd514350785e4a2e668d21cfa3b985ab0de0f1dd6261472f3ee408b",
+      },
+      {
+        code: "be",
+        lines: 3065,
+        translated: 3065,
+        sha256:
+          "21b6430d2bee47ff8cb0e4c221c6849c83189dd8b930aa5a42d4c5839f726be4",
+      },
+      {
+        code: "pl",
+        lines: 3069,
+        translated: 3069,
+        sha256:
+          "b7b01454ab27fea6d6232f3fd66698ede831ecd64b6da14ed7f87e2f1457a017",
+      },
+      {
+        code: "it",
+        lines: 3069,
+        translated: 3069,
+        sha256:
+          "65660e2fb6d0bb5b7f51ccdd6797e27784b4115059f9843b55245d1e35d1a706",
+      },
+      {
+        code: "cs",
+        lines: 3069,
+        translated: 3069,
+        sha256:
+          "39c52a1c426664c17c38c3c27f590ec39afa3104ed6827befcbf4097314d6e9f",
+      },
+      {
+        code: "ja",
+        lines: 3069,
+        translated: 3069,
+        sha256:
+          "d6d190fcae4e72fee03f67e3610b5c85944e778c37e350e958291ecbed4efedd",
+      },
+      {
+        code: "zh-CN",
+        lines: 3069,
+        translated: 3069,
+        sha256:
+          "0216dc903becba7f412283cefb0506f47131fce31ad12176c6261ad86ea1bd44",
+      },
+      {
+        code: "de",
+        lines: 3069,
+        translated: 3069,
+        sha256:
+          "6dc9a78dd42440d9c64bc9d6ad951e3013cfbd793c0ffa186ca9fd10d97079bb",
+      },
+      {
+        code: "fr",
+        lines: 3069,
+        translated: 3069,
+        sha256:
+          "07cf6bb819cc7e52e08415a9f1dc328f3ad1c592f22b4c085445272bc9aa08f7",
+      },
+      {
+        code: "es",
+        lines: 3069,
+        translated: 3069,
+        sha256:
+          "efc0830373829c14da84956ea9c9d79723a02e2ed79195c183d45570c9221762",
+      },
+      {
+        code: "tr",
+        lines: 3069,
+        translated: 3069,
+        sha256:
+          "718fd6d8bd840d3eb33453b8d39c8a82b6ebfcd7ff9d710d2f320bcf7aa53010",
+      },
+      {
+        code: "ko",
+        lines: 3069,
+        translated: 3069,
+        sha256:
+          "ebcd73450029c08145cd09c5f4a3f8a244d5e9f7593d184e8ca8801bd82b07b2",
+      },
+      {
+        code: "pt",
+        lines: 3069,
+        translated: 3069,
+        sha256:
+          "c5540bbb1bcee077f33bdcaee1a6069e48f6fdf97824935876b20c482c1a8f48",
+      },
+      {
+        code: "uk",
+        lines: 3069,
+        translated: 3069,
+        sha256:
+          "822d0c1d02bbc8b503c1e3f4110420805f485f0d813c89cb6c7dd08f630ab7b1",
+      },
+      {
+        code: "zh-TW",
+        lines: 3069,
+        translated: 3069,
+        sha256:
+          "1d9d9a96b5f7409699284ecdc0f7e76e8b00066e6449fbf11bd9161767ce82cc",
+      },
+      {
+        code: "pt-BR",
+        lines: 3065,
+        translated: 3065,
+        sha256:
+          "c908852467b89a2ebbb5dafbb118528734267d9970f2f54919ed3480236eaf05",
+      },
+      {
+        code: "nl",
+        lines: 3065,
+        translated: 3065,
+        sha256:
+          "7ff9c294f57e8dfa9284aaf5f1bf493c0028d35c7b804e2ac51092c80ad630c8",
+      },
+      {
+        code: "sv",
+        lines: 3065,
+        translated: 3065,
+        sha256:
+          "8ff4ebf88b4e1cd05633361ee39af02d594983925eb21239fc3c4c61ca661f7a",
+      },
+      {
+        code: "da",
+        lines: 3065,
+        translated: 3065,
+        sha256:
+          "3b0874da9bc6bf71448b34d28690f1a9e2520b62fa228ee3f6b19fd95ad3d88f",
+      },
+      {
+        code: "fi",
+        lines: 3065,
+        translated: 3065,
+        sha256:
+          "0b0d3c8dd38dcb941a252bafb98d7670597f8d1f6f58a76fcec7c1c0526343a8",
+      },
+      {
+        code: "he",
+        lines: 3065,
+        translated: 3065,
+        sha256:
+          "95b39c46ed6763c714980ef87e38469c21ab47b236d91da17138ad6f6f748320",
+      },
+      {
+        code: "ca",
+        lines: 3065,
+        translated: 3065,
+        sha256:
+          "43dc812b0ef5dde767dbddadd1c34d8880b6dc38ee5f942a4715133aac6685fc",
+      },
+    ],
+    gameBuildMin: "22202510",
+    gameBuildMax: "22202510",
+  },
   languages: [
     {
       code: "en",
@@ -43,8 +226,8 @@ export const SITE_DATA: SiteData = {
       needsFont: false,
       fan: false,
       po: {
-        translated: 3069,
-        total: 3069,
+        translated: 3065,
+        total: 3065,
       },
       coverage: 1,
       table: null,
@@ -65,9 +248,9 @@ export const SITE_DATA: SiteData = {
       fan: false,
       po: {
         translated: 3065,
-        total: 3069,
+        total: 3065,
       },
-      coverage: 0.9986966438579342,
+      coverage: 1,
       table: {
         lines: 3065,
         translated: 3065,
@@ -90,9 +273,9 @@ export const SITE_DATA: SiteData = {
       fan: true,
       po: {
         translated: 3065,
-        total: 3069,
+        total: 3065,
       },
-      coverage: 0.9986966438579342,
+      coverage: 1,
       table: {
         lines: 3065,
         translated: 3065,
@@ -114,8 +297,8 @@ export const SITE_DATA: SiteData = {
       needsFont: true,
       fan: false,
       po: {
-        translated: 3069,
-        total: 3069,
+        translated: 3065,
+        total: 3065,
       },
       coverage: 1,
       table: {
@@ -139,13 +322,13 @@ export const SITE_DATA: SiteData = {
       needsFont: true,
       fan: false,
       po: {
-        translated: 3004,
-        total: 3069,
+        translated: 3065,
+        total: 3065,
       },
-      coverage: 0.9788204626914304,
+      coverage: 1,
       table: {
-        lines: 2485,
-        translated: 2485,
+        lines: 3069,
+        translated: 3069,
         sha256: null,
       },
     },
@@ -164,13 +347,13 @@ export const SITE_DATA: SiteData = {
       needsFont: true,
       fan: false,
       po: {
-        translated: 2975,
-        total: 3069,
+        translated: 3065,
+        total: 3065,
       },
-      coverage: 0.9693711306614532,
+      coverage: 1,
       table: {
-        lines: 2695,
-        translated: 2695,
+        lines: 3069,
+        translated: 3069,
         sha256: null,
       },
     },
@@ -189,13 +372,13 @@ export const SITE_DATA: SiteData = {
       needsFont: false,
       fan: false,
       po: {
-        translated: 3055,
-        total: 3069,
+        translated: 3065,
+        total: 3065,
       },
-      coverage: 0.9954382535027696,
+      coverage: 1,
       table: {
-        lines: 2752,
-        translated: 2752,
+        lines: 3069,
+        translated: 3069,
         sha256: null,
       },
     },
@@ -214,13 +397,13 @@ export const SITE_DATA: SiteData = {
       needsFont: true,
       fan: false,
       po: {
-        translated: 3023,
-        total: 3069,
+        translated: 3065,
+        total: 3065,
       },
-      coverage: 0.9850114043662431,
+      coverage: 1,
       table: {
-        lines: 2870,
-        translated: 2870,
+        lines: 3069,
+        translated: 3069,
         sha256: null,
       },
     },
@@ -239,8 +422,8 @@ export const SITE_DATA: SiteData = {
       needsFont: false,
       fan: false,
       po: {
-        translated: 3069,
-        total: 3069,
+        translated: 3065,
+        total: 3065,
       },
       coverage: 1,
       table: {
@@ -264,13 +447,13 @@ export const SITE_DATA: SiteData = {
       needsFont: false,
       fan: false,
       po: {
-        translated: 3068,
-        total: 3069,
+        translated: 3065,
+        total: 3065,
       },
-      coverage: 0.9996741609644836,
+      coverage: 1,
       table: {
-        lines: 3068,
-        translated: 3068,
+        lines: 3069,
+        translated: 3069,
         sha256: null,
       },
     },
@@ -289,8 +472,8 @@ export const SITE_DATA: SiteData = {
       needsFont: false,
       fan: false,
       po: {
-        translated: 3069,
-        total: 3069,
+        translated: 3065,
+        total: 3065,
       },
       coverage: 1,
       table: {
@@ -314,13 +497,13 @@ export const SITE_DATA: SiteData = {
       needsFont: false,
       fan: false,
       po: {
-        translated: 3064,
-        total: 3069,
+        translated: 3065,
+        total: 3065,
       },
-      coverage: 0.9983708048224177,
+      coverage: 1,
       table: {
-        lines: 3060,
-        translated: 3060,
+        lines: 3069,
+        translated: 3069,
         sha256: null,
       },
     },
@@ -339,8 +522,8 @@ export const SITE_DATA: SiteData = {
       needsFont: true,
       fan: false,
       po: {
-        translated: 3069,
-        total: 3069,
+        translated: 3065,
+        total: 3065,
       },
       coverage: 1,
       table: {
@@ -364,13 +547,13 @@ export const SITE_DATA: SiteData = {
       needsFont: false,
       fan: false,
       po: {
-        translated: 2957,
-        total: 3069,
+        translated: 3065,
+        total: 3065,
       },
-      coverage: 0.963506028022157,
+      coverage: 1,
       table: {
-        lines: 2639,
-        translated: 2639,
+        lines: 3069,
+        translated: 3069,
         sha256: null,
       },
     },
@@ -389,8 +572,8 @@ export const SITE_DATA: SiteData = {
       needsFont: true,
       fan: true,
       po: {
-        translated: 3069,
-        total: 3069,
+        translated: 3065,
+        total: 3065,
       },
       coverage: 1,
       table: {
@@ -414,13 +597,13 @@ export const SITE_DATA: SiteData = {
       needsFont: true,
       fan: false,
       po: {
-        translated: 3041,
-        total: 3069,
+        translated: 3065,
+        total: 3065,
       },
-      coverage: 0.9908765070055393,
+      coverage: 1,
       table: {
-        lines: 2846,
-        translated: 2846,
+        lines: 3069,
+        translated: 3069,
         sha256: null,
       },
     },
@@ -439,13 +622,13 @@ export const SITE_DATA: SiteData = {
       needsFont: false,
       fan: false,
       po: {
-        translated: 2969,
-        total: 3069,
+        translated: 3065,
+        total: 3065,
       },
-      coverage: 0.9674160964483545,
+      coverage: 1,
       table: {
-        lines: 2678,
-        translated: 2678,
+        lines: 3065,
+        translated: 3065,
         sha256: null,
       },
     },
@@ -464,13 +647,13 @@ export const SITE_DATA: SiteData = {
       needsFont: false,
       fan: false,
       po: {
-        translated: 2915,
-        total: 3069,
+        translated: 3065,
+        total: 3065,
       },
-      coverage: 0.9498207885304659,
+      coverage: 1,
       table: {
-        lines: 2541,
-        translated: 2541,
+        lines: 3065,
+        translated: 3065,
         sha256: null,
       },
     },
@@ -489,13 +672,13 @@ export const SITE_DATA: SiteData = {
       needsFont: false,
       fan: false,
       po: {
-        translated: 2929,
-        total: 3069,
+        translated: 3065,
+        total: 3065,
       },
-      coverage: 0.9543825350276963,
+      coverage: 1,
       table: {
-        lines: 2394,
-        translated: 2394,
+        lines: 3065,
+        translated: 3065,
         sha256: null,
       },
     },
@@ -514,13 +697,13 @@ export const SITE_DATA: SiteData = {
       needsFont: false,
       fan: false,
       po: {
-        translated: 2930,
-        total: 3069,
+        translated: 3065,
+        total: 3065,
       },
-      coverage: 0.9547083740632127,
+      coverage: 1,
       table: {
-        lines: 2525,
-        translated: 2525,
+        lines: 3065,
+        translated: 3065,
         sha256: null,
       },
     },
@@ -539,13 +722,13 @@ export const SITE_DATA: SiteData = {
       needsFont: false,
       fan: false,
       po: {
-        translated: 2950,
-        total: 3069,
+        translated: 3065,
+        total: 3065,
       },
-      coverage: 0.9612251547735419,
+      coverage: 1,
       table: {
-        lines: 2528,
-        translated: 2528,
+        lines: 3065,
+        translated: 3065,
         sha256: null,
       },
     },
@@ -564,13 +747,13 @@ export const SITE_DATA: SiteData = {
       needsFont: true,
       fan: false,
       po: {
-        translated: 3014,
-        total: 3069,
+        translated: 3065,
+        total: 3065,
       },
-      coverage: 0.982078853046595,
+      coverage: 1,
       table: {
-        lines: 2749,
-        translated: 2749,
+        lines: 3065,
+        translated: 3065,
         sha256: null,
       },
     },
@@ -589,13 +772,13 @@ export const SITE_DATA: SiteData = {
       needsFont: false,
       fan: false,
       po: {
-        translated: 2932,
-        total: 3069,
+        translated: 3065,
+        total: 3065,
       },
-      coverage: 0.9553600521342457,
+      coverage: 1,
       table: {
-        lines: 2674,
-        translated: 2674,
+        lines: 3065,
+        translated: 3065,
         sha256: null,
       },
     },
