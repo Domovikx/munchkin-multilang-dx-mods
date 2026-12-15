@@ -2358,7 +2358,7 @@ msgstr "Historique des parties"
 #. dlc: base
 msgctxt "prompt.playerstats.mode"
 msgid "Mode"
-msgstr ""
+msgstr "Mode"
 
 #. category: messages
 #. dlc: base
@@ -18421,4 +18421,3 @@ msgstr "Défis et succès"
 msgctxt "marketing.pathfinder.6"
 msgid "10 new Challenges, including the new Draft Challenge!<br>18 new Achievements!<br>12 new Avatars!"
 msgstr "10 nouveaux défis, y compris le nouveau défi Sélection !<br>18 nouveaux succès !<br>12 nouveaux avatars !"
-

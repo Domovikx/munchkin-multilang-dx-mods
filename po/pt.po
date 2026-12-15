@@ -204,7 +204,7 @@ msgstr "Menu principal"
 #. dlc: base
 msgctxt "button.menu"
 msgid "Menu"
-msgstr ""
+msgstr "Menu"
 
 #. category: ui
 #. dlc: base
@@ -666,7 +666,7 @@ msgstr "Tempo de conexão esgotado"
 #. dlc: base
 msgctxt "dwd.referral.email.error.alreadyInvited"
 msgid "You have already invited this user."
-msgstr ""
+msgstr "Já convidaste este utilizador."
 
 #. category: eula
 #. dlc: base
@@ -750,13 +750,13 @@ msgstr "E-mail ou código de amigo"
 #. dlc: base
 msgctxt "friends.game.invite.nocrossplay"
 msgid "You must enable cross play in Xbox settings to play with this friend."
-msgstr ""
+msgstr "Tem de ativar o jogo cruzado nas definições do Xbox para jogar com este amigo."
 
 #. category: ui
 #. dlc: base
 msgctxt "friends.game.invite.privacyerror"
 msgid "Either you or your friend must adjust their Xbox privacy settings to send Game Invitations."
-msgstr ""
+msgstr "Sendo você ou o seu amigo, é preciso ajustar as definições de privacidade do Xbox para enviar Convites de Jogo."
 
 #. category: ui
 #. dlc: base
@@ -786,7 +786,7 @@ msgstr "Sair do jogo"
 #. dlc: base
 msgctxt "gameoptions.AIdifficulty"
 msgid "AI Difficulty"
-msgstr ""
+msgstr "Dificuldade da IA"
 
 #. category: ui
 #. dlc: base
@@ -816,7 +816,7 @@ msgstr "Criar partida"
 #. dlc: base
 msgctxt "gameoptions.password.label"
 msgid "Password (Optional)"
-msgstr ""
+msgstr "Palavra-passe (Opcional)"
 
 #. category: ui
 #. dlc: base
@@ -1062,7 +1062,7 @@ msgstr "Você foi removido da visualização desta partida."
 #. dlc: base
 msgctxt "match.observe.maxobservers"
 msgid "This game cannot be observed at this time."
-msgstr ""
+msgstr "Este jogo não pode ser observado neste momento."
 
 #. category: ui
 #. dlc: base
@@ -1752,7 +1752,7 @@ msgstr "Atalho"
 #. dlc: base
 msgctxt "prompt.leaderboard.bronzerank.label"
 msgid "Bronze"
-msgstr ""
+msgstr "Bronze"
 
 #. category: messages
 #. dlc: base
@@ -1986,7 +1986,7 @@ msgstr "EULA"
 #. dlc: base
 msgctxt "settings.faq"
 msgid "FAQ"
-msgstr ""
+msgstr "FAQ"
 
 #. category: ui
 #. dlc: base
@@ -2016,31 +2016,31 @@ msgstr "Enviar Captura de Ecrã da Janela do Jogo"
 #. dlc: base
 msgctxt "settings.gameplay.animationspeed.0"
 msgid "0.75x"
-msgstr ""
+msgstr "0,75x"
 
 #. category: ui
 #. dlc: base
 msgctxt "settings.gameplay.animationspeed.1"
 msgid "1x"
-msgstr ""
+msgstr "1x"
 
 #. category: ui
 #. dlc: base
 msgctxt "settings.gameplay.animationspeed.2"
 msgid "2x"
-msgstr ""
+msgstr "2x"
 
 #. category: ui
 #. dlc: base
 msgctxt "settings.gameplay.animationspeed.3"
 msgid "3x"
-msgstr ""
+msgstr "3x"
 
 #. category: ui
 #. dlc: base
 msgctxt "settings.gameplay.animationspeed.4"
 msgid "4x"
-msgstr ""
+msgstr "4x"
 
 #. category: ui
 #. dlc: base
@@ -2430,7 +2430,7 @@ msgstr "Ignorar Luta"
 #. dlc: base
 msgctxt "button.mustaccept"
 msgid "OK"
-msgstr ""
+msgstr "OK"
 
 #. category: ui
 #. dlc: base
@@ -2454,7 +2454,7 @@ msgstr "Regras"
 #. dlc: base
 msgctxt "button.scare"
 msgid "Booga Booga"
-msgstr ""
+msgstr "Booga Booga"
 
 #. category: ui
 #. dlc: base
@@ -2484,7 +2484,7 @@ msgstr "Facção"
 #. dlc: base
 msgctxt "card.type.item"
 msgid "Item"
-msgstr ""
+msgstr "Item"
 
 #. category: terms
 #. dlc: base
@@ -3012,7 +3012,7 @@ msgstr "Costurada nas Costas"
 #. dlc: base
 msgctxt "prompt.berserk"
 msgid "Berserk"
-msgstr ""
+msgstr "Berserk"
 
 #. category: messages
 #. dlc: base
@@ -3300,7 +3300,7 @@ msgstr "Status do Monstro"
 #. dlc: base
 msgctxt "prompt.unitdetails.title.player"
 msgid "Player Status"
-msgstr ""
+msgstr "Estatuto do Jogador"
 
 #. category: messages
 #. dlc: base
@@ -3444,7 +3444,7 @@ msgstr "DRAKÃO DE PLUTÔNIO"
 #. dlc: base
 msgctxt "base.door.278b4940-f066-4019-a0e5-4f9a5cc09f0e.name"
 msgid "MR. BONES"
-msgstr ""
+msgstr "SR. OSSOS"
 
 #. category: cards
 #. dlc: base
@@ -3588,7 +3588,7 @@ msgstr "MAGO"
 #. dlc: base
 msgctxt "base.door.b1cc599b-1ab0-4980-ad9a-f99882647fb0.name"
 msgid "SUPER MUNCHKIN"
-msgstr ""
+msgstr "SUPER MUNCHKIN"
 
 #. category: cards
 #. dlc: base
@@ -3618,13 +3618,13 @@ msgstr "HÍBRIDO"
 #. dlc: base
 msgctxt "base.door.a3f1f98e-27d1-4bd5-b97f-203a89114790.name"
 msgid "BULLROG"
-msgstr ""
+msgstr "BULLROG"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.e93e7b43-62bd-4ab3-be4c-506c8a6a621c.name"
 msgid "SQUIDZILLA"
-msgstr ""
+msgstr "SQUIDZILLA"
 
 #. category: cards
 #. dlc: base
@@ -3708,7 +3708,7 @@ msgstr "AMAZÔNIA"
 #. dlc: base
 msgctxt "base.door.4d052f9a-2def-4ab8-b100-fde850b71507.name"
 msgid "GAZEBO"
-msgstr ""
+msgstr "GAZEBO"
 
 #. category: cards
 #. dlc: base
@@ -3732,13 +3732,13 @@ msgstr "ADVOGADOS"
 #. dlc: base
 msgctxt "base.door.ef2c8c7e-3043-46a6-ba47-c69ab67f7f2f.name"
 msgid "PLATYCORE"
-msgstr ""
+msgstr "PLATYCORE"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.739ed395-dbbd-4108-92c3-4cbfd317e9c5.name"
 msgid "PUKACHU"
-msgstr ""
+msgstr "PUKACHU"
 
 #. category: cards
 #. dlc: base
@@ -3792,7 +3792,7 @@ msgstr "GALINHA GRANDE E IRRITADA"
 #. dlc: base
 msgctxt "base.door.93a5ec2f-ee7f-4654-a28d-fcf045fa0f97.name"
 msgid "PIT BULL"
-msgstr ""
+msgstr "PIT BULL"
 
 #. category: cards
 #. dlc: base
@@ -3858,7 +3858,7 @@ msgstr "INTELIGENTE"
 #. dlc: base
 msgctxt "base.door.b95cafbd-d581-43ff-a08b-39979135b256.name"
 msgid "MATE"
-msgstr ""
+msgstr "MATE"
 
 #. category: cards
 #. dlc: base
@@ -4200,7 +4200,7 @@ msgstr "O seu Nível não conta. Lute contra ele apenas com os seus bónus!"
 #. dlc: base
 msgctxt "base.door.65dee751-4508-4804-8faa-b17fa9c4ed79.text"
 msgid "You may choose whether to fight the Stoned Golem or just wave, walk past and let him keep his treasure. (<b>Exception:</b> Halflings look tasty and must fight.)"
-msgstr ""
+msgstr "Podes escolher se queres lutar contra o Golem Embriagado ou apenas acenar, passar por ele e deixá-lo ficar com o seu tesouro. (<b>Exceção:</b> Os Halflings parecem apetitosos e têm de lutar.)"
 
 #. category: cards
 #. dlc: base
@@ -4404,61 +4404,61 @@ msgstr "+5 ao Monstro<br>Joga durante qualquer combate. Se o monstro for derrota
 #. dlc: base
 msgctxt "base.door.b95cafbd-d581-43ff-a08b-39979135b256.text"
 msgid "Another monster appears, of the same Level and with all the same Monster Enhancers. If the monsters are defeated, draw treasure for each and go up levels for each."
-msgstr ""
+msgstr "Outro monstro aparece, do mesmo Nível e com todos os mesmos Melhoradores de Monstro. Se os monstros forem derrotados, compra um tesouro por cada um e sobe de nível por cada um."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.efa6fd1e-5308-467c-ae0e-2db9ccfe211a.text"
 msgid "Play this card, with a monster from your hand, when someone (including you!) is in combat. Your monster joins the one already fighting – add their combat strengths. If the character(s) must flee, resolve the Run Away attempts separately, <i>in the order the victim chooses.</i>"
-msgstr ""
+msgstr "Joga esta carta, com um monstro da tua mão, quando alguém (incluindo tu!) estiver em combate. O teu monstro junta-se ao que já está a lutar – soma as suas forças de combate. Se o(s) personagem(ns) tiver(em) de fugir, resolve as tentativas de Fuga separadamente, <i>na ordem que a vítima escolher.</i>"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.db238a1c-81ef-4b02-8bc2-4dcb50577ab3.text"
 msgid "Play this card with an Item card you have in play, or when you play an Item card from your hand. This Item is legal for you to use even if it otherwise would not be. Discard this card when you lose (sell, etc.) the attached Item."
-msgstr ""
+msgstr "Joga esta carta com uma carta de Item que tenhas em jogo, ou quando jogares uma carta de Item da tua mão. Este Item é legal para usares, mesmo que, de outra forma, não o fosse. Descarta esta carta quando perderes (venderes, etc.) o Item ligado a ela."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.68e54c25-7e83-4c13-ab9a-13d1381d5850.text"
 msgid "You must play this card as soon as you get it.<br>All Clerics immediately go up a level. This can be the winning level. If this card makes you win, you are entitled to mock the other players mercilessly."
-msgstr ""
+msgstr "Tens de jogar esta carta assim que a receberes.<br>Todos os Clérigos sobem imediatamente um nível. Este pode ser o nível vencedor. Se esta carta te fizer vencer, tens o direito de zombar dos outros jogadores sem piedade."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.8cf2ebf1-610d-448e-a5f6-76f4c73d8176.text"
 msgid "Play this card while you are losing a combat. Take one Item from any other player. At the moment you take it, that Item must make the difference between your winning and losing that combat. You may discard something of your own before taking the Item, if you wish."
-msgstr ""
+msgstr "Joga esta carta enquanto estiveres a perder um combate. Pega num Item de qualquer outro jogador. No momento em que o pegares, esse Item tem de fazer a diferença entre a tua vitória e derrota nesse combate. Podes descartar algo teu antes de pegar no Item, se quiseres."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.04774ddc-83e9-48a2-b1ed-3ae630e511b3.text"
 msgid "Play this card during any combat. Discard any one monster in this combat, along with any cards that have been played to modify it, and replace with a monster card from your hand."
-msgstr ""
+msgstr "Joga esta carta durante qualquer combate. Descarta qualquer monstro neste combate, juntamente com quaisquer cartas que tenham sido jogadas para o modificar, e substitui-o por uma carta de monstro da tua mão."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.47b91b62-624d-4543-a0da-50e55cf47a56.text"
 msgid "The monster in this room is on break. Play this card during any combat. The player facing the monster(s) discards them all and draws two Treasure cards immediately."
-msgstr ""
+msgstr "O monstro nesta sala está em pausa. Jogue esta carta durante qualquer combate. O jogador que enfrenta o(s) monstro(s) descarta todos eles e compra duas cartas de Tesouro imediatamente."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.50de36e5-d3ba-4bd6-abe2-694c8f1c2d7e.badstuff"
 msgid "You are roasted and eaten. You are dead."
-msgstr ""
+msgstr "Você é assado e comido. Você está morto."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.278b4940-f066-4019-a0e5-4f9a5cc09f0e.badstuff"
 msgid "His bony touch costs you two levels."
-msgstr ""
+msgstr "O seu toque ósseo custa-te dois níveis."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.a3f1f98e-27d1-4bd5-b97f-203a89114790.badstuff"
 msgid "You are flayed to death."
-msgstr ""
+msgstr "Seres esfolado até à morte."
 
 #. category: cards
 #. dlc: base
@@ -4806,7 +4806,7 @@ msgstr "ADAGA DA TRAÍÇÃO"
 #. dlc: base
 msgctxt "base.treasure.572c199d-5ef9-4e96-be7b-1878fc121faf.name"
 msgid "DOPPLEGANGER"
-msgstr ""
+msgstr "DOPPLEGANGER"
 
 #. category: cards
 #. dlc: base
@@ -5304,37 +5304,37 @@ msgstr "As cartas de Maldição que tira ao Abrir a Porta à Pontapé não têm 
 #. dlc: base
 msgctxt "base.treasure.8ca5bc1d-d31a-404f-8a2c-08d684acb661.text"
 msgid "Use during any combat. +2 to either side. Usable once only."
-msgstr ""
+msgstr "Use durante qualquer combate. +2 para ambos os lados. Usável apenas uma vez."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.93c7eb95-8657-4ae8-bdb7-21ab2029cbd0.text"
 msgid "Play during any combat. Any other player (your choice) fights the monster(s), may Ask For Help normally, and gets the Treasure and levels if they win. The original player then resumes their turn, and may Loot The Room whether the combat was won or lost. Usable once only."
-msgstr ""
+msgstr "Jogue durante qualquer combate. Qualquer outro jogador (à sua escolha) luta contra o(s) monstro(s), pode Pedir Ajuda normalmente e recebe o Tesouro e os níveis se vencer. O jogador original retoma então o seu turno e pode Saquear a Sala, quer o combate tenha sido ganho ou perdido. Usável apenas uma vez."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.d6b481cd-18fc-4de3-a5e3-95f0858bf832.text"
 msgid "This melodious instrument captivates your foes, giving you +3 to Run Away. If you successfully escape combat, snag a face-down Treasure on your way out."
-msgstr ""
+msgstr "Este instrumento melodioso cativa os seus inimigos, dando-lhe +3 para Fugir. Se conseguir escapar do combate, agarre um Tesouro virado para baixo no seu caminho de saída."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.c337a23b-3fa8-4295-96b7-e3706cdba824.text"
 msgid "Go through the discards to find any one card you want. Take that card and discard this one. Usable once only."
-msgstr ""
+msgstr "Pesquise nos descartados para encontrar qualquer carta que deseje. Pegue nessa carta e descarte esta. Usável apenas uma vez."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.bd195b65-4e6a-4674-aa26-b6562b50a7d2.text"
 msgid "Cancels any Curse. Play at any time. Usable once only."
-msgstr ""
+msgstr "Anula qualquer Maldição. Jogue a qualquer momento. Usável apenas uma vez."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.bb8ffb65-35e4-4dcf-9860-af3bd016953b.text"
 msgid "Use during any combat. Usable once only, and only to help Elves. +2 to each Elf in the battle."
-msgstr ""
+msgstr "Use durante qualquer combate. Usável apenas uma vez, e só para ajudar Elfos. +2 para cada Elfo na batalha."
 
 #. category: cards
 #. dlc: base
@@ -5346,19 +5346,19 @@ msgstr "Permite-lhe carregar e usar um Item extra, mesmo que de outra forma não
 #. dlc: base
 msgctxt "base.treasure.a685c4ed-40a4-4cd8-a640-02aa65d2c768.text"
 msgid "Draw three more Treasure cards immediately. They are face-down if you drew this card face-down; otherwise, they are face-up."
-msgstr ""
+msgstr "Pegue imediatamente mais três cartas de Tesouro. Estão viradas para baixo se tiver pegado nesta carta virada para baixo; caso contrário, estão viradas para cima."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.d45aaf27-559f-488f-a477-d6858bb56fad.text"
 msgid "Pick one player to steal a level from. You go up one. They go down one."
-msgstr ""
+msgstr "Escolha um jogador de quem roubar um nível. Você sobe um. Ele desce um."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.item.requirements.class.cleric"
 msgid "Usable by Cleric Only"
-msgstr ""
+msgstr "Só pode ser usado pelo Clérigo"
 
 #. category: messages
 #. dlc: base
@@ -5508,37 +5508,37 @@ msgstr "Nível {0}"
 #. dlc: base
 msgctxt "monster.thumbnail.treasures.single"
 msgid "{0} Treasure"
-msgstr ""
+msgstr "{0} Tesouro"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.caf7ee85-a0db-4d1f-8298-7d5de86071da.name"
 msgid "BROOD"
-msgstr ""
+msgstr "BROOD"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.4fa8cee0-cd75-4e4f-b28c-97e5c0bb8fc2.name"
 msgid "CAT GIRL"
-msgstr ""
+msgstr "GATA-HUMANA"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.941f05dc-69f5-42a0-95c5-b4e41a4ab087.name"
 msgid "CHEAT!"
-msgstr ""
+msgstr "TRAPAÇA!"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.533ed8b4-61a8-4a9e-8f08-10ce770b1f2a.name"
 msgid "CLERIC"
-msgstr ""
+msgstr "CLÉRICO"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.066c5450-9e85-4ec5-84df-338efe715fff.name"
 msgid "CRAWLING HAND"
-msgstr ""
+msgstr "MÃO RASTEJANTE"
 
 #. category: cards
 #. dlc: unnaturalaxe
@@ -5670,55 +5670,55 @@ msgstr "ORCO"
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.0286857d-ce4e-402f-8154-51143ab16963.name"
 msgid "GRASSY GNOLL\t"
-msgstr ""
+msgstr "GNOL DE GRAMA"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.dbe53898-4246-457f-89cf-aa22283ad4a6.name"
 msgid "HYDRANT"
-msgstr ""
+msgstr "HIDRANTE"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.56d0c585-a3be-4f9c-83ab-bb48831403bd.name"
 msgid "JABBERWOCK"
-msgstr ""
+msgstr "JABBERWOCK"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.382c19e9-d735-4da0-b4bd-fc11ab56c796.name"
 msgid "JUDGE FREDD"
-msgstr ""
+msgstr "JUIZ FREDD"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.897a0aa1-1b1c-46f5-b170-973d3052d7b9.name"
 msgid "LUST MONSTER"
-msgstr ""
+msgstr "MONSTRO DA LUST"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.6d230485-142d-430b-ba98-38b544efc504.name"
 msgid "M.T. SUIT"
-msgstr ""
+msgstr "TRAJE M.T."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.d5f665d8-3c04-483d-ae67-348e6ed36603.name"
 msgid "MOMMY"
-msgstr ""
+msgstr "MAMÃE"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.d2ebcfda-0ddf-4957-8a3f-583ff6b420f3.name"
 msgid "MONSTER THE GM MADE UP HIMSELF\t"
-msgstr ""
+msgstr "MONSTRO QUE O GM INVENTOU ELE MESMO"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.2608cecf-8072-4dc0-9b12-7c8cf4aab48a.name"
 msgid "MOON MAIDENS"
-msgstr ""
+msgstr "DONZELAS DA LUA"
 
 #. category: cards
 #. dlc: unnaturalaxe
@@ -5850,13 +5850,13 @@ msgstr "ELFO"
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.ee09363a-b471-11ed-afa1-0242ac120002.name"
 msgid "HALFLING"
-msgstr ""
+msgstr "MEIO-ORCO"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.ee093a54-b471-11ed-afa1-0242ac120002.name"
 msgid "SUPER MUNCHKIN"
-msgstr ""
+msgstr "SUPER MUNCHKIN"
 
 #. category: cards
 #. dlc: unnaturalaxe
@@ -5904,61 +5904,61 @@ msgstr "Item que dá um bónus de +3 em combate"
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.2f1e7a30-a24d-4c9a-bac5-eb53743418b1.text"
 msgid "No one will help you in your next combat.\\nIf someone is helping you in a combat at the moment this card is played, they back out without penalty, and you must fight alone.\\n(But if the <b>Floating Nose</b>, or its <b>Shadow</b>, are in the combat, they will flee instantly, leaving their treasure behind.)"
-msgstr ""
+msgstr "Ninguém vai te ajudar no seu próximo combate.\\nSe alguém estiver te ajudando num combate no momento em que esta carta for jogada, essa pessoa se retira sem penalidade, e você terá que lutar sozinho.\\n(Mas se o <b>Nariz Flutuante</b>, ou a sua <b>Sombra</b>, estiverem no combate, eles fugirão instantaneamente, deixando seu tesouro para trás.)"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.1141da13-8739-42ab-9312-41e2344cd19f.text"
 msgid "You cannot wear Footgear. If you are wearing any Footgear now, they are destroyed . . . discard them."
-msgstr ""
+msgstr "Você não pode usar Calçados. Se estiver usando algum Calçado agora, eles são destruídos... descarte-os."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.c1b3c178-9b4d-4551-be76-9ba96b3b558a.text"
 msgid "One Item which gives you a combat bonus or special power is now cursed. It loses its powers, but you cannot put it down or get rid of it in any way until the Curse is lifted.\\nThe item can be destroyed by another Curse (for instance, <b>Lose Your Headgear</b> would get rid of a cursed helmet).\\nA <b>Wishing Ring</b> can restore it to normal. And if you die, the Curse is lifted for whoever loots it from your body. Big help that is."
-msgstr ""
+msgstr "Um Item que te dá um bônus de combate ou um poder especial está agora amaldiçoado. Ele perde seus poderes, mas você não pode descartá-lo nem se livrar dele de nenhuma forma até que a Maldição seja removida.\\nO item pode ser destruído por outra Maldição (por exemplo, <b>Perca seu Adereço de Cabeça</b> se livraria de um elmo amaldiçoado).\\nUm <b>Anel dos Desejos</b> pode restaurá-lo ao normal. E se você morrer, a Maldição é removida para quem o saquear do seu corpo. Grande ajuda essa, né?"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.766d3874-0992-44ed-9c5f-499f990f43b8.text"
 msgid "You get no treasure from your next combat. If you are in combat when given this curse, you get no treasure from <i>this</i> combat."
-msgstr ""
+msgstr "Você não recebe tesouro do seu próximo combate. Se estiver em combate quando receber esta maldição, não recebe tesouro deste <i>combate</i>."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.ff4be565-5154-4f79-b106-1f4e3087ec11.text"
 msgid "You must give every other player one Item from those you have in play.\\nIf you run out of Items, anyone who didn’t get something may draw two cards from your hand, until you run out of cards.\\nYou choose the order in which you will be generous."
-msgstr ""
+msgstr "Você deve dar a cada outro jogador um Item daqueles que você tem em jogo.\\nSe ficar sem Itens, qualquer um que não tenha recebido algo pode comprar duas cartas da sua mão, até que você fique sem cartas.\\nVocê escolhe a ordem em que será generoso."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.61b6dd4e-4879-453c-b83d-95dd71249c16.text"
 msgid "Choose one Big item to discard."
-msgstr ""
+msgstr "Escolha um Item Grande para descartar."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.8c4c7944-bb3f-4ba2-9ae2-f4b43a30a544.text"
 msgid "Choose one Small Item to discard. Any Item that is not designated Big is Small."
-msgstr ""
+msgstr "Escolha um Item Pequeno para descartar. Qualquer Item que não seja designado como Grande é Pequeno."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.05e9b4ff-b025-4d0c-9bf6-1e5e9869226c.text"
 msgid "You become terrified of the Undead. You may not help someone else fight Undead.\\nIf Undead join a combat where you were helping, you must leave that combat (no penalty).\\nIf you are faced with Undead, no one can help you! You <i>must</i> Run Away, even if you could have defeated the monster."
-msgstr ""
+msgstr "Você fica aterrorizado com os Mortos-Vivos. Você não pode ajudar outra pessoa a lutar contra Mortos-Vivos.\\nSe Mortos-Vivos entrarem em um combate no qual você estava ajudando, você deve sair desse combate (sem penalidade).\\nSe você enfrentar Mortos-Vivos, ninguém pode te ajudar! Você <i>tem que</i> Fugir, mesmo que pudesse ter derrotado o monstro."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.b23af1fe-1e2d-4b3a-b1d8-1fa60ce32b43.text"
 msgid "This Curse affects <i>everyone</i> in the party.\\nEveryone loses a level.\\nIf any player has a <b>Wishing Ring</b>, they may use it right then to cancel the effects of the Curse for all of the players, or just some of them, as they choose."
-msgstr ""
+msgstr "Esta Maldição afeta <i>todos</i> na partida.\\nTodos perdem um nível.\\nSe algum jogador tiver um <b>Anel dos Desejos</b>, ele pode usá-lo naquele momento para cancelar os efeitos da Maldição em todos os jogadores, ou apenas em alguns deles, como escolher."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.c647f1d8-c763-4004-9e93-db4687c5aeb3.text"
 msgid "You cannot carry any Item that requires more than one Hand."
-msgstr ""
+msgstr "Você não pode carregar nenhum Item que exija mais de uma Mão."
 
 #. category: cards
 #. dlc: unnaturalaxe
@@ -5982,7 +5982,7 @@ msgstr "Jogue esta carta a qualquer momento durante o seu turno.\\nAgora descart
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.d0393cf7-793f-414b-befa-4de568ffef46.text"
 msgid "You can carry and equip any number of Big items.<br>You can have six cards in your hand."
-msgstr ""
+msgstr "Você pode carregar e equipar qualquer número de Itens Grandes.<br>Você pode ter seis cartas na mão."
 
 #. category: cards
 #. dlc: unnaturalaxe
@@ -6000,25 +6000,25 @@ msgstr "Jogue durante um combate. Todos os monstros aqui dar-lhe-ão o seu tesou
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.6556649d-6af9-45b0-acd1-fd4ec9f7116c.text"
 msgid "Any fire or flame Item does double damage against it."
-msgstr ""
+msgstr "Qualquer Item de fogo ou chama causa dano duplo contra ele."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.32aff1b5-69ea-45bd-bac8-b1162bee6f13.text"
 msgid "If the Fungus becomes Humongous, it gains, not the normal +10 bonus, but +25! Do not truffle with the Humongous Fungus."
-msgstr ""
+msgstr "Se o Fungo se tornar Gigantesco, ele ganha não o bônus normal de +10, mas sim +25! Não mexa com o Fungo Gigantesco."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.00fb3af3-d485-42f0-a04a-956c990f55e4.text"
 msgid "+5 against Elves or Humans."
-msgstr ""
+msgstr "+5 contra Elfos ou Humanos."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.a8d0abb8-23d8-489f-b122-664dd4465e9b.text"
 msgid "Your “friends” won’t get within 20 yards while you fight the Giant Skunk. They may not help you, backstab you, or use any cards either for or against you -- except for <b>Wandering Monsters</b> and Monster Enhancers."
-msgstr ""
+msgstr "Suas “amizades” não chegarão nem a 20 jardas enquanto você luta contra o Skunk Gigante. Elas não podem ajudá-lo, apunhalá-lo pelas costas ou usar nenhum card, nem a seu favor nem contra você — exceto <b>Monstros Errantes</b> e Aumentadores de Monstro."
 
 #. category: cards
 #. dlc: unnaturalaxe
@@ -6204,7 +6204,7 @@ msgstr "+1 para Fugir.\\nVocê sobe um nível para cada monstro que <i>ajudar ou
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.ee09363a-b471-11ed-afa1-0242ac120002.text"
 msgid "You may sell one Item each turn for double price (other Items are at normal price).\\nIf you fail your initial Run Away roll, you may discard a card and try once more."
-msgstr ""
+msgstr "Você pode vender um Item por turno pelo dobro do preço (outros Itens ficam com o preço normal).\\nSe falhar no seu primeiro teste para Fugir, pode descartar um card e tentar mais uma vez."
 
 #. category: cards
 #. dlc: unnaturalaxe
@@ -6462,7 +6462,7 @@ msgstr "BARBA FALSA"
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.31a4e8f0-3d9c-45b4-b154-d51b041e995d.name"
 msgid "FAMILIAR"
-msgstr ""
+msgstr "FAMILIAR"
 
 #. category: cards
 #. dlc: unnaturalaxe
@@ -6744,31 +6744,31 @@ msgstr "Este item pode ser usado por cima de outra peça de Cabeceira, mas se al
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.d08bc004-b11e-410d-aea9-263b9dac001c.text"
 msgid "Use to add zest to salads, fish, or pasta dishes. Or play during any combat to make the victim land on their head. +3 to either side. Usable once only."
-msgstr ""
+msgstr "Use para dar sabor a saladas, peixes ou pratos de massa. Ou jogue durante qualquer combate para fazer a vítima cair de cabeça. +3 para ambos os lados. Usável apenas uma vez."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.2b023d6d-d8b6-4543-acb9-5f925bfa75fd.text"
 msgid "Go Up a Level"
-msgstr ""
+msgstr "Subir um Nível"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.e5d804cc-8f9b-4a3d-851a-94df5c3d672f.text"
 msgid "Play during any combat to force the munchkins to Run Away, even if they were capable of beating the monsters. Usable once only."
-msgstr ""
+msgstr "Jogue durante qualquer combate para forçar os munchkins a Fugirem, mesmo que fossem capazes de derrotar os monstros. Usável apenas uma vez."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.50a5b5dc-26ae-4e86-9252-eaa6d6894a29.text"
 msgid "Play during any combat. Discard one monster; no one gets levels for this. You may only take its Treasure if you defeat any remaining monsters. Usable once only."
-msgstr ""
+msgstr "Jogue durante qualquer combate. Descarte um monstro; ninguém ganha níveis por isso. Você só pode pegar o Tesouro dele se derrotar quaisquer monstros restantes. Usável apenas uma vez."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.8b64008b-1a52-4018-bf86-24ec767fc81f.text"
 msgid "Death from above! Play during any combat. +5 to either side. Usable once only."
-msgstr ""
+msgstr "Morte vinda de cima! Jogue durante qualquer combate. +5 para ambos os lados. Usável apenas uma vez."
 
 #. category: cards
 #. dlc: unnaturalaxe
@@ -6816,13 +6816,13 @@ msgstr "Não confere qualquer bónus contra <b>Squidzilla</b>. Se tiveres esta e
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.9cf473f7-f486-49ff-8432-496c2a705e67.text"
 msgid "The wearer is completely immune to Curses cast by other players. (Curses gained by Kicking Open a Door still have full effect.)"
-msgstr ""
+msgstr "O portador é completamente imune a Maldições lançadas por outros jogadores. (Maldições obtidas ao Chutar e Abrir uma Porta ainda têm efeito completo.)"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.7935b590-2549-4358-8be1-5f90c81c506f.text"
 msgid "Play this card, along with a Monster from your hand, when someone is <i>about</i> to draw Treasure cards after combat. They don’t get any Treasure. Instead, they must fight your monster; all normal combat rules apply, including Treasure for <i>that</i> monster. (Or play this card with no monster just to deprive them of their Treasure.)"
-msgstr ""
+msgstr "Jogue este card, junto com um Monstro da sua mão, quando alguém estiver <i>prestes</i> a pegar cards de Tesouro após o combate. Essa pessoa não ganha nenhum Tesouro. Em vez disso, deve lutar contra o seu monstro; todas as regras normais de combate se aplicam, incluindo o Tesouro para <i>esse</i> monstro. (Ou jogue este card sem nenhum monstro apenas para privá-la do seu Tesouro.)"
 
 #. category: cards
 #. dlc: unnaturalaxe
@@ -6840,25 +6840,25 @@ msgstr "Vai Subir um Nível"
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.7bc99f03-5263-4fbd-b2e0-861b4932101a.text"
 msgid "It’s the oldest trick in the book. But it still works, which is why it’s in the book.\\nPlay during any combat. +3 to either side. Usable once only."
-msgstr ""
+msgstr "É o truque mais velho do livro. Mas ainda funciona, e é por isso que está no livro.\\nJogue durante qualquer combate. +3 para ambos os lados. Usável apenas uma vez."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.item.requirements.race.orc"
 msgid "Usable by Orc Only"
-msgstr ""
+msgstr "Usável apenas por Orcs"
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.unnaturalaxe.treasure.navel.choose"
 msgid "Discard your hand to gain two levels instead? "
-msgstr ""
+msgstr "Descarte a sua mão para ganhar dois níveis em vez disso?"
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.unnaturalaxe.treasure.navel.button.discard"
 msgid "Discard and gain two levels."
-msgstr ""
+msgstr "Descarte e ganhe dois níveis."
 
 #. category: messages
 #. dlc: unnaturalaxe
@@ -6978,7 +6978,7 @@ msgstr "Escolhe os itens para descartar."
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.door.deckoftoomanythings.decks"
 msgid "n/a"
-msgstr ""
+msgstr "n/a"
 
 #. category: messages
 #. dlc: unnaturalaxe
@@ -7164,43 +7164,43 @@ msgstr "Descarte a sua mão"
 #. dlc: base
 msgctxt "kin.base.door.pterodactyl.button.losesmallitems"
 msgid "Lose all small Items"
-msgstr ""
+msgstr "Perca todos os Itens pequenos"
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.unnaturalaxe.treasure.siege.choose"
 msgid "Ride in the Siege Engine?"
-msgstr ""
+msgstr "Cavalgar na Máquina de Cerco?"
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.unnaturalaxe.treasure.siege.button.ride"
 msgid "Ride"
-msgstr ""
+msgstr "Cavalo"
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.unnaturalaxe.treasure.siege.button.ride.description"
 msgid "(+4 <sprite name=\"Strength\">, -1 to Run Away)"
-msgstr ""
+msgstr "(+4 <sprite name=\"Strength\">, -1 para Fugir)"
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.unnaturalaxe.treasure.siege.button.noride"
 msgid "No"
-msgstr ""
+msgstr "Não"
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.door.themightygerm.discard"
 msgid "Choose two cards to discard from your hand."
-msgstr ""
+msgstr "Escolha duas cartas para descartar da sua mão."
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.unnaturalaxe.door.wereturtle.discard"
 msgid "Choose which race to discard."
-msgstr ""
+msgstr "Escolha qual raça descartar."
 
 #. category: messages
 #. dlc: unnaturalaxe
@@ -7212,13 +7212,13 @@ msgstr "Aguardando que os jogadores escolham para Coisas Ruins."
 #. dlc: unnaturalaxe
 msgctxt "kin.unnaturalaxe.treasure.siege.choose.opponent"
 msgid "Opponent is deciding whether to ride in the Siege Engine."
-msgstr ""
+msgstr "O oponente está decidindo se vai montar na Máquina de Cerco."
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.door.themightygerm.discard.opponent"
 msgid "Waiting for players to choose for Bad Stuff."
-msgstr ""
+msgstr "Aguardando os jogadores escolherem as Coisas Ruins."
 
 #. category: messages
 #. dlc: unnaturalaxe
@@ -7662,7 +7662,7 @@ msgstr "Escolha que jogadores proteger da Maldição!"
 #. dlc: unnaturalaxe
 msgctxt "store.product.unnaturalaxe.description"
 msgid "\\nMunchkin: Unnatural Axe shuffles up 112 new cards to help you kill monsters and take their stuff.\\nUnleash your inner Orc as a new playable race! Battle the fearsome Monster the GM Made Up Himself with your new Spiked Codpiece ...Of Doom! Test your mettle with 14 new in-game achievements!\\n\\n\\n"
-msgstr ""
+msgstr "\\nMunchkin: Unnatural Axe adiciona 112 novas cartas para te ajudar a matar monstros e pegar suas coisas.\\nLiberte o Orc que há em você com uma nova raça jogável! Enfrente o temível Monstro que o Mestre Inventou Ele Mesmo com sua nova Caudilha Espinhada... do Destino! Teste seu valor com 14 novas conquistas no jogo!\\n\\n\\n"
 
 #. category: ui
 #. dlc: unnaturalaxe
@@ -7944,19 +7944,19 @@ msgstr "O oponente está a escolher o que descartar pela Garota-Gato."
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.button.stomp"
 msgid "Stomp"
-msgstr ""
+msgstr "Esmague"
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.unnaturalaxe.door.pinata.badstuff"
 msgid "Pinata Bad Stuff"
-msgstr ""
+msgstr "Pinata de Coisas Ruins"
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.f230a2b1-3b96-40ae-b366-cb39149c0671.name"
 msgid "ELF"
-msgstr ""
+msgstr "ELFO"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -7968,7 +7968,7 @@ msgstr "+1 para Fugir.\\nVocê sobe um nível por cada monstro que <i>ajuda outr
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.ab4a6724-79a1-4940-af9c-963b6f2b4f21.name"
 msgid "DWARF"
-msgstr ""
+msgstr "ANÃO"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -7980,7 +7980,7 @@ msgstr "Você pode carregar e equipar qualquer número de itens Grandes.<br>Voc�
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.f3d496af-bbff-4a7d-886c-4ec11fa943a2.name"
 msgid "HALFLING"
-msgstr ""
+msgstr "HALFLING"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -7992,7 +7992,7 @@ msgstr "Você pode vender um Item a cada turno pelo dobro do preço (outros Iten
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.63942123-061a-4370-88aa-23eb716d7d7d.name"
 msgid "ORC"
-msgstr ""
+msgstr "ORC"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8004,7 +8004,7 @@ msgstr "Um Orc que for atingido por uma Maldição pode sempre escolher ignorá-
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.efa230c9-f974-47a2-b104-61587afc3eff.name"
 msgid "GNOME"
-msgstr ""
+msgstr "GNOME"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8076,7 +8076,7 @@ msgstr "<b>Encantamento:</b> Em combate, durante o teu turno, podes descartar um
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.50897944-144e-4ddb-8954-23f94efab510.name"
 msgid "SUPER MUNCHKIN"
-msgstr ""
+msgstr "SUPER MUNCHKIN"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8166,7 +8166,7 @@ msgstr "MOCHILA FAMINTA"
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.3313a1e6-ee4d-4786-b41c-aea5c58510f6.text"
 msgid "At the end of each of your turns, before Charity or discarding, roll a die. Your backpack eats that many random cards from your hand!\\nOn a roll of 6, though, the pack swallows <i>itself</i> and vanishes, leaving your hand intact and ending the curse."
-msgstr ""
+msgstr "No final de cada um dos teus turnos, antes da Caridade ou de descartares, lança um dado. A tua mochila come esse número de cartas aleatórias da tua mão!\\nContudo, se tirares 6, a mochila engole <i>a si mesma</i> e desaparece, deixando a tua mão intacta e terminando a maldição."
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8304,7 +8304,7 @@ msgstr "Sacrifique um cartão à sua escolha para o mal do carincho."
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.92817800-5cbc-4aa5-91c3-2995778d8956.name"
 msgid "PACK RAT"
-msgstr ""
+msgstr "ROEDOR DE MOCHELA"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8322,7 +8322,7 @@ msgstr "Troca forçada! Descarte o Item de maior valor que você tem em jogo e c
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.50306a51-eff8-4c9c-b357-41f1b0d8a4b8.name"
 msgid "RAPIER TWIT"
-msgstr ""
+msgstr "TWIT DA ESPADA FINA"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8340,7 +8340,7 @@ msgstr "Ele grava as iniciais dele em você. Perca sua Armadura."
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.e96ddad6-842e-4d30-ac77-a6df081a8c34.name"
 msgid "GOTHYANKI"
-msgstr ""
+msgstr "GOTHYANKI"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8358,7 +8358,7 @@ msgstr "Eles enchem você de culpa. Qualquer jogador cujo Nível seja menor que 
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.5eb82b5b-3ef1-4b81-bb6d-b9bbcdcc3fe5.name"
 msgid "GUMMI GOLEM"
-msgstr ""
+msgstr "GOLEM DE GOMMA"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8376,7 +8376,7 @@ msgstr "Subida de açúcar! Você tem que se oferecer para ajudar em <i>tudo com
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.ea1c9394-bde4-496b-ad66-1ded5e3aeacb.name"
 msgid "LORD YAHOO"
-msgstr ""
+msgstr "LORD YAHOO"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8484,7 +8484,7 @@ msgstr "Descarta todos os itens que te dão mais do que um bónus de +2."
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.61c47818-9afd-4752-880a-0746ad6f4bd7.name"
 msgid "DOPPLEGANGSTERS"
-msgstr ""
+msgstr "DOPPLEGANGSTERS"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8646,7 +8646,7 @@ msgstr "Tira a tua armadura e curva-te. Tiveste mau comportamento... Perdes a Ar
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.690a7a45-94d5-4828-83ad-9ef49165d0dc.name"
 msgid "MEDUSA"
-msgstr ""
+msgstr "MEDUSA"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8664,7 +8664,7 @@ msgstr "Seres transformado em pedra. Estás morto... e os teus bens também se t
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.c92e9412-881e-4814-9e5f-f67b3ffc5f5a.name"
 msgid "KALI"
-msgstr ""
+msgstr "KALI"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -9030,55 +9030,55 @@ msgstr "MAGNÍFICO CHAPÉU"
 #. dlc: clericalerrors
 msgctxt "clericalerrors.treasure.1c873471-d916-4749-a628-71748363c9cb.text"
 msgid "It was just lying around in the dungeon . . .\\nGives you a wicked kick, but you are now -2 to Run Away."
-msgstr ""
+msgstr "Estava apenas deitada ali na masmorra... \\nDá-te um pontapé terrível, mas agora tens -2 para Fugir."
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.treasure.29fa0d4f-dbb8-4883-b941-3b0563bc4f7b.name"
 msgid "FAKE EARS"
-msgstr ""
+msgstr "ORELHAS FALSAS"
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.treasure.29fa0d4f-dbb8-4883-b941-3b0563bc4f7b.text"
 msgid "Allows the wearer to use any Elf-only Items. Monsters also react as though the wearer was an Elf. Does not give any other Elf abilities.\t"
-msgstr ""
+msgstr "Permite que quem as usa utilize quaisquer Itens exclusivos de Elfos. Os monstros também reagem como se o utilizador fosse um Elfo. Não confere quaisquer outras habilidades de Elfo."
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.treasure.223e5921-b198-4eaa-ada4-06eefa4a75a9.name"
 msgid "AWFUL SOCKS"
-msgstr ""
+msgstr "Meias Horríveis"
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.treasure.223e5921-b198-4eaa-ada4-06eefa4a75a9.text"
 msgid "They are exceptionally ripe, and give an extra +5 vs. the <b>Floating Nose</b> or its <b>Shadow</b>. However, no other player will accept your help while you wear them. They may still help YOU, if you beg enough.\\nYou may wear these under other Footgear, but if something makes you lose your Footgear, it all goes."
-msgstr ""
+msgstr "São excecionalmente maduras e dão um bónus extra de +5 contra o <b>Nariz Flutuante</b> ou a sua <b>Sombra</b>. No entanto, nenhum outro jogador aceitará a tua ajuda enquanto as usares. Elas ainda podem ajudar-TE, se implorares o suficiente.\\nPodes usar estas meias por baixo de outros Calçados, mas se algo te fizer perder os Calçados, perdes tudo."
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.treasure.0b234724-9912-4b6e-bddc-7a426aec9aff.name"
 msgid "TWO-HANDED SWORD"
-msgstr ""
+msgstr "ESPADAS DE DUAS MÃOS"
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.treasure.0b234724-9912-4b6e-bddc-7a426aec9aff.text"
 msgid "This is a one-handed weapon, but it has two hands of its own, so you get a net gain of one hand when you wield it…"
-msgstr ""
+msgstr "Isto é uma arma de uma mão, mas tem duas mãos próprias, pelo que ganhas um total de uma mão extra ao empunhá-la..."
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.treasure.237443cf-4279-43cd-83e7-d78f5c156145.name"
 msgid "CASTING COUCH"
-msgstr ""
+msgstr "SOFÁ DE ENCANTAMENTO"
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.treasure.237443cf-4279-43cd-83e7-d78f5c156145.text"
 msgid "While reclining on this couch, you are treated as a Wizard for all purposes, in addition to your usual class(es). You may decide whether to use the Casting Couch at the beginning of each combat. If you do, you are at -1 to Run Away."
-msgstr ""
+msgstr "Enquanto te reclinas neste sofá, és tratado como um Mago para todos os efeitos, além da(s) tua(s) classe(s) habitual(is). Podes decidir se usas o Sofá de Encantamento no início de cada combate. Se o fizeres, ficas com -1 em Fugir."
 
 #. category: cards
 #. dlc: clericalerrors
@@ -9162,7 +9162,7 @@ msgstr "ORDEN DE RESTRIÇÃO"
 #. dlc: clericalerrors
 msgctxt "clericalerrors.treasure.efb8c620-b0b5-4249-b378-149f251e97ed.text"
 msgid "Play at any time. The opponent you play it on may not play any cards against you for the rest of that turn, and must return any cards already played to his hand. Usable once only.\t"
-msgstr ""
+msgstr "Joga a qualquer momento. O adversário contra quem o jogas não pode jogar nenhuma carta contra ti pelo resto desse turno e deve devolver à mão quaisquer cartas já jogadas. Usável apenas uma vez."
 
 #. category: cards
 #. dlc: clericalerrors
@@ -9174,31 +9174,31 @@ msgstr "O AMULETO OCAZIONALMENTE CONFIÁVEL"
 #. dlc: clericalerrors
 msgctxt "clericalerrors.treasure.58c33d05-ed27-47a9-93a5-fb1aee6d3c37.text"
 msgid "When a Curse hits you, roll a die. On a roll of 1-3, the Curse takes effect and the amulet is discarded. On a 4-6, the Curse is blocked; discard the Curse. On a 6, you also go up a level!"
-msgstr ""
+msgstr "Quando uma Maldição te atingir, lança um dado. Se tirares 1-3, a Maldição entra em vigor e o amuleto é descartado. Se tirares 4-6, a Maldição é bloqueada; descarta a Maldição. Se tirares 6, também sobes um nível!"
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.treasure.3ec04025-896b-4946-a58a-d783754c230a.name"
 msgid "FELINE INTERVENTION"
-msgstr ""
+msgstr "INTERVENÇÃO FELINA"
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.treasure.3ec04025-896b-4946-a58a-d783754c230a.text"
 msgid "Play after anyone rolls the die, for any reason. The cat jumped on the die . . . that roll, and any cards used to affect it, are lost. Roll again. Usable once only.\t"
-msgstr ""
+msgstr "Joga depois de qualquer pessoa lançar o dado, por qualquer motivo. O gato saltou sobre o dado... esse lançamento e quaisquer cartas usadas para o afetar são perdidos. Lança novamente. Usável apenas uma vez."
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.treasure.66f69dff-cc65-498e-92f5-ed646754cd63.name"
 msgid "LOADED DIE"
-msgstr ""
+msgstr "DADO CARREGADO"
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.treasure.66f69dff-cc65-498e-92f5-ed646754cd63.text"
 msgid "Play after you roll the die, for any reason. Turn the die so the number of your choice is on top. That's your roll.<br>Usable once only."
-msgstr ""
+msgstr "Joga depois de lançares o dado, por qualquer motivo. Vira o dado de modo que o número da tua escolha fique no topo. Esse é o teu lançamento.<br>Usável apenas uma vez."
 
 #. category: cards
 #. dlc: clericalerrors
@@ -9624,7 +9624,7 @@ msgstr "Escolha duas cartas para descartar."
 #. dlc: clericalerrors
 msgctxt "kin.set3.dungeon.casino.roll"
 msgid "The Dungeon Casino"
-msgstr ""
+msgstr "O Cassino da Masmorra"
 
 #. category: messages
 #. dlc: clericalerrors
@@ -10050,13 +10050,13 @@ msgstr "Descarte um Item que valha o maior número de Moedas de Ouro."
 #. dlc: base
 msgctxt "log.badstuff.addundead"
 msgid "[card] is made Undead by Sandpoint Devil's Bad Stuff!"
-msgstr ""
+msgstr "[card] torna-se Morto-Vivo graças às Coisas Más do Diabo de Sandpoint!"
 
 #. category: messages
 #. dlc: base
 msgctxt "log.badstuff.addundead.resolve"
 msgid "[card] is granted +10 in combat by Sandpoint Devil's Bad Stuff!"
-msgstr ""
+msgstr "[card] recebe +10 em combate graças às Coisas Más do Diabo de Sandpoint!"
 
 #. category: messages
 #. dlc: base
@@ -10068,7 +10068,7 @@ msgstr "[name] revela a sua mão e descarta [cardlist]."
 #. dlc: base
 msgctxt "log.badstuff.div"
 msgid "Div's Bad Stuff applies [card] to <i>all</i> players!"
-msgstr ""
+msgstr "A Coisa Má de Div aplica [card] a <i>todos</i> os jogadores!"
 
 #. category: messages
 #. dlc: base
@@ -10080,7 +10080,7 @@ msgstr "[name] perde [cardlist] para as Coisas Más do Gigante das Runas."
 #. dlc: base
 msgctxt "log.badstuff.tengu"
 msgid "[name] discards [card]."
-msgstr ""
+msgstr "[name] descarta [card]."
 
 #. category: messages
 #. dlc: base
@@ -10092,13 +10092,13 @@ msgstr "[name] descarta o Blazer em vez da sua outra Armadura."
 #. dlc: base
 msgctxt "log.changing.allegiances"
 msgid "[name] becomes [card] with Changing Allegiances."
-msgstr ""
+msgstr "[name] torna-se [card] com Mudas Lealdades."
 
 #. category: messages
 #. dlc: base
 msgctxt "log.charmbracelet.charm"
 msgid "[name] discards [cardlist] to Charm [card]."
-msgstr ""
+msgstr "[name] descarta [cardlist] para Encantar [card]."
 
 #. category: messages
 #. dlc: base
@@ -10404,7 +10404,7 @@ msgstr "Tudo o que você possui está runado! Er, arruinado. Role um dado para c
 #. dlc: pathfinder
 msgctxt "pathfinder.door.05d195a4-d889-468e-85aa-1b5e62f0d8b2.name"
 msgid "RUNE GIANT"
-msgstr ""
+msgstr "GIGANTE RUNICO"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10422,7 +10422,7 @@ msgstr "Você está morto."
 #. dlc: pathfinder
 msgctxt "pathfinder.door.0e92cebd-768b-4da8-bb56-f1962c5b6e0b.name"
 msgid "SINSPAWN"
-msgstr ""
+msgstr "SINSPAWN"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10440,7 +10440,7 @@ msgstr "Perca o Item que vale mais Peças de Ouro. (Em caso de empate, escolha u
 #. dlc: pathfinder
 msgctxt "pathfinder.door.10f180f5-ecd5-4889-9600-e63b11b8864d.name"
 msgid "TENGU"
-msgstr ""
+msgstr "TENGU"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10476,7 +10476,7 @@ msgstr "Você está morto."
 #. dlc: pathfinder
 msgctxt "pathfinder.door.16c44dcc-f151-40ee-842c-8a6293fe109b.name"
 msgid "GEB"
-msgstr ""
+msgstr "GEB"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10518,7 +10518,7 @@ msgstr "Descarte todas as cartas de Tesouro da sua mão."
 #. dlc: pathfinder
 msgctxt "pathfinder.door.257e4e22-182e-482a-a617-1bc2e0666516.name"
 msgid "LINNORM"
-msgstr ""
+msgstr "LINNORM"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10536,7 +10536,7 @@ msgstr "Eeeuw, língua de sapo. Perca um nível."
 #. dlc: pathfinder
 msgctxt "pathfinder.door.35502536-8c3c-42c9-a38c-de604065a938.name"
 msgid "MOBOGO"
-msgstr ""
+msgstr "MOBOGO"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10554,7 +10554,7 @@ msgstr "Perca um Item."
 #. dlc: pathfinder
 msgctxt "pathfinder.door.36c205a5-c4f2-4dae-b151-c73786376d27.name"
 msgid "SLOB GOBLIN"
-msgstr ""
+msgstr "SLOB GOBLIN"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10590,7 +10590,7 @@ msgstr "Descarte 3 cartas da sua mão. Se não tiver 3 cartas, descarte todas el
 #. dlc: pathfinder
 msgctxt "pathfinder.door.38042c80-3f59-498a-9653-f98bf3dfe4da.name"
 msgid "NORNS"
-msgstr ""
+msgstr "NORNS"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10632,7 +10632,7 @@ msgstr "Ele está <i>fortemente</i> sobrecarregado. +1 para Fugir."
 #. dlc: pathfinder
 msgctxt "pathfinder.door.3e2d9ac6-3188-43fc-913a-37b450c47101.name"
 msgid "FIREGUT"
-msgstr ""
+msgstr "FIREGUT"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10650,7 +10650,7 @@ msgstr "Isto dói em ti. Estás morto."
 #. dlc: pathfinder
 msgctxt "pathfinder.door.3eefae8a-d140-49f6-b308-8a29a1ea65cb.name"
 msgid "BEEHEMOTH"
-msgstr ""
+msgstr "BEEHEMOTH"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10788,7 +10788,7 @@ msgstr "Perca o seu Adereço de Cabeça."
 #. dlc: pathfinder
 msgctxt "pathfinder.door.5a365253-10b2-4116-9517-37286127edcc.name"
 msgid "BOGGARD"
-msgstr ""
+msgstr "BOGGARD"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10806,7 +10806,7 @@ msgstr "Perca um Item."
 #. dlc: pathfinder
 msgctxt "pathfinder.door.5c888f09-5616-4fd2-9fcc-1240c6c16e53.name"
 msgid "GOBLIN"
-msgstr ""
+msgstr "GOBLIN"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10818,7 +10818,7 @@ msgstr "Absolutamente nenhum poder ou habilidade especial, para além de ser um 
 #. dlc: pathfinder
 msgctxt "pathfinder.door.5fbf7eff-5ac1-40cc-95bd-c163106deadf.name"
 msgid "CHELISH"
-msgstr ""
+msgstr "CHELISH"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10836,7 +10836,7 @@ msgstr "Ele assusta até você perder as meias! Perca um nível <i>e</i> seu Cal
 #. dlc: pathfinder
 msgctxt "pathfinder.door.60a600db-1385-449e-bcfc-aa54d19aa7d3.name"
 msgid "HEMOGOBLIN"
-msgstr ""
+msgstr "HEMOGOBLIN"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10854,7 +10854,7 @@ msgstr "Até que você mate um monstro com sucesso, ou morra, todos os monstros 
 #. dlc: pathfinder
 msgctxt "pathfinder.door.6593073c-6888-4378-bdbd-204ff1b64719.name"
 msgid "LAMASHTU"
-msgstr ""
+msgstr "LAMASHTU"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10920,7 +10920,7 @@ msgstr "Perca um Item Grande. Se não tiver um Item Grande, perca <i>dois</i> It
 #. dlc: pathfinder
 msgctxt "pathfinder.door.79d8314b-3272-409f-ae28-89ce88073c10.name"
 msgid "CHARAU-KA"
-msgstr ""
+msgstr "CHARAU-KA"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10944,61 +10944,61 @@ msgstr "MAGO INCHAÇO"
 #. dlc: pathfinder
 msgctxt "pathfinder.door.7a1bfd83-c32c-4348-8ba5-9ca4fea2b402.text"
 msgid "Eeeeeeuuwww. +5 against munchkins with no Armor. -3 against Necromancers, who are used to the sight of blood."
-msgstr ""
+msgstr "Eeeeeeuuwww. +5 contra munchkins sem Armadura. -3 contra Necromantes, que estão acostumados com o cheiro de sangue."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.832c24f8-4691-4af1-80b5-4da79637a2f4.name"
 msgid "BLOOD VEIL"
-msgstr ""
+msgstr "VÉU DE SANGUE"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.832c24f8-4691-4af1-80b5-4da79637a2f4.text"
 msgid "You are -3 in combat until this Curse is lifted with a <b>Wishing Ring</b>. If you die, you may play this Curse on someone else before your friends loot your corpse!"
-msgstr ""
+msgstr "Você fica -3 em combate até que esta Maldição seja removida com um <b>Anel dos Desejos</b>. Se você morrer, pode jogar esta Maldição em outra pessoa antes que seus amigos saqueiem seu cadáver!"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.83b4b3f4-4aab-4b52-aebc-875d24c78882.badstuff"
 msgid "The tiger eats you. You are dead."
-msgstr ""
+msgstr "O tigre te come. Você está morto."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.83b4b3f4-4aab-4b52-aebc-875d24c78882.name"
 msgid "HOBBES GOBLIN"
-msgstr ""
+msgstr "GOBLIM HOBBES"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.83b4b3f4-4aab-4b52-aebc-875d24c78882.text"
 msgid "+4 against Hellknights, because their name has a bad word in it."
-msgstr ""
+msgstr "+4 contra Cavaleiros do Inferno, porque o nome deles tem uma palavra ruim."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.84a27ef8-d08a-4986-846d-7f7dc98c54ad.badstuff"
 msgid "The next monster you face will be considered Undead. If it actually <i>is</i> Undead, it has +10!"
-msgstr ""
+msgstr "O próximo monstro que você enfrentar será considerado Morto-Vivo. Se ele <i>for</i> mesmo Morto-Vivo, ele ganha +10!"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.84a27ef8-d08a-4986-846d-7f7dc98c54ad.name"
 msgid "SANDPOINT DEVIL"
-msgstr ""
+msgstr "DIABO DE SANDPOINT"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.84a27ef8-d08a-4986-846d-7f7dc98c54ad.text"
 msgid "+4 against Necromancers and Pathfinders. Yes, that’s +8 against both!"
-msgstr ""
+msgstr "+4 contra Necromantes e Descobridores de Caminhos. Sim, isso dá +8 contra ambos!"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.88ea276c-951a-4ba9-80fd-720a79c370eb.name"
 msgid "GREENSCALE"
-msgstr ""
+msgstr "GREENSCALE"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11070,7 +11070,7 @@ msgstr "Eles atacam de cima. Perca o seu Acessório de Cabeça; se não tiver ne
 #. dlc: pathfinder
 msgctxt "pathfinder.door.9c462337-3d54-4786-8bca-d3c997c280ad.name"
 msgid "STRIX"
-msgstr ""
+msgstr "STRIX"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11130,7 +11130,7 @@ msgstr "Perde um nível. Os Descobridores de Caminhos podem descartar a sua Fac�
 #. dlc: pathfinder
 msgctxt "pathfinder.door.ac13b2f5-013a-4430-8a0d-21cd7a98f49e.name"
 msgid "SUPER MUNCHKIN"
-msgstr ""
+msgstr "SUPER MUNCHKIN"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11184,7 +11184,7 @@ msgstr "<b>Reanimação:</b> Uma vez por combate, podes descartar três cartas p
 #. dlc: pathfinder
 msgctxt "pathfinder.door.b32a77f1-fd2a-49ae-82db-8b91ce5dabc9.name"
 msgid "BRAINWORMS"
-msgstr ""
+msgstr "BRAINWORMS"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11226,7 +11226,7 @@ msgstr "Ele quer jogar a brincadeira de buscar, quer tu queiras ou não. Perde u
 #. dlc: pathfinder
 msgctxt "pathfinder.door.c2428384-d07c-405a-9a4c-ec1854fbb485.name"
 msgid "PUGWAMPI"
-msgstr ""
+msgstr "PUGWAMPI"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11244,7 +11244,7 @@ msgstr "Eles chutam-te para longe. Perdes o teu Equipamento de Pés. Se não tiv
 #. dlc: pathfinder
 msgctxt "pathfinder.door.c5c86d02-b012-4ce4-b577-33ff7a4d76f7.name"
 msgid "MOB GOBLINS"
-msgstr ""
+msgstr "MOB GOBLINS"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11334,7 +11334,7 @@ msgstr "ROER. Perde três níveis, a menos que tenhas Armadura; nesse caso, perd
 #. dlc: pathfinder
 msgctxt "pathfinder.door.d30a49fe-d682-4a17-ab0a-5f6b21ad3d19.name"
 msgid "AKATA"
-msgstr ""
+msgstr "AKATA"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11352,7 +11352,7 @@ msgstr "Aplica a Maldição de cima dos descartes a <i>todos</i>. Qualquer pesso
 #. dlc: pathfinder
 msgctxt "pathfinder.door.d6aee277-dfaf-4654-8b73-4f6ffa52f0c5.name"
 msgid "DIV"
-msgstr ""
+msgstr "DIV"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11364,7 +11364,7 @@ msgstr "3 contra Cavaleiros da Águia e Alquimistas."
 #. dlc: pathfinder
 msgctxt "pathfinder.door.d6de2bfa-dc0d-4c4a-877a-4257bde5c1d6.name"
 msgid "RAPTURE POX"
-msgstr ""
+msgstr "POXA DO RAPTO"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11400,7 +11400,7 @@ msgstr "<b>Mestre das Poções:</b> Itens que você joga em qualquer combate tê
 #. dlc: pathfinder
 msgctxt "pathfinder.door.e967bb33-1389-40ed-90ff-95163ea6384d.name"
 msgid "ANTHRAKITIS"
-msgstr ""
+msgstr "ANTHRAKITIS"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11424,241 +11424,241 @@ msgstr "PERDE ALGUNS CARTÕES<br>Deixe o(s) jogador(es) com o nível mais baixo 
 #. dlc: pathfinder
 msgctxt "pathfinder.door.eee83b0c-bfb5-426c-8b6e-340f0d1390ea.badstuff"
 msgid "Mite bite! Lose your Footgear."
-msgstr ""
+msgstr "Mordida de ácaro! Perca o seu Acessório de Pé."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.eee83b0c-bfb5-426c-8b6e-340f0d1390ea.name"
 msgid "MITE"
-msgstr ""
+msgstr "ÁCARO"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.eee83b0c-bfb5-426c-8b6e-340f0d1390ea.text"
 msgid "+4 against Eagle Knights."
-msgstr ""
+msgstr "+4 contra Cavaleiros Águia."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.f4d4fe39-6805-40b8-8f57-0412aea5c8a5.badstuff"
 msgid "Goblin rash! Lose your Armor so you can scratch where it itches."
-msgstr ""
+msgstr "Erupção goblin! Perde a tua Armadura para poderes coçar onde pica."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.f4d4fe39-6805-40b8-8f57-0412aea5c8a5.name"
 msgid "GOBLIN DOG"
-msgstr ""
+msgstr "CÃO GÓBLIN"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.f4d4fe39-6805-40b8-8f57-0412aea5c8a5.text"
 msgid "+3 against Alchemists."
-msgstr ""
+msgstr "+3 contra Alquimistas."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.f75e0691-5414-4d65-8a52-daf59ec48f37.name"
 msgid "EASY PICKINGS"
-msgstr ""
+msgstr "ALVO FÁCIL"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.f75e0691-5414-4d65-8a52-daf59ec48f37.text"
 msgid "LOSE A SMALL ITEM<br>Choose one small Item to discard. Any Item that is not designated Big is small."
-msgstr ""
+msgstr "PERDER UM ITEM PEQUENO<br>Escolha um Item pequeno para descartar. Qualquer Item que não seja designado como Grande é pequeno."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.fbfdf24c-c221-4660-b90c-e6ad4ede7d64.badstuff"
 msgid "He steps on you on his way up the corporate ladder. Lose your Headgear; if you have no Headgear, discard three cards."
-msgstr ""
+msgstr "Ele pisa em você no caminho de sua ascensão na escada corporativa. Perca seu Acessório de Cabeça; se não tiver nenhum, descarte três cartas."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.fbfdf24c-c221-4660-b90c-e6ad4ede7d64.name"
 msgid "OGRE ACHIEVER"
-msgstr ""
+msgstr "CONQUISTADOR OGRO"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.fbfdf24c-c221-4660-b90c-e6ad4ede7d64.text"
 msgid "+5 against anyone who doesn’t have a Class <i>and</i> a Faction."
-msgstr ""
+msgstr "+5 contra qualquer um que não tenha uma Classe <i>e</i> uma Facção."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.fc476f2f-2973-4dae-8fd2-d36d7b2f122e.name"
 msgid "...WITH GOBS OF GOBLINS"
-msgstr ""
+msgstr "..COM MONTES DE GOBLINS"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.fc476f2f-2973-4dae-8fd2-d36d7b2f122e.text"
 msgid "+10 to Monster. Play during any combat. The monster now counts as a Goblin for all purposes. If the monster is defeated, draw two extra Treasures.<br>(Yes, you may play this on a Goblin!)"
-msgstr ""
+msgstr "+10 para o Monstro. Jogue durante qualquer combate. O monstro agora conta como um Goblin para todos os fins. Se o monstro for derrotado, compre dois Tesouros extras.<br>(Sim, você pode jogar isso num Goblin!)"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.fe9047a9-1548-4c66-a694-9e2a6a938440.name"
 msgid "LOSE YOUR FACTION!"
-msgstr ""
+msgstr "PERCA SUA FACÇÃO!"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.fe9047a9-1548-4c66-a694-9e2a6a938440.text"
 msgid "Discard any Faction(s) you have in play."
-msgstr ""
+msgstr "Descarte qualquer Facção que você tenha em jogo."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.feb7804f-1964-417e-8fed-b4c9169181fc.badstuff"
 msgid "You are dead."
-msgstr ""
+msgstr "Você está morto."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.feb7804f-1964-417e-8fed-b4c9169181fc.name"
 msgid "DEATHWEB"
-msgstr ""
+msgstr "TEIA DA MORTE"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.feb7804f-1964-417e-8fed-b4c9169181fc.text"
 msgid "Oh, what tangled webs they weave. -4 against Pathfinders. -1 to Run Away."
-msgstr ""
+msgstr "Ah, que teias emaranhadas eles tecem. -4 contra Exploradores. -1 para Fugir."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.0883a660-77ca-45a0-ad14-eeb40f4ea60f.name"
 msgid "FIDDLEBACK VENOM"
-msgstr ""
+msgstr "VENENO DE COSTAS DE VIOLINO"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.0883a660-77ca-45a0-ad14-eeb40f4ea60f.text"
 msgid "Use during any combat. +5 to either side. Usable once only."
-msgstr ""
+msgstr "Use durante qualquer combate. +5 para ambos os lados. Usável apenas uma vez."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.0ed02c61-d50e-4a4b-b629-4e380e779828.name"
 msgid "BLAZE A TRAIL"
-msgstr ""
+msgstr "ABRA UM CAMINHO"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.0ed02c61-d50e-4a4b-b629-4e380e779828.text"
 msgid "Go Up a Level"
-msgstr ""
+msgstr "SUBA DE NÍVEL"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.133bdde8-5858-4e45-bd62-541fef4a61ad.name"
 msgid "BACK ON TRACK"
-msgstr ""
+msgstr "DE VOLTA AO CAMINHO CERTO"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.133bdde8-5858-4e45-bd62-541fef4a61ad.text"
 msgid "Go Up a Level"
-msgstr ""
+msgstr "SUBA DE NÍVEL"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.16db8d85-750d-4ca6-9d6c-764dc7ebc4b9.name"
 msgid "RING OF NINE FACETS"
-msgstr ""
+msgstr "ANEL DAS NOVE FACETAS"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.176df8fb-6743-4b7c-afa8-563ded7964f1.name"
 msgid "SHOOT THE MESSENGER"
-msgstr ""
+msgstr "DISPARA CONTRA O MENSAGEIRO"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.176df8fb-6743-4b7c-afa8-563ded7964f1.text"
 msgid "Go Up a Level"
-msgstr ""
+msgstr "SUBA DE NÍVEL"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.18c3e638-010a-494e-b309-afeb62dc7e74.name"
 msgid "SHIELD OF ARODEN"
-msgstr ""
+msgstr "ESCUDO DE ARODEN"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.19faf1d2-cd1c-4f1a-8b99-a4e80869e45e.name"
 msgid "SNEEZING POWDER"
-msgstr ""
+msgstr "PÓ PARA ESPIRAR"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.19faf1d2-cd1c-4f1a-8b99-a4e80869e45e.text"
 msgid "Use during any combat. +2 to either side. Usable once only."
-msgstr ""
+msgstr "Use durante qualquer combate. +2 para ambos os lados. Usável apenas uma vez."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.203f8dbd-da00-4846-a98b-fb9d1ee97fda.name"
 msgid "PASTE POT"
-msgstr ""
+msgstr "POTE DE PASTA"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.203f8dbd-da00-4846-a98b-fb9d1ee97fda.text"
 msgid "You may use the Paste Pot <i>before</i> a munchkin rolls to Run Away, to make his escape automatic from all monsters in that fight, or <i>after</i> a munchkin successfully Runs Away to force him to roll a second attempt from a single monster. Usable once only."
-msgstr ""
+msgstr "Você pode usar o Pote de Pasta <i>antes</i> de um munchkin rolar para Fugir, para tornar sua fuga automática de todos os monstros nessa luta, ou <i>depois</i> que um munchkin Fuga com sucesso, para forçá-lo a fazer uma segunda tentativa contra um único monstro. Usável apenas uma vez."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.20622a65-027a-493b-a183-11b36ffcf520.name"
 msgid "FIND A PATH"
-msgstr ""
+msgstr "ENCONTRE UM CAMINHO"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.20622a65-027a-493b-a183-11b36ffcf520.text"
 msgid "Go Up a Level"
-msgstr ""
+msgstr "SUBA DE NÍVEL"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.2109557d-5ed1-4469-80b7-0fd8c8f3fced.name"
 msgid "STAFF OF SHADOWS"
-msgstr ""
+msgstr "CAJADO DAS SOMBRAS"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.2109557d-5ed1-4469-80b7-0fd8c8f3fced.text"
 msgid "+1 to Run Away"
-msgstr ""
+msgstr "+1 para Fugir"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.21db05eb-f6e1-424c-af7a-e334f82bf02c.name"
 msgid "LIGHTNING IN A BOTTLE"
-msgstr ""
+msgstr "RAIOS NUMA GARRAFA"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.21db05eb-f6e1-424c-af7a-e334f82bf02c.text"
 msgid "Use during any combat. +4 to either side. Usable once only."
-msgstr ""
+msgstr "Use durante qualquer combate. +4 para ambos os lados. Usável apenas uma vez."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.244e3514-694b-48b4-a3c1-00324b52b797.name"
 msgid "SHARD GEL"
-msgstr ""
+msgstr "GEL DURA"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.244e3514-694b-48b4-a3c1-00324b52b797.text"
 msgid "Use during any combat. +3 to either side. Usable once only."
-msgstr ""
+msgstr "Use durante qualquer combate. +3 para ambos os lados. Usável apenas uma vez."
 
 #. category: cards
 #. dlc: pathfinder
@@ -11688,7 +11688,7 @@ msgstr "Sempre que receber este cartão com a face para cima, jogue-o imediatame
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.3173c029-c93c-4970-8d23-90871da3c537.name"
 msgid "PESH"
-msgstr ""
+msgstr "PESH"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11706,7 +11706,7 @@ msgstr "LÂMINA DE MANTIS"
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.33a0b200-946b-46f9-b4f1-9fa8d458d200.text"
 msgid "You may discard a card to backstab another player (-2 in combat). You may do this only once per victim per combat, but if two players are fighting a monster together, you may backstab each of them."
-msgstr ""
+msgstr "Podes descartar uma carta para apunhalar outro jogador (-2 em combate). Só podes fazer isto uma vez por vítima por combate, mas se dois jogadores estiverem a lutar contra um monstro juntos, podes apunhalá-los a ambos."
 
 #. category: cards
 #. dlc: pathfinder
@@ -11724,13 +11724,13 @@ msgstr "Use durante qualquer combate. +4 para ambos os lados. Itens de fogo/cham
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.35d629e0-85ef-4cbb-ac54-530bbdef9644.name"
 msgid "CROWN OF FANGS"
-msgstr ""
+msgstr "COROA DE FALCÕES"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.36735661-d3d5-437c-9124-ac11000e6443.name"
 msgid "CLEAR THE DUNGEON"
-msgstr ""
+msgstr "LIMPA A MASMORA"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11742,43 +11742,43 @@ msgstr "Suba um Nível. Se esta carta for jogada com <b>Mate o Dragão</b>, subi
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.3721a007-8a03-44c2-816c-a972c0036e44.name"
 msgid "LOADED DIE"
-msgstr ""
+msgstr "DADO CARREGADO"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.3721a007-8a03-44c2-816c-a972c0036e44.text"
 msgid "Play after you roll the die, for any reason. Turn the die so the number of your choice is on top. That's your roll.<br>Usable once only."
-msgstr ""
+msgstr "Joga depois de lançares o dado, por qualquer motivo. Vira o dado para que o número da tua escolha fique no topo. Esse é o teu lançamento.<br>Só pode ser usado uma vez."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.3b7d5a74-6681-4241-9db6-0b38a0309e64.name"
 msgid "BELL OF DISMISSAL"
-msgstr ""
+msgstr "SINO DE DISPENSA"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.3b7d5a74-6681-4241-9db6-0b38a0309e64.text"
 msgid "Use during any combat. Return one monster to the bottom of the Door deck. If it was the only monster in the fight, the combat is over and the current player Loots The Room. Usable once only."
-msgstr ""
+msgstr "Use durante qualquer combate. Devolve um monstro ao fundo do baralho de Portas. Se fosse o único monstro na luta, o combate termina e o jogador atual saqueia a sala. Só pode ser usado uma vez."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.3e955c03-a3c1-485b-96a9-378a11179994.name"
 msgid "LENS OF GALUNDARI"
-msgstr ""
+msgstr "LENTES DE GALUNDARI"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.3e955c03-a3c1-485b-96a9-378a11179994.text"
 msgid "On your turn, if the Lens is empty, you may trap a Monster from your hand in it. You can discard the Lens to add the trapped monster to any combat. Until you do, the Lens gives you a permanent combat bonus equal to half the monster's Level (round up)."
-msgstr ""
+msgstr "Na sua vez, se a Lente estiver vazia, pode prender um Monstro da sua mão nela. Pode descartar a Lente para adicionar o monstro preso a qualquer combate. Até o fazer, a Lente confere-lhe um bónus de combate permanente igual a metade do Nível do monstro (arredondando para cima)."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.4bdee90d-fc0f-415c-92f6-464f8b26fd08.name"
 msgid "STAY ON TARGET"
-msgstr ""
+msgstr "MANTÉM-TE NO ALVO"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11808,7 +11808,7 @@ msgstr "Permite que você carregue e use um Item extra, mesmo que normalmente n�
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.5703f7cf-febd-4d8b-871d-e9e847a32c98.name"
 msgid "TRIPELGANGERS"
-msgstr ""
+msgstr "TRIPELGANGERS"
 
 #. category: cards
 #. dlc: pathfinder
@@ -12066,7 +12066,7 @@ msgstr "Use durante qualquer combate. +3 para ambos os lados. Usável apenas uma
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.9574a551-f406-4a60-b7ad-bf63c58ee8aa.name"
 msgid "BLAZER"
-msgstr ""
+msgstr "BLAZER"
 
 #. category: cards
 #. dlc: pathfinder
@@ -12150,7 +12150,7 @@ msgstr "Pode ser usado durante qualquer combate, mas apenas se tiver pelo menos 
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.d2c29e2f-8643-45ec-b150-2a2916e046d4.name"
 msgid "OVINRBAANE"
-msgstr ""
+msgstr "OVINRBAANE"
 
 #. category: cards
 #. dlc: pathfinder
@@ -12174,7 +12174,7 @@ msgstr "SCEPTRO DAS ERAS"
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.da9e8953-e323-4837-b89e-c0754ae2ede3.text"
 msgid "You may discard the Scepter of Ages at the end of another player’s turn to take a turn immediately. Play then resumes with the player who would have gone next."
-msgstr ""
+msgstr "Você pode descartar o Cetro das Eras no final do turno de outro jogador para começar seu turno imediatamente. O jogo então continua com o jogador que iria jogar a seguir."
 
 #. category: cards
 #. dlc: pathfinder
@@ -12204,7 +12204,7 @@ msgstr "Suba um Nível. Se esta carta for jogada com <b>Limpar a Masmorra</b>, s
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.dcef6912-ccb6-42df-98c4-ec58e902a253.name"
 msgid "SHREDSKIN"
-msgstr ""
+msgstr "SHREDSKIN"
 
 #. category: cards
 #. dlc: pathfinder
@@ -12360,7 +12360,7 @@ msgstr "Escolha um número para modificar num único dado."
 #. dlc: pixelsandpaperpromos
 msgctxt "pixelsandpaperpromos.treasure.f81e0f54-194a-4c7c-8c2e-e7f25aae4d00.name"
 msgid "REDI-FLOW"
-msgstr ""
+msgstr "REDI-FLOW"
 
 #. category: cards
 #. dlc: pixelsandpaperpromos
@@ -12402,7 +12402,7 @@ msgstr "LUPO MECHA DIREITO"
 #. dlc: pixelsandpaperpromos
 msgctxt "pixelsandpaperpromos.door.98a7b6cc-f8ea-43a8-89cc-03cfe47973d6.text"
 msgid "-2 against anyone playing the game digitally."
-msgstr ""
+msgstr "2 contra qualquer um que esteja jogando digitalmente."
 
 #. category: cards
 #. dlc: pixelsandpaperpromos
@@ -12432,7 +12432,7 @@ msgstr "Escolha 3 cartas para descartar"
 #. dlc: pixelsandpaperpromos
 msgctxt "kin.pixels.mecha_direwolf.discard.opponent"
 msgid "[name] is choosing cards to discard"
-msgstr ""
+msgstr "[name] está escolhendo cartas para descartar"
 
 #. category: messages
 #. dlc: pixelsandpaperpromos
@@ -12570,55 +12570,55 @@ msgstr "Certas cartas, chamadas de melhoradores de monstros, aumentam ou diminue
 #. dlc: base
 msgctxt "rules.monsters.5"
 msgid "Fighting Multiple Monsters"
-msgstr ""
+msgstr "Lutando Contra Múltiplos Monstros"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.monsters.6"
 msgid "Some cards (such as Wandering Monster) allow your rivals to send other monsters to join the fight. You must defeat their combined combat strengths. Any special abilities, such as forcing you to fight with your Level only, apply to the entire fight. If you have the right cards, you can eliminate one monster from the combat and fight the other(s) normally, but you cannot choose to fight one and Run Away from the other(s). If you eliminate one monster, but then run from the other(s), you don’t get any levels or Treasure!"
-msgstr ""
+msgstr "Algumas cartas (como Monstro Errante) permitem que seus rivais enviem outros monstros para se juntarem à luta. Você deve derrotar a força de combate combinada deles. Quaisquer habilidades especiais, como forçá-lo a lutar apenas com o seu Nível, aplicam-se a toda a luta. Se tiver as cartas certas, pode eliminar um monstro do combate e lutar normalmente contra os outros, mas não pode escolher lutar contra um e Fugir dos outros. Se eliminar um monstro, mas depois fugir dos outros, não ganhará nenhum nível nem Tesouro!"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.monsters.7"
 msgid "Undead Monsters"
-msgstr ""
+msgstr "Monstros Mortos-Vivos"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.monsters.8"
 msgid "Some monsters are tagged Undead. You may play any Undead monster from your hand into combat to help any other Undead, without using a Wandering Monster card. If you have a card that can be used to make a monster Undead, you may play it with a non-Undead monster to use this rule."
-msgstr ""
+msgstr "Alguns monstros têm a tag Morto-Vivo. Você pode jogar qualquer monstro Morto-Vivo da sua mão no combate para ajudar qualquer outro Morto-Vivo, sem usar uma carta Monstro Errante. Se tiver uma carta que possa transformar um monstro em Morto-Vivo, você pode jogá-la com um monstro não-Morto-Vivo para aplicar esta regra."
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.overview.1"
 msgid "Overview"
-msgstr ""
+msgstr "Visão Geral"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.overview.2"
 msgid "Character Creation"
-msgstr ""
+msgstr "Criação de Personagem"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.overview.3"
 msgid "Everyone starts as a Level 1 Human with no Class. (Heh, heh.) Munchkin characters may be either male or female.<br><br>At the start of the game, one player is randomly chosen to be the start player. Before the start player's turn, each player has an opportunity to play Race, Class, and Item cards from their hand. In the Pathfinder set, the term Faction is used in place of Race. "
-msgstr ""
+msgstr "Todos começam como Humanos de Nível 1, sem Classe. (Heh, heh.) Os personagens de Munchkin podem ser homens ou mulheres.<br><br>No início do jogo, um jogador é escolhido aleatoriamente para ser o jogador inicial. Antes da vez do jogador inicial, cada jogador tem a oportunidade de jogar cartas de Raça, Classe e Item da sua mão. No conjunto Pathfinder, o termo Facção é usado no lugar de Raça."
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.overview.4"
 msgid "Goal of the Game"
-msgstr ""
+msgstr "Objectivo do Jogo"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.overview.5"
 msgid "The first player to reach Level 10 wins . . . but you must reach Level 10 by killing a monster, unless a card specifically allows you to win another way."
-msgstr ""
+msgstr "O primeiro jogador a atingir o Nível 10 vence... mas você deve chegar ao Nível 10 matando um monstro, a menos que uma carta permita especificamente que você vença de outra forma."
 
 #. category: rules
 #. dlc: base
@@ -12636,349 +12636,349 @@ msgstr "O teu turno começa assim que o turno do jogador anterior terminar. Quan
 #. dlc: base
 msgctxt "rules.overview.8"
 msgid "(2) Look For Trouble/Loot The Room<br><br>If you fought a monster in phase 1, skip this phase and go to phase 3. If you did NOT draw a monster when you first opened the door, you have two choices: either Look For Trouble or Loot The Room.<br><br>Look For Trouble: Play a monster from your hand and fight it, just as if you had found it when you kicked open the door. Don’t play a monster you can’t handle, unless you’re sure you can count on getting help!<br><br>Loot The Room: Draw a second card from the Door deck, face down, and place it in your hand."
-msgstr ""
+msgstr "(2) Procurar Problemas/Saquear a Sala<br><br>Se lutou contra um monstro na fase 1, pule esta fase e vá para a fase 3. Se NÃO tirou um monstro ao abrir a porta pela primeira vez, tem duas opções: ou Procurar Problemas ou Saquear a Sala.<br><br>Procurar Problemas: Jogue um monstro da sua mão e lute contra ele, como se o tivesse encontrado ao arrombar a porta. Não jogue um monstro que não consiga enfrentar, a menos que tenha certeza de que pode contar com ajuda!<br><br>Saquear a Sala: Tire uma segunda carta do baralho de Portas, virada para baixo, e coloque-a na sua mão."
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.overview.9"
 msgid "(3) Charity<br><br>If you have more than five cards in your hand, you must play enough cards to get you to five or below – for instance, you can play Curses, sell Items from your hand, or play Items to the table. If you cannot reduce your hand to five cards, or do not want to, you must give the excess cards to the player with the lowest Level. If players are tied for lowest,  the cards are divided as evenly as possible, but it’s up to you who gets the bigger set of leftovers. If YOU are the lowest or tied for lowest, just discard the excess. As soon as you are finished with Charity, the next player’s turn begins."
-msgstr ""
+msgstr "(3) Caridade<br><br>Se tiver mais de cinco cartas na mão, deve jogar cartas suficientes para reduzir o seu número para cinco ou menos – por exemplo, pode jogar Maldições, vender Itens da sua mão ou jogar Itens na mesa. Se não conseguir reduzir a sua mão a cinco cartas, ou se não quiser fazê-lo, deve dar as cartas excedentes ao jogador com o Nível mais baixo. Se houver empate no nível mais baixo, as cartas são divididas da forma mais equilibrada possível, mas cabe a si decidir quem fica com o maior conjunto de sobras. Se FOR você o jogador mais baixo ou empatado nesse posto, basta descartar o excesso. Assim que terminar a Caridade, começa a vez do próximo jogador."
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.overview.10"
 msgid "When You May Take Actions"
-msgstr ""
+msgstr "Quando Pode Realizar Ações"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.overview.11"
 msgid "You may perform these actions at any time during your turn or whenever you have a jump-in window:<br><br>•Discard a Class or Race.<br>•Play a Go Up a Level or Hireling.<br>•Play a Curse."
-msgstr ""
+msgstr "Pode realizar estas ações a qualquer momento durante o seu turno ou sempre que tiver uma janela de entrada:<br><br>•Descartar uma Classe ou Raça.<br>•Jogar um Subir um Nível ou um Empregado.<br>•Jogar uma Maldição."
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.overview.12"
 msgid "You may perform these actions at any time during your turn or whenever you have a jump-in window, as long as you are not in combat:<br><br>•Trade an Item with another player (the other player may not be in combat, either).<br>•Change which Items you have equipped.<br>•Play a card that you have just received (some cards may be played even during combat; see above)."
-msgstr ""
+msgstr "Pode realizar estas ações a qualquer momento durante o seu turno ou sempre que tiver uma janela de entrada, desde que não esteja em combate:<br><br>•Trocar um Item com outro jogador (o outro jogador também não pode estar em combate).<br>•Alterar os Itens que tem equipados.<br>•Jogar uma carta que acabou de receber (algumas cartas podem ser jogadas mesmo durante o combate; veja acima)."
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.overview.13"
 msgid "You may perform these actions on your own turn:<br><br>•Play a new Class or Race card (at any time).<br>•Sell Items for levels (except when you are in combat).     <br>•Play an Item (most Items cannot be played during combat, but some one-shot Items can if they say so)"
-msgstr ""
+msgstr "Pode realizar estas ações no seu próprio turno:<br><br>•Jogar uma nova carta de Classe ou Raça (a qualquer momento).<br>•Vender Itens por níveis (exceto quando está em combate).     <br>•Jogar um Item (a maioria dos Itens não pode ser jogada durante o combate, mas alguns Itens de uso único podem, se assim indicarem)"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.treasures.1"
 msgid "Treasures"
-msgstr ""
+msgstr "Tesouros"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.treasures.2"
 msgid "Treasure cards include permanent and “one-shot” cards. Any Treasure card may be played as soon as you get it, or at any time on your own turn except during combat (unless the rules below or the card itself says otherwise)."
-msgstr ""
+msgstr "As cartas de Tesouro incluem cartas permanentes e de “uso único”. Qualquer carta de Tesouro pode ser jogada assim que a receber, ou a qualquer momento no seu próprio turno, exceto durante o combate (a menos que as regras abaixo ou a própria carta digam o contrário)."
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.treasures.3"
 msgid "Items"
-msgstr ""
+msgstr "Itens"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.treasures.4"
 msgid "Most Treasures are Items. Items have a Gold Piece value. All Items you have in play are considered “carried.” Items that are actually giving you a bonus are “equipped.” You may not alter the status of your Items during a combat or while running away.<br><br>Anyone can carry any Item (except for extra Big items; see below), but you may equip only one Headgear, one suit of Armor, one pair of Footgear, and two “1 Hand” Items (or one “2 Hands” Item) . . . unless you have a card that lets you ignore these limits, such as Hireling or Cheat!, or unless one of the cards says otherwise. If you are carrying two Headgear cards, for instance, you can equip only one of them at a time.<br><br>Likewise, some Items have restrictions: for instance, the Mace of Sharpness can only be wielded by a Cleric. Its bonus only counts for someone who is, at the moment, a Cleric.<br><br>You may sell Items for a level, trade Items with other players, or give an Item to another player who wants it (see below). You may discard Items to power certain Class and Race abilities. And a Curse or a monster’s Bad Stuff may force you to get rid of something!<br><br>Big Items: You may carry any number of small items, but only one Big one. (Any item not marked Big is considered small.) You may not discard one Big item to play another; you must sell the first Item, trade it, lose it to a Curse or Bad Stuff, or discard it to power a Class or Race ability.<br><br>If something lets you have more than one Big item (for instance, the Dwarf race) and you lose that ability, you must either correct the problem immediately or get rid of all but one Big item. If it’s your turn and you’re not in combat, you can sell the excess Big items (as long as you have at least 1,000 Gold Pieces of Items to sell). Otherwise, you must give them to the lowest-Level player(s) who can carry them! If any Big items are still left over, discard them.<br><br>Trading: You may trade Items (but no other cards) with other players. You may only trade Items in play – not from your hand. You may trade at any time except when you or your trading partner are in combat – in fact, the best time to trade is when it’s not your turn. Any Item you receive in a trade must remain in play. You may also give Items away without a trade, to bribe other players not to offer help in combat this turn. <br><br>Selling Items for Levels: At any point during your turn except during combat or Running Away, you may discard Items worth a total of at least 1,000 Gold Pieces and immediately go up one level. If you discard (for instance) 1,100 Gold Pieces worth, you don’t get change. But if you can manage 2,000 worth, you can go up two levels at once, and so on. You may sell Items from your hand as well as those you are carrying. You may not sell Items to go to Level 10."
-msgstr ""
+msgstr "A maioria dos Tesouros são Itens. Os Itens têm um valor em Peças de Ouro. Todos os Itens que tem em jogo são considerados “transportados”. Os Itens que lhe estão efetivamente a dar um bónus estão “equipados”. Não pode alterar o estado dos seus Itens durante um combate ou enquanto foge.<br><br>Qualquer pessoa pode transportar qualquer Item (exceto itens Grandes extra; veja abaixo), mas só pode equipar uma Peça de Cabeça, uma Armadura, um par de Calçado e dois Itens “1 Mão” (ou um Item “2 Mãos”) . . . a menos que tenha uma carta que lhe permita ignorar estes limites, como Empregado ou Trapaça!, ou a menos que uma das cartas diga o contrário. Se estiver a transportar duas cartas de Peça de Cabeça, por exemplo, só pode equipar uma delas de cada vez.<br><br>Da mesma forma, alguns Itens têm restrições: por exemplo, a Maça da Nitidez só pode ser empunhada por um Clérigo. O seu bónus só conta para alguém que seja, nesse momento, um Clérigo.<br><br>Pode vender Itens por um nível, trocá-los com outros jogadores ou dar um Item a outro jogador que o queira (veja abaixo). Pode descartar Itens para ativar certas habilidades de Classe e Raça. E uma Maldição ou os Efeitos Negativos de um monstro podem forçá-lo a livrar-se de algo!<br><br>Itens Grandes: Pode transportar qualquer número de itens pequenos, mas apenas um Grande. (Qualquer item não marcado como Grande é considerado pequeno.) Não pode descartar um item Grande para jogar outro; tem de vender o primeiro Item, trocá-lo, perdê-lo para uma Maldição ou Efeitos Negativos, ou descartá-lo para ativar uma habilidade de Classe ou Raça.<br><br>Se algo lhe permitir ter mais do que um item Grande (por exemplo, a raça Anão) e perder essa capacidade, tem de corrigir o problema imediatamente ou livrar-se de todos, exceto de um item Grande. Se for o seu turno e não estiver em combate, pode vender os itens Grandes excedentes (desde que tenha pelo menos 1.000 Peças de Ouro em Itens para vender). Caso contrário, tem de os dar ao(s) jogador(es) com o Nível mais baixo que os possa transportar! Se ainda sobrarem itens Grandes, descarte-os.<br><br>Troca: Pode trocar Itens (mas não outras cartas) com outros jogadores. Só pode trocar Itens em jogo – não da sua mão. Pode trocar a qualquer momento, exceto quando você ou o seu parceiro de troca estiverem em combate – na verdade, o melhor momento para trocar é quando não for o seu turno. Qualquer Item que receber numa troca tem de permanecer em jogo. Também pode dar Itens sem uma troca, para subornar outros jogadores a não oferecer ajuda no combate neste turno. <br><br>Vender Itens por Níveis: A qualquer momento durante o seu turno, exceto durante um combate ou ao Fugir, pode descartar Itens com um valor total de pelo menos 1.000 Peças de Ouro e subir imediatamente um nível. Se descartar (por exemplo) 1.100 Peças de Ouro em valor, não recebe troco. Mas se conseguir reunir 2.000 em valor, pode subir dois níveis de uma vez, e assim por diante. Pode vender Itens da sua mão, bem como aqueles que está a transportar. Não pode vender Itens para chegar ao Nível 10."
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.treasures.5"
 msgid "“One-Shot” Treasures"
-msgstr ""
+msgstr "Tesouros de “Uso Único”"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.treasures.6"
 msgid "A Treasure card that says “Usable once only” is referred to as a “one-shot” Treasure. Most of these are used during combat to strengthen the munchkins or the monsters, and may be played from your hand or from your carry area. One-shot items are discarded after use. One-shot Items with a Gold Piece value may be sold for levels, just like other Items."
-msgstr ""
+msgstr "Uma carta de Tesouro que diga “Usável apenas uma vez” é referida como um Tesouro de “uso único”. A maioria destes é usada durante o combate para fortalecer os munchkins ou os monstros, e pode ser jogada da sua mão ou da sua área de transporte. Os itens de uso único são descartados após a utilização. Itens de uso único com um valor em Peças de Ouro podem ser vendidos por níveis, tal como outros Itens."
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.treasures.7"
 msgid "Other Treasures"
-msgstr ""
+msgstr "Outros Tesouros"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.treasures.8"
 msgid "Other Treasure cards (like Go Up a Level cards) are not Items. Most of these cards say when they can be played, and whether they stay in play or are discarded.<br><br><br>A couple of specific examples:<br><br><br>Go Up a Level cards may be played on yourself or any other player at any time during your turn or whenever you have a jump-in window. Discard them once they are played. Exception: You cannot play a Go Up a Level card to give a player the winning level!<br><br><br>Hireling may be played at any time during your turn or whenever you have a jump-in window. You cannot give a Hireling an Item to carry while you are in combat, however."
-msgstr ""
+msgstr "Outras cartas de Tesouro (como as cartas Subir um Nível) não são Itens. A maioria destas cartas indica quando podem ser jogadas e se permanecem em jogo ou são descartadas.<br><br><br>Um par de exemplos específicos:<br><br><br>As cartas Subir um Nível podem ser jogadas em si mesmo ou em qualquer outro jogador a qualquer momento durante o seu turno ou sempre que tiver uma janela de entrada. Descarte-as assim que forem jogadas. Exceção: Não pode jogar uma carta Subir um Nível para dar a um jogador o nível vencedor!<br><br><br>A carta Empregado pode ser jogada a qualquer momento durante o seu turno ou sempre que tiver uma janela de entrada. No entanto, não pode dar um Item a um Empregado para carregar enquanto estiver em combate."
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.treasures.9"
 msgid "Item Enhancers"
-msgstr ""
+msgstr "Melhoradores de Itens"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.treasures.10"
 msgid "Some cards are Item Enhancers. These must be played on an Item you already have in play; they cannot be played by themselves. They add to the combat bonus of the Item or give the Item new abilities. You cannot move an Item Enhancer to a new Item once you have played it."
-msgstr ""
+msgstr "Algumas cartas são Melhoradores de Itens. Estes devem ser jogados num Item que já tenha em jogo; não podem ser jogados por si só. Eles aumentam o bónus de combate do Item ou conferem-lhe novas habilidades. Não pode mover um Melhorador de Itens para um novo Item depois de o ter jogado."
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.variants.1"
 msgid "Variants"
-msgstr ""
+msgstr "Variantes"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.variants.2"
 msgid "The following variant rules can be toggled on and off when creating a game."
-msgstr ""
+msgstr "As seguintes regras variantes podem ser ativadas e desativadas ao criar um jogo."
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.variants.3"
 msgid "Faster Play Rules"
-msgstr ""
+msgstr "Regras de Jogo Mais Rápido"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.variants.4"
 msgid "For a faster game, you can add a “phase 0” called Listen At The Door. At the start of your turn before doing anything else, draw a face-down Door card, which you may play or not. Then arrange cards and Kick Open The Door normally. If you Loot The Room, draw a face-down Treasure, not a Door."
-msgstr ""
+msgstr "Para um jogo mais rápido, pode adicionar uma “fase 0” chamada Escutar à Porta. No início do seu turno, antes de fazer qualquer outra coisa, retire uma carta de Porta virada para baixo, que pode jogar ou não. Depois, organize as cartas e Abra a Porta com um Chute normalmente. Se saquear o quarto, retire um Tesouro virado para baixo, não uma Porta."
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.variants.7"
 msgid "Gender Neutral"
-msgstr ""
+msgstr "Neutro em Termos de Género"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.variants.8"
 msgid "\"Gender matters\" cards are removed from the game."
-msgstr ""
+msgstr "As cartas “O género importa” são removidas do jogo."
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.combatoverview.1"
 msgid "Combat Overview"
-msgstr ""
+msgstr "Visão Geral do Combate"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.combatoverview.2"
 msgid "To fight a monster, compare its combat strength to yours. Combat strength is the total of Level plus all modifiers – positive or negative – given by Items and other cards. If the monster’s combat strength is equal to yours, or greater, you lose the combat and must Run Away. If your combat strength totals more than the monster’s – note that monsters win ties! – you kill it and go up a level (two levels for some big monsters). You’ll also get the number of Treasures shown on its card.<br><br>Sometimes a card will let you get rid of the monster without killing it. This is still “winning,” but you don’t get a level. Unless the ability says otherwise, you don’t get the Treasures, either. If the last monster is removed from a combat, it ends instantly.<br><br>You and the other players may play one-shot Treasures or use Class or Race abilities to help or harm you in your combat. Some Door cards may also be played into a combat, such as monster enhancers.<br><br>If you kill a monster (or monsters!), discard the monster(s) and any other cards played, and claim your rewards."
-msgstr ""
+msgstr "Para lutar contra um monstro, compare a sua força de combate com a dele. A força de combate é o total do Nível mais todos os modificadores – positivos ou negativos – fornecidos por Itens e outras cartas. Se a força de combate do monstro for igual à sua, ou maior, você perde o combate e deve Fugir. Se a sua força de combate totalizar mais que a do monstro – note que os monstros ganham empates! – você o mata e sobe um nível (dois níveis para alguns monstros grandes). Você também receberá o número de Tesouros mostrado na carta dele.<br><br>Às vezes, uma carta permitirá que você se livre do monstro sem matá-lo. Isso ainda é “vencer”, mas você não ganha um nível. A menos que a habilidade diga o contrário, você também não recebe os Tesouros. Se o último monstro for removido de um combate, ele termina instantaneamente.<br><br>Você e os outros jogadores podem jogar Tesouros de uso único ou usar habilidades de Classe ou Raça para ajudar ou prejudicá-lo no seu combate. Algumas cartas de Porta também podem ser jogadas num combate, como as que fortalecem monstros.<br><br>Se você matar um monstro (ou monstros!), descarte o(s) monstro(s) e quaisquer outras cartas jogadas, e receba as suas recompensas."
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.combatoverview.3"
 msgid "Interfering With Combat"
-msgstr ""
+msgstr "Interferência no Combate"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.combatoverview.4"
 msgid "You can interfere with others’ combats in several ways, including:<br><br>•Use a one-shot card. You could help another player by using a one-shot to strengthen their side. Of course, you can “accidentally” strengthen the monster with it, instead . . .<br>•Play a monster enhancer. These cards (usually) make a monster stronger . . . and give it more Treasure. You can play these either during your own combats or during someone else’s combat.<br>•Add a monster from your hand to join the combat, either with a Wandering Monster card or by using the special Undead rule.<br>•Backstab a player in combat, if you’re a Thief.<br>•Curse them, if you have a Curse card."
-msgstr ""
+msgstr "Você pode interferir nos combates dos outros de várias maneiras, incluindo:<br><br>•Use uma carta de uso único. Você poderia ajudar outro jogador usando uma carta de uso único para fortalecer o lado dele. Claro que também pode “acidentalmente” fortalecer o monstro com ela...<br>•Jogue um fortalecedor de monstro. Essas cartas (geralmente) tornam um monstro mais forte... e lhe dão mais Tesouros. Você pode jogá-las tanto nos seus próprios combates quanto nos de outras pessoas.<br>•Adicione um monstro da sua mão para participar do combate, seja com uma carta de Monstro Errante ou usando a regra especial dos Mortos-Vivos.<br>•Ataque um jogador pelas costas durante o combate, se você for um Ladrão.<br>•Amaldiçoe-os, se tiver uma carta de Maldição."
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.curses.1"
 msgid "Curses"
-msgstr ""
+msgstr "Maldições"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.curses.2"
 msgid "If drawn face-up during the Kick Open The Door phase, Curse cards apply to the person who drew them. If acquired some other way, such as by Looting The Room, Curse cards go into your hand and may be played on any player at any time during your turn or whenever you have a jump-in window.<br><br>Usually, a Curse affects its victim immediately (if it can) and is then discarded. However, some Curses give a penalty later in the game or have a continuing effect. These Curses stay in play until you get rid of the Curse or the penalty takes effect. <br><br>Note: If someone plays a “your next combat” Curse on you while you are in combat, it counts in that combat! The same is true for a “your next turn” Curse played during your turn. "
-msgstr ""
+msgstr "Se forem desenhadas com a face para cima durante a fase Abrir a Porta à Força, as cartas de Maldição aplicam-se à pessoa que as desenhou. Se adquiridas de outra forma, como ao Saquear o Quarto, as cartas de Maldição vão para a sua mão e podem ser jogadas em qualquer jogador a qualquer momento durante o seu turno ou sempre que tiver uma janela de intervenção.<br><br>Normalmente, uma Maldição afeta a sua vítima imediatamente (se possível) e é depois descartada. No entanto, algumas Maldições aplicam uma penalidade mais tarde no jogo ou têm um efeito contínuo. Essas Maldições permanecem em jogo até que você se livre delas ou que a penalidade entre em vigor.<br><br>Nota: Se alguém jogar uma Maldição do tipo “no seu próximo combate” em si enquanto estiver num combate, ela conta nesse combate! O mesmo acontece com uma Maldição do tipo “no seu próximo turno” jogada durante o seu turno."
 
 #. category: rules
 #. dlc: pathfinder
 msgctxt "rules.monsters.pathfinder.8"
 msgid "Goblins"
-msgstr ""
+msgstr "Goblins"
 
 #. category: rules
 #. dlc: pathfinder
 msgctxt "rules.monsters.pathfinder.9"
 msgid "Likewise, some monsters in Pathfinder are tagged Goblin. You may play any Goblin from your hand into combat to help any other Goblin, without using a Wandering Monster card. If you have a card that can be used to turn a monster into a Goblin, you may play it with a non-Goblin monster to use this rule. One monster, the Hemogoblin, is both Undead and a Goblin! Yes, that means it gets to use both rules . . . hope you haven’t made too many enemies!"
-msgstr ""
+msgstr "Da mesma forma, alguns monstros em Pathfinder são rotulados como Goblin. Você pode jogar qualquer Goblin da sua mão no combate para ajudar qualquer outro Goblin, sem usar uma carta de Monstro Errante. Se tiver uma carta que possa transformar um monstro num Goblin, pode jogá-la com um monstro que não seja Goblin para aplicar esta regra. Um monstro, o Hemogoblin, é tanto Morto-Vivo como Goblin! Sim, isso significa que ele pode usar ambas as regras... espero que não tenha feito muitos inimigos!"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.setup.character.raceandclass"
 msgid "Choose an initial Race and/or Class?"
-msgstr ""
+msgstr "Escolher uma Raça e/ou Classe inicial?"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.setup.character.raceandclass.opponent"
 msgid "Opponents are creating their characters"
-msgstr ""
+msgstr "Os adversários estão a criar os seus personagens"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.setup.character.items"
 msgid "Choose initial equipped Items?"
-msgstr ""
+msgstr "Escolher Itens equipados iniciais?"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.setup.character.items.opponent"
 msgid "Opponents are creating their characters"
-msgstr ""
+msgstr "Os adversários estão a criar os seus personagens"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.setup.character.opponent"
 msgid "Opponents are creating their characters"
-msgstr ""
+msgstr "Os adversários estão a criar os seus personagens"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.jumpin"
 msgid "Would you like to take an action?"
-msgstr ""
+msgstr "Gostarias de fazer uma ação?"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.jumpin.door"
 msgid "Take an action before [name] Kicks Open The Door?"
-msgstr ""
+msgstr "Fazer uma ação antes que [name] Abra A Porta À Pontapé?"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.jumpin.attack"
 msgid "Take an action before [name] defeats monster(s)?"
-msgstr ""
+msgstr "Fazer uma ação antes que [name] derrote o(s) monstro(s)?"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.jumpin.beginpursuit"
 msgid "Take an action before the monster begins pursuit of [name]?"
-msgstr ""
+msgstr "Fazer uma ação antes que o monstro comece a perseguir [name]?"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.jumpin.endofturn"
 msgid "Act at the end of [name]'s turn?"
-msgstr ""
+msgstr "Agir no final do turno de [name]?"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.jumpin.endofturn.opponent"
 msgid "Opponent prepares to end their turn..."
-msgstr ""
+msgstr "O adversário prepara-se para terminar o seu turno..."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.jumpin.runaway"
 msgid "Take an action before [name] rolls to run away?"
-msgstr ""
+msgstr "Fazer uma ação antes que [name] lance os dados para fugir?"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.jumpin.runaway.with.helper"
 msgid "Take an action before [name] and [name] roll to run away?"
-msgstr ""
+msgstr "Fazer uma ação antes que [name] e [name] lancem os dados para fugir?"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.jumpin.runaway.with.helper.opponent"
 msgid "Opponent is thinking."
-msgstr ""
+msgstr "O oponente está a pensar."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.jumpin.postrunaway"
 msgid "Take an action after [name] rolled to run away?"
-msgstr ""
+msgstr "Fazer uma ação depois de [name] ter lançado os dados para fugir?"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.jumpin.postcombat"
 msgid "Take an action after [name] completed combat?"
-msgstr ""
+msgstr "Fazer uma ação depois de [name] ter terminado o combate?"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.jumpin.precurse"
 msgid "Take an action before [name] is cursed?"
-msgstr ""
+msgstr "Fazer uma ação antes que [name] seja amaldiçoado?"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.jumpin.abilities"
 msgid "Take an action?"
-msgstr ""
+msgstr "Fazer uma ação?"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.playerturn.begin"
 msgid "Take actions before Kicking Open The Door?"
-msgstr ""
+msgstr "Fazer ações antes de Abrir a Porta a Pontapés?"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.playerturn.begin.opponent"
 msgid "Opponent prepares to Kicking Open The Door..."
-msgstr ""
+msgstr "O oponente prepara-se para Abrir a Porta a Pontapés..."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.playerturn.lookfortrouble"
 msgid "Play the monster from your hand you want to fight."
-msgstr ""
+msgstr "Joga o monstro da tua mão com quem queres lutar."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.playerturn.draw"
 msgid "Kick Open"
-msgstr ""
+msgstr "Pontapé Aberto"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.playerturn.lookorloot"
 msgid "Look for Trouble or Loot the Room"
-msgstr ""
+msgstr "Procurar Problemas ou Saquear a Sala"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.playerturn.end"
 msgid "Take actions before ending your turn?"
-msgstr ""
+msgstr "Fazer ações antes de terminar o seu turno?"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.playerturn.end.opponent"
 msgid "Opponent prepares to end their turn..."
-msgstr ""
+msgstr "O adversário prepara-se para terminar o seu turno..."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.core.play.class"
 msgid "Play a Class?"
-msgstr ""
+msgstr "Jogar uma Classe?"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.core.play.curse"
 msgid "Play a Curse?"
-msgstr ""
+msgstr "Jogar uma Maldição?"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.core.play.item"
 msgid "Play an Item?"
-msgstr ""
+msgstr "Jogar um Item?"
 
 #. category: messages
 #. dlc: base
@@ -13464,7 +13464,7 @@ msgstr "Aleatório"
 #. dlc: base
 msgctxt "kin.askforhelp.draft"
 msgid "Draft"
-msgstr ""
+msgstr "Escolha"
 
 #. category: messages
 #. dlc: base
@@ -13884,55 +13884,55 @@ msgstr "Estas Cartas"
 #. dlc: base
 msgctxt "kin.thief.roll"
 msgid "Theft Roll"
-msgstr ""
+msgstr "Lançamento de Roubo"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.discardpile.treasure.header"
 msgid "Treasure Discard Pile"
-msgstr ""
+msgstr "Pilha de Descarte de Tesouros"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.discardpile.door.header"
 msgid "Door Discard Pile"
-msgstr ""
+msgstr "Pilha de Descarte de Portas"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.discardpile.choose.header"
 msgid "Choose Deck"
-msgstr ""
+msgstr "Escolher Baralho"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.combat.rewards.pre.draw"
 msgid "Use any abilities before drawing Treasures?"
-msgstr ""
+msgstr "Pode usar quaisquer habilidades antes de comprar Tesouros?"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.modifyroll.subheader"
 msgid "Choose a Number"
-msgstr ""
+msgstr "Escolha um Número"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.discardpile.view.header"
 msgid "Discard Piles"
-msgstr ""
+msgstr "Pilhas de Descarte"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.badstuff.roll"
 msgid "Bad Stuff Roll"
-msgstr ""
+msgstr "Rolagem de Coisas Ruins"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.orcs.roll"
 msgid "Bad Stuff Roll"
-msgstr ""
+msgstr "Rolagem de Coisas Ruins"
 
 #. category: messages
 #. dlc: base
@@ -14466,19 +14466,19 @@ msgstr "Conjuntos"
 #. dlc: base
 msgctxt "kin.warning.NoTreasure"
 msgid "You cannot draw any Treasure cards. Are you sure you want to use {0}?"
-msgstr ""
+msgstr "Você não pode comprar nenhuma carta de Tesouro. Tem certeza de que quer usar {0}?"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.warning.NoHandCards"
 msgid "You do not have any cards in hand. Are you sure you want to use {0}?"
-msgstr ""
+msgstr "Não tens nenhum cartão na mão. Tens a certeza de que queres usar {0}?"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.warning.AutoWin"
 msgid "This combat is an automatic win. Are you sure you want to use {1}?"
-msgstr ""
+msgstr "Este combate é uma vitória automática. Tem a certeza de que quer usar {1}?"
 
 #. category: messages
 #. dlc: unnaturalaxe
@@ -14502,7 +14502,7 @@ msgstr "O item que selecionou para descartar não vale suficientes Peças de Our
 #. dlc: base
 msgctxt "kin.warning.NaughtyListLoot"
 msgid "You cannot draw any Treasure cards. Are you sure you want to Loot the Room?"
-msgstr ""
+msgstr "Não pode desenhar nenhuma carta de Tesouro. Tem a certeza de que quer Saquear o Quarto?"
 
 #. category: messages
 #. dlc: base
@@ -14520,25 +14520,25 @@ msgstr "O oponente está a escolher uma carta para tirar com a Varinha de Busca.
 #. dlc: base
 msgctxt "kin.base.door.helpmeout.discard.forced"
 msgid "You must discard a card to make room for stolen card."
-msgstr ""
+msgstr "Tens de descartar uma carta para fazer espaço para a carta roubada."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.base.door.helpmeout.discard.optional"
 msgid "You may discard a card before stealing an item."
-msgstr ""
+msgstr "Podes descartar uma carta antes de roubar um item."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.combat.rewards.draft.none.opponent"
 msgid "Not enough treasures left for the helper to draft!"
-msgstr ""
+msgstr "Não restam tesouros suficientes para o ajudante escolher!"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.warning.SquidzillaElf"
 msgid "Because you are an Elf, Squidzilla will pursue you regardless of your level!"
-msgstr ""
+msgstr "Como és um Elfo, Squidzilla irá perseguir-te independentemente do teu nível!"
 
 #. category: messages
 #. dlc: base
@@ -14586,7 +14586,7 @@ msgstr "Não tens nenhuma carta jogável. Continuas?"
 #. dlc: base
 msgctxt "kin.reconcile.setup"
 msgid "Too many Big items. Choose [X] out of [X2] to return to hand. "
-msgstr ""
+msgstr "Há demasiados itens Grandes. Escolhe [X] entre [X2] para devolver à mão."
 
 #. category: messages
 #. dlc: base
@@ -14598,7 +14598,7 @@ msgstr "Jogar essa Classe fará com que um Item seja desequipado. Tens a certeza
 #. dlc: base
 msgctxt "prompt.hirelingescape"
 msgid "Hireling Escape"
-msgstr ""
+msgstr "Fuga do Mercenário"
 
 #. category: messages
 #. dlc: base
@@ -14814,13 +14814,13 @@ msgstr "O adversário está a escolher se vai lutar contra o Rato da Matilha."
 #. dlc: base
 msgctxt "kin.munchkin.header"
 msgid "Munchkin"
-msgstr ""
+msgstr "Munchkin"
 
 #. category: messages
 #. dlc: pathfinder
 msgctxt "kin.pathfinder.header"
 msgid "Pathfinder <sprite name=\"Pathfinder\">"
-msgstr ""
+msgstr "Desbravador <sprite name=\"Pathfinder\">"
 
 #. category: messages
 #. dlc: base
@@ -14868,7 +14868,7 @@ msgstr "Jogado para Bónus"
 #. dlc: base
 msgctxt "prompt.eidolon"
 msgid "Eidolon"
-msgstr ""
+msgstr "Eidolon"
 
 #. category: messages
 #. dlc: pathfinder
@@ -15096,7 +15096,7 @@ msgstr "A Maldição é evitada num [X]+"
 #. dlc: base
 msgctxt "kin.core.play.goblin"
 msgid "Add Goblin to Combat"
-msgstr ""
+msgstr "Adicionar Goblin ao Combate"
 
 #. category: messages
 #. dlc: base
@@ -15120,7 +15120,7 @@ msgstr "Descarte Facção?"
 #. dlc: base
 msgctxt "set.name.munchkin"
 msgid "Munchkin"
-msgstr ""
+msgstr "Munchkin"
 
 #. category: terms
 #. dlc: unnaturalaxe
@@ -15294,31 +15294,31 @@ msgstr "Feminino"
 #. dlc: base
 msgctxt "kin.tooltip.editcharacter"
 msgid "Edit Character"
-msgstr ""
+msgstr "Editar Personagem"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.tooltip.GenderNeutral"
 msgid "<b>Gender Neutral</b><br>Cards that care about gender are removed from the game."
-msgstr ""
+msgstr "<b>Neutro em Gênero</b><br>Cartas que dependem do gênero são removidas do jogo."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.tooltip.FastPlay"
 msgid "<b>Fast Play</b><br>For players wishing to play a faster game.<br>At the start of each players turn they draw a face-down Door card, which they may play or not. When players Loot The Room, they draw from the treasure deck instead of the door deck."
-msgstr ""
+msgstr "<b>Jogo Rápido</b><br>Para jogadores que desejam uma partida mais rápida.<br>No início do turno de cada jogador, ele compra uma carta de Porta virada para baixo, que pode ou não ser jogada. Quando os jogadores saqueiam a sala, eles compram do baralho de tesouros em vez do baralho de portas."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.tooltip.sharedvictory"
 msgid "Shared Victory"
-msgstr ""
+msgstr "Vitória Partilhada"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.tooltip.playerhud.strength"
 msgid "Strength"
-msgstr ""
+msgstr "Fortaleza"
 
 #. category: messages
 #. dlc: base
@@ -15522,7 +15522,7 @@ msgstr "Add an additional Jump-In window at the end of each players turn."
 #. dlc: base
 msgctxt "kin.tooltip.discardpiles"
 msgid "View Top Card of Discard Piles"
-msgstr ""
+msgstr "Veja a Carta Superior das Pilhas de Descarte"
 
 #. category: terms
 #. dlc: base
@@ -15540,7 +15540,7 @@ msgstr "Não Possui Munchkin"
 #. dlc: base
 msgctxt "kin.tooltip.ability.Hireling1"
 msgid "Choose an item to carry and use, even if you could not otherwise. If you lose your Hireling, the Item goes, too."
-msgstr ""
+msgstr "Escolha um item para carregar e usar, mesmo que normalmente não pudesse. Se você perder seu Empregado, o Item também vai embora."
 
 #. category: messages
 #. dlc: base
@@ -15690,37 +15690,37 @@ msgstr "Pathfinder"
 #. dlc: base
 msgctxt "kin.tooltip.ability.Eidolon"
 msgid "<b>Eidolon:</b> During any combat, you may play monsters from your hand as one-shot combat bonuses equal to twice the number of Treasures printed on the card."
-msgstr ""
+msgstr "<b>Eidolon:</b> Durante qualquer combate, você pode jogar monstros da sua mão como bônus de combate de uso único iguais ao dobro do número de Tesouros impressos na carta."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.tooltip.ability.Summoning"
 msgid "<b>Summoning:</b> Once per turn, before Kicking Open The Door, you may discard one card from your hand to take the top monster from the Door discard into your hand."
-msgstr ""
+msgstr "<b>Invocação:</b> Uma vez por turno, antes de Arrombar a Porta, você pode descartar uma carta da sua mão para pegar o monstro do topo do descarte de Portas e adicioná-lo à sua mão."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.tooltip.ability.Hex"
 msgid "<b>Hex:</b> Discard a Monster and another card from your hand to inflict the monster's Bad Stuff (except Death) as a Curse on another player."
-msgstr ""
+msgstr "<b>Hex:</b> Descarte um Monstro e outra carta da sua mão para infligir os Efeitos Negativos (exceto Morte) do monstro como uma Maldição em outro jogador."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.tooltip.ability.Hire"
 msgid "<b>Murder for Hire:</b> When you Look for Trouble, you may discard up to three cards from your hand. Each discard gives you +2 in combat."
-msgstr ""
+msgstr "<b>Assassinato por Encomenda:</b> Quando você Procura Problemas, pode descartar até três cartas da sua mão. Cada descarte lhe dá +2 em combate."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.tooltip.ability.reanimation"
 msgid "<b>Reanimation:</b> Once per combat, you may discard three cards to add the top monster from the discards to a fight and make it Undead."
-msgstr ""
+msgstr "<b>Reanimação:</b> Uma vez por combate, você pode descartar três cartas para adicionar o monstro do topo dos descartes a uma luta e torná-lo Morto-Vivo."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.tooltip.ability.StandFast"
 msgid "<b>Stand Fast:</b> In combat, you may discard up to three cards from your hand. Each one gives you a +2 combat bonus but a -1 to Run Away."
-msgstr ""
+msgstr "<b>Firme na Posição:</b> Em combate, você pode descartar até três cartas da sua mão. Cada uma lhe dá um bônus de +2 em combate, mas -1 para Fugir."
 
 #. category: messages
 #. dlc: base
@@ -16656,49 +16656,49 @@ msgstr "Você começa o jogo como um simples aventureiro de Nível 1, sem classe
 #. dlc: base
 msgctxt "t1.char.build"
 msgid "At the start of the game, you'll get a hand of four cards from each of the Treasure and Door decks. Then, you'll get a chance to play any Class, Race, or Item cards you want to start the game with."
-msgstr ""
+msgstr "No início do jogo, você receberá uma mão com quatro cartas de cada um dos baralhos de Tesouros e Portas. Depois, terá a chance de jogar quaisquer cartas de Classe, Raça ou Item que desejar começar o jogo com elas."
 
 #. category: tutorial
 #. dlc: base
 msgctxt "t1.moz.1.mobile"
 msgid "You can tap and hold any card in your hand to get a closer look. Let's check out that Slimy Armor."
-msgstr ""
+msgstr "Você pode tocar e segurar qualquer carta na sua mão para dar uma olhada mais de perto. Vamos ver essa Armadura Pegajosa."
 
 #. category: tutorial
 #. dlc: base
 msgctxt "t1.moz.1.pc"
 msgid "You can hover over any card in your hand to get a closer look. Let's check out that Slimy Armor."
-msgstr ""
+msgstr "Você pode passar o cursor sobre qualquer carta na sua mão para dar uma olhada mais de perto. Vamos ver essa Armadura Pegajosa."
 
 #. category: tutorial
 #. dlc: base
 msgctxt "t1.play.items"
 msgid "Looks disgusting, but you're never gonna make it around here if you won't lather yourself in slime for a +1 bonus!"
-msgstr ""
+msgstr "Parece nojenta, mas você nunca vai se virar por aqui se não estiver coberto de muco para ganhar um bônus de +1!"
 
 #. category: tutorial
 #. dlc: base
 msgctxt "t1.play.items.2"
 msgid "To wear Slimy Armor, drag it upwards and an \"Equip\" box will appear to place it in. "
-msgstr ""
+msgstr "Para equipar a Armadura Pegajosa, arraste-a para cima e uma caixa \"Equipar\" aparecerá para colocá-la nela."
 
 #. category: tutorial
 #. dlc: base
 msgctxt "t1.total.strength"
 msgid "Notice that as you play these items, your combat strength increases. Combat strength is equal to your gear bonus plus your current Level."
-msgstr ""
+msgstr "Note que, à medida que você joga esses itens, sua força de combate aumenta. A força de combate é igual ao bônus do seu equipamento mais o seu Nível atual."
 
 #. category: tutorial
 #. dlc: base
 msgctxt "t1.play.items2"
 msgid "Let's play the Buckler of Swashing to crank that number even higher. Equipment can't be played in combat, so it's worth gearing up ahead of time."
-msgstr ""
+msgstr "Vamos jogar o Escudo Brilhante para aumentar esse número ainda mais. Equipamentos não podem ser jogados em combate, então vale a pena equipá-los com antecedência."
 
 #. category: tutorial
 #. dlc: base
 msgctxt "t1.end.char.creation"
 msgid "When you're done playing cards, click Continue to get this show on the road! (Or dark foreboding tunnel, as the case may be.)"
-msgstr ""
+msgstr "Quando terminar de jogar as cartas, clique em Continuar para pôr este espetáculo a caminho! (Ou num túnel sombrio e sinistro, conforme o caso.)"
 
 #. category: tutorial
 #. dlc: base
@@ -16908,7 +16908,7 @@ msgstr "Parece uma chance de dar a Gary um gostinho do próprio remédio. Entre 
 #. dlc: base
 msgctxt "t1.op2.gary.grumble"
 msgid "Next Gary will try and Run Away by rolling a six sided die. On a roll of 5 or higher he avoids the negative effect of the monsters \"Bad Stuff\"."
-msgstr ""
+msgstr "Em seguida, Gary vai tentar Fugir ao lançar um dado de seis faces. Se tirar 5 ou mais, ele evita o efeito negativo das coisas más dos monstros."
 
 #. category: tutorial
 #. dlc: base
@@ -16920,25 +16920,25 @@ msgstr "Ai, tudo em mim está doendo!"
 #. dlc: base
 msgctxt "t1.trade"
 msgid "Hmmm.... It seems we both have an Item that can only be equipped by each others' Class. Let's swap!"
-msgstr ""
+msgstr "Hmmm... Parece que ambos temos um Item que só pode ser equipado pela Classe do outro. Vamos trocar!"
 
 #. category: tutorial
 #. dlc: base
 msgctxt "t1.trade.2"
 msgid "Any time players aren't in combat they may trade Items. Press the Trade button now to offer me a trade."
-msgstr ""
+msgstr "Quando os jogadores não estiverem em combate, podem trocar Itens. Pressione o botão Trocar agora para me fazer uma oferta de troca."
 
 #. category: tutorial
 #. dlc: base
 msgctxt "t1.trade.4"
 msgid "Pleasure doing business with you! You can check your gear at any time by clicking your avatar."
-msgstr ""
+msgstr "Foi um prazer fazer negócios consigo! Pode verificar o seu equipamento a qualquer momento clicando no seu avatar."
 
 #. category: tutorial
 #. dlc: base
 msgctxt "t1.op3.horror"
 msgid "*SHRIEK!* Not the Unspeakably Awful Indescribable Horror! Death becomes me!"
-msgstr ""
+msgstr "*Grito!* Não é o Horror Indescritível e Incrivelmente Terrível! A morte é o meu destino!"
 
 #. category: tutorial
 #. dlc: base
@@ -17256,7 +17256,7 @@ msgstr "Durante a configuração, você pode arrastar cartas entre as suas área
 #. dlc: base
 msgctxt "t1.monster.moz.mobile"
 msgid "Tap and hold the magnifying glass near the monster to view its powers."
-msgstr ""
+msgstr "Toque e segure a lupa perto do monstro para ver os seus poderes."
 
 #. category: ui
 #. dlc: base
@@ -17286,193 +17286,193 @@ msgstr "OS IRMÃOS WIGHT"
 #. dlc: base
 msgctxt "ai.avatar.plutoniumdragon"
 msgid "DR. DRAGON"
-msgstr ""
+msgstr "DOUTOR DRAGÃO"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.bullrog"
 msgid "FRED"
-msgstr ""
+msgstr "FRED"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.pottedplant"
 msgid "PEATY POTTER"
-msgstr ""
+msgstr "PEATY POTTER"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.theshadow"
 msgid "THE SHADOW"
-msgstr ""
+msgstr "A SOMBRA"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.fredflametoe"
 msgid "TERRY FLAMETOE"
-msgstr ""
+msgstr "TERRY FLAMETOE"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.largeangrychicken"
 msgid "MR. CHICKEN"
-msgstr ""
+msgstr "SR. FRANGO"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.mrbones"
 msgid "BEN BONESLY"
-msgstr ""
+msgstr "BEN BONESLY"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.tonguedemon"
 msgid "LANA LONGTON"
-msgstr ""
+msgstr "LANA LONGTON"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.nettroll"
 msgid "TED TROLLBOOTH"
-msgstr ""
+msgstr "TED TROLLBOOTH"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.carolcatsuit"
 msgid "CAROL CATSUIT"
-msgstr ""
+msgstr "CAROL CATSUIT"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.slimysal"
 msgid "SLIMY SAL"
-msgstr ""
+msgstr "SAL VISCOSO"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.harriethippietin"
 msgid "HARRIET HIPPIETIN"
-msgstr ""
+msgstr "HARRIET HIPPIETIN"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.sallyswording"
 msgid "SALLY BUTTERKNIFE"
-msgstr ""
+msgstr "SALLY FACADOCUTELHO"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.earlyuppiedink"
 msgid "EARL YUPPIEDINK"
-msgstr ""
+msgstr "EARL YUPPIEDINK"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.debbieaxerow"
 msgid "DEBBIE AXEROW"
-msgstr ""
+msgstr "DEBBIE AXEROW"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.courageouscarl"
 msgid "COURAGEOUS CARL"
-msgstr ""
+msgstr "CARL CORAJOSO"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.insurancesalesman"
 msgid "SAL FROM SALES"
-msgstr ""
+msgstr "SAL DAS VENDAS"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.stonedgolem"
 msgid "ROCKY"
-msgstr ""
+msgstr "ROCKY"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.wannabeevampire"
 msgid "COUNT WANNABEE"
-msgstr ""
+msgstr "CONTE ASPIRANTE"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.pierrearrlington"
 msgid "PIERRE ARRLINGTON"
-msgstr ""
+msgstr "PIERRE ARRLINGTON"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.ghouliaghostly"
 msgid "GHOULIA GHOSTLY"
-msgstr ""
+msgstr "GHOULIA GHOSTLY"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.randyrulefinder"
 msgid "RANDY RULEFINDER"
-msgstr ""
+msgstr "RANDY RULEFINDER"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.ottoorcington"
 msgid "OTTO ORCINGTON"
-msgstr ""
+msgstr "OTTO ORCINGTON"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.mwelbybalding"
 msgid "WELBY BALDING"
-msgstr ""
+msgstr "WELBY BALDING"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.pandolfpocus"
 msgid "PANDOLF POCUS"
-msgstr ""
+msgstr "PANDOLF POCUS"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.maulrat"
 msgid "MAULERY RATSTUFF"
-msgstr ""
+msgstr "MAULERY RATSTUFF"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.breehornshield"
 msgid "BRIE HORNSHIELD"
-msgstr ""
+msgstr "BRIE ESCUDO-CORNOS"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.sueshorterly"
 msgid "SUE SHORTERLY"
-msgstr ""
+msgstr "SUE MAIS-CURTA"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.morwengreenfoot"
 msgid "MORWEN GREENFOOT"
-msgstr ""
+msgstr "MORWEN PÉ-VERDE"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.brunhildebattleaxe"
 msgid "BRUNHILDE BATTLEAXE"
-msgstr ""
+msgstr "BRUNHILDE MACHADO-BATALHA"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.gromhairyfoot"
 msgid "GROM HAIRYFOOT"
-msgstr ""
+msgstr "GROM PÉ-PELUDO"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.cousinling"
 msgid "COUSIN LING"
-msgstr ""
+msgstr "TIO-LING"
 
 #. category: messages
 #. dlc: base
@@ -17484,7 +17484,7 @@ msgstr "FLUFF, O \"DRAGÃO\""
 #. dlc: base
 msgctxt "ai.avatar.ungarskullshield"
 msgid "UNGAR SKULLSHIELD"
-msgstr ""
+msgstr "UNGAR ESCUDO-CRÂNIO"
 
 #. category: messages
 #. dlc: base
@@ -17502,25 +17502,25 @@ msgstr "GNOSTRIX A AUDACIOSA"
 #. dlc: base
 msgctxt "ai.avatar.bunchkin"
 msgid "BUNCHKIN"
-msgstr ""
+msgstr "BUNCHKIN"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.gnatalixgnomegnight"
 msgid "GNATALIX, GNOME GNIGHT"
-msgstr ""
+msgstr "GNATALIX, O GNOMO NOTURNO"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.maulbart"
 msgid "MAUL BART"
-msgstr ""
+msgstr "MAUL BART"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.billybling"
 msgid "BILLY BLING"
-msgstr ""
+msgstr "BILLY BLING"
 
 #. category: messages
 #. dlc: base
@@ -17532,73 +17532,73 @@ msgstr "VALORIE VALQUIRIA"
 #. dlc: base
 msgctxt "ai.avatar.sallypeter"
 msgid "SALLY PETER"
-msgstr ""
+msgstr "SALLY PETER"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.rheaamanita"
 msgid "RHEA AMANITA"
-msgstr ""
+msgstr "RHEA AMANITA"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.wizbangwondermix"
 msgid "WIZBANG WONDERMIX"
-msgstr ""
+msgstr "WIZBANG WONDERMIX"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.psychopompous"
 msgid "PSYCHO POMPOUS"
-msgstr ""
+msgstr "PSYCHO POMPOUS"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.sersandraslicey"
 msgid "SER SANDRA SLICEY"
-msgstr ""
+msgstr "SER SANDRA SLICEY"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.gregthelost"
 msgid "GREG THE LOST"
-msgstr ""
+msgstr "GREG O PERDIDO"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.achooekek"
 msgid "ACHOOEKEK"
-msgstr ""
+msgstr "ACHOOEKEK"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.serheck"
 msgid "SER HECK"
-msgstr ""
+msgstr "SER HECK"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.perryeidolon"
 msgid "PERRY EIDOLON"
-msgstr ""
+msgstr "PERRY EIDOLON"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.serfinderofway"
 msgid "SER FINDER OF WAY"
-msgstr ""
+msgstr "SER ENCONTRADOR DE CAMINHOS"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.boblin"
 msgid "BOBLIN"
-msgstr ""
+msgstr "BOBLIN"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.vid"
 msgid "VID"
-msgstr ""
+msgstr "VID"
 
 #. category: messages
 #. dlc: base
@@ -17622,7 +17622,7 @@ msgstr "Quando um jogador foge com sucesso, ganha um nível (não pode ser o ní
 #. dlc: base
 msgctxt "kin.challenge.superduper.name"
 msgid "Super-Duper"
-msgstr ""
+msgstr "Super-Duper"
 
 #. category: messages
 #. dlc: base
@@ -17808,37 +17808,37 @@ msgstr "Jongador Sem Calças"
 #. dlc: base
 msgctxt "kin.challenge.pantslessjuggler.normal.description"
 msgid "You may carry up to 6 Hands worth of Items but may not equip Footgear or Armor. You start with a random 2-Handed Item in hand in place of one of your Treasures. "
-msgstr ""
+msgstr "Podes carregar até o equivalente a 6 Mãos de Itens, mas não podes equipar Calçados ou Armadura. Começas com um Item de 2 Mãos aleatório na mão no lugar de um dos teus Tesouros."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.challenge.pantslessjuggler.heroic.description"
 msgid "You may carry up to 6 Hands worth of Items but may not equip Footgear or Armor. You start with a random 2-Handed item in hand in place of your Treasures. "
-msgstr ""
+msgstr "Podes carregar até o equivalente a 6 Mãos de Itens, mas não podes equipar Calçados ou Armadura. Começas com um item de 2 Mãos aleatório na mão no lugar dos teus Tesouros."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.challenge.curses.name"
 msgid "Curses!"
-msgstr ""
+msgstr "Maldição!"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.challenge.curses.normal.description"
 msgid "The deck has two times as many curses in it. You start with a Wishing Ring."
-msgstr ""
+msgstr "O baralho tem o dobro de maldições. Começas com um Anel dos Desejos."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.challenge.curses.heroic.description"
 msgid "The deck has two times as many curses in it. Opponents start with Sandals of Protection."
-msgstr ""
+msgstr "O baralho tem o dobro de maldições. Os adversários começam com Sandálias de Proteção."
 
 #. category: messages
 #. dlc: clericalerrors
 msgctxt "kin.set3.challenge.mimic.name"
 msgid "Mimic Infestation"
-msgstr ""
+msgstr "Infestação de Mímicos"
 
 #. category: messages
 #. dlc: clericalerrors
@@ -17964,7 +17964,7 @@ msgstr "Os monstros que seus oponentes encontram ao Arrombar a Porta estarão se
 #. dlc: clericalerrors
 msgctxt "kin.set3.challenge.clergy.name"
 msgid "Clergy Conundrum"
-msgstr ""
+msgstr "Dilema do Clero"
 
 #. category: messages
 #. dlc: clericalerrors
@@ -18000,7 +18000,7 @@ msgstr "Você não pode chegar ao nível 10 a menos que tenha Itens no valor tot
 #. dlc: pathfinder
 msgctxt "kin.path.challenge.Draft.name"
 msgid "Draft"
-msgstr ""
+msgstr "Draft"
 
 #. category: messages
 #. dlc: pathfinder
@@ -18024,55 +18024,55 @@ msgstr "Problema Triplo"
 #. dlc: pathfinder
 msgctxt "kin.path.challenge.TripleTrouble.normal.description"
 msgid "You start the game with 2 Tripelgangers in play.<br>You can't Ask For Help."
-msgstr ""
+msgstr "Começas o jogo com 2 Tripelgangers em jogo.<br>Não podes Pedir Ajuda."
 
 #. category: messages
 #. dlc: pathfinder
 msgctxt "kin.path.challenge.TripleTrouble.heroic.description"
 msgid "You start the game with 2 Tripelgangers in play.<br>You can't Ask For Help, nor accept normal Help requests."
-msgstr ""
+msgstr "Começas o jogo com 2 Tripelgangers em jogo.<br>Não podes Pedir Ajuda, nem aceitar pedidos normais de Ajuda."
 
 #. category: messages
 #. dlc: pathfinder
 msgctxt "kin.path.challenge.SeatingDerangement.name"
 msgid "Seating Derangement"
-msgstr ""
+msgstr "Desordem nos Assentos"
 
 #. category: messages
 #. dlc: pathfinder
 msgctxt "kin.path.challenge.SeatingDerangement.normal.description"
 msgid "Whenever you win a combat, roll a die. On a 5 or 6, everyone's in-play cards rotate clockwise, as do the Treasure cards in <i>your</i> hand."
-msgstr ""
+msgstr "Sempre que ganhares um combate, lança um dado. Num 5 ou 6, as cartas em jogo de todos giram no sentido horário, assim como as cartas de Tesouro na <i>tua</i> mão."
 
 #. category: messages
 #. dlc: pathfinder
 msgctxt "kin.path.challenge.SeatingDerangement.heroic.description"
 msgid "Whenever you win a combat, roll a die. On a 5 or 6, everyone's in-play cards rotate clockwise, as does <i>your</i> entire hand."
-msgstr ""
+msgstr "Sempre que ganhares um combate, lança um dado. Num 5 ou 6, as cartas em jogo de todos giram no sentido horário, assim como <i>toda</i> a tua mão."
 
 #. category: messages
 #. dlc: pathfinder
 msgctxt "kin.path.challenge.Gobstoppable.name"
 msgid "Gobstoppable"
-msgstr ""
+msgstr "Gobstoppable"
 
 #. category: messages
 #. dlc: pathfinder
 msgctxt "kin.path.challenge.Gobstoppable.normal.description"
 msgid "There are twice as many Goblins in the deck and your opponents each start with a random Goblin in their hands.<br>You suffer Bad Stuff from Goblins twice!"
-msgstr ""
+msgstr "Há o dobro de Goblins no baralho e os teus adversários começam cada um com um Goblin aleatório na mão.<br>Tu sofres Efeitos Negativos dos Goblins duas vezes!"
 
 #. category: messages
 #. dlc: pathfinder
 msgctxt "kin.path.challenge.Gobstoppable.heroic.description"
 msgid "There are twice as many Goblins in the deck and your opponents each start with a random Goblin in their hands.<br>You suffer Bad Stuff from Goblins twice, they get +4 against you, and if that wasn't enough, you're at -1 to Run Away from them. Tough break."
-msgstr ""
+msgstr "Há o dobro de Goblins no baralho e os teus adversários começam cada um com um Goblin aleatório na mão.<br>Tu sofres Efeitos Negativos dos Goblins duas vezes, eles ganham +4 contra ti e, se isso não bastasse, ficas em -1 para Fugir deles. Que azar!"
 
 #. category: messages
 #. dlc: pathfinder
 msgctxt "kin.path.challenge.ChangingAllegiances.name"
 msgid "Changing Allegiances"
-msgstr ""
+msgstr "Mudança de Lealdades"
 
 #. category: messages
 #. dlc: pathfinder
@@ -18144,7 +18144,7 @@ msgstr "Quando um Item com um bónus permanente, mas sem outro texto, for jogado
 #. dlc: pathfinder
 msgctxt "kin.path.challenge.PVP.name"
 msgid "PVP"
-msgstr ""
+msgstr "PVP"
 
 #. category: messages
 #. dlc: pathfinder
@@ -18294,31 +18294,31 @@ msgstr "Teste a sua coragem à Munchkin com sete novos desafios para superar!"
 #. dlc: clericalerrors
 msgctxt "marketing.clericalerrors.5"
 msgid "Bardic Shuffle - Sometimes it's better to be lucky than good!"
-msgstr ""
+msgstr "Bardic Shuffle - Às vezes, é melhor ter sorte do que ser bom!"
 
 #. category: ui
 #. dlc: clericalerrors
 msgctxt "marketing.clericalerrors.6"
 msgid "Munchkin Roulette - It's time to spin the wheel!"
-msgstr ""
+msgstr "Munchkin Roulette - Está na hora de girar a roda!"
 
 #. category: ui
 #. dlc: clericalerrors
 msgctxt "marketing.clericalerrors.7"
 msgid "Mimic Infestation - Everybody loves mimics!"
-msgstr ""
+msgstr "Mimic Infestation - Todo mundo adora mimics!"
 
 #. category: ui
 #. dlc: clericalerrors
 msgctxt "marketing.clericalerrors.8"
 msgid "The Illusion of Choice - Hmmmm...which will it be?"
-msgstr ""
+msgstr "The Illusion of Choice - Hmmmm...qual será?"
 
 #. category: ui
 #. dlc: clericalerrors
 msgctxt "marketing.clericalerrors.9"
 msgid "Perfectly Balanced Encounter Design - Ready for a suitably fair challenge?"
-msgstr ""
+msgstr "Perfectly Balanced Encounter Design - Pronto para um desafio devidamente justo?"
 
 #. category: ui
 #. dlc: clericalerrors

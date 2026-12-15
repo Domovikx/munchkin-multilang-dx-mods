@@ -204,7 +204,7 @@ msgstr "Hlavní nabídka"
 #. dlc: base
 msgctxt "button.menu"
 msgid "Menu"
-msgstr ""
+msgstr "Menu"
 
 #. category: ui
 #. dlc: base
@@ -1716,7 +1716,7 @@ msgstr "{0} odmítá tvoje pozvání do hry, takže tvoje hra bude odstraněna z
 #. dlc: base
 msgctxt "prompt.friend.gameinvite.failed"
 msgid "Your game invite to {0} failed."
-msgstr ""
+msgstr "Váš pozván do hry pro {0} selhal."
 
 #. category: messages
 #. dlc: base
@@ -1794,7 +1794,7 @@ msgstr "Skóre"
 #. dlc: base
 msgctxt "prompt.leaderboard.silverrank.label"
 msgid "Silver"
-msgstr ""
+msgstr "Stříbro"
 
 #. category: messages
 #. dlc: base
@@ -2430,7 +2430,7 @@ msgstr "Ignorovat boj"
 #. dlc: base
 msgctxt "button.mustaccept"
 msgid "OK"
-msgstr ""
+msgstr "OK"
 
 #. category: ui
 #. dlc: base
@@ -2454,7 +2454,7 @@ msgstr "Pravidla"
 #. dlc: base
 msgctxt "button.scare"
 msgid "Booga Booga"
-msgstr ""
+msgstr "Booga Booga"
 
 #. category: ui
 #. dlc: base
@@ -2604,13 +2604,13 @@ msgstr "Trpaslík"
 #. dlc: base
 msgctxt "character.race.elf"
 msgid "Elf"
-msgstr ""
+msgstr "Elf"
 
 #. category: terms
 #. dlc: base
 msgctxt "character.race.halfling"
 msgid "Halfling"
-msgstr ""
+msgstr "Polob"
 
 #. category: terms
 #. dlc: base
@@ -3012,7 +3012,7 @@ msgstr "Zákeřný úder"
 #. dlc: base
 msgctxt "prompt.berserk"
 msgid "Berserk"
-msgstr ""
+msgstr "Berserk"
 
 #. category: messages
 #. dlc: base
@@ -3360,7 +3360,7 @@ msgstr "Poslat"
 #. dlc: base
 msgctxt "sex.agender"
 msgid "Agender"
-msgstr ""
+msgstr "Agender"
 
 #. category: terms
 #. dlc: base
@@ -3444,7 +3444,7 @@ msgstr "PLUTONIOVÝ DRAK"
 #. dlc: base
 msgctxt "base.door.278b4940-f066-4019-a0e5-4f9a5cc09f0e.name"
 msgid "MR. BONES"
-msgstr ""
+msgstr "SIR KOSTI"
 
 #. category: cards
 #. dlc: base
@@ -3588,7 +3588,7 @@ msgstr "MAGICÁŘ"
 #. dlc: base
 msgctxt "base.door.b1cc599b-1ab0-4980-ad9a-f99882647fb0.name"
 msgid "SUPER MUNCHKIN"
-msgstr ""
+msgstr "SUPER MUNCHKIN"
 
 #. category: cards
 #. dlc: base
@@ -3600,13 +3600,13 @@ msgstr "TROL"
 #. dlc: base
 msgctxt "base.door.9fa924db-5b36-4831-9f6e-de8303b001b0.name"
 msgid "ELF"
-msgstr ""
+msgstr "ELF"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.d9952bfe-f65d-4d46-881a-7e1a2e46f06f.name"
 msgid "HALFLING"
-msgstr ""
+msgstr "HALFLING"
 
 #. category: cards
 #. dlc: base
@@ -3618,43 +3618,43 @@ msgstr "POLOPOROD"
 #. dlc: base
 msgctxt "base.door.a3f1f98e-27d1-4bd5-b97f-203a89114790.name"
 msgid "BULLROG"
-msgstr ""
+msgstr "BULLROG"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.e93e7b43-62bd-4ab3-be4c-506c8a6a621c.name"
 msgid "SQUIDZILLA"
-msgstr ""
+msgstr "SQUIDZILLA"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.8ab95f50-2c7a-4e6b-ae43-51a51b64b5d3.name"
 msgid "HIPPOGRIFF"
-msgstr ""
+msgstr "HIPPOGRIFF"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.afed7786-e2e9-4ca2-a0a6-d30d6df3702b.name"
 msgid "KING TUT"
-msgstr ""
+msgstr "KING TUT"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.cd3f3f05-8317-450c-86e4-fd91e0c06bb4.name"
 msgid "WIGHT BROTHERS"
-msgstr ""
+msgstr "WIGHT BROTHERS"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.af48c486-1888-4e7e-ad55-0b48d227af3c.name"
 msgid "INSURANCE SALESMAN"
-msgstr ""
+msgstr "INSURANCE SALESMAN"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.65dee751-4508-4804-8faa-b17fa9c4ed79.name"
 msgid "STONED GOLEM"
-msgstr ""
+msgstr "STONED GOLEM"
 
 #. category: cards
 #. dlc: base
@@ -3666,19 +3666,19 @@ msgstr "NEVÝRAZITELNĚ HROZNÁ NEPOPISATELNÁ POHRŮZA"
 #. dlc: base
 msgctxt "base.door.37b667a1-23ac-4a5f-9427-afff2dad4705.name"
 msgid "BIGFOOT"
-msgstr ""
+msgstr "BIGFOOT"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.4977fc4f-66df-40a6-b5ca-562bb4c8b112.name"
 msgid "TONGUE DEMON"
-msgstr ""
+msgstr "DÉMON JAZYKA"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.3ee0b351-54f2-4480-9aa3-380d2593e84a.name"
 msgid "WANNABE VAMPIRE"
-msgstr ""
+msgstr "HRDOUŠ NA VAMPIRA"
 
 #. category: cards
 #. dlc: base
@@ -3732,13 +3732,13 @@ msgstr "PRÁVNÍCI"
 #. dlc: base
 msgctxt "base.door.ef2c8c7e-3043-46a6-ba47-c69ab67f7f2f.name"
 msgid "PLATYCORE"
-msgstr ""
+msgstr "PLATYCORE"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.739ed395-dbbd-4108-92c3-4cbfd317e9c5.name"
 msgid "PUKACHU"
-msgstr ""
+msgstr "PUKACHU"
 
 #. category: cards
 #. dlc: base
@@ -3864,37 +3864,37 @@ msgstr "PÁR"
 #. dlc: base
 msgctxt "base.door.efa6fd1e-5308-467c-ae0e-2db9ccfe211a.name"
 msgid "WANDERING MONSTER"
-msgstr ""
+msgstr "TULÁCE SE MONSTRUM"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.db238a1c-81ef-4b02-8bc2-4dcb50577ab3.name"
 msgid "CHEAT!"
-msgstr ""
+msgstr "ŠÍP!"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.68e54c25-7e83-4c13-ab9a-13d1381d5850.name"
 msgid "DIVINE INTERVENTION"
-msgstr ""
+msgstr "BOŽSKÝ ZÁSAH"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.8cf2ebf1-610d-448e-a5f6-76f4c73d8176.name"
 msgid "HELP ME OUT HERE!"
-msgstr ""
+msgstr "POMOŽTE MI TADY!"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.04774ddc-83e9-48a2-b1ed-3ae630e511b3.name"
 msgid "ILLUSION"
-msgstr ""
+msgstr "ILUZE"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.47b91b62-624d-4543-a0da-50e55cf47a56.name"
 msgid "OUT TO LUNCH"
-msgstr ""
+msgstr "NA OBĚD!"
 
 #. category: cards
 #. dlc: base
@@ -4044,55 +4044,55 @@ msgstr "<b>Zaútok ze zálohy:</b> Můžete odhodit kartu, abyste zaútočili na
 #. dlc: base
 msgctxt "base.door.a6ebc11c-6d9a-462c-b8e9-b2ec5e2d0222.text"
 msgid "<b>Backstabbing:</b> You may discard a card to backstab another player (-2 in combat). You may do this only once per victim per combat, but if two players are fighting a monster together, you may backstab each of them.<br><b>Theft:</b> When neither you nor your target is in combat, you may discard a card to try to steal a small Item carried by another player. Roll a die; 4 or more succeeds. Otherwise, you get whacked and lose a level."
-msgstr ""
+msgstr "<b>Zákeřný útok:</b> Můžete odhodit kartu, abyste zákeřně zaútočili na jiného hráče (-2 v boji). To můžete udělat pouze jednou proti každému oběti během jednoho boje, ale pokud dva hráči společně bojují s monstrem, můžete zákeřně zaútočit na každého z nich.<br><b>Krádež:</b> Když ani vy, ani váš cíl nejste v boji, můžete odhodit kartu a pokusit se ukrást malý předmět, který má jiný hráč. Hodněte kostkou; při 4 nebo více úspěch dosáhnete. Jinak dostanete facku a ztratíte úroveň."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.7ff31d6d-05bd-4b10-bae9-fe18ba7ea087.text"
 msgid "<b>Berserking:</b> You may discard up to three cards in combat; each one gives you a +1 bonus.<br>You win ties in combat."
-msgstr ""
+msgstr "<b>Berserk:</b> V boji můžete odhodit až tři karty; každá vám dá bonus +1.<br>V remízách v boji vyhráváte."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.08bbdd74-a5bb-4150-980a-63ffb491e787.text"
 msgid "<b>Berserking:</b> You may discard up to three cards in combat; each one gives you a +1 bonus.<br>You win ties in combat."
-msgstr ""
+msgstr "<b>Berserk:</b> V boji můžete odhodit až tři karty; každá vám dá bonus +1.<br>V remízách v boji vyhráváte."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.094b1e99-e8e3-4111-8ad7-6d9f57c62bc4.text"
 msgid "<b>Berserking:</b> You may discard up to three cards in combat; each one gives you a +1 bonus.<br>You win ties in combat."
-msgstr ""
+msgstr "<b>Berserk:</b> V boji můžete odhodit až tři karty; každá vám dá bonus +1.<br>V remízách v boji vyhráváte."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.388e4af8-ba44-4715-9962-455838bfbe73.text"
 msgid "<b>Flight Spell:</b> You may discard up to three cards after rolling the die to Run Away; each one gives you a +1 bonus to flee.<br><b>Charm Spell:</b> You may discard your whole hand (minimum three cards) to charm a single Monster instead of fighting it. Discard the Monster and take its Treasure, but don’t gain levels. If there are other monsters in the combat, fight them normally."
-msgstr ""
+msgstr "<b>Kouzlo letu:</b> Po hodnutí kostkou na útěk můžete odhodit až tři karty; každá vám dá bonus +1 k úniku.<br><b>Kouzlo okouzlení:</b> Můžete odhodit celou ruku (minimálně tři karty), abyste místo boje okouzlili jedno monstrum. Monstrum odhazujete a berete jeho poklad, ale nezískáváte žádné úrovně. Pokud jsou v boji další monstra, bojujte s nimi normálně."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.dda0c66f-0b6b-40dc-bd2c-4f0728c8089a.text"
 msgid "<b>Flight Spell:</b> You may discard up to three cards after rolling the die to Run Away; each one gives you a +1 bonus to flee.<br><b>Charm Spell:</b> You may discard your whole hand (minimum three cards) to charm a single Monster instead of fighting it. Discard the Monster and take its Treasure, but don’t gain levels. If there are other monsters in the combat, fight them normally."
-msgstr ""
+msgstr "<b>Kouzlo letu:</b> Po hodnutí kostkou na útěk můžete odhodit až tři karty; každá vám dá bonus +1 k úniku.<br><b>Kouzlo okouzlení:</b> Můžete odhodit celou ruku (minimálně tři karty), abyste místo boje okouzlili jedno monstrum. Monstrum odhazujete a berete jeho poklad, ale nezískáváte žádné úrovně. Pokud jsou v boji další monstra, bojujte s nimi normálně."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.3427143b-61fc-4317-a299-6c5333462a70.text"
 msgid "<b>Flight Spell:</b> You may discard up to three cards after rolling the die to Run Away; each one gives you a +1 bonus to flee.<br><b>Charm Spell:</b> You may discard your whole hand (minimum three cards) to charm a single Monster instead of fighting it. Discard the Monster and take its Treasure, but don’t gain levels. If there are other monsters in the combat, fight them normally."
-msgstr ""
+msgstr "<b>Kouzlo letu:</b> Po hodnutí kostkou na útěk můžete odhodit až tři karty; každá vám dá bonus +1 k úniku.<br><b>Kouzlo okouzlení:</b> Můžete odhodit celou ruku (minimálně tři karty), abyste místo boje okouzlili jedno monstrum. Monstrum odhazujete a berete jeho poklad, ale nezískáváte žádné úrovně. Pokud jsou v boji další monstra, bojujte s nimi normálně."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.b1cc599b-1ab0-4980-ad9a-f99882647fb0.text"
 msgid "You may have two Class cards, and have all of the advantages <i>and</i> disadvantages of each. Or you may have one Class card and have all of its advantages and <i>none</i> of its disadvantages (for example, monsters that hate Clerics will have no bonus against a Super Cleric).<br>Lose this card if you lose your Class card(s)."
-msgstr ""
+msgstr "Můžete mít dvě karty třídy a získat všechny výhody <i>i</i> nevýhody každé z nich. Nebo můžete mít jednu kartu třídy a získat všechny její výhody a <i>žádnou</i> z jejích nevýhod (například monstra, která nesnášej Klery, nebudou mít žádný bonus proti Superklerovi).<br>Tuto kartu ztratíte, pokud ztratíte svou kartu třídy."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.26a21bc0-e8c9-49df-b088-67d1232fb7b6.text"
 msgid "You may have two Class cards, and have all of the advantages <i>and</i> disadvantages of each. Or you may have one Class card and have all of its advantages and <i>none</i> of its disadvantages (for example, monsters that hate Clerics will have no bonus against a Super Cleric).<br>Lose this card if you lose your Class card(s)."
-msgstr ""
+msgstr "Můžete mít dvě karty třídy a získat všechny výhody <i>i</i> nevýhody každé z nich. Nebo můžete mít jednu kartu třídy a získat všechny její výhody a <i>žádnou</i> z jejích nevýhod (například monstra, která nesnášej Klery, nebudou mít žádný bonus proti Superklerovi).<br>Tuto kartu ztratíte, pokud ztratíte svou kartu třídy."
 
 #. category: cards
 #. dlc: base
@@ -4554,31 +4554,31 @@ msgstr "Ztrat tři úrovně."
 #. dlc: base
 msgctxt "base.door.88716968-ead5-4473-9db2-85b9e9f69ef0.badstuff"
 msgid "Your Level becomes equal to the lowest Level of any character in play."
-msgstr ""
+msgstr "Tvé úroveň se vyrovná nejnižší úrovni jakékoli postavy ve hře."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.6832d810-5af2-40f9-9877-0dfe91d808f2.badstuff"
 msgid "When it sucks your face off, your Headgear goes with it. Discard the Headgear you are wearing, and lose a level."
-msgstr ""
+msgstr "Když ti to strhne obličej, odletí s ním i tvá pokrývka hlavy. Odhoď pokrývku hlavy, kterou máš nasazenou, a ztrať jednu úroveň."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.79d7e37c-ad44-460e-a1e9-e65bceeaed00.badstuff"
 msgid "He hits you with an injunction. Let each other player draw one card from your hand, starting with the player after you in turn order. Discard any remainder."
-msgstr ""
+msgstr "Postihne tě soudní zákaz. Každý ostatní hráč si vytáhne jednu kartu z tvé ruky, počínaje hráčem po tobě v pořadí tahů. Zbývající karty odhoď."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.ef2c8c7e-3043-46a6-ba47-c69ab67f7f2f.badstuff"
 msgid "Either discard your whole hand or lose two levels."
-msgstr ""
+msgstr "Buď odhoď celou ruku, nebo ztrať dvě úrovně."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.739ed395-dbbd-4108-92c3-4cbfd317e9c5.badstuff"
 msgid "Projectile vomiting attack! Discard your whole hand."
-msgstr ""
+msgstr "Útok projektilovým zvracením! Odhoď celou ruku."
 
 #. category: cards
 #. dlc: base
@@ -4902,43 +4902,43 @@ msgstr "KOLENOVÉ CHRÁNIČE OKOUZLENÍ"
 #. dlc: base
 msgctxt "base.treasure.67b44251-96b9-431a-ac9d-f733809e7097.name"
 msgid "LEATHER ARMOR"
-msgstr ""
+msgstr "KOŽENÝ BRnění"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.4e5de80a-9f85-42e7-8cf7-9e226f499824.name"
 msgid "LIMBURGER AND<BR>ANCHOVY SANDWICH"
-msgstr ""
+msgstr "LIMBURGEROVÝ A<BR>ANCHOVÍČKOVÝ SENDVIČ"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.63f73b7d-acc0-4122-a612-4840df4d776a.name"
 msgid "LOADED DIE"
-msgstr ""
+msgstr "NABITÁ KOSTKA"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.465e86f2-0caf-40cc-a01d-28009a2aaf4c.name"
 msgid "MACE OF SHARPNESS"
-msgstr ""
+msgstr "SEKERKA OSTŘI"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.c75e93c1-aa61-4183-b61b-4e6865310279.name"
 msgid "MAGIC LAMP"
-msgstr ""
+msgstr "MAGICKÁ LAMPA"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.4a31ba6f-b418-4549-91a2-2ff916079b76.name"
 msgid "MAGIC MISSILE"
-msgstr ""
+msgstr "MAGICKÁ RAKETA"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.e712b749-e3ea-4d07-9169-72c33baea44f.name"
 msgid "MITHRIL ARMOR"
-msgstr ""
+msgstr "MITHRILOVÝ BRnění"
 
 #. category: cards
 #. dlc: base
@@ -5022,7 +5022,7 @@ msgstr "KRÁTKÝ ŠIROKÝ BRnění"
 #. dlc: base
 msgctxt "base.treasure.a7cfecc2-8f03-469c-86d1-eca7abd48563.name"
 msgid "SINGING &<BR>DANCING SWORD"
-msgstr ""
+msgstr "SINGING &<BR>DANCING SWORD"
 
 #. category: cards
 #. dlc: base
@@ -5304,37 +5304,37 @@ msgstr "Karty s kletbou, které vytáhnete při Vykopnutí dveří, nemají žá
 #. dlc: base
 msgctxt "base.treasure.8ca5bc1d-d31a-404f-8a2c-08d684acb661.text"
 msgid "Use during any combat. +2 to either side. Usable once only."
-msgstr ""
+msgstr "Použij během kteréhokoli boje. +2 pro obě strany. Použitelné pouze jednou."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.93c7eb95-8657-4ae8-bdb7-21ab2029cbd0.text"
 msgid "Play during any combat. Any other player (your choice) fights the monster(s), may Ask For Help normally, and gets the Treasure and levels if they win. The original player then resumes their turn, and may Loot The Room whether the combat was won or lost. Usable once only."
-msgstr ""
+msgstr "Hraj během kteréhokoli boje. Jakýkoli jiný hráč (podle tvého výběru) se postaví monstrem, může normálně Požádat o Pomoc a v případě vítězství získá Poklad i úrovně. Původní hráč poté pokračuje ve svém tahu a může Vyplundrovat Místnost bez ohledu na to, zda byl boj vyhrán, nebo prohrán. Použitelné pouze jednou."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.d6b481cd-18fc-4de3-a5e3-95f0858bf832.text"
 msgid "This melodious instrument captivates your foes, giving you +3 to Run Away. If you successfully escape combat, snag a face-down Treasure on your way out."
-msgstr ""
+msgstr "Tento melodický nástroj okouzlí tvé nepřátele a dá ti +3 k Ústupu. Pokud se úspěšně unikneš z boje, cestou ven si uchop Poklad s obrácenou kartou."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.c337a23b-3fa8-4295-96b7-e3706cdba824.text"
 msgid "Go through the discards to find any one card you want. Take that card and discard this one. Usable once only."
-msgstr ""
+msgstr "Prohledej vyhozené karty a najdi jakoukoli jednu kartu, kterou chceš. Vezmi tu kartu a tuto kartu vyhoď. Použitelné pouze jednou."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.bd195b65-4e6a-4674-aa26-b6562b50a7d2.text"
 msgid "Cancels any Curse. Play at any time. Usable once only."
-msgstr ""
+msgstr "Zruší jakékoli Prokletí. Můžeš ji zahrát kdykoli. Použitelné pouze jednou."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.bb8ffb65-35e4-4dcf-9860-af3bd016953b.text"
 msgid "Use during any combat. Usable once only, and only to help Elves. +2 to each Elf in the battle."
-msgstr ""
+msgstr "Použij během kteréhokoli boje. Použitelné pouze jednou, a to jen k pomoci Elfům. +2 každému Elfovi v bitvě."
 
 #. category: cards
 #. dlc: base
@@ -5346,19 +5346,19 @@ msgstr "Umožňuje ti nosit a používat jeden další Předmět, i když bys ji
 #. dlc: base
 msgctxt "base.treasure.a685c4ed-40a4-4cd8-a640-02aa65d2c768.text"
 msgid "Draw three more Treasure cards immediately. They are face-down if you drew this card face-down; otherwise, they are face-up."
-msgstr ""
+msgstr "Hned si vytáhni tři další karty Pokladu. Pokud jsi tahle kartu vytáhl obrácenou, budou i ty obrácené; jinak budou odkryté."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.d45aaf27-559f-488f-a477-d6858bb56fad.text"
 msgid "Pick one player to steal a level from. You go up one. They go down one."
-msgstr ""
+msgstr "Vyber si jednoho hráče, kterému chceš ukrást úroveň. Ty získáš jednu úroveň nahoru. On ztratí jednu úroveň dolů."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.item.requirements.class.cleric"
 msgid "Usable by Cleric Only"
-msgstr ""
+msgstr "Použitelné pouze pro Klerika"
 
 #. category: messages
 #. dlc: base
@@ -5550,7 +5550,7 @@ msgstr "LEZOUcí RUKA (MALÝ PŘÍTEL)"
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.2f1e7a30-a24d-4c9a-bac5-eb53743418b1.name"
 msgid "B.O."
-msgstr ""
+msgstr "B.O."
 
 #. category: cards
 #. dlc: unnaturalaxe
@@ -5604,43 +5604,43 @@ msgstr "PRAVIDLA NOVÉHO VYDÁNÍ"
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.c647f1d8-c763-4004-9e93-db4687c5aeb3.name"
 msgid "TINY HANDS"
-msgstr ""
+msgstr "MINIAŤOVITÉ RUKY"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.7ab2bff0-9fc4-47db-9ff1-0ecab3ab728b.name"
 msgid "DEAD"
-msgstr ""
+msgstr "MRTVÝ"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.cba01cfd-0ef5-4ff8-99d9-362a45dbfea6.name"
 msgid "DEAD BROKE"
-msgstr ""
+msgstr "ZCELA BEZ PENĚZ"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.a6f163da-dcd9-4794-a595-2709f30e6d9d.name"
 msgid "DECK OF TOO MANY THINGS"
-msgstr ""
+msgstr "KARTA S PŘEHNANÝM MNOŽSTVÍM VĚCÍ"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.d0393cf7-793f-414b-befa-4de568ffef46.name"
 msgid "DWARF"
-msgstr ""
+msgstr "TRPASLÍK"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.f3c0a8a4-a0d4-4753-9d11-980efdae1964.name"
 msgid "FIND A MAP"
-msgstr ""
+msgstr "NAJDI MAPU"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.13ecd85a-5fa9-46d1-ab51-635f73ad64f1.name"
 msgid "FRIENDLY"
-msgstr ""
+msgstr "PŘÁTELSKÝ"
 
 #. category: cards
 #. dlc: unnaturalaxe
@@ -5652,7 +5652,7 @@ msgstr "FROST GIANT"
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.32aff1b5-69ea-45bd-bac8-b1162bee6f13.name"
 msgid "FUNGUS"
-msgstr ""
+msgstr "HUBA"
 
 #. category: cards
 #. dlc: unnaturalaxe
@@ -5676,37 +5676,37 @@ msgstr "GRASSY GNOLL\t"
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.dbe53898-4246-457f-89cf-aa22283ad4a6.name"
 msgid "HYDRANT"
-msgstr ""
+msgstr "HYDRANT"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.56d0c585-a3be-4f9c-83ab-bb48831403bd.name"
 msgid "JABBERWOCK"
-msgstr ""
+msgstr "JABBERWOCK"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.382c19e9-d735-4da0-b4bd-fc11ab56c796.name"
 msgid "JUDGE FREDD"
-msgstr ""
+msgstr "SUDÍ FREDD"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.897a0aa1-1b1c-46f5-b170-973d3052d7b9.name"
 msgid "LUST MONSTER"
-msgstr ""
+msgstr "NETVOR LÁSKOSTI"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.6d230485-142d-430b-ba98-38b544efc504.name"
 msgid "M.T. SUIT"
-msgstr ""
+msgstr "OBLEK M.T."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.d5f665d8-3c04-483d-ae67-348e6ed36603.name"
 msgid "MOMMY"
-msgstr ""
+msgstr "MAMINKA"
 
 #. category: cards
 #. dlc: unnaturalaxe
@@ -5718,19 +5718,19 @@ msgstr "MONSTER, KTERÉ SI GM VYMYSLEL SAMO\t"
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.2608cecf-8072-4dc0-9b12-7c8cf4aab48a.name"
 msgid "MOON MAIDENS"
-msgstr ""
+msgstr "MĚSÍČNÉ PANENKY"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.d6a72a05-e576-46b3-a635-5ce0c9d2ce66.name"
 msgid "ORC"
-msgstr ""
+msgstr "ORK"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.7399b5c4-66d1-42e4-9fe4-182cd93c26a4.name"
 msgid "PIÑATA"
-msgstr ""
+msgstr "PIŇATA"
 
 #. category: cards
 #. dlc: unnaturalaxe
@@ -5754,7 +5754,7 @@ msgstr "PTERODAKTYL"
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.c5f292dd-687d-444b-9d20-19722347e7dd.name"
 msgid "SANTA"
-msgstr ""
+msgstr "SANTA"
 
 #. category: cards
 #. dlc: unnaturalaxe
@@ -5844,25 +5844,25 @@ msgstr "MAGIKER"
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.ee09327a-b471-11ed-afa1-0242ac120002.name"
 msgid "ELF"
-msgstr ""
+msgstr "ELF"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.ee09363a-b471-11ed-afa1-0242ac120002.name"
 msgid "HALFLING"
-msgstr ""
+msgstr "HALFLING"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.ee093a54-b471-11ed-afa1-0242ac120002.name"
 msgid "SUPER MUNCHKIN"
-msgstr ""
+msgstr "SUPER MUNCHKIN"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.ee093c3e-b471-11ed-afa1-0242ac120002.name"
 msgid "HALF-BREED"
-msgstr ""
+msgstr "POLOKŘEŽENEC"
 
 #. category: cards
 #. dlc: unnaturalaxe
@@ -5928,97 +5928,97 @@ msgstr "Z příštího boje nezískáš žádný poklad. Pokud jsi v boji, když
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.ff4be565-5154-4f79-b106-1f4e3087ec11.text"
 msgid "You must give every other player one Item from those you have in play.\\nIf you run out of Items, anyone who didn’t get something may draw two cards from your hand, until you run out of cards.\\nYou choose the order in which you will be generous."
-msgstr ""
+msgstr "Musíš každému ostatnímu hráči dát jeden předmět z těch, které máš ve hře.\\nJestli ti dojdou předměty, každý, kdo něco nedostal, si může vytáhnout dvě karty z tvé ruky, dokud ti nevyjdou všechny karty.\\nSam si vybereš pořadí, v jakém budeš štědrý."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.61b6dd4e-4879-453c-b83d-95dd71249c16.text"
 msgid "Choose one Big item to discard."
-msgstr ""
+msgstr "Vyber jeden velký předmět a odhoď ho."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.8c4c7944-bb3f-4ba2-9ae2-f4b43a30a544.text"
 msgid "Choose one Small Item to discard. Any Item that is not designated Big is Small."
-msgstr ""
+msgstr "Vyber jeden malý předmět a odhoď ho. Každý předmět, který není označen jako velký, je malý."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.05e9b4ff-b025-4d0c-9bf6-1e5e9869226c.text"
 msgid "You become terrified of the Undead. You may not help someone else fight Undead.\\nIf Undead join a combat where you were helping, you must leave that combat (no penalty).\\nIf you are faced with Undead, no one can help you! You <i>must</i> Run Away, even if you could have defeated the monster."
-msgstr ""
+msgstr "Začneš mít hrůzu z nemrtvých. Nemůžeš pomáhat ostatním bojovat s nemrtvými.\\nJestli se nemrtví přidají k boji, v němž jsi pomáhala, musíš ten boj opustit (bez trestu).\\nJestli tě napadnou nemrtví, nikdo ti nemůže pomoct! <i>Musíš</i> utéct, i kdybys mohla to monstrum porazit."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.b23af1fe-1e2d-4b3a-b1d8-1fa60ce32b43.text"
 msgid "This Curse affects <i>everyone</i> in the party.\\nEveryone loses a level.\\nIf any player has a <b>Wishing Ring</b>, they may use it right then to cancel the effects of the Curse for all of the players, or just some of them, as they choose."
-msgstr ""
+msgstr "Tento prokletí postihne <i>všech</i> v partě.\\nKaždý ztratí jednu úroveň.\\nPokud má některý hráč <b>Kouzelný prsten</b>, může ho hned použít, aby zrušil účinky prokletí pro všechny hráče nebo jen pro část z nich, podle svého výběru."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.c647f1d8-c763-4004-9e93-db4687c5aeb3.text"
 msgid "You cannot carry any Item that requires more than one Hand."
-msgstr ""
+msgstr "Nemůžeš nosit žádný předmět, který vyžaduje více než jednu ruku."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.7ab2bff0-9fc4-47db-9ff1-0ecab3ab728b.text"
 msgid "Monster Does Not Fight\\nIt’s dead, Jim. Take its stuff.\\nPlay on any <i>one</i> monster. Those who were fighting it can now take its Treasure without combat.\\nSince it’s already dead, nobody gets levels for killing it."
-msgstr ""
+msgstr "Monstrum nebojuje\\nJe mrtvé, Jime. Vezmi si jeho věci.\\nHraj na libovolné <i>jedno</i> monstrum. Ti, kteří s ním bojovali, teď mohou získat jeho poklad bez boje.\\nProtože je už mrtvé, nikdo nezíská za jeho zabití žádné úrovně."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.cba01cfd-0ef5-4ff8-99d9-362a45dbfea6.text"
 msgid "Play during any combat. This monster has no Treasure at all."
-msgstr ""
+msgstr "Hraj během jakéhokoli boje. Toto monstrum nemá vůbec žádný poklad."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.a6f163da-dcd9-4794-a595-2709f30e6d9d.text"
 msgid "Play this card at any time during your turn.\\nNow discard any or all of the cards remaining in your hand, and draw the same number, face down, from either deck(s)."
-msgstr ""
+msgstr "Tuto kartu hraj kdykoli během svého tahu.\\nTeď odhoď libovolný počet nebo všechny karty, které ti zbývají v ruce, a vytáhni stejný počet karet lícem dolů z jednoho či obou balíčků."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.d0393cf7-793f-414b-befa-4de568ffef46.text"
 msgid "You can carry and equip any number of Big items.<br>You can have six cards in your hand."
-msgstr ""
+msgstr "Můžeš nosit a vybavovat se libovolným počtem velkých předmětů.<br>Můžeš mít šest karet v ruce."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.f3c0a8a4-a0d4-4753-9d11-980efdae1964.text"
 msgid "Play this card at any time during your turn to look at the next three Door cards in the deck and arrange them in any order that you like.\\nDon’t show them to the other players."
-msgstr ""
+msgstr "Tuto kartu hraj kdykoli během svého tahu, abys mohl prohlédnout následující tři karty Dveří v balíčku a uspořádat je v jakémkoli pořadí, které se ti líbí.\\nNeukazuj je ostatním hráčům."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.13ecd85a-5fa9-46d1-ab51-635f73ad64f1.text"
 msgid "Play during combat. All the monsters here will give you their treasure without fighting. If you choose to fight anyway, roll the die twice <i>after</i> deciding to fight, and add that number of levels to each insulted monster.\\nNot compatible with <b>Enraged</b> or <b>Sleeping</b> -- if either one is played, then Friendly may not be played in the same combat."
-msgstr ""
+msgstr "Hraj během boje. Všechna zdejší monstra ti bez boje předají svůj poklad. Pokud se přesto rozhodneš bojovat, po rozhodnutí o boji <i>dvakrát</i> hod kostkou a tento počet úrovní přidej každému uraženému monstru.\\nNení kompatibilní s <b>Zběsnělým</b> ani <b>Spalujícím</b> -- pokud je některá z těchto karet použita, nelze kartu Přátelské použít ve stejném boji."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.6556649d-6af9-45b0-acd1-fd4ec9f7116c.text"
 msgid "Any fire or flame Item does double damage against it."
-msgstr ""
+msgstr "Každý ohnivý nebo plamenový předmět mu způsobuje dvojnásobné poškození."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.32aff1b5-69ea-45bd-bac8-b1162bee6f13.text"
 msgid "If the Fungus becomes Humongous, it gains, not the normal +10 bonus, but +25! Do not truffle with the Humongous Fungus."
-msgstr ""
+msgstr "Pokud se Houba stane Obří, získává ne obvyklý bonus +10, ale +25! Nevstupuj do konfliktu s Obří houbou."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.00fb3af3-d485-42f0-a04a-956c990f55e4.text"
 msgid "+5 against Elves or Humans."
-msgstr ""
+msgstr "+5 proti elfům nebo lidem."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.a8d0abb8-23d8-489f-b122-664dd4465e9b.text"
 msgid "Your “friends” won’t get within 20 yards while you fight the Giant Skunk. They may not help you, backstab you, or use any cards either for or against you -- except for <b>Wandering Monsters</b> and Monster Enhancers."
-msgstr ""
+msgstr "Vaši „přátelé“ se vám nepřiblíží na méně než 20 yardů, dokud bojujete s Obřím skunkem. Nemohou vám pomáhat, bodat vás do zad ani používat žádné karty ve váš prospěch či neprospěch – kromě <b>Toulavých nestvůr</b> a Posilovačů nestvůr."
 
 #. category: cards
 #. dlc: unnaturalaxe
@@ -6744,31 +6744,31 @@ msgstr "Tento předmět lze nosit přes jinou pokrývku hlavy, ale pokud tě ně
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.d08bc004-b11e-410d-aea9-263b9dac001c.text"
 msgid "Use to add zest to salads, fish, or pasta dishes. Or play during any combat to make the victim land on their head. +3 to either side. Usable once only."
-msgstr ""
+msgstr "Použijte to pro přidání šmrncu salátům, rybám nebo těstovinovým pokrmům. Nebo to zahrajte během jakéhokoli boje, aby oběť dopadla na hlavu. +3 oběma stranám. Použitelné pouze jednou."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.2b023d6d-d8b6-4543-acb9-5f925bfa75fd.text"
 msgid "Go Up a Level"
-msgstr ""
+msgstr "Zvýš úroveň"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.e5d804cc-8f9b-4a3d-851a-94df5c3d672f.text"
 msgid "Play during any combat to force the munchkins to Run Away, even if they were capable of beating the monsters. Usable once only."
-msgstr ""
+msgstr "Zahrajte to během jakéhokoli boje, abyste munchkiny donutili utéct, i kdyby byli schopní nestvůry porazit. Použitelné pouze jednou."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.50a5b5dc-26ae-4e86-9252-eaa6d6894a29.text"
 msgid "Play during any combat. Discard one monster; no one gets levels for this. You may only take its Treasure if you defeat any remaining monsters. Usable once only."
-msgstr ""
+msgstr "Zahrajte to během jakéhokoli boje. Odhoďte jednu nestvůru; nikdo za ni nezíská úroveň. Její poklad si můžete vzít pouze tehdy, když porazíte všechny zbývající nestvůry. Použitelné pouze jednou."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.8b64008b-1a52-4018-bf86-24ec767fc81f.text"
 msgid "Death from above! Play during any combat. +5 to either side. Usable once only."
-msgstr ""
+msgstr "Smrt shora! Zahrajte to během jakéhokoli boje. +5 oběma stranám. Použitelné pouze jednou."
 
 #. category: cards
 #. dlc: unnaturalaxe
@@ -6780,25 +6780,25 @@ msgstr "Postupuj o úroveň výše\\ntento předmět nemůžeš použít, pokud 
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.921844cc-c1f2-4d96-9a64-bbece37804ee.text"
 msgid "Other players cannot use potions to interfere with your combats. (If someone is aiding you in combat, they can use potions normally, either for or against you.)\\nThis item may be worn over Armor, but if you lose your Armor, the Raincoat goes, too."
-msgstr ""
+msgstr "Ostatní hráči nemohou používat lektvary, aby se vmísili do vašich bojů. (Pokud vám někdo v boji pomáhá, může lektvary používat normálně, ať už ve váš prospěch, nebo neprospěch.)\\nTento předmět lze nosit nad brněním, ale pokud přijdete o brnění, ztratíte i plášť."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.665597dd-fd23-449c-afc7-7cb1fe1e6ca1.text"
 msgid "You may choose whether to ride in the Siege Engine at the start of combat. It does not count against the number of Big items you may have in play. If you are in the Siege Engine, you are at -1 to Run Away."
-msgstr ""
+msgstr "Na začátku boje si můžete zvolit, zda se chcete projet v Obléhacím stroji. Ten se nezapočítává do počtu velkých předmětů, které můžete mít ve hře. Pokud jste v Obléhacím stroji, máte -1 na útěk."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.436786b2-a528-46b8-ab69-01f2cc33aaab.text"
 msgid " +2 bonus for Orcs"
-msgstr ""
+msgstr "+2 bonus pro orky"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.3951992d-03f3-453e-9c8a-177530c80e39.text"
 msgid " +2 bonus for Males"
-msgstr ""
+msgstr "+2 bonus pro samce"
 
 #. category: cards
 #. dlc: unnaturalaxe
@@ -6978,7 +6978,7 @@ msgstr "Vyber si předměty, které chceš vyhodit.\t"
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.door.deckoftoomanythings.decks"
 msgid "n/a"
-msgstr ""
+msgstr "n/a"
 
 #. category: messages
 #. dlc: unnaturalaxe
@@ -7044,7 +7044,7 @@ msgstr "Vyber si až jedno monstrum pro Trojského koně.\t"
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.door.catgirl.roll"
 msgid "Bad Stuff Roll"
-msgstr ""
+msgstr "Hod na špatné věci"
 
 #. category: messages
 #. dlc: unnaturalaxe
@@ -7074,13 +7074,13 @@ msgstr "Vyber si, kolik lektvarů chceš odhodit, abys získal zpět úrovně.\t
 #. dlc: unnaturalaxe
 msgctxt "kin.unnaturalaxe.door.grassygnoll.discard.opponent"
 msgid "Waiting for players to choose for Bad Stuff."
-msgstr ""
+msgstr "Čeká se, až si hráči vyberou špatné věci."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.hydrant.roll"
 msgid "Bad Stuff Roll"
-msgstr ""
+msgstr "Hod na špatné věci"
 
 #. category: messages
 #. dlc: base
@@ -7164,43 +7164,43 @@ msgstr "Vyhod svou ruku\t"
 #. dlc: base
 msgctxt "kin.base.door.pterodactyl.button.losesmallitems"
 msgid "Lose all small Items"
-msgstr ""
+msgstr "Ztrat všechny malé předměty"
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.unnaturalaxe.treasure.siege.choose"
 msgid "Ride in the Siege Engine?"
-msgstr ""
+msgstr "Jízda v obléhacím stroji?"
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.unnaturalaxe.treasure.siege.button.ride"
 msgid "Ride"
-msgstr ""
+msgstr "Jízda"
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.unnaturalaxe.treasure.siege.button.ride.description"
 msgid "(+4 <sprite name=\"Strength\">, -1 to Run Away)"
-msgstr ""
+msgstr "(+4 <sprite name=\"Strength\">, -1 k útěku)"
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.unnaturalaxe.treasure.siege.button.noride"
 msgid "No"
-msgstr ""
+msgstr "Nic"
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.door.themightygerm.discard"
 msgid "Choose two cards to discard from your hand."
-msgstr ""
+msgstr "Vyber dvě karty, které chceš vyhodit z ruky."
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.unnaturalaxe.door.wereturtle.discard"
 msgid "Choose which race to discard."
-msgstr ""
+msgstr "Vyber, kterou rasu chceš vyhodit."
 
 #. category: messages
 #. dlc: unnaturalaxe
@@ -7212,13 +7212,13 @@ msgstr "Čeká se, až si hráči zvolí Špatné věci."
 #. dlc: unnaturalaxe
 msgctxt "kin.unnaturalaxe.treasure.siege.choose.opponent"
 msgid "Opponent is deciding whether to ride in the Siege Engine."
-msgstr ""
+msgstr "Oponent se rozhoduje, zda nastoupí do Obléhacího stroje."
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.door.themightygerm.discard.opponent"
 msgid "Waiting for players to choose for Bad Stuff."
-msgstr ""
+msgstr "Čeká se, až si hráči zvolí Špatné věci."
 
 #. category: messages
 #. dlc: unnaturalaxe
@@ -7284,7 +7284,7 @@ msgstr "[card] od [name] je prokletý. Ztrácí všechny své schopnosti a nelze
 #. dlc: base
 msgctxt "log.curse.cursed.thingy.lifted"
 msgid "[card] is no longer cursed."
-msgstr ""
+msgstr "[card] už není prokletý."
 
 #. category: messages
 #. dlc: base
@@ -7296,7 +7296,7 @@ msgstr "[name] je proklet tak, že nemůže nést žádný Předmět vyžadujíc
 #. dlc: base
 msgctxt "log.dead.broke"
 msgid "[name] plays Dead Broke on [card], removing its Treasures."
-msgstr ""
+msgstr "[name] použije na [card] kartu „Dead Broke“ a odstraní z něj všechny Poklady."
 
 #. category: messages
 #. dlc: base
@@ -7308,37 +7308,37 @@ msgstr "[name] přeřadí tři horní karty balíčku Dveří."
 #. dlc: base
 msgctxt "log.friendly.nofight"
 msgid "[cardlist] give up their Treasures peacefully."
-msgstr ""
+msgstr "[cardlist] se svých Pokladů vzdají pokojně."
 
 #. category: messages
 #. dlc: base
 msgctxt "log.friendly.fight"
 msgid "[cardlist] are offended, gaining [X] levels each!"
-msgstr ""
+msgstr "[cardlist] jsou uražení a každý získá [X] úrovní!"
 
 #. category: messages
 #. dlc: base
 msgctxt "log.mommy"
 msgid "[name] plays Mommy to [card], adding a copy of it 10 levels higher to the combat."
-msgstr ""
+msgstr "[name] použije kartu Mommy na [card], čímž do boje přidá její kopii o 10 úrovní vyšší."
 
 #. category: messages
 #. dlc: base
 msgctxt "log.undead"
 msgid "[name] plays [card] to [card2], making it count as Undead for all purposes."
-msgstr ""
+msgstr "[name] použije [card] na [card2], takže se ta karta pro všechny účely počítá jako nemrtvá."
 
 #. category: messages
 #. dlc: base
 msgctxt "log.dead"
 msgid "[name] plays Dead to [card], removing it from the fight."
-msgstr ""
+msgstr "[name] použije Dead na [card], čímž ji odstraní ze souboje."
 
 #. category: messages
 #. dlc: base
 msgctxt "log.orc.resist.curse"
 msgid "[name] uses their Orcish resilience to lose a level to ignore [card]."
-msgstr ""
+msgstr "[name] využije své orčí odolnosti k tomu, aby ztratil jednu úroveň a ignoroval [card]."
 
 #. category: messages
 #. dlc: base
@@ -7674,7 +7674,7 @@ msgstr "Sada 2 – Unnatural Axe"
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.challenge.pinataparty.name"
 msgid "Piñata Party!"
-msgstr ""
+msgstr "Partie s piñatou!"
 
 #. category: messages
 #. dlc: unnaturalaxe
@@ -7956,7 +7956,7 @@ msgstr "Pinata s blbostmi"
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.f230a2b1-3b96-40ae-b366-cb39149c0671.name"
 msgid "ELF"
-msgstr ""
+msgstr "ELF"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -7980,7 +7980,7 @@ msgstr "Můžeš nosit a vybavit libovolný počet velkých předmětů.<br>Mů�
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.f3d496af-bbff-4a7d-886c-4ec11fa943a2.name"
 msgid "HALFLING"
-msgstr ""
+msgstr "HALFLING"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -7992,7 +7992,7 @@ msgstr "Každý tah můžeš jeden předmět prodat za dvojnásobnou cenu (ostat
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.63942123-061a-4370-88aa-23eb716d7d7d.name"
 msgid "ORC"
-msgstr ""
+msgstr "ORC"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8004,7 +8004,7 @@ msgstr "Ork, který je zasáhnuto prokletím, se vždy může rozhodnout proklet
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.efa230c9-f974-47a2-b104-61587afc3eff.name"
 msgid "GNOME"
-msgstr ""
+msgstr "GNOM"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8064,7 +8064,7 @@ msgstr "<b>Zaútok zezadu:</b> Můžeš odhodit kartu, abys zaútočil na jinéh
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.6e83fed8-343c-41ff-a90c-8b8ade2d44c4.name"
 msgid "BARD"
-msgstr ""
+msgstr "BARD"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8076,7 +8076,7 @@ msgstr "<b>Očarování:</b> Během boje ve svém tahu můžeš odhodit kartu a 
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.50897944-144e-4ddb-8954-23f94efab510.name"
 msgid "SUPER MUNCHKIN"
-msgstr ""
+msgstr "SUPER MUNCHKIN"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8196,7 +8196,7 @@ msgstr "Už nesmíš Hledat potíže. Toto prokletí trvá, dokud nepomůžeš j
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.d75aebc2-27e4-4055-a419-1cae692b883c.name"
 msgid "TEQUILA MOCKINGBIRD"
-msgstr ""
+msgstr "TEQUILA MOCKINGBIRD"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8274,13 +8274,13 @@ msgstr "ZCELA OBYČEJNÝ KRÁLÍK"
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.a659bfb4-0ef1-4230-8a3e-6f6815dfda25.text"
 msgid "Well, probably.\\n<i>After</i> you have decided who, if anyone, will help in the combat, roll a die. On a 6, it’s That Rabbit From That Movie, and it’s really Level 15, and it’s too late for the helper to leave . . ."
-msgstr ""
+msgstr "Což, nejspíš.\\n<i>Poté,</i> když se rozhodnete, kdo vám v boji pomůže (pokud vůbec někdo), hodte kostkou. Při šestce je to Ten králík z toho filmu, a má opravdu 15. úroveň, a pomocník už nemůže odejít . . ."
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.a659bfb4-0ef1-4230-8a3e-6f6815dfda25.badstuff"
 msgid "You’re dead. Even if it was an ordinary bunny."
-msgstr ""
+msgstr "Jsi mrtvý. I kdyby to byl jen obyčejný králík."
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8340,7 +8340,7 @@ msgstr "Vyryje si do vás své iniciály. Ztratíte svou Obranu."
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.e96ddad6-842e-4d30-ac77-a6df081a8c34.name"
 msgid "GOTHYANKI"
-msgstr ""
+msgstr "GOTHYANKI"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8376,7 +8376,7 @@ msgstr "Sacharový nával! Musíte nabídnout pomoc v <i>každém boji</i> a nes
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.ea1c9394-bde4-496b-ad66-1ded5e3aeacb.name"
 msgid "LORD YAHOO"
-msgstr ""
+msgstr "LORD YAHOO"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8664,7 +8664,7 @@ msgstr "Jste proměněni v kámen. Jste mrtví . . . a vaše majetky se s vámi 
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.c92e9412-881e-4814-9e5f-f67b3ffc5f5a.name"
 msgid "KALI"
-msgstr ""
+msgstr "KALI"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8904,7 +8904,7 @@ msgstr "ILUSTRUJ SVÉ POSTAVY"
 #. dlc: clericalerrors
 msgctxt "clericalerrors.treasure.5dd620f2-98c9-47d8-bb38-7124161ca8b7.text"
 msgid "Go Up a Level\t"
-msgstr ""
+msgstr "Zvýš úroveň!"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8964,19 +8964,19 @@ msgstr "Zahraj kdykoli kromě doby trvajícího boje. Prohledej vyhozené karty 
 #. dlc: clericalerrors
 msgctxt "clericalerrors.treasure.620cd8e9-c31a-45b1-ab33-04e3a2da366b.name"
 msgid "BIG FAT LYRE"
-msgstr ""
+msgstr "VELKÁ TUČNÁ LYRA"
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.treasure.d63c81df-1c20-4bb4-82e0-81d01177d480.name"
 msgid "SLAY BELLS"
-msgstr ""
+msgstr "SEKNI ZVONY"
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.treasure.b518e430-1251-4588-b1fd-6a87b2c2a646.name"
 msgid "GHOUL LASH"
-msgstr ""
+msgstr "GHULSKÝ ŠLEH"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8988,7 +8988,7 @@ msgstr "Dodatečný +3 proti nemrtvým."
 #. dlc: clericalerrors
 msgctxt "clericalerrors.treasure.636c7814-ccf3-451b-abbe-8b2977bc8928.name"
 msgid "STAB-A-MATIC"
-msgstr ""
+msgstr "NOŽOVAČKA"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -9324,7 +9324,7 @@ msgstr "Když je hráč v boji oprávněn požádat o pomoc, použijte tuto kart
 #. dlc: clericalerrors
 msgctxt "clericalerrors.treasure.276787ec-4c9d-496b-9f09-702d625fbd6c.name"
 msgid "WISHING RING"
-msgstr ""
+msgstr "PŘÁNÍNSKÝ PRSTEN"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -9624,7 +9624,7 @@ msgstr "Vyberte si dvě karty, které chcete odložit."
 #. dlc: clericalerrors
 msgctxt "kin.set3.dungeon.casino.roll"
 msgid "The Dungeon Casino"
-msgstr ""
+msgstr "Dungeon kasino"
 
 #. category: messages
 #. dlc: clericalerrors
@@ -9852,13 +9852,13 @@ msgstr "Při šestce: je to ten králík z toho filmu!"
 #. dlc: base
 msgctxt "button.ce.rabbitreveal"
 msgid "Reveal Rabbit"
-msgstr ""
+msgstr "Odkryjte králíka"
 
 #. category: messages
 #. dlc: clericalerrors
 msgctxt "kin.set3.sensless.act.kindness.choosestolen"
 msgid "Choose an Item with the biggest bonus to be stolen"
-msgstr ""
+msgstr "Vyberte si předmět s největším bonusem, který chcete ukrást"
 
 #. category: messages
 #. dlc: clericalerrors
@@ -10050,13 +10050,13 @@ msgstr "Vyhodij předmět s nejvyšší hodnotou zlatých kusů."
 #. dlc: base
 msgctxt "log.badstuff.addundead"
 msgid "[card] is made Undead by Sandpoint Devil's Bad Stuff!"
-msgstr ""
+msgstr "[card] byl proměněn v nemrtvého díky Špatným věcem od ďábla ze Sandpointu!"
 
 #. category: messages
 #. dlc: base
 msgctxt "log.badstuff.addundead.resolve"
 msgid "[card] is granted +10 in combat by Sandpoint Devil's Bad Stuff!"
-msgstr ""
+msgstr "[card] získává +10 v boji díky Špatným věcem od ďábla ze Sandpointu!"
 
 #. category: messages
 #. dlc: base
@@ -10068,7 +10068,7 @@ msgstr "[name] odkryje svou ruku a vyhodí [cardlist]."
 #. dlc: base
 msgctxt "log.badstuff.div"
 msgid "Div's Bad Stuff applies [card] to <i>all</i> players!"
-msgstr ""
+msgstr "Divovy špatné věci použijí [card] na <i>všech</i> hráčích!"
 
 #. category: messages
 #. dlc: base
@@ -10080,7 +10080,7 @@ msgstr "[name] ztratí [cardlist] kvůli Špatným věcem od Runového obra."
 #. dlc: base
 msgctxt "log.badstuff.tengu"
 msgid "[name] discards [card]."
-msgstr ""
+msgstr "[name] vyhodí [card]."
 
 #. category: messages
 #. dlc: base
@@ -10092,13 +10092,13 @@ msgstr "[name] místo svého ostatního brnění vyhodí Blazer."
 #. dlc: base
 msgctxt "log.changing.allegiances"
 msgid "[name] becomes [card] with Changing Allegiances."
-msgstr ""
+msgstr "[name] se stane [card] díky Změně loajality."
 
 #. category: messages
 #. dlc: base
 msgctxt "log.charmbracelet.charm"
 msgid "[name] discards [cardlist] to Charm [card]."
-msgstr ""
+msgstr "[name] vyhodí [cardlist], aby okouzlil [card]."
 
 #. category: messages
 #. dlc: base
@@ -10422,7 +10422,7 @@ msgstr "Jsi mrtvý."
 #. dlc: pathfinder
 msgctxt "pathfinder.door.0e92cebd-768b-4da8-bb56-f1962c5b6e0b.name"
 msgid "SINSPAWN"
-msgstr ""
+msgstr "SINSPAWN"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10440,7 +10440,7 @@ msgstr "Ztrat předmět s nejvyšší hodnotou ve zlatých mincích. (V případ
 #. dlc: pathfinder
 msgctxt "pathfinder.door.10f180f5-ecd5-4889-9600-e63b11b8864d.name"
 msgid "TENGU"
-msgstr ""
+msgstr "TENGU"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10476,7 +10476,7 @@ msgstr "Jsi mrtvý."
 #. dlc: pathfinder
 msgctxt "pathfinder.door.16c44dcc-f151-40ee-842c-8a6293fe109b.name"
 msgid "GEB"
-msgstr ""
+msgstr "GEB"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10518,7 +10518,7 @@ msgstr "Odhoděj všechny karty Pokladu ve své ruce."
 #. dlc: pathfinder
 msgctxt "pathfinder.door.257e4e22-182e-482a-a617-1bc2e0666516.name"
 msgid "LINNORM"
-msgstr ""
+msgstr "LINNORM"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10536,7 +10536,7 @@ msgstr "Eeeuw, žabí jazyk. Ztráť jednu úroveň."
 #. dlc: pathfinder
 msgctxt "pathfinder.door.35502536-8c3c-42c9-a38c-de604065a938.name"
 msgid "MOBOGO"
-msgstr ""
+msgstr "MOBOGO"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10554,7 +10554,7 @@ msgstr "Ztrať jeden Item."
 #. dlc: pathfinder
 msgctxt "pathfinder.door.36c205a5-c4f2-4dae-b151-c73786376d27.name"
 msgid "SLOB GOBLIN"
-msgstr ""
+msgstr "SLOB GOBLIN"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10572,7 +10572,7 @@ msgstr "Jsi ochromen! Nemůžeš hrát ani přijímat karty a nemůžeš nikomu 
 #. dlc: pathfinder
 msgctxt "pathfinder.door.370a6c0e-72e0-4f31-8974-f69a7325d7d0.name"
 msgid "GHOUL FRIDAY"
-msgstr ""
+msgstr "GHOUL FRIDAY"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10602,7 +10602,7 @@ msgstr "Norny jsou -3, pokud je tvoje úroveň násobkem 3, jinak +3. (Úroveň 
 #. dlc: pathfinder
 msgctxt "pathfinder.door.38dc06b6-f142-4a37-9c08-1808bf6f812e.name"
 msgid "GOBBLIN'"
-msgstr ""
+msgstr "GOBBLIN'"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10674,7 +10674,7 @@ msgstr "Hrajte kdykoli kromě boje. Vyměňte jakoukoli kartu, kterou máte ve h
 #. dlc: pathfinder
 msgctxt "pathfinder.door.4a59831d-8983-4ff1-a5fd-3565c56965df.name"
 msgid "WITCH"
-msgstr ""
+msgstr "WITCH"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10788,7 +10788,7 @@ msgstr "Ztratíte pokrývku hlavy."
 #. dlc: pathfinder
 msgctxt "pathfinder.door.5a365253-10b2-4116-9517-37286127edcc.name"
 msgid "BOGGARD"
-msgstr ""
+msgstr "BOGGARD"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10806,7 +10806,7 @@ msgstr "Ztratíte jeden předmět."
 #. dlc: pathfinder
 msgctxt "pathfinder.door.5c888f09-5616-4fd2-9fcc-1240c6c16e53.name"
 msgid "GOBLIN"
-msgstr ""
+msgstr "GOBLIN"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10818,67 +10818,67 @@ msgstr "Absolutně žádné zvláštní síly ani schopnosti kromě toho, že je
 #. dlc: pathfinder
 msgctxt "pathfinder.door.5fbf7eff-5ac1-40cc-95bd-c163106deadf.name"
 msgid "CHELISH"
-msgstr ""
+msgstr "CHTĚNÍ"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.5fbf7eff-5ac1-40cc-95bd-c163106deadf.text"
 msgid "+10 to Monster. Play during any combat. If the monser is defeated, draw two extra Treasures."
-msgstr ""
+msgstr "+10 k monsterovi. Hrajte během jakéhokoli boje. Pokud je monster poraženo, vytáhněte dva další poklady."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.60a600db-1385-449e-bcfc-aa54d19aa7d3.badstuff"
 msgid "He scares your socks off! Lose a level <i>and</i> your Footgear."
-msgstr ""
+msgstr "Vyděsí vás na smrt! Ztratíte úroveň <i>a</i> obuv."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.60a600db-1385-449e-bcfc-aa54d19aa7d3.name"
 msgid "HEMOGOBLIN"
-msgstr ""
+msgstr "HEMOGOBLIN"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.60a600db-1385-449e-bcfc-aa54d19aa7d3.text"
 msgid "-3 against Pathfinders, but +4 against Red Mantis Assassins."
-msgstr ""
+msgstr "3 proti průvodcům, ale +4 proti vrahům Rudým modrincům."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.6593073c-6888-4378-bdbd-204ff1b64719.badstuff"
 msgid "Until you successfully kill a monster, or die, all monsters are +5 against you."
-msgstr ""
+msgstr "Dokud úspěšně nezabijete monster nebo neumřete, všechna monstra jsou proti vám o +5 silnější."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.6593073c-6888-4378-bdbd-204ff1b64719.name"
 msgid "LAMASHTU"
-msgstr ""
+msgstr "LAMASHTU"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.6593073c-6888-4378-bdbd-204ff1b64719.text"
 msgid "When the Mother of Monsters appears, every player may add a single monster to the fight. Will not pursue characters of Level 5 or lower."
-msgstr ""
+msgstr "Když se objeví Matka monster, každý hráč může do boje přidat jedno monster. Nebude pronásledovat postavy úrovně 5 nebo nižší."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.679cef61-de7d-4322-91bb-1e0c5e4c7756.name"
 msgid "WANDERING MONSTER"
-msgstr ""
+msgstr "TULÁCE SE MONSTER"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.679cef61-de7d-4322-91bb-1e0c5e4c7756.text"
 msgid "Play this card, with a monster from your hand, when someone (including you!) is in combat. Your monster joins the one already fighting – add their combat strengths. If the character(s) must flee, resolve the Run Away attempts separately, <i>in the order the victim chooses.</i>"
-msgstr ""
+msgstr "Dejte tuto kartu do hry spolu s monstrem z vaší ruky, když je někdo (včetně vás!) v boji. Vaše monster se přidá k tomu, který už bojuje – sečtěte jejich bojové síly. Pokud musí postava či postavy utéct, vyřešte pokusy o útěk samostatně, <i>v pořadí, které si oběť zvolí.</i>"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.68124f71-58bc-400f-b616-86d25e0d7a3c.name"
 msgid "DOUBLE LIFE"
-msgstr ""
+msgstr "DVOJITÝ ŽIVOT"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10968,7 +10968,7 @@ msgstr "Tiger vás sežere. Jste mrtví."
 #. dlc: pathfinder
 msgctxt "pathfinder.door.83b4b3f4-4aab-4b52-aebc-875d24c78882.name"
 msgid "HOBBES GOBLIN"
-msgstr ""
+msgstr "HOBBESŮV SKŘÍTEK"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11070,7 +11070,7 @@ msgstr "Útočí shora. Ztratíš svou Helmu; pokud žádnou nemáš, ztratíš 
 #. dlc: pathfinder
 msgctxt "pathfinder.door.9c462337-3d54-4786-8bca-d3c997c280ad.name"
 msgid "STRIX"
-msgstr ""
+msgstr "STRIX"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11130,7 +11130,7 @@ msgstr "Ztratíš úroveň. Hledači cest mohou místo ztráty úrovně odhodit 
 #. dlc: pathfinder
 msgctxt "pathfinder.door.ac13b2f5-013a-4430-8a0d-21cd7a98f49e.name"
 msgid "SUPER MUNCHKIN"
-msgstr ""
+msgstr "SUPER MUNCHKIN"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11160,7 +11160,7 @@ msgstr "Vydá na svém webu exposé. Ztratíš své Brnění."
 #. dlc: pathfinder
 msgctxt "pathfinder.door.aece49da-4678-49b9-ab50-2f4b9abcb47a.name"
 msgid "BLOG GOBLIN"
-msgstr ""
+msgstr "BLOGOVÝ SKŘÍTEK"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11172,7 +11172,7 @@ msgstr "+3 proti každému, kdo hraje Munchkina na elektronickém zařízení. P
 #. dlc: pathfinder
 msgctxt "pathfinder.door.b308b3e0-964a-40c3-a0cc-b1ddabeb52e4.name"
 msgid "NECROMANCER"
-msgstr ""
+msgstr "NEKROMANTIK"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11226,7 +11226,7 @@ msgstr "Chtěl by si zahrát aportování, ať chceš nebo ne. Ztratíš věc, k
 #. dlc: pathfinder
 msgctxt "pathfinder.door.c2428384-d07c-405a-9a4c-ec1854fbb485.name"
 msgid "PUGWAMPI"
-msgstr ""
+msgstr "PUGWAMPI"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11334,7 +11334,7 @@ msgstr "CHROP. Ztrácíš tři úrovně, pokud nemáš Brnění; v tom případ�
 #. dlc: pathfinder
 msgctxt "pathfinder.door.d30a49fe-d682-4a17-ab0a-5f6b21ad3d19.name"
 msgid "AKATA"
-msgstr ""
+msgstr "Akata"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11352,7 +11352,7 @@ msgstr "Použij nejvyšší kletbu ze zásobu odhozených karet na <i>všech</i>
 #. dlc: pathfinder
 msgctxt "pathfinder.door.d6aee277-dfaf-4654-8b73-4f6ffa52f0c5.name"
 msgid "DIV"
-msgstr ""
+msgstr "Div"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11400,7 +11400,7 @@ msgstr "<b>Mistr lektvarů:</b> Předměty, které použijete v boji s nápisem 
 #. dlc: pathfinder
 msgctxt "pathfinder.door.e967bb33-1389-40ed-90ff-95163ea6384d.name"
 msgid "ANTHRAKITIS"
-msgstr ""
+msgstr "Anthrakitis"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11424,175 +11424,175 @@ msgstr "ZTRÁTA NĚKOLIKA KARET<br>Nechte hráče s nejnižším levelom (kromě
 #. dlc: pathfinder
 msgctxt "pathfinder.door.eee83b0c-bfb5-426c-8b6e-340f0d1390ea.badstuff"
 msgid "Mite bite! Lose your Footgear."
-msgstr ""
+msgstr "Kousnutí roztoče! Ztratíš obuv."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.eee83b0c-bfb5-426c-8b6e-340f0d1390ea.name"
 msgid "MITE"
-msgstr ""
+msgstr "JEŠTĚ"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.eee83b0c-bfb5-426c-8b6e-340f0d1390ea.text"
 msgid "+4 against Eagle Knights."
-msgstr ""
+msgstr "+4 proti Rytířům orlů."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.f4d4fe39-6805-40b8-8f57-0412aea5c8a5.badstuff"
 msgid "Goblin rash! Lose your Armor so you can scratch where it itches."
-msgstr ""
+msgstr "Gobliní vyrážka! Ztratíš brnění, abys se mohl poškrábat tam, kde to svědí."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.f4d4fe39-6805-40b8-8f57-0412aea5c8a5.name"
 msgid "GOBLIN DOG"
-msgstr ""
+msgstr "GOBLINÍ PES"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.f4d4fe39-6805-40b8-8f57-0412aea5c8a5.text"
 msgid "+3 against Alchemists."
-msgstr ""
+msgstr "+3 proti alchymistům."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.f75e0691-5414-4d65-8a52-daf59ec48f37.name"
 msgid "EASY PICKINGS"
-msgstr ""
+msgstr "LAHKÝ COUL"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.f75e0691-5414-4d65-8a52-daf59ec48f37.text"
 msgid "LOSE A SMALL ITEM<br>Choose one small Item to discard. Any Item that is not designated Big is small."
-msgstr ""
+msgstr "ZTRÁTA MALÉHO PŘEDMĚTU<br>Zvol si jeden malý předmět k odhození. Každý předmět, který není označen jako velký, je malý.<br>ZTRÁTA MALÉHO PŘEDMĚTU<br>Nech hráče s nejnižším levelom (kromě tebe), aby si vzal kartu z tvé ruky. Potom nechť totéž udělají hráči s nejvyšším levelom (kromě tebe)."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.fbfdf24c-c221-4660-b90c-e6ad4ede7d64.badstuff"
 msgid "He steps on you on his way up the corporate ladder. Lose your Headgear; if you have no Headgear, discard three cards."
-msgstr ""
+msgstr "Na cestě nahoru po firemním žebříčku na tebe nastoupí. Ztratíš pokrývku hlavy; pokud ji nemáš, odhoď tři karty."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.fbfdf24c-c221-4660-b90c-e6ad4ede7d64.name"
 msgid "OGRE ACHIEVER"
-msgstr ""
+msgstr "OGROVSKÝ DOSAHATEL"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.fbfdf24c-c221-4660-b90c-e6ad4ede7d64.text"
 msgid "+5 against anyone who doesn’t have a Class <i>and</i> a Faction."
-msgstr ""
+msgstr "+5 proti každému, kdo nemá Třidu <i>a</i> Frakci."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.fc476f2f-2973-4dae-8fd2-d36d7b2f122e.name"
 msgid "...WITH GOBS OF GOBLINS"
-msgstr ""
+msgstr "..SE SPILU GBLINŮ"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.fc476f2f-2973-4dae-8fd2-d36d7b2f122e.text"
 msgid "+10 to Monster. Play during any combat. The monster now counts as a Goblin for all purposes. If the monster is defeated, draw two extra Treasures.<br>(Yes, you may play this on a Goblin!)"
-msgstr ""
+msgstr "+10 k Monsterovi. Hraj během jakéhokoli boje. Monster se nyní pro všechny účely počítá jako goblin. Pokud bude monster poraženo, vytáhni dvě další Poklady.<br>(Ano, tohle můžeš použít i na goblina!)"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.fe9047a9-1548-4c66-a694-9e2a6a938440.name"
 msgid "LOSE YOUR FACTION!"
-msgstr ""
+msgstr "ZTRÁTA FRAKCE!"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.fe9047a9-1548-4c66-a694-9e2a6a938440.text"
 msgid "Discard any Faction(s) you have in play."
-msgstr ""
+msgstr "Odhod jakoukoli Frakci (frakce), kterou máš ve hře."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.feb7804f-1964-417e-8fed-b4c9169181fc.badstuff"
 msgid "You are dead."
-msgstr ""
+msgstr "Jsi mrtvý."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.feb7804f-1964-417e-8fed-b4c9169181fc.name"
 msgid "DEATHWEB"
-msgstr ""
+msgstr "SÍŤ SMRTI"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.feb7804f-1964-417e-8fed-b4c9169181fc.text"
 msgid "Oh, what tangled webs they weave. -4 against Pathfinders. -1 to Run Away."
-msgstr ""
+msgstr "Ach, jaké zamotané sítě tkají. -4 proti Vypravěčům. -1 k Útěku."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.0883a660-77ca-45a0-ad14-eeb40f4ea60f.name"
 msgid "FIDDLEBACK VENOM"
-msgstr ""
+msgstr "JED FIDDLEBACKU"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.0883a660-77ca-45a0-ad14-eeb40f4ea60f.text"
 msgid "Use during any combat. +5 to either side. Usable once only."
-msgstr ""
+msgstr "Použij během jakéhokoli boje. +5 oběma stranám. Použitelné pouze jednou."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.0ed02c61-d50e-4a4b-b629-4e380e779828.name"
 msgid "BLAZE A TRAIL"
-msgstr ""
+msgstr "PROKŘÍŽ SI CESTU"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.0ed02c61-d50e-4a4b-b629-4e380e779828.text"
 msgid "Go Up a Level"
-msgstr ""
+msgstr "ZVEDNI SE O ÚROVEŇ"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.133bdde8-5858-4e45-bd62-541fef4a61ad.name"
 msgid "BACK ON TRACK"
-msgstr ""
+msgstr "ZPĚT NA DRÁHU"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.133bdde8-5858-4e45-bd62-541fef4a61ad.text"
 msgid "Go Up a Level"
-msgstr ""
+msgstr "ZVEDNI SE O ÚROVEŇ"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.16db8d85-750d-4ca6-9d6c-764dc7ebc4b9.name"
 msgid "RING OF NINE FACETS"
-msgstr ""
+msgstr "PŘSTEN DEVíti STRAN"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.176df8fb-6743-4b7c-afa8-563ded7964f1.name"
 msgid "SHOOT THE MESSENGER"
-msgstr ""
+msgstr "POSTŘEL POSLA"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.176df8fb-6743-4b7c-afa8-563ded7964f1.text"
 msgid "Go Up a Level"
-msgstr ""
+msgstr "ZVEDNI SE O ÚROVEŇ"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.18c3e638-010a-494e-b309-afeb62dc7e74.name"
 msgid "SHIELD OF ARODEN"
-msgstr ""
+msgstr "ŠÍT ARODENA"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.19faf1d2-cd1c-4f1a-8b99-a4e80869e45e.name"
 msgid "SNEEZING POWDER"
-msgstr ""
+msgstr "KHINKAVÝ PRÁŠEK"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11604,121 +11604,121 @@ msgstr "Použijte během jakéhokoli boje. +2 na obě strany. Použitelné pouze
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.203f8dbd-da00-4846-a98b-fb9d1ee97fda.name"
 msgid "PASTE POT"
-msgstr ""
+msgstr "KONVICE S LEPIDLEM"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.203f8dbd-da00-4846-a98b-fb9d1ee97fda.text"
 msgid "You may use the Paste Pot <i>before</i> a munchkin rolls to Run Away, to make his escape automatic from all monsters in that fight, or <i>after</i> a munchkin successfully Runs Away to force him to roll a second attempt from a single monster. Usable once only."
-msgstr ""
+msgstr "Můžete použít Konvici s lepidlem <i>předtím</i>, než se munchkin pokusí Utéct, aby jeho útěk byl automatický vůči všem monstrům v tom boji, nebo <i>poté</i>, co munchkin úspěšně Uteče, abyste ho donutili podstoupit druhý pokus proti jedinému monstru. Použitelné pouze jednou."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.20622a65-027a-493b-a183-11b36ffcf520.name"
 msgid "FIND A PATH"
-msgstr ""
+msgstr "NAJDETE CESTU"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.20622a65-027a-493b-a183-11b36ffcf520.text"
 msgid "Go Up a Level"
-msgstr ""
+msgstr "ZVEDNĚTE SE O ÚROVEŇ"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.2109557d-5ed1-4469-80b7-0fd8c8f3fced.name"
 msgid "STAFF OF SHADOWS"
-msgstr ""
+msgstr "HOLET STÍNŮ"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.2109557d-5ed1-4469-80b7-0fd8c8f3fced.text"
 msgid "+1 to Run Away"
-msgstr ""
+msgstr "+1 k útěku"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.21db05eb-f6e1-424c-af7a-e334f82bf02c.name"
 msgid "LIGHTNING IN A BOTTLE"
-msgstr ""
+msgstr "MOLIE V LAHVIČCE"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.21db05eb-f6e1-424c-af7a-e334f82bf02c.text"
 msgid "Use during any combat. +4 to either side. Usable once only."
-msgstr ""
+msgstr "Použijte během jakéhokoli boje. +4 na obě strany. Použitelné pouze jednou."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.244e3514-694b-48b4-a3c1-00324b52b797.name"
 msgid "SHARD GEL"
-msgstr ""
+msgstr "KŘIŠTÁLOVÝ GEL"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.244e3514-694b-48b4-a3c1-00324b52b797.text"
 msgid "Use during any combat. +3 to either side. Usable once only."
-msgstr ""
+msgstr "Použijte během jakéhokoli boje. +3 na obě strany. Použitelné pouze jednou."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.284dd1f4-d710-4506-b607-de6773339c73.name"
 msgid "CODPIECE"
-msgstr ""
+msgstr "KUS KÓDU"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.2a4e48b6-d012-4cc1-af5a-4d3028ce7036.name"
 msgid "ARMOR OF SKULLS"
-msgstr ""
+msgstr "BRnění z lebek"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.2d5d02e1-9ff7-46d2-8835-9c85dc10da8d.name"
 msgid "HIDDEN TREASURES!"
-msgstr ""
+msgstr "SCHOVANÉ SKLAZY!"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.2d5d02e1-9ff7-46d2-8835-9c85dc10da8d.text"
 msgid "If you receive this card face-up, play it immediately. Otherwise, you may play it at any time on your turn except during combat.<br>Draw three face-down Treasures. Discard this card <i>after</i> you have drawn."
-msgstr ""
+msgstr "Pokud obdržíte tuto kartu obrácenou nahoru, okamžitě ji použijte. Jinak ji můžete použít kdykoli během svého tahu, kromě boje.<br>Utáhněte tři poklady obrácené dolů. Tuto kartu odhoďte <i>po</i> utáhnutí."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.3173c029-c93c-4970-8d23-90871da3c537.name"
 msgid "PESH"
-msgstr ""
+msgstr "Pesh"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.3173c029-c93c-4970-8d23-90871da3c537.text"
 msgid "Use during any combat. +4 to either side. Usable once only."
-msgstr ""
+msgstr "Použijte během jakéhokoli boje. +4 na obě strany. Použitelné pouze jednou."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.33a0b200-946b-46f9-b4f1-9fa8d458d200.name"
 msgid "MANTIS BLADE"
-msgstr ""
+msgstr "ČEPEL MODLÍNSKÉHO MOTÝLA"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.33a0b200-946b-46f9-b4f1-9fa8d458d200.text"
 msgid "You may discard a card to backstab another player (-2 in combat). You may do this only once per victim per combat, but if two players are fighting a monster together, you may backstab each of them."
-msgstr ""
+msgstr "Můžete odhodit kartu, abyste zabodli jiného hráče (-2 v boji). Můžete tak učinit pouze jednou na každou oběť za boj, ale pokud se dva hráči společně bojují s monstrem, můžete zabodnout každého z nich."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.35a3b34b-dd1c-4c90-b3d2-8bcee4554374.name"
 msgid "FROSTSPORE POTION"
-msgstr ""
+msgstr "LEKVAR MRAZIVÝCH SPORŮ"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.35a3b34b-dd1c-4c90-b3d2-8bcee4554374.text"
 msgid "Use during any combat. +4 to either side. Fire/flame Items do not count in this fight! Usable once only."
-msgstr ""
+msgstr "Použijte během jakéhokoli boje. +4 na obě strany. Předměty ohně/plamene se v tomto boji nepočítají! Použitelné pouze jednou."
 
 #. category: cards
 #. dlc: pathfinder
@@ -11850,55 +11850,55 @@ msgstr "ALUMINIOVÁ FÓLIE"
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.61533291-6311-45f6-a5bc-1db7ce8c5ca5.text"
 msgid "Use during any combat. +2 to the monsters only, and anyone may play Goblins from their hand to join the monsters in combat. Usable once only."
-msgstr ""
+msgstr "Použijte během jakéhokoli boje. +2 pouze pro monstra a kdokoli může použít Gobliny ze své ruky, aby se připojili k monstřům v boji. Použitelné pouze jednou."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.64808cbb-22c2-4dea-be81-d72c5274c6f3.name"
 msgid "ESSENCE OF DEATH"
-msgstr ""
+msgstr "ESENCE SMRTI"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.64808cbb-22c2-4dea-be81-d72c5274c6f3.text"
 msgid "Use during any combat. +3 to the monsters only, and anyone may play Undead from their hand to join the monsters in combat. Usable once only."
-msgstr ""
+msgstr "Použijte během jakéhokoli boje. +3 pouze pro monstra a kdokoli může použít Nemrtvé ze své ruky, aby se připojili k monstřům v boji. Použitelné pouze jednou."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.651fed0b-cfa0-48d6-be25-5e06bf0310bb.name"
 msgid "STAFF OF THE SLAIN"
-msgstr ""
+msgstr "ŽŮRL ZPÁLENÝCH"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.651fed0b-cfa0-48d6-be25-5e06bf0310bb.text"
 msgid "Pathfinders get an extra +3 during the day, but cannot use the Staff of the Slain at night. <i>Night is between 7pm and 7am at the Steve Jackson Games headquarters (GMT-5).</i>"
-msgstr ""
+msgstr "Vyhledávači cest získají během dne další +3, ale Žržel zpálených nemohou používat v noci. <i>Noc trvá od 19:00 do 7:00 v sídle Steve Jackson Games (GMT-5).</i>"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.6539f189-da23-46d0-a8cb-5d800dadb4f1.name"
 msgid "SUN ORCHID ELIXIR"
-msgstr ""
+msgstr "ELEXÍR SLUNEČNÉ ORCHIDEE"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.6539f189-da23-46d0-a8cb-5d800dadb4f1.text"
 msgid "You are immune to level loss from Curses or Bad Stuff. You <i>may</i> play this card to cancel such an effect, even during combat.<br>Keep the Sun Orchid Elixir in play unless it is taken from you by theft, a Curse, or Bad Stuff, or you sell it for a level.<br>When the Sun Orchid Elixir is discarded for any reason, it's removed from the game."
-msgstr ""
+msgstr "Jste imunní vůči ztrátě úrovně způsobené Kletbami nebo Špatnými věcmi. Tuto kartu <i>můžete</i> použít ke zrušení takového účinku, a to i během boje.<br>Elixír sluneční orchidee ponechte ve hře, pokud vám ho neodvezou krádeží, Kletbou nebo Špatnou věcí, nebo jej neprodáte za úroveň.<br>Když je Elixír sluneční orchidee z jakéhokoli důvodu vyhozen, je ze hry odstraněn."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.65e10fa1-076b-4878-a820-00edbd20c207.name"
 msgid "CYTILLESH POTION"
-msgstr ""
+msgstr "NÁPOJ CYTILLESH"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.65e10fa1-076b-4878-a820-00edbd20c207.text"
 msgid "Use during any combat where the main fighter has a helper. The helper forgets he’s fighting and wanders off, leaving the main fighter to fight alone. He may not ask for another helper. Usable once only."
-msgstr ""
+msgstr "Použijte během jakéhokoli boje, v němž má hlavní bojovník pomocníka. Pomocník zapomene, že bojuje, a odejde pryč, takže hlavní bojovník musí bojovat sám. Nemůže požádat o dalšího pomocníka. Použitelné pouze jednou."
 
 #. category: cards
 #. dlc: pathfinder
@@ -12066,7 +12066,7 @@ msgstr "Použij během kteréhokoli boje. +3 oběma stranám. Použitelné pouze
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.9574a551-f406-4a60-b7ad-bf63c58ee8aa.name"
 msgid "BLAZER"
-msgstr ""
+msgstr "Blazer"
 
 #. category: cards
 #. dlc: pathfinder
@@ -12084,7 +12084,7 @@ msgstr "BŘÍZKOVÝ TRN"
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.a48700eb-f411-4ba5-8d99-7803810d741f.name"
 msgid "WISHING RING"
-msgstr ""
+msgstr "PŘÁNÍOVÝ PRSTEN"
 
 #. category: cards
 #. dlc: pathfinder
@@ -12096,19 +12096,19 @@ msgstr "Zruší jakékoli prokletí. Může být použito kdykoli. Použitelné 
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.ad64416f-ecfe-4b43-9495-9a2ce22ee84f.name"
 msgid "BOUND BLADE"
-msgstr ""
+msgstr "VAZANÝ ČEPEL"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.ae430b21-02ab-43b6-867d-71ac1d0b06e1.name"
 msgid "PUMPS"
-msgstr ""
+msgstr "PUMPY"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.b8aa8911-825e-4609-bc55-6d615f2a9cb4.name"
 msgid "ANTI-CURSE PURSE"
-msgstr ""
+msgstr "ANTIPROKLÉTECKÁ PENĚŽENKA"
 
 #. category: cards
 #. dlc: pathfinder
@@ -12120,7 +12120,7 @@ msgstr "Tvá „použitelná pouze jednou“ předměty jsou imunní vůči prok
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.b90791bc-cdf2-4941-8ba1-4edf44620b9c.name"
 msgid "HELLSCOURGE"
-msgstr ""
+msgstr "PEKELNÍ BIČ"
 
 #. category: cards
 #. dlc: pathfinder
@@ -12132,13 +12132,13 @@ msgstr "Toto je ohnivý/plamenný útok."
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.b9ba1048-f502-407b-8d85-dd38bbd1950b.name"
 msgid "TORC OF TCHOTCHKES"
-msgstr ""
+msgstr "ŠPEREK TCHOTCHKESŮ"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.c3e5cd4d-6380-416c-aeb0-6af6d854a7ff.name"
 msgid "LIQUID BLADE"
-msgstr ""
+msgstr "TEKUTÁ ČEPEL"
 
 #. category: cards
 #. dlc: pathfinder
@@ -12150,13 +12150,13 @@ msgstr "Možná použít během jakéhokoli boje, ale pouze pokud máte alespoň
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.d2c29e2f-8643-45ec-b150-2a2916e046d4.name"
 msgid "OVINRBAANE"
-msgstr ""
+msgstr "Ovinrbaane"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.d922a402-3ee1-424a-8355-ece82a79b267.name"
 msgid "LILY POLLEN"
-msgstr ""
+msgstr "LILIOVÝ PYL"
 
 #. category: cards
 #. dlc: pathfinder
@@ -12168,7 +12168,7 @@ msgstr "Použijte během jakéhokoli boje s nemrtvým monstrem, aby ztratilo zá
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.da9e8953-e323-4837-b89e-c0754ae2ede3.name"
 msgid "SCEPTER OF AGES"
-msgstr ""
+msgstr "SCEPTER ÉRY"
 
 #. category: cards
 #. dlc: pathfinder
@@ -12204,19 +12204,19 @@ msgstr "Postupit o úroveň výše. Pokud je to zahráno spolu s <b>Vyčistit du
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.dcef6912-ccb6-42df-98c4-ec58e902a253.name"
 msgid "SHREDSKIN"
-msgstr ""
+msgstr "KÚSKY KÓŽE"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.dd7f3935-ad65-4dfb-9661-726f63df7a77.name"
 msgid "THORNCROWN OF IOMEDAE"
-msgstr ""
+msgstr "Tornová koruna Iomedae"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.debbcafd-9e12-4141-a46d-97d58a494ba8.name"
 msgid "BANEBERRY JUICE"
-msgstr ""
+msgstr "Džus z baneberry"
 
 #. category: cards
 #. dlc: pathfinder
@@ -12360,7 +12360,7 @@ msgstr "Vyberte číslo, o které chcete upravit jednu kostku."
 #. dlc: pixelsandpaperpromos
 msgctxt "pixelsandpaperpromos.treasure.f81e0f54-194a-4c7c-8c2e-e7f25aae4d00.name"
 msgid "REDI-FLOW"
-msgstr ""
+msgstr "Redi-flow"
 
 #. category: cards
 #. dlc: pixelsandpaperpromos
@@ -12372,7 +12372,7 @@ msgstr "Pokud je nějaké monstrum v boji imunní vůči ohnivým útokům nebo 
 #. dlc: pixelsandpaperpromos
 msgctxt "pixelsandpaperpromos.treasure.6506cd56-74b7-44f9-9e72-74b792df6258.name"
 msgid "STEAM CODE"
-msgstr ""
+msgstr "Kód páry"
 
 #. category: cards
 #. dlc: pixelsandpaperpromos
@@ -12558,67 +12558,67 @@ msgstr "Pokud je monster vytaženo odkryté během fáze Vykopnutí dveří, oka
 #. dlc: base
 msgctxt "rules.monsters.3"
 msgid "Monster Enhancers"
-msgstr ""
+msgstr "Zesilovači monster"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.monsters.4"
 msgid "Certain cards, called monster enhancers, raise or lower the combat strength of individual monsters. They also affect the number of Treasures the monsters are worth. Monster enhancers may be played by any player during any combat.<br><br><br>All enhancers on a single monster add together. If there are multiple monsters in a combat, the person who plays each enhancer must choose which monster it applies to.<br><br><br>Exception: Anything that enhances a monster also enhances its Mate . . . if Ancient, Enraged, and Mate are played on a single monster, in any order, you are facing an Ancient Enraged monster and its Ancient Enraged Mate. Good luck . . ."
-msgstr ""
+msgstr "Některé karty, nazývané zesilovači monster, zvyšují nebo snižují bojovou sílu jednotlivých monster. Ovlivňují také počet pokladů, za které jsou monstra hodná. Zesilovače monster může během jakéhokoli boje zahrát kterýkoli hráč.<br><br><br>Všechny zesilovače na jednom monstru se sčítají. Pokud je v boji více monster, musí osoba, která každý zesilovač zahrá, zvolit, kterému monstru se má použít.<br><br><br>Výjimka: Všechno, co zesílí monstrum, zosílí také jeho Společníka... Pokud jsou na jednom monstru zahrány karty Ancient, Enraged a Mate v libovolném pořadí, čelíte Ancient Enraged monstru a jeho Ancient Enraged Společníkovi. Hodně štěstí..."
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.monsters.5"
 msgid "Fighting Multiple Monsters"
-msgstr ""
+msgstr "Boj s více monstry"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.monsters.6"
 msgid "Some cards (such as Wandering Monster) allow your rivals to send other monsters to join the fight. You must defeat their combined combat strengths. Any special abilities, such as forcing you to fight with your Level only, apply to the entire fight. If you have the right cards, you can eliminate one monster from the combat and fight the other(s) normally, but you cannot choose to fight one and Run Away from the other(s). If you eliminate one monster, but then run from the other(s), you don’t get any levels or Treasure!"
-msgstr ""
+msgstr "Některé karty (například Wandering Monster) umožňují vašim soupeřům poslat do boje další monstra. Musíte porazit jejich souhrnnou bojovou sílu. Veškeré speciální schopnosti, například nutnost bojovat pouze s vaší úrovní, se vztahují na celý boj. Pokud máte správné karty, můžete jedno monstrum z boje odstranit a s ostatními bojovat normálně, ale nemůžete si zvolit bojovat s jedním a před ostatními utéct. Pokud jedno monstrum odstraníte, ale poté před ostatními utečete, nezískáte žádné úrovně ani poklady!"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.monsters.7"
 msgid "Undead Monsters"
-msgstr ""
+msgstr "Nemrtvá monstra"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.monsters.8"
 msgid "Some monsters are tagged Undead. You may play any Undead monster from your hand into combat to help any other Undead, without using a Wandering Monster card. If you have a card that can be used to make a monster Undead, you may play it with a non-Undead monster to use this rule."
-msgstr ""
+msgstr "Některá monstra mají označení Nemrtvý. Jakékoli nemrtvé monstrum z ruky můžete zahrát do boje, aby pomohlo jakémukoli jinému nemrtvému monstru, aniž byste použili kartu Wandering Monster. Pokud máte kartu, která může monstrum učinit nemrtvým, můžete ji použít s nenemrtvým monстром, abyste využili toto pravidlo."
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.overview.1"
 msgid "Overview"
-msgstr ""
+msgstr "Přehled"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.overview.2"
 msgid "Character Creation"
-msgstr ""
+msgstr "Vytvoření postavy"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.overview.3"
 msgid "Everyone starts as a Level 1 Human with no Class. (Heh, heh.) Munchkin characters may be either male or female.<br><br>At the start of the game, one player is randomly chosen to be the start player. Before the start player's turn, each player has an opportunity to play Race, Class, and Item cards from their hand. In the Pathfinder set, the term Faction is used in place of Race. "
-msgstr ""
+msgstr "Každý začíná jako člověk úrovně 1 bez třídy. (Hehe.) Postavy Munchkina mohou být mužské nebo ženské.<br><br>Na začátku hry se náhodně vybere hráč, který bude hrát jako první. Před jeho tahem má každý hráč příležitost zahrát karty Rasy, Třídy a Předmětů ze své ruky. Ve sadě Pathfinder se místo Rasy používá termín Frakce."
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.overview.4"
 msgid "Goal of the Game"
-msgstr ""
+msgstr "Cíl hry"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.overview.5"
 msgid "The first player to reach Level 10 wins . . . but you must reach Level 10 by killing a monster, unless a card specifically allows you to win another way."
-msgstr ""
+msgstr "První hráč, který dosáhne úrovně 10, vyhrává... ale musíte ji dosáhnout zabitím monstra, pokud vám nějaká karta výslovně neumožní vyhrát jiným způsobem."
 
 #. category: rules
 #. dlc: base
@@ -12690,55 +12690,55 @@ msgstr "Předměty"
 #. dlc: base
 msgctxt "rules.treasures.4"
 msgid "Most Treasures are Items. Items have a Gold Piece value. All Items you have in play are considered “carried.” Items that are actually giving you a bonus are “equipped.” You may not alter the status of your Items during a combat or while running away.<br><br>Anyone can carry any Item (except for extra Big items; see below), but you may equip only one Headgear, one suit of Armor, one pair of Footgear, and two “1 Hand” Items (or one “2 Hands” Item) . . . unless you have a card that lets you ignore these limits, such as Hireling or Cheat!, or unless one of the cards says otherwise. If you are carrying two Headgear cards, for instance, you can equip only one of them at a time.<br><br>Likewise, some Items have restrictions: for instance, the Mace of Sharpness can only be wielded by a Cleric. Its bonus only counts for someone who is, at the moment, a Cleric.<br><br>You may sell Items for a level, trade Items with other players, or give an Item to another player who wants it (see below). You may discard Items to power certain Class and Race abilities. And a Curse or a monster’s Bad Stuff may force you to get rid of something!<br><br>Big Items: You may carry any number of small items, but only one Big one. (Any item not marked Big is considered small.) You may not discard one Big item to play another; you must sell the first Item, trade it, lose it to a Curse or Bad Stuff, or discard it to power a Class or Race ability.<br><br>If something lets you have more than one Big item (for instance, the Dwarf race) and you lose that ability, you must either correct the problem immediately or get rid of all but one Big item. If it’s your turn and you’re not in combat, you can sell the excess Big items (as long as you have at least 1,000 Gold Pieces of Items to sell). Otherwise, you must give them to the lowest-Level player(s) who can carry them! If any Big items are still left over, discard them.<br><br>Trading: You may trade Items (but no other cards) with other players. You may only trade Items in play – not from your hand. You may trade at any time except when you or your trading partner are in combat – in fact, the best time to trade is when it’s not your turn. Any Item you receive in a trade must remain in play. You may also give Items away without a trade, to bribe other players not to offer help in combat this turn. <br><br>Selling Items for Levels: At any point during your turn except during combat or Running Away, you may discard Items worth a total of at least 1,000 Gold Pieces and immediately go up one level. If you discard (for instance) 1,100 Gold Pieces worth, you don’t get change. But if you can manage 2,000 worth, you can go up two levels at once, and so on. You may sell Items from your hand as well as those you are carrying. You may not sell Items to go to Level 10."
-msgstr ""
+msgstr "Většina pokladů jsou předměty. Předměty mají hodnotu v zlatých mincích. Všechny předměty, které máte ve hře, se považují za „nesené“. Ty, které vám skutečně dávají bonus, jsou „vybavené“. Během boje ani při útěku nesmíte měnit stav svých předmětů.<br><br>Kdokoli může nést jakýkoli předmět (kromě extra velkých; viz níže), ale můžete mít vybaven pouze jednu pokrývku hlavy, jeden kus brnění, jeden pár obuvi a dva „1ruční“ předměty (nebo jeden „2ruční“) ... pokud nemáte kartu, která vám umožní tato omezení ignorovat, například Najatý pomocník nebo Podvod!, nebo pokud některá karta neříká něco jiného. Pokud máte například dvě karty pokrývající hlavy, můžete mít vybavenou pouze jednu z nich.<br><br>Stejně tak mají některé předměty omezení: například Kopí ostrosti může používat pouze Klerik. Jeho bonus platí jen pro někoho, kdo je v daném okamžiku Klerikem.<br><br>Předměty můžete prodat za úroveň, vyměnit s jinými hráči nebo dát někomu, kdo ho chce (viz níže). Můžete také odhodit předměty, abyste aktivovali některé schopnosti Třídy a Rasy. A kletba nebo Špatná věc monstra vás může donutit něco zbavit!<br><br>Velké předměty: Můžete nést libovolný počet malých předmětů, ale pouze jeden velký. (Každý předmět, který není označen jako Velký, se považuje za malý.) Nemůžete odhodit jeden velký předmět, abyste mohli zahrát další; musíte první prodat, vyměnit, ztratit kvůli kletbě nebo Špatné věci, nebo ho odhodit při aktivování schopnosti Třídy či Rasy.<br><br>Pokud vám něco umožní mít více než jeden velký předmět (například rasa Trpaslík) a tuto schopnost ztratíte, musíte problém okamžitě vyřešit nebo se zbavit všech velkých předmětů kromě jednoho. Pokud je váš tah a nejste v boji, můžete přebytečné velké předměty prodat (pokud máte alespoň 1 000 zlatých mincí na jejich prodej). Jinak je musíte dát hráčům s nejnižší úrovní, kteří je mohou nést! Pokud nějaké velké předměty zůstanou, odhoďte je.<br><br>Výměna: Můžete vyměňovat předměty (ale žádné jiné karty) s jinými hráči. Vyměnit můžete pouze předměty ve hře – ne ty v ruce. Vyměňovat se můžete kdykoli, kromě situací, kdy jste vy nebo váš partner v boji – nejlepší čas na výměnu je vlastně tehdy, když není váš tah. Jakýkoli předmět, který při výměně obdržíte, musí zůstat ve hře. Předměty můžete darovat i bez výměny, například aby jste ostatní hráče podplatili, aby vám tento tah nepomohli v boji.<br><br>Prodej předmětů za úrovně: Kdykoli během svého tahu, kromě boje nebo útěku, můžete odhodit předměty v celkové hodnotě alespoň 1 000 zlatých mincí a okamžitě zvýšit svou úroveň o jednu. Pokud odhodíte například předměty v hodnotě 1 100 mincí, nedostanete zpět rozdíl. Pokud však dokážete shromáždit předměty za 2 000, můžete se zvýšit rovnou o dvě úrovně, a tak dále. Prodat můžete jak předměty z ruky, tak ty, které nesete. Nemůžete je prodat tak, abyste dosáhli úrovně 10."
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.treasures.5"
 msgid "“One-Shot” Treasures"
-msgstr ""
+msgstr "„Jednorázové“ poklady"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.treasures.6"
 msgid "A Treasure card that says “Usable once only” is referred to as a “one-shot” Treasure. Most of these are used during combat to strengthen the munchkins or the monsters, and may be played from your hand or from your carry area. One-shot items are discarded after use. One-shot Items with a Gold Piece value may be sold for levels, just like other Items."
-msgstr ""
+msgstr "Pokladní karta s nápisem „Použitelná pouze jednou“ se označuje jako „jednorázový“ poklad. Většina z nich se používá během boje ke zesílení munchkinů nebo monster a lze je zahrát přímo z ruky nebo z oblasti nesených předmětů. Jednorázové předměty se po použití odhodí. Ty s hodnotou v zlatých mincích lze prodat za úrovně stejně jako ostatní předměty."
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.treasures.7"
 msgid "Other Treasures"
-msgstr ""
+msgstr "Ostatní poklady"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.treasures.8"
 msgid "Other Treasure cards (like Go Up a Level cards) are not Items. Most of these cards say when they can be played, and whether they stay in play or are discarded.<br><br><br>A couple of specific examples:<br><br><br>Go Up a Level cards may be played on yourself or any other player at any time during your turn or whenever you have a jump-in window. Discard them once they are played. Exception: You cannot play a Go Up a Level card to give a player the winning level!<br><br><br>Hireling may be played at any time during your turn or whenever you have a jump-in window. You cannot give a Hireling an Item to carry while you are in combat, however."
-msgstr ""
+msgstr "Ostatní pokladní karty (například karty Zvýšit úroveň) nejsou předměty. Většina z nich uvádí, kdy je lze zahrát a zda zůstanou ve hře, nebo se odhodí.<br><br><br>Několik konkrétních příkladů:<br><br><br>Karty Zvýšit úroveň můžete použít na sebe nebo na kteréhokoli jiného hráče kdykoli během svého tahu nebo při jakékoli příležitosti k vstupu do boje. Po použití je odhoďte. Výjimka: Nemůžete zahrát kartu Zvýšit úroveň tak, abyste někomu dali vítěznou úroveň!<br><br><br>Kartu Najatý pomocník můžete použít kdykoli během svého tahu nebo při jakékoli příležitosti k vstupu do boje. Nemůžete však dát Najatému pomocníkovi předmět, aby ho nesl, pokud jste právě v boji."
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.treasures.9"
 msgid "Item Enhancers"
-msgstr ""
+msgstr "Zesilovače předmětů"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.treasures.10"
 msgid "Some cards are Item Enhancers. These must be played on an Item you already have in play; they cannot be played by themselves. They add to the combat bonus of the Item or give the Item new abilities. You cannot move an Item Enhancer to a new Item once you have played it."
-msgstr ""
+msgstr "Některé karty jsou zesilovači předmětů. Tyto karty musíte použít na předmět, který už máte ve hře; samy o sobě je nelze zahrát. Zvyšují bojový bonus daného předmětu nebo mu poskytují nové schopnosti. Jakmile zesilovač předmětu použijete, nemůžete ho přesunout na jiný předmět."
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.variants.1"
 msgid "Variants"
-msgstr ""
+msgstr "Varianty"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.variants.2"
 msgid "The following variant rules can be toggled on and off when creating a game."
-msgstr ""
+msgstr "Následující variantní pravidla lze při vytváření hry zapínat a vypínat."
 
 #. category: rules
 #. dlc: base
@@ -13464,7 +13464,7 @@ msgstr "Náhodně"
 #. dlc: base
 msgctxt "kin.askforhelp.draft"
 msgid "Draft"
-msgstr ""
+msgstr "Vytáhnout kartu"
 
 #. category: messages
 #. dlc: base
@@ -13794,7 +13794,7 @@ msgstr "Vyber nepřátelský předmět, který chceš odhodit Leprechaunovi."
 #. dlc: base
 msgctxt "kin.base.door.leperchaun.discard.opponent"
 msgid "Waiting for players to determine choices for Bad Stuff."
-msgstr ""
+msgstr "Čeká se, až hráči určí volby pro Špatné věci."
 
 #. category: messages
 #. dlc: base
@@ -13818,7 +13818,7 @@ msgstr "Vyber si počáteční Rasu a/nebo Třídu?"
 #. dlc: base
 msgctxt "kin.setup.character.raceclass.opponent"
 msgid "Waiting for opponents to finish creating their character. "
-msgstr ""
+msgstr "Čeká se, až soupeři dokončí vytvoření své postavy."
 
 #. category: messages
 #. dlc: base
@@ -13884,55 +13884,55 @@ msgstr "Tyto karty"
 #. dlc: base
 msgctxt "kin.thief.roll"
 msgid "Theft Roll"
-msgstr ""
+msgstr "Hod na krádež"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.discardpile.treasure.header"
 msgid "Treasure Discard Pile"
-msgstr ""
+msgstr "Hromádka vyhozených pokladů"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.discardpile.door.header"
 msgid "Door Discard Pile"
-msgstr ""
+msgstr "Hromádka vyhozených dveří"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.discardpile.choose.header"
 msgid "Choose Deck"
-msgstr ""
+msgstr "Vyber balíček"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.combat.rewards.pre.draw"
 msgid "Use any abilities before drawing Treasures?"
-msgstr ""
+msgstr "Použít nějaké schopnosti před vytáhnutím pokladů?"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.modifyroll.subheader"
 msgid "Choose a Number"
-msgstr ""
+msgstr "Vyber číslo"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.discardpile.view.header"
 msgid "Discard Piles"
-msgstr ""
+msgstr "Hromádky vyhozených karet"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.badstuff.roll"
 msgid "Bad Stuff Roll"
-msgstr ""
+msgstr "Role špatných věcí"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.orcs.roll"
 msgid "Bad Stuff Roll"
-msgstr ""
+msgstr "Role špatných věcí"
 
 #. category: messages
 #. dlc: base
@@ -14814,13 +14814,13 @@ msgstr "Oponent si vybírá, zda bude bojovat proti Krysnímu smečkáři."
 #. dlc: base
 msgctxt "kin.munchkin.header"
 msgid "Munchkin"
-msgstr ""
+msgstr "Munchkin"
 
 #. category: messages
 #. dlc: pathfinder
 msgctxt "kin.pathfinder.header"
 msgid "Pathfinder <sprite name=\"Pathfinder\">"
-msgstr ""
+msgstr "Vyhledávač cest <sprite name=\"Pathfinder\">"
 
 #. category: messages
 #. dlc: base
@@ -14868,7 +14868,7 @@ msgstr "Hraje se pro bonus"
 #. dlc: base
 msgctxt "prompt.eidolon"
 msgid "Eidolon"
-msgstr ""
+msgstr "Eidolon"
 
 #. category: messages
 #. dlc: pathfinder
@@ -15120,7 +15120,7 @@ msgstr "Vyhodit frakci?"
 #. dlc: base
 msgctxt "set.name.munchkin"
 msgid "Munchkin"
-msgstr ""
+msgstr "Munchkin"
 
 #. category: terms
 #. dlc: unnaturalaxe
@@ -15276,7 +15276,7 @@ msgstr "Soupeř připravuje hex."
 #. dlc: base
 msgctxt "kin.tooltip.1"
 msgid "kin.tooltip.1"
-msgstr ""
+msgstr "kin.tooltip.1"
 
 #. category: messages
 #. dlc: base
@@ -15672,7 +15672,7 @@ msgstr "Ovlivněno {0}"
 #. dlc: base
 msgctxt "kin.tooltip.gender.Agender"
 msgid "Agender"
-msgstr ""
+msgstr "Agender"
 
 #. category: messages
 #. dlc: base
@@ -15690,37 +15690,37 @@ msgstr "Patrolář"
 #. dlc: base
 msgctxt "kin.tooltip.ability.Eidolon"
 msgid "<b>Eidolon:</b> During any combat, you may play monsters from your hand as one-shot combat bonuses equal to twice the number of Treasures printed on the card."
-msgstr ""
+msgstr "<b>Eidolon:</b> Během jakéhokoli boje můžete zahrát monstra ze své ruky jako jednorázové bojové bonusy ve výši dvojnásobku počtu Pokladů uvedených na kartě."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.tooltip.ability.Summoning"
 msgid "<b>Summoning:</b> Once per turn, before Kicking Open The Door, you may discard one card from your hand to take the top monster from the Door discard into your hand."
-msgstr ""
+msgstr "<b>Přivolání:</b> Jednou za tah, před Otevřením Dveří kopnutím, můžete odhodit jednu kartu z ruky a převzít horní monstrum ze smeteniště Dveří do své ruky."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.tooltip.ability.Hex"
 msgid "<b>Hex:</b> Discard a Monster and another card from your hand to inflict the monster's Bad Stuff (except Death) as a Curse on another player."
-msgstr ""
+msgstr "<b>Hex:</b> Odhodte Monstrum a další kartu z ruky, abyste uvalili jeho Zlé Věci (kromě Smrti) jako Kletbu na jiného hráče."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.tooltip.ability.Hire"
 msgid "<b>Murder for Hire:</b> When you Look for Trouble, you may discard up to three cards from your hand. Each discard gives you +2 in combat."
-msgstr ""
+msgstr "<b>Vražda za odměnu:</b> Když Hledáte Potíže, můžete odhodit až tři karty z ruky. Každá odhozená karta vám dá +2 v boji."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.tooltip.ability.reanimation"
 msgid "<b>Reanimation:</b> Once per combat, you may discard three cards to add the top monster from the discards to a fight and make it Undead."
-msgstr ""
+msgstr "<b>Oživení:</b> Jednou za boj můžete odhodit tři karty, abyste přidali horní monstrum ze smetenišť do boje a učinili ho Nemrtvým."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.tooltip.ability.StandFast"
 msgid "<b>Stand Fast:</b> In combat, you may discard up to three cards from your hand. Each one gives you a +2 combat bonus but a -1 to Run Away."
-msgstr ""
+msgstr "<b>Odolnost:</b> V boji můžete odhodit až tři karty z ruky. Každá vám dá +2 k síle v boji, ale -1 na Útěk."
 
 #. category: messages
 #. dlc: base
@@ -16506,7 +16506,7 @@ msgstr "[name] nastaví svůj hod na [X]."
 #. dlc: base
 msgctxt "log.monster.enhancer.lose.strength"
 msgid "[name] plays [card] to [card2], giving it -[X] strength."
-msgstr ""
+msgstr "[name] hraje [card], aby [card2], čímž jí sníží sílu o -[X]."
 
 #. category: messages
 #. dlc: base
@@ -16560,7 +16560,7 @@ msgstr "[name] použije Hůlku na hledání, aby vytáhl kartu [card]."
 #. dlc: base
 msgctxt "log.wishing.ring"
 msgid "[name]'s Wishing Ring cancels [card]."
-msgstr ""
+msgstr "Prsten přání hráče [name] zruší [card]."
 
 #. category: messages
 #. dlc: base
@@ -16836,49 +16836,49 @@ msgstr "Jo, ale teď to byla zábava! Podívejme se, co Gary udělá příště.
 #. dlc: base
 msgctxt "t1.kick"
 msgid "Your turn again. Looks to me like you're ready to Kick Open that Door!"
-msgstr ""
+msgstr "Tak zase ty. Podle mě jsi už připravený Vykopnout Ta Dveře!"
 
 #. category: tutorial
 #. dlc: base
 msgctxt "t1.curse"
 msgid "Oh no, a Curse! Sometimes you will find things other than Monsters when Kicking Open The Door. If it's something like a Class or Race card you'll just draw it, but if it's a Curse, it's immediately played – on you!"
-msgstr ""
+msgstr "O, ne, Kletba! Když Vykopneš Dveře, někdy narazíš na něco jiného než na Monstra. Pokud to bude karta Třídy nebo Rasy, prostě si ji vytáhneš, ale pokud je to Kletba, okamžitě se použije – na tebe!"
 
 #. category: tutorial
 #. dlc: base
 msgctxt "t1.curse.2"
 msgid "You'll have to lose that Slimy Armor. On the bright side, maybe someday you'll feel clean again."
-msgstr ""
+msgstr "Budeš muset zbavit té Slizavé Zbroje. Na druhou stranu, možná se někdy zase budeš cítit čistý."
 
 #. category: tutorial
 #. dlc: base
 msgctxt "t1.trouble"
 msgid "If you don't encounter a monster, you get the choice to either Look For Trouble by playing a monster from your hand or Loot The Room to draw another Door card."
-msgstr ""
+msgstr "Pokud nenarazíš na monstrum, můžeš si vybrat: buď Vyhledat Problémy a použít monstrum ze své ruky, nebo Vyplundrovat Místnost a vytáhnout další kartu Dveří."
 
 #. category: tutorial
 #. dlc: base
 msgctxt "t1.trouble.2"
 msgid "Those Crabs you've got in hand should be easy to stomp, so why don't you Look for Trouble and play them?"
-msgstr ""
+msgstr "Ty Krabi, které máš v ruce, by se měly snadno rozdrtit, tak proč je nepoužiješ při Vyhledávání Problémů?"
 
 #. category: tutorial
 #. dlc: base
 msgctxt "t1.gary.comment"
 msgid "Ha, I can't let you win that easily! I'm going to play a Monster Enhancer to make those Crabs Intelligent. They are now level 6, but will give out an additional Treasure if defeated."
-msgstr ""
+msgstr "Ha, tohle ti přece nemůžu nechat vyhrát tak snadno! Použiju Zesilovač Monster, aby ty Krabi získali Inteligenci. Teď jsou na úrovni 6, ale pokud je porazíš, dají navíc další Poklad."
 
 #. category: tutorial
 #. dlc: base
 msgctxt "t1.help"
 msgid "Looks like you are short a few strength. Thankfully I'm here to help. You can press the Ask For Help button to request another player add their strength to your strength in battle."
-msgstr ""
+msgstr "Zdá se, že ti chybí trochu síly. Naštěstí jsem tu já, abych pomohl. Můžeš stisknout tlačítko Požádat o Pomoc a požadovat, aby ti jiný hráč v boji přidal svou sílu."
 
 #. category: tutorial
 #. dlc: base
 msgctxt "t1.help.3"
 msgid "Since you're the only one who gains the level for defeating the monster, you'll usually have to bribe people to help you. I'll help you out for the low, low price of a single Treasure."
-msgstr ""
+msgstr "Protože jedině ty získáš úroveň za poražení monstra, obvykle budeš muset ostatní podplatit, aby ti pomohli. Já ti pomůžu za nízkou, opravdu nízkou cenu jediného Pokladu."
 
 #. category: tutorial
 #. dlc: base
@@ -16908,37 +16908,37 @@ msgstr "Vypadá to jako šance dát Garymu ochutnat jeho vlastní lék. Vskoč a
 #. dlc: base
 msgctxt "t1.op2.gary.grumble"
 msgid "Next Gary will try and Run Away by rolling a six sided die. On a roll of 5 or higher he avoids the negative effect of the monsters \"Bad Stuff\"."
-msgstr ""
+msgstr "Příště se Gary pokusí Utéct tím, že hodí šestistěnnou kostkou. Pokud mu padne 5 nebo víc, vyhnout se negativnímu účinku „Špatných Vecí“ monstra."
 
 #. category: tutorial
 #. dlc: base
 msgctxt "t1.op2.gary.loss"
 msgid "Ow, my aching everything!"
-msgstr ""
+msgstr "Auj, všechno mě bolí!"
 
 #. category: tutorial
 #. dlc: base
 msgctxt "t1.trade"
 msgid "Hmmm.... It seems we both have an Item that can only be equipped by each others' Class. Let's swap!"
-msgstr ""
+msgstr "Hmmm.... Zdá se, že oba máme předmět, který může být vybaven pouze třídou toho druhého. Vyměňme si je!"
 
 #. category: tutorial
 #. dlc: base
 msgctxt "t1.trade.2"
 msgid "Any time players aren't in combat they may trade Items. Press the Trade button now to offer me a trade."
-msgstr ""
+msgstr "Kdykoli hráči nejsou v boji, mohou si vyměňovat předměty. Stiskněte nyní tlačítko „Výměna“, abyste mi nabídli výměnu."
 
 #. category: tutorial
 #. dlc: base
 msgctxt "t1.trade.4"
 msgid "Pleasure doing business with you! You can check your gear at any time by clicking your avatar."
-msgstr ""
+msgstr "Rád s vámi obchoduji! Svou výbavu můžete kdykoli zkontrolovat kliknutím na svůj avatar."
 
 #. category: tutorial
 #. dlc: base
 msgctxt "t1.op3.horror"
 msgid "*SHRIEK!* Not the Unspeakably Awful Indescribable Horror! Death becomes me!"
-msgstr ""
+msgstr "*KŘÍK!* Ne ten Nevýslovně Hrozný Nepopsatelný Děs! Smrt mi sluší!"
 
 #. category: tutorial
 #. dlc: base
@@ -17016,7 +17016,7 @@ msgstr "Dokončete hru!"
 #. dlc: base
 msgctxt "t1.op3.tutorial.end1"
 msgid "Well, now that you've showed Gary who is boss, you're on your way to being a Munchkin pro! From here on out, I'll be trying to beat you, not teach you."
-msgstr ""
+msgstr "Nu, teď když jste ukázali Garymu, kdo je tu šéfem, jste na cestě stát se profesionálním Munchkinem! Odteď se budu snažit porazit vás, nikoli vás učit."
 
 #. category: tutorial
 #. dlc: base
@@ -17034,7 +17034,7 @@ msgstr "Zloděj, vážně? Prošli jste balíček a našli kartu s nejvíc texte
 #. dlc: base
 msgctxt "t2.turn1.1"
 msgid "Boy, looks like you drew a bunch of useless items. But at least they are worth some gold! Let's see if we can pawn them off on someone else!"
-msgstr ""
+msgstr "No tak, vypadá to, že jste vytáhli hromadu zbytečných věcí. Ale alespoň mají nějakou hodnotu v zlaťácích! Podívejme se, jestli je dokážeme prodat někomu jinému!"
 
 #. category: tutorial
 #. dlc: base
@@ -17046,7 +17046,7 @@ msgstr "Během svého tahu, pokud nejste v boji, můžete prodat předměty v ho
 #. dlc: base
 msgctxt "t2.turn1.3"
 msgid "So you got a level, big deal. I'd rather have a good Item."
-msgstr ""
+msgstr "Takže jsi získal úroveň, velká věc. Radši bych měl dobrý předmět."
 
 #. category: tutorial
 #. dlc: base
@@ -17244,31 +17244,31 @@ msgstr "Máte rasovou kartu – Trpaslíka. Hrajte ji hned, abyste rozšířili 
 #. dlc: base
 msgctxt "t1.turn3.configure.1"
 msgid "Earlier you sent an item to your carried area that could only be used by a Dwarf. Let's use configure to move it to our equipped area so it will give us strength."
-msgstr ""
+msgstr "Dříve jste do oblasti nošení poslali předmět, který mohl použít pouze trpaslík. Použijme konfiguraci, abychom ho přesunuli do naší vybavené oblasti a získali tak sílu."
 
 #. category: tutorial
 #. dlc: base
 msgctxt "t1.turn3.configure.2"
 msgid "While configuring you can drag cards between your carried and equipped areas to change which items you are using."
-msgstr ""
+msgstr "během konfigurace můžete karty přetahovat mezi oblastí nesených a vybavených předmětů, abyste změnili, které předměty používáte."
 
 #. category: tutorial
 #. dlc: base
 msgctxt "t1.monster.moz.mobile"
 msgid "Tap and hold the magnifying glass near the monster to view its powers."
-msgstr ""
+msgstr "Dotkněte se lupy a držte ji poblíž monstra, abyste si zobrazili jeho schopnosti."
 
 #. category: ui
 #. dlc: base
 msgctxt "ftt.goblin"
 msgid "Goblin cards all have a special ability. They can be added to any combat that has another Goblin (similar to Undead)."
-msgstr ""
+msgstr "Všechny karty goblinů mají speciální schopnost. Mohou být přidány do každého boje, v němž je jiný goblin (podobně jako nemrtví)."
 
 #. category: ui
 #. dlc: base
 msgctxt "ftt.faction"
 msgid "Factions are a new type of card. They work identically to race cards from other Munchkin expansions - you can only have one and they grant you additional abilities."
-msgstr ""
+msgstr "Frakce jsou nový typ karet. Fungují úplně stejně jako rasové karty z ostatních rozšíření Munchkina – můžete mít pouze jednu a poskytují vám další schopnosti."
 
 #. category: messages
 #. dlc: base
@@ -17604,25 +17604,25 @@ msgstr "VID"
 #. dlc: base
 msgctxt "kin.challenge.trackmeet.name"
 msgid "Track Meet"
-msgstr ""
+msgstr "Škola běhu"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.challenge.trackmeet.normal.description"
 msgid "When a player successfully Runs Away, they gain a level (can't be the winning level)."
-msgstr ""
+msgstr "Když se hráč úspěšně unikne, získá úroveň (nemůže to být vítězná úroveň)."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.challenge.trackmeet.heroic.description"
 msgid "When a player successfully Runs Away, they gain a level (can't be the winning level). Opponents all start with Boots of Running Really Fast."
-msgstr ""
+msgstr "Když se hráč úspěšně unikne, získá úroveň (nemůže to být vítězná úroveň). Všichni soupeři začínají s Botami pro opravdu rychlý běh."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.challenge.superduper.name"
 msgid "Super-Duper"
-msgstr ""
+msgstr "Super-duper"
 
 #. category: messages
 #. dlc: base
@@ -17694,7 +17694,7 @@ msgstr "Začínáte jako Elf, ale nemůžete odmítnout nabídky „Požádat o 
 #. dlc: base
 msgctxt "kin.challenge.dicechucker.name"
 msgid "Dice Chucker"
-msgstr ""
+msgstr "Hazič kostek"
 
 #. category: messages
 #. dlc: base
@@ -17934,55 +17934,55 @@ msgstr "Bardské zamíchání"
 #. dlc: clericalerrors
 msgctxt "kin.set3.challenge.bardicshuffle.normal.description"
 msgid "You start as a Gnome Bard with no Door cards. Your Bardic Luck power triggers when you help another player win a combat. The Clerical Errors cards are shuffled into the top half of each deck."
-msgstr ""
+msgstr "Začínáte jako trpasličí bard bez karet dveří. Vaše schopnost Bardická štěstí se aktivuje, když pomůžete jinému hráči vyhrát boj. Karty Klérické chyby jsou zamíchány do horní poloviny každého balíčku."
 
 #. category: messages
 #. dlc: clericalerrors
 msgctxt "kin.set3.challenge.bardicshuffle.heroic.description"
 msgid "You start as a Gnome Bard with no Door cards. Your Bardic Luck power triggers when you help another player win a combat. The Clerical Errors cards are shuffled into the top half of each deck.  You get -1 to Run Away from Clerical Errors monsters."
-msgstr ""
+msgstr "Začínáte jako trpasličí bard bez karet dveří. Vaše schopnost Bardická štěstí se aktivuje, když pomůžete jinému hráči vyhrát boj. Karty Klérické chyby jsou zamíchány do horní poloviny každého balíčku. Pro uniknutí před monstry s Klérickými chybami máte o 1 méně."
 
 #. category: messages
 #. dlc: clericalerrors
 msgctxt "kin.set3.challenge.balanced.name"
 msgid "Perfectly Balanced Encounter Design"
-msgstr ""
+msgstr "Dokonale vyvážený návrh střetů"
 
 #. category: messages
 #. dlc: clericalerrors
 msgctxt "kin.set3.challenge.balanced.normal.description"
 msgid "Monsters players encounter when Kicking Open the Door will always be within 8 strength of them (if able)."
-msgstr ""
+msgstr "Monstra, na která hráči narazí při Vykopnutí dveří, budou mít vždy sílu v rozmezí 8 bodů od jejich vlastní síly (pokud je to možné)."
 
 #. category: messages
 #. dlc: clericalerrors
 msgctxt "kin.set3.challenge.balanced.heroic.description"
 msgid "Monsters your opponents encounter when Kicking Open the Door will always be within 8 strength of them (if able). Monsters you encounter will never be less than 4 strength below yours (if able)."
-msgstr ""
+msgstr "Monstra, na která vaši soupeři narazí při Vykopnutí dveří, budou mít vždy sílu v rozmezí 8 bodů od jejich vlastní síly (pokud je to možné). Monstra, na která vy narazíte, nikdy nebudou mít o více než 4 body nižší sílu než vy (pokud je to možné)."
 
 #. category: messages
 #. dlc: clericalerrors
 msgctxt "kin.set3.challenge.clergy.name"
 msgid "Clergy Conundrum"
-msgstr ""
+msgstr "Hádanka duchovních"
 
 #. category: messages
 #. dlc: clericalerrors
 msgctxt "kin.set3.challenge.clergy.normal.description"
 msgid "You permanently count as a Cleric and have all Cleric abilities (in addition to your other Classes). You encounter more Undead and monsters who get bonuses against Clerics!"
-msgstr ""
+msgstr "Trvale se počítáte jako klerik a máte všechny schopnosti klerika (kromě svých ostatních tříd). Narazíte na více nemrtvých a monster, která získávají bonusy proti klerikům!"
 
 #. category: messages
 #. dlc: clericalerrors
 msgctxt "kin.set3.challenge.clergy.heroic.description"
 msgid "You permanently count as a Cleric and have all Cleric abilities (in addition to your other Classes). You always encounter Undead and monsters who get bonuses against Clerics, and lose an extra level when you fail to Run Away!"
-msgstr ""
+msgstr "Trvale se počítáte jako klerik a máte všechny schopnosti klerika (kromě svých ostatních tříd). Vždy narazíte na nemrtvé a monstra, která získávají bonusy proti klerikům, a při neúspěšném uniknutí ztratíte navíc jednu úroveň!"
 
 #. category: messages
 #. dlc: clericalerrors
 msgctxt "kin.set3.challenge.lootgoblin.name"
 msgid "Loot Goblin"
-msgstr ""
+msgstr "Loupě goblina"
 
 #. category: messages
 #. dlc: clericalerrors
@@ -18054,7 +18054,7 @@ msgstr "Kdykoli vyhrajete boj, hoděte kostkou. Při hodnotě 5 nebo 6 se karty 
 #. dlc: pathfinder
 msgctxt "kin.path.challenge.Gobstoppable.name"
 msgid "Gobstoppable"
-msgstr ""
+msgstr "Nezastavitelný goblink"
 
 #. category: messages
 #. dlc: pathfinder
@@ -18114,19 +18114,19 @@ msgstr "Nervózní GM"
 #. dlc: pathfinder
 msgctxt "kin.path.challenge.AngryGM.normal.description"
 msgid "Whenever a player Kicks Open the Door and encounters a monster whose level is at least 5 lower than their strength, roll a die. Add a new monster of that level (rounded up) to the combat."
-msgstr ""
+msgstr "Kdykoli hráč Vykope dveře a narazí na monstrum, jehož úroveň je o minimálně 5 bodů nižší než jeho síla, hodte kostkou. Přidejte do boje nové monstrum této úrovně (zaokrouhlené nahoru)."
 
 #. category: messages
 #. dlc: pathfinder
 msgctxt "kin.path.challenge.AngryGM.heroic.description"
 msgid "Whenever a player Kicks Open the Door and encounters a monster whose level is at least 5 lower than their strength, roll a die twice. Add a new monster of level equal to the total (rounded up) to the combat."
-msgstr ""
+msgstr "Kdykoli hráč Vykope dveře a narazí na monstrum, jehož úroveň je o minimálně 5 bodů nižší než jeho síla, dvakrát hodte kostkou. Přidejte do boje nové monstrum s úrovní rovnající se součtu (zaokrouhlenému nahoru)."
 
 #. category: messages
 #. dlc: pathfinder
 msgctxt "kin.path.challenge.HighMagicSetting.name"
 msgid "High Magic Setting"
-msgstr ""
+msgstr "Svět plný magie"
 
 #. category: messages
 #. dlc: pathfinder
@@ -18144,25 +18144,25 @@ msgstr "Když je předmět s trvalým bonusem, ale bez dalšího textu, použit 
 #. dlc: pathfinder
 msgctxt "kin.path.challenge.PVP.name"
 msgid "PVP"
-msgstr ""
+msgstr "PVP"
 
 #. category: messages
 #. dlc: pathfinder
 msgctxt "kin.path.challenge.PVP.normal.description"
 msgid "At the end of your second turn, and every three rounds after, you must brawl a random opponent. If you win, you gain a level and steal a small Item from them. Otherwise, you lose a level and they steal a small Item from you, unless you are able to Run Away. You can't Ask For Help."
-msgstr ""
+msgstr "Nakonec svého druhého tahu, a poté každé tři kola, musíte se pustit do bitky s náhodným soupeřem. Pokud vyhrajete, získáte úroveň a ukradnete mu malý předmět. Jinak ztratíte úroveň a on vám ukradne malý předmět, pokud se nedokážete Uchovat. Nemůžete Žádat O Pomoc."
 
 #. category: messages
 #. dlc: pathfinder
 msgctxt "kin.path.challenge.PVP.heroic.description"
 msgid "At the end of your second turn, and every three rounds after, you must brawl the highest strength opponent. If you win, you gain a level and steal a small Item from them. Otherwise, you lose a level and they steal <i>any</i> Item from you. You can't Ask For Help or Run Away."
-msgstr ""
+msgstr "Nakonec svého druhého tahu, a poté každé tři kola, musíte se pustit do bitky se soupeřem s nejvyšší silou. Pokud vyhrajete, získáte úroveň a ukradnete mu malý předmět. Jinak ztratíte úroveň a on vám ukradne <i>kdekoli</i> jakýkoli předmět. Nemůžete Žádat O Pomoc ani se Uchovat."
 
 #. category: messages
 #. dlc: pathfinder
 msgctxt "kin.path.challenge.DungeonOfCatchUp.name"
 msgid "Dungeon of Catch-Up"
-msgstr ""
+msgstr "Dungeon dohánění"
 
 #. category: messages
 #. dlc: pathfinder
@@ -18174,121 +18174,121 @@ msgstr "Kdykoli skončíte svůj tah, pokud máte nižší úroveň <i>a</i> ni�
 #. dlc: pathfinder
 msgctxt "kin.path.challenge.DungeonOfCatchUp.heroic.description"
 msgid "Whenever you end your turn, if you have a lower level and lower strength than each opponent, you take an extra turn, but you can't unequip Items (even to trade or sell them).<br>Opponents start at Level 5 with a Sun Orchid Elixir in play."
-msgstr ""
+msgstr "Kdykoli skončíte svůj tah, pokud máte nižší úroveň i nižší sílu než každý soupeř, získáte další tah, ale nemůžete odstrojit předměty (ani proto, abyste je vyměnili nebo prodali).<br>Soupeři začínají na úrovni 5 s Elixirem sluneční orchideje ve hře."
 
 #. category: ui
 #. dlc: base
 msgctxt "marketing.1"
 msgid "Kill the monsters! Steal the treasure! Stab your buddy!"
-msgstr ""
+msgstr "Zabijte monstra! Ukradněte poklad! Ubodněte svého kamaráda!"
 
 #. category: ui
 #. dlc: base
 msgctxt "marketing.2"
 msgid "In partnership with Steve Jackson Games, the iconic tabletop card game Munchkin brings its murderous mischief to digital devices!"
-msgstr ""
+msgstr "V partnerství se společností Steve Jackson Games přináší ikonická karetní stolní hra Munchkin svou vražednou neřest i na digitální zařízení!"
 
 #. category: ui
 #. dlc: base
 msgctxt "marketing.3"
 msgid "Go down to the dungeon. Kick in the door. Kill everything you find. Backstab your friends. Steal the treasure and run."
-msgstr ""
+msgstr "Sejděte do podzemí. Vykopněte dveře. Zabijte vše, co najdete. Ubodněte své přátele. Ukradněte poklad a utékněte."
 
 #. category: ui
 #. dlc: base
 msgctxt "marketing.4"
 msgid "With millions of copies sold around the world, Munchkin is the mega-hit card game about dungeon adventure...with none of that stupid roleplaying stuff. You and your friends compete to kill monsters and grab magic items. Don the Horny Helmet and the Boots of Butt-Kicking. Wield the Staff of Napalm...or maybe the Chainsaw of Bloody Dismemberment. Start by slaughtering the Potted Plant and the Drooling Slime, and work your way up to the Plutonium Dragon!"
-msgstr ""
+msgstr "S miliony prodaných kopií po celém světě je Munchkin megahitem mezi karetními hrami o dobrodružstvích v podzemí... bez té celé hloupé rolovací činnosti. Vy a vaši přátelé soutěžíte v zabíjení monster a získávání magických předmětů. Nasaděte si Horoucí helmu a Boty na kopání do zadků. Ovládněte Žezlo napalmu... nebo třeba Řetězovou pilu krvavého rozčlenění. Začněte zabitím Rostliny v květináči a Slintajícího hlenu, a postupujte až k Plutoniovému draku!"
 
 #. category: ui
 #. dlc: base
 msgctxt "marketing.5"
 msgid "Shuffle Up an Adventure!"
-msgstr ""
+msgstr "Shuffle Up an Adventure!"
 
 #. category: ui
 #. dlc: base
 msgctxt "marketing.6"
 msgid "You're a Munchkin...and Munchkins love treasure! But a stack of pesky monster and Curse cards are between you and your hard-earned loot!"
-msgstr ""
+msgstr "Jsi Munchkin... a Munchkiny milují poklady! Jenže mezi tebou a tvým těžce vydobytým kořistí stojí hromada otravných karet s monstry a kletbami!"
 
 #. category: ui
 #. dlc: base
 msgctxt "marketing.7"
 msgid "Munchkin is played in a series of rounds using Door cards and Treasure cards to explore a dungeon."
-msgstr ""
+msgstr "Munchkin se hraje sérií kol, v nichž pomocí karet Dveří a Pokladů prozkoumáváš podzemí."
 
 #. category: ui
 #. dlc: base
 msgctxt "marketing.8"
 msgid "Build a character by combining Race and Class cards, then gear up to face the lurking monsters!"
-msgstr ""
+msgstr "Vytvoř si postavu kombinací karet Rasy a Třídy a pak se vybav tak, abys čelil číhajícím monstrem!"
 
 #. category: ui
 #. dlc: base
 msgctxt "marketing.9"
 msgid "Kill monsters and collect Treasure to level up! The first Munchkin to reach Level 10 wins!"
-msgstr ""
+msgstr "Zabíjej monstra a sbírej poklady, aby ses posunul na vyšší úroveň! Vyhrává první Munchkin, který dosáhne 10. úrovně!"
 
 #. category: ui
 #. dlc: base
 msgctxt "marketing.10"
 msgid "But wait...there's more!"
-msgstr ""
+msgstr "Jenže počkej... to není všechno!"
 
 #. category: ui
 #. dlc: base
 msgctxt "marketing.11"
 msgid "Cross-platform, online multiplayer shenanigans!"
-msgstr ""
+msgstr "Křížová platforma a online multiplayerové šibalství!"
 
 #. category: ui
 #. dlc: base
 msgctxt "marketing.12"
 msgid "Learn the tricks of the adventuring trade in a dungeon-delving tutorial!"
-msgstr ""
+msgstr "Nauč se triky dobrodružného řemesla v tutoriálu plném podzemních výprav!"
 
 #. category: ui
 #. dlc: base
 msgctxt "marketing.13"
 msgid "Sharpen your blade in Solo Challenges with special rules!"
-msgstr ""
+msgstr "Ostř si čepel ve Výzvách pro jednoho hráče se speciálními pravidly!"
 
 #. category: ui
 #. dlc: base
 msgctxt "marketing.14"
 msgid "Go looking for trouble in Munchkin. Hey, we're all going to get roasted and eaten sometime."
-msgstr ""
+msgstr "Vydej se hledat potíže v Munchkinu. Hele, jednou nás stejně upraží a sežerou."
 
 #. category: ui
 #. dlc: base
 msgctxt "marketing.15"
 msgid "Kill the monsters & grab the loot in the classic card game!"
-msgstr ""
+msgstr "Zabíjej monstra a uchmatni kořist v klasické karetní hře!"
 
 #. category: ui
 #. dlc: clericalerrors
 msgctxt "marketing.clericalerrors.1"
 msgid "Even More Munchkin!"
-msgstr ""
+msgstr "Eště víc Munchkina!"
 
 #. category: ui
 #. dlc: clericalerrors
 msgctxt "marketing.clericalerrors.2"
 msgid "Another 112 cards for your collection of dastardly monsters and zany loot! Become a [b]Gnome Bard[/b] and sing your way along your tiny warpath! Don your [b]Chainmail Bikini[/b] and do battle with the terrible [b]Tequila Mockingbird[/b]! Test your mettle with new challenges, and may the Clerical Errors be in your favor!"
-msgstr ""
+msgstr "Dalších 112 karet pro vaši sbírku zrádských monster a šílených kořistí! Staňte se [b]gnomským bardem[/b] a zpěvem si razte cestu po své miniaturní válečné stezce! Oblékněte si [b]ketrový bikiny[/b] a utkejte se s hrozným [b]Tequila Mockingbirdem[/b]! Vyzkoušejte svou odvahu v nových výzvách, ať jsou s vámi Klerikální chyby!"
 
 #. category: ui
 #. dlc: clericalerrors
 msgctxt "marketing.clericalerrors.3"
 msgid "New Challenges!"
-msgstr ""
+msgstr "Nové výzvy!"
 
 #. category: ui
 #. dlc: clericalerrors
 msgctxt "marketing.clericalerrors.4"
 msgid "Test your Munchkin-y mettle with seven new challenges to overcome!"
-msgstr ""
+msgstr "Vyzkoušejte svou munchkinovskou odvahu se sedmi novými výzvami, které musíte zvládnout!"
 
 #. category: ui
 #. dlc: clericalerrors
@@ -18421,4 +18421,3 @@ msgstr "Výzvy a úspěchy"
 msgctxt "marketing.pathfinder.6"
 msgid "10 new Challenges, including the new Draft Challenge!<br>18 new Achievements!<br>12 new Avatars!"
 msgstr "10 nových výzev včetně nové výzvy Tah!<br>18 nových úspěchů!<br>12 nových avatarů!"
-

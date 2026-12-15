@@ -228,7 +228,7 @@ msgstr "seguent"
 #. dlc: base
 msgctxt "button.no"
 msgid "No"
-msgstr ""
+msgstr "No"
 
 #. category: ui
 #. dlc: base
@@ -336,7 +336,7 @@ msgstr "Submetre"
 #. dlc: base
 msgctxt "button.tutorial"
 msgid "Tutorial"
-msgstr ""
+msgstr "Tutorial"
 
 #. category: ui
 #. dlc: base
@@ -420,7 +420,7 @@ msgstr "Error en acceptar la invitació d’un amic."
 #. dlc: base
 msgctxt "dialogmessages.addfriend.accountnotfound"
 msgid "Error sending friend invitation: Account Not Found."
-msgstr ""
+msgstr "Error enviant una invitació a un amic: Compte no trobat."
 
 #. category: messages
 #. dlc: base
@@ -594,7 +594,7 @@ msgstr "Hi ha massa sol·licituds; torneu-ho a intentar d’aquí a 15 minuts."
 #. dlc: base
 msgctxt "dialogmessages.removefriend.failure"
 msgid "Error removing friend."
-msgstr ""
+msgstr "Error en eliminar l’amig."
 
 #. category: messages
 #. dlc: base
@@ -612,7 +612,7 @@ msgstr "No es pot abandonar la partida. Comproveu la connexió de xarxa."
 #. dlc: base
 msgctxt "direbytes.header"
 msgid "Dire Wolf News"
-msgstr ""
+msgstr "Notícies del Lop Dire"
 
 #. category: other
 #. dlc: base
@@ -714,7 +714,7 @@ msgstr "Estàs segur?"
 #. dlc: base
 msgctxt "friends.category.count.label"
 msgid "({0})"
-msgstr ""
+msgstr "({0})"
 
 #. category: ui
 #. dlc: base
@@ -906,19 +906,19 @@ msgstr "No hi ha cap joc"
 #. dlc: base
 msgctxt "lobby.timerdisplay.daysformat"
 msgid "{0}d"
-msgstr ""
+msgstr "{0}d"
 
 #. category: ui
 #. dlc: base
 msgctxt "lobby.timerdisplay.hoursformat"
 msgid "{0}h"
-msgstr ""
+msgstr "{0}h"
 
 #. category: ui
 #. dlc: base
 msgctxt "lobby.timerdisplay.minsformat"
 msgid "{0}m"
-msgstr ""
+msgstr "{0}m"
 
 #. category: ui
 #. dlc: base
@@ -1026,31 +1026,31 @@ msgstr "Joc amb amics"
 #. dlc: base
 msgctxt "mainmenu.leaderboards"
 msgid "Leaderboards"
-msgstr ""
+msgstr "Classificatoris"
 
 #. category: ui
 #. dlc: base
 msgctxt "mainmenu.localplay"
 msgid "Local Play"
-msgstr ""
+msgstr "Joc local"
 
 #. category: ui
 #. dlc: base
 msgctxt "mainmenu.onlineplay"
 msgid "Online Play"
-msgstr ""
+msgstr "Joc en línia"
 
 #. category: ui
 #. dlc: base
 msgctxt "mainmenu.playerstats"
 msgid "Player Stats"
-msgstr ""
+msgstr "Estadístiques del jugador"
 
 #. category: ui
 #. dlc: base
 msgctxt "mainmenu.playhistory"
 msgid "Play History"
-msgstr ""
+msgstr "Historial de partides"
 
 #. category: ui
 #. dlc: base
@@ -1248,7 +1248,7 @@ msgstr "El joc creuat està deshabilitat als ajustos del vostre compte Xbox. Per
 #. dlc: base
 msgctxt "multiplayer.passandplay"
 msgid "Pass and Play"
-msgstr ""
+msgstr "Passa i juga"
 
 #. category: ui
 #. dlc: base
@@ -1584,7 +1584,7 @@ msgstr "T’ha arribat el torn"
 #. dlc: base
 msgctxt "playsolo.match.startfailure"
 msgid "Could not load game."
-msgstr ""
+msgstr "No s'ha pogut carregar la partida."
 
 #. category: messages
 #. dlc: base
@@ -1752,7 +1752,7 @@ msgstr "Tecla ràpida"
 #. dlc: base
 msgctxt "prompt.leaderboard.bronzerank.label"
 msgid "Bronze"
-msgstr ""
+msgstr "Bronze"
 
 #. category: messages
 #. dlc: base
@@ -1980,13 +1980,13 @@ msgstr "Deshabilitar advertències"
 #. dlc: base
 msgctxt "settings.eula"
 msgid "EULA"
-msgstr ""
+msgstr "EULA"
 
 #. category: ui
 #. dlc: base
 msgctxt "settings.faq"
 msgid "FAQ"
-msgstr ""
+msgstr "FAQ"
 
 #. category: ui
 #. dlc: base
@@ -2016,31 +2016,31 @@ msgstr "Enviar captura de pantalla de la finestra del joc"
 #. dlc: base
 msgctxt "settings.gameplay.animationspeed.0"
 msgid "0.75x"
-msgstr ""
+msgstr "0,75x"
 
 #. category: ui
 #. dlc: base
 msgctxt "settings.gameplay.animationspeed.1"
 msgid "1x"
-msgstr ""
+msgstr "1x"
 
 #. category: ui
 #. dlc: base
 msgctxt "settings.gameplay.animationspeed.2"
 msgid "2x"
-msgstr ""
+msgstr "2x"
 
 #. category: ui
 #. dlc: base
 msgctxt "settings.gameplay.animationspeed.3"
 msgid "3x"
-msgstr ""
+msgstr "3x"
 
 #. category: ui
 #. dlc: base
 msgctxt "settings.gameplay.animationspeed.4"
 msgid "4x"
-msgstr ""
+msgstr "4x"
 
 #. category: ui
 #. dlc: base
@@ -2058,7 +2058,7 @@ msgstr "Jugabilitat"
 #. dlc: base
 msgctxt "settings.gen.title"
 msgid "General"
-msgstr ""
+msgstr "General"
 
 #. category: ui
 #. dlc: base
@@ -2106,7 +2106,7 @@ msgstr "Mig"
 #. dlc: base
 msgctxt "settings.pc.vsync"
 msgid "VSync"
-msgstr ""
+msgstr "VSync"
 
 #. category: ui
 #. dlc: base
@@ -2172,7 +2172,7 @@ msgstr "La botiga no s'ha pogut carregar. Comproveu la connexió i torneu-ho a i
 #. dlc: base
 msgctxt "shop.expansions"
 msgid "Expansions"
-msgstr ""
+msgstr "Expansions"
 
 #. category: ui
 #. dlc: base
@@ -2202,7 +2202,7 @@ msgstr "Comprat"
 #. dlc: base
 msgctxt "singleplayer.difficulty.easy"
 msgid "Normal"
-msgstr ""
+msgstr "Normal"
 
 #. category: ui
 #. dlc: base
@@ -2454,7 +2454,7 @@ msgstr "Regles"
 #. dlc: base
 msgctxt "button.scare"
 msgid "Booga Booga"
-msgstr ""
+msgstr "Booga Booga"
 
 #. category: ui
 #. dlc: base
@@ -2562,7 +2562,7 @@ msgstr "Comença la partida"
 #. dlc: base
 msgctxt "character.class.cleric"
 msgid "Cleric"
-msgstr ""
+msgstr "Cleric"
 
 #. category: terms
 #. dlc: base
@@ -2604,7 +2604,7 @@ msgstr "Nan"
 #. dlc: base
 msgctxt "character.race.elf"
 msgid "Elf"
-msgstr ""
+msgstr "Elf"
 
 #. category: terms
 #. dlc: base
@@ -2640,7 +2640,7 @@ msgstr "Carta superior de la porta"
 #. dlc: base
 msgctxt "deck.treasure"
 msgid "Treasure"
-msgstr ""
+msgstr "Tesaur"
 
 #. category: terms
 #. dlc: base
@@ -3012,7 +3012,7 @@ msgstr "Cotillada"
 #. dlc: base
 msgctxt "prompt.berserk"
 msgid "Berserk"
-msgstr ""
+msgstr "Bersèrnic"
 
 #. category: messages
 #. dlc: base
@@ -3096,7 +3096,7 @@ msgstr "«Donat a {0} perquè tenia massa objectes grossos.»"
 #. dlc: base
 msgctxt "prompt.halflingreroll"
 msgid "Halfling Reroll"
-msgstr ""
+msgstr "Rebot de Dado del Mitjà"
 
 #. category: messages
 #. dlc: base
@@ -3564,7 +3564,7 @@ msgstr "MALDICIÓ VERITABLEMENT OBNOXIA!"
 #. dlc: base
 msgctxt "base.door.2413c379-f721-42d6-aca8-e1fb7eb9011f.name"
 msgid "CLERIC"
-msgstr ""
+msgstr "CLERIC"
 
 #. category: cards
 #. dlc: base
@@ -3588,7 +3588,7 @@ msgstr "MAG"
 #. dlc: base
 msgctxt "base.door.b1cc599b-1ab0-4980-ad9a-f99882647fb0.name"
 msgid "SUPER MUNCHKIN"
-msgstr ""
+msgstr "SUPER MUNCHKIN"
 
 #. category: cards
 #. dlc: base
@@ -3600,7 +3600,7 @@ msgstr "NAN"
 #. dlc: base
 msgctxt "base.door.9fa924db-5b36-4831-9f6e-de8303b001b0.name"
 msgid "ELF"
-msgstr ""
+msgstr "ELF"
 
 #. category: cards
 #. dlc: base
@@ -3618,25 +3618,25 @@ msgstr "MITJA RAÇA"
 #. dlc: base
 msgctxt "base.door.a3f1f98e-27d1-4bd5-b97f-203a89114790.name"
 msgid "BULLROG"
-msgstr ""
+msgstr "BULLROG"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.e93e7b43-62bd-4ab3-be4c-506c8a6a621c.name"
 msgid "SQUIDZILLA"
-msgstr ""
+msgstr "SQUIDZILLA"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.8ab95f50-2c7a-4e6b-ae43-51a51b64b5d3.name"
 msgid "HIPPOGRIFF"
-msgstr ""
+msgstr "HIPPOGRIFF"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.afed7786-e2e9-4ca2-a0a6-d30d6df3702b.name"
 msgid "KING TUT"
-msgstr ""
+msgstr "REI TUT"
 
 #. category: cards
 #. dlc: base
@@ -3696,67 +3696,67 @@ msgstr "NAS FLUENT"
 #. dlc: base
 msgctxt "base.door.43b16c0e-49ac-4688-8db8-5737cbd50eef.name"
 msgid "NET TROLL"
-msgstr ""
+msgstr "TROLL NET"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.3fb5c60b-98a1-4775-b7b7-7c02910732f2.name"
 msgid "AMAZON"
-msgstr ""
+msgstr "AMAZONA"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.4d052f9a-2def-4ab8-b100-fde850b71507.name"
 msgid "GAZEBO"
-msgstr ""
+msgstr "GAZEBO"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.88716968-ead5-4473-9db2-85b9e9f69ef0.name"
 msgid "GHOULFIENDS"
-msgstr ""
+msgstr "GHOULFIENDS"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.6832d810-5af2-40f9-9877-0dfe91d808f2.name"
 msgid "FACE SUCKER"
-msgstr ""
+msgstr "SUCAFACES"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.79d7e37c-ad44-460e-a1e9-e65bceeaed00.name"
 msgid "LAWYERS"
-msgstr ""
+msgstr "ADVOCATS"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.ef2c8c7e-3043-46a6-ba47-c69ab67f7f2f.name"
 msgid "PLATYCORE"
-msgstr ""
+msgstr "PLATYCORE"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.739ed395-dbbd-4108-92c3-4cbfd317e9c5.name"
 msgid "PUKACHU"
-msgstr ""
+msgstr "PUKACHU"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.83ddfb20-2791-40bb-ba58-c051ae2eae9c.name"
 msgid "SHRIEKING GEEK"
-msgstr ""
+msgstr "GEEK GRISOLENT"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.2f0b14f5-4aab-4855-b9c6-3a340349af8a.name"
 msgid "HARPIES"
-msgstr ""
+msgstr "HARPIES"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.4a0ad1cf-01bf-423a-9328-e983d188032f.name"
 msgid "LEPERCHAUN"
-msgstr ""
+msgstr "LEPERCHAUN"
 
 #. category: cards
 #. dlc: base
@@ -3792,7 +3792,7 @@ msgstr "POLLET GRAN I ENEROS"
 #. dlc: base
 msgctxt "base.door.93a5ec2f-ee7f-4654-a28d-fcf045fa0f97.name"
 msgid "PIT BULL"
-msgstr ""
+msgstr "PIT BULL"
 
 #. category: cards
 #. dlc: base
@@ -3858,7 +3858,7 @@ msgstr "INTEL·LIGENT"
 #. dlc: base
 msgctxt "base.door.b95cafbd-d581-43ff-a08b-39979135b256.name"
 msgid "MATE"
-msgstr ""
+msgstr "MATE"
 
 #. category: cards
 #. dlc: base
@@ -4296,37 +4296,37 @@ msgstr "+6 contra els guerrers."
 #. dlc: base
 msgctxt "base.door.2f0b14f5-4aab-4855-b9c6-3a340349af8a.text"
 msgid "They resist magic. +5 against Wizards."
-msgstr ""
+msgstr "S’resisteixen a la màgia. +5 contra Mags."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.4a0ad1cf-01bf-423a-9328-e983d188032f.text"
 msgid "He’s gross! +5 against Elves."
-msgstr ""
+msgstr "És repugnant! +5 contra Elfs."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.f906cf16-5a1a-422c-b3fa-9ec583e54c4e.text"
 msgid "-2 to Run Away."
-msgstr ""
+msgstr "2 per fugir."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.63df5d66-f885-4e54-94f7-2cf4e1a8b8d0.text"
 msgid "+5 against Dwarves."
-msgstr ""
+msgstr "+5 contra Enans."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.b9d66767-ceee-47bb-a428-691cb557c716.text"
 msgid "-1 to Run Away."
-msgstr ""
+msgstr "1 per fugir."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.cc935bfb-40a1-42c0-9c14-d89f91662971.text"
 msgid "+1 to Run Away."
-msgstr ""
+msgstr "+1 per fugir."
 
 #. category: cards
 #. dlc: base
@@ -4716,61 +4716,61 @@ msgstr "INVOQUEU REGLES OBCURES"
 #. dlc: base
 msgctxt "base.treasure.22f8ccc0-072b-4c86-ab72-0d12bec6fe01.name"
 msgid "KILL THE HIRELING"
-msgstr ""
+msgstr "MATA EL MERCENARI"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.11a0ccea-b9ac-4a91-a00e-a6a227da377c.name"
 msgid "MUTILATE THE BODIES"
-msgstr ""
+msgstr "DEFORMA ELS Cossos"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.b7770f9c-5ec6-40a3-813c-45ecec1758ca.name"
 msgid "POTION OF GENERAL STUDLINESS"
-msgstr ""
+msgstr "POCIÓ DE GENERALITAT ESTUDIOSA"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.9957a953-ba2b-4dd6-b74e-a74a0421c672.name"
 msgid "WHINE AT THE GM"
-msgstr ""
+msgstr "RECLAMA'T AL GM"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.377084fc-4baa-4efa-944b-fd090892c031.name"
 msgid "BAD-ASS BANDANA"
-msgstr ""
+msgstr "BANDANA DE MALALT"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.eb7c59af-c029-4b93-bf65-1cca669e1d1a.name"
 msgid "BOOTS OF BUTT-KICKING"
-msgstr ""
+msgstr "BOTES DE DONAR COPETS AL CULL"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.1c542973-9445-452b-8bb9-c8de9c5e431b.name"
 msgid "BOOTS OF RUNNING REALLY FAST"
-msgstr ""
+msgstr "BOTES PER CÓRRER REALMENT RÀPID"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.a93afb4f-fc2a-489b-9f94-e5ee450af48f.name"
 msgid "BOW WITH RIBBONS"
-msgstr ""
+msgstr "ARC AMB FIORES"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.f08f4fef-42c6-4b3e-b189-cc5dd37d00a8.name"
 msgid "BROAD SWORD"
-msgstr ""
+msgstr "ESPASA ANCHA"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.57f25b88-39fc-448c-b345-bcd6f8cf18d9.name"
 msgid "BUCKLER OF SWASHING"
-msgstr ""
+msgstr "BUCLER DE BRINDIS"
 
 #. category: cards
 #. dlc: base
@@ -4806,7 +4806,7 @@ msgstr "DAGER DE TRAICIÓ"
 #. dlc: base
 msgctxt "base.treasure.572c199d-5ef9-4e96-be7b-1878fc121faf.name"
 msgid "DOPPLEGANGER"
-msgstr ""
+msgstr "DOPPLEGANGER"
 
 #. category: cards
 #. dlc: base
@@ -4896,7 +4896,7 @@ msgstr "POCIÓ D’INVISIBILITAT"
 #. dlc: base
 msgctxt "base.treasure.5f2391a7-e51d-4404-a5ee-f2f9edaa6a2b.name"
 msgid "KNEEPADS OF ALLURE"
-msgstr ""
+msgstr "PROTECTOR DE GENOLLES D’ATRACTIU"
 
 #. category: cards
 #. dlc: base
@@ -5136,43 +5136,43 @@ msgstr "Puja un nivell"
 #. dlc: base
 msgctxt "base.treasure.0e5c6c75-98ab-4bee-b3d8-98018b63a50d.text"
 msgid "Go Up a Level"
-msgstr ""
+msgstr "Puja un nivell"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.53998110-a846-46d9-8e0f-3986f5a3038d.text"
 msgid "Go Up a Level"
-msgstr ""
+msgstr "Puja un nivell"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.22f8ccc0-072b-4c86-ab72-0d12bec6fe01.text"
 msgid "Go Up a Level<br>You can use this card only if a Hireling is in play (no matter who owns them). Discard the Hireling."
-msgstr ""
+msgstr "Puja un nivell<br>Pots utilitzar aquesta carta només si hi ha un Mercenari en joc (sigui qui sigui el seu propietari). Descarta el Mercenari."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.11a0ccea-b9ac-4a91-a00e-a6a227da377c.text"
 msgid "Go Up a Level<br>This card can be played only after combat, but it does not have to be your combat."
-msgstr ""
+msgstr "Puja un nivell<br>Aquesta carta es pot jugar només després d’un combat, però no cal que sigui el teu combat."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.b7770f9c-5ec6-40a3-813c-45ecec1758ca.text"
 msgid "Go Up a Level"
-msgstr ""
+msgstr "Puja un nivell"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.9957a953-ba2b-4dd6-b74e-a74a0421c672.text"
 msgid "Go Up a Level<br>You can’t use this if you are currently the highest-Level player, or tied for highest."
-msgstr ""
+msgstr "Puja un nivell<br>No pots utilitzar aquesta carta si actualment ets el jugador amb el nivell més alt, o empatat en el primer lloc."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.1c542973-9445-452b-8bb9-c8de9c5e431b.text"
 msgid "Gives you +2 to Run Away."
-msgstr ""
+msgstr "T’atorga +2 per fugir."
 
 #. category: cards
 #. dlc: base
@@ -5184,13 +5184,13 @@ msgstr "Utilitza-la durant qualsevol combat. +3 a qualsevol dels dos bàndols. N
 #. dlc: base
 msgctxt "base.treasure.572c199d-5ef9-4e96-be7b-1878fc121faf.text"
 msgid "Summons your exact duplicate, who fights beside you, so you double your combat strength. You may use the Doppleganger only when you are the only player in the combat. Usable once only."
-msgstr ""
+msgstr "Invoca una còpia exacta teu que lluiti al teu costat, de manera que dupliques la teva força de combat. Només pots utilitzar el Doppleganger quan siguis l’únic jugador en el combat. S’utilitza només un cop."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.b493204a-28ba-4ff5-b17f-22bf0e0241b1.text"
 msgid "Use during any combat. +5 to either side. Usable once only."
-msgstr ""
+msgstr "Utilitza-la durant qualsevol combat. +5 a qualsevol dels dos bàndols. Només es pot utilitzar una vegada."
 
 #. category: cards
 #. dlc: base
@@ -5508,7 +5508,7 @@ msgstr "Nivell {0}"
 #. dlc: base
 msgctxt "monster.thumbnail.treasures.single"
 msgid "{0} Treasure"
-msgstr ""
+msgstr "{0} Tresor"
 
 #. category: cards
 #. dlc: unnaturalaxe
@@ -5682,7 +5682,7 @@ msgstr "HIDRANT"
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.56d0c585-a3be-4f9c-83ab-bb48831403bd.name"
 msgid "JABBERWOCK"
-msgstr ""
+msgstr "JABBERWOCK"
 
 #. category: cards
 #. dlc: unnaturalaxe
@@ -5724,37 +5724,37 @@ msgstr "MAIDES DE LA LLUNA"
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.d6a72a05-e576-46b3-a635-5ce0c9d2ce66.name"
 msgid "ORC"
-msgstr ""
+msgstr "ORC"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.7399b5c4-66d1-42e4-9fe4-182cd93c26a4.name"
 msgid "PIÑATA"
-msgstr ""
+msgstr "PIÑATA"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.41e09e30-2b2b-4740-992a-ae46d8b9e950.name"
 msgid "PLAGUE RATS"
-msgstr ""
+msgstr "RATOLINS DE LA PLAGA"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.52bf26e0-274a-4731-96c5-054a3046ec99.name"
 msgid "PSYCHO SQUIRREL"
-msgstr ""
+msgstr "ESQUIRREL PSICÒTIC"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.398c80e7-adf2-48e6-adc4-e618e855810b.name"
 msgid "PTERODACTYL"
-msgstr ""
+msgstr "PTERODÀCTIL"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.c5f292dd-687d-444b-9d20-19722347e7dd.name"
 msgid "SANTA"
-msgstr ""
+msgstr "SANTA"
 
 #. category: cards
 #. dlc: unnaturalaxe
@@ -5766,31 +5766,31 @@ msgstr "SCARY CLOWNS\t"
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.a4ce96e7-32e3-43bd-a6fb-06913e035593.name"
 msgid "SLEEPING"
-msgstr ""
+msgstr "DORMINT"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.bff778f8-3093-4892-8c0d-184fbf989141.name"
 msgid "SNOT ELEMENTAL"
-msgstr ""
+msgstr "ELEMENTAL DEL MOCS"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.6a784535-4673-4b64-a935-7c9587ebee69.name"
 msgid "TEDDY BEAR"
-msgstr ""
+msgstr "OSSET DE TEDDY"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.736418dc-57ee-4268-b865-a922c7700eec.name"
 msgid "TENTACLE DEMON"
-msgstr ""
+msgstr "DEMONI DE TÈNTACULS"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.a9b358e9-f165-4c8e-b4b3-41d7fa9dc517.name"
 msgid "THE MIGHTY GERM"
-msgstr ""
+msgstr "EL PODERÓS GERME"
 
 #. category: cards
 #. dlc: unnaturalaxe
@@ -5844,19 +5844,19 @@ msgstr "MAG"
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.ee09327a-b471-11ed-afa1-0242ac120002.name"
 msgid "ELF"
-msgstr ""
+msgstr "ELF"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.ee09363a-b471-11ed-afa1-0242ac120002.name"
 msgid "HALFLING"
-msgstr ""
+msgstr "HALFLING"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.ee093a54-b471-11ed-afa1-0242ac120002.name"
 msgid "SUPER MUNCHKIN"
-msgstr ""
+msgstr "SUPER MUNCHKIN"
 
 #. category: cards
 #. dlc: unnaturalaxe
@@ -5976,61 +5976,61 @@ msgstr "Juga-la durant qualsevol combat. Aquest monstre no té cap Tresor."
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.a6f163da-dcd9-4794-a595-2709f30e6d9d.text"
 msgid "Play this card at any time during your turn.\\nNow discard any or all of the cards remaining in your hand, and draw the same number, face down, from either deck(s)."
-msgstr ""
+msgstr "Joga aquesta carta en qualsevol moment durant el teu torn.\\nAra descarta qualsevol o totes les cartes que et quedin a la mà, i tira el mateix nombre de cartes, descobertes, d’un o tots els barallats."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.d0393cf7-793f-414b-befa-4de568ffef46.text"
 msgid "You can carry and equip any number of Big items.<br>You can have six cards in your hand."
-msgstr ""
+msgstr "Pots portar i equipar qualsevol nombre d’objectes Grans.<br>Pots tenir sis cartes a la mà."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.f3c0a8a4-a0d4-4753-9d11-980efdae1964.text"
 msgid "Play this card at any time during your turn to look at the next three Door cards in the deck and arrange them in any order that you like.\\nDon’t show them to the other players."
-msgstr ""
+msgstr "Joga aquesta carta en qualsevol moment durant el teu torn per mirar les tres pròximes cartes de Porta del barall i ordenar-les com més t’agradi.\\nNo les ensenyis als altres jugadors."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.13ecd85a-5fa9-46d1-ab51-635f73ad64f1.text"
 msgid "Play during combat. All the monsters here will give you their treasure without fighting. If you choose to fight anyway, roll the die twice <i>after</i> deciding to fight, and add that number of levels to each insulted monster.\\nNot compatible with <b>Enraged</b> or <b>Sleeping</b> -- if either one is played, then Friendly may not be played in the same combat."
-msgstr ""
+msgstr "Juga durant el combat. Tots els monstres d’aquí et donaran el seu tresor sense lluitar. Si tot i així tries lluitar, tira el dau dues vegades <i>després</i> de decidir-te a lluitar, i suma aquest nombre de nivells a cada monstre insultat.\\nNo és compatible amb <b>Furiosos</b> ni amb <b>Dormints</b>: si se’n juga algun d’ells, no es podrà jugar Amigable en el mateix combat."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.6556649d-6af9-45b0-acd1-fd4ec9f7116c.text"
 msgid "Any fire or flame Item does double damage against it."
-msgstr ""
+msgstr "Qualsevol objecte de foc o flames li infligeix el doble de dany."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.32aff1b5-69ea-45bd-bac8-b1162bee6f13.text"
 msgid "If the Fungus becomes Humongous, it gains, not the normal +10 bonus, but +25! Do not truffle with the Humongous Fungus."
-msgstr ""
+msgstr "Si el Fong esdevé Gegantí, guanya no pas el bonus normal de +10, sinó +25! No et ficuis amb el Fong Gegantí."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.00fb3af3-d485-42f0-a04a-956c990f55e4.text"
 msgid "+5 against Elves or Humans."
-msgstr ""
+msgstr "+5 contra elfs o humans."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.a8d0abb8-23d8-489f-b122-664dd4465e9b.text"
 msgid "Your “friends” won’t get within 20 yards while you fight the Giant Skunk. They may not help you, backstab you, or use any cards either for or against you -- except for <b>Wandering Monsters</b> and Monster Enhancers."
-msgstr ""
+msgstr "Els teus «amics» no s’acostaran a menys de 20 iardes mentre lluitis contra l’Esquirol Gigant. Tampoc no podran ajudar-te, apunyalar-te per darrere ni utilitzar cap carta, ni a favor teu ni en contra -- excepte <b>Monstres Errants</b> i Potenciadors de Monstres."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.0286857d-ce4e-402f-8154-51143ab16963.text"
 msgid "+5 against Humans."
-msgstr ""
+msgstr "+5 contra humans."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.dbe53898-4246-457f-89cf-aa22283ad4a6.text"
 msgid "Attacks with multiple heads. It gets +5 if you do not have someone to help you.\\nWill not pursue anyone of Level 2 or below."
-msgstr ""
+msgstr "Ataca amb múltiples caps. Obté +5 si no tens ningú que t’ajudi.\\nNo perseguirà ningú de nivell 2 o inferior."
 
 #. category: cards
 #. dlc: unnaturalaxe
@@ -6402,55 +6402,55 @@ msgstr ".. DE LA DESGRÀCIA!        2\tOLEO-BEBI\t3\tSAC DE ESPINES\t4\tFORQUETA
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.e1ce1e65-ed2d-4566-b51f-19db3d150303.name"
 msgid "BABY OIL\t"
-msgstr ""
+msgstr "OLI DE BÉBÈ"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.795d04bc-a416-4411-ae8c-3f745b35dc42.name"
 msgid "BAG OF CALTROPS\t"
-msgstr ""
+msgstr "BOLS DE CALTROPS"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.7860dddd-011f-4c93-95c1-cba3a470b9d9.name"
 msgid "BARBECUE FORK\t"
-msgstr ""
+msgstr "FORQUETA DE BARBÀCUA"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.5ec9fc79-a625-4821-93ed-09744208c695.name"
 msgid "BLESSED MALLET OF ST. EEEEEEUUUUUUUUW\t"
-msgstr ""
+msgstr "MALLOT BENÈDIGT DE SANT EEEEEEUUUUUUUUW"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.5147254b-85fc-4396-9990-420b1a5b12d3.name"
 msgid "BOOMDAGGER\t"
-msgstr ""
+msgstr "BOOMDAGGER"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.0e26eba7-1a19-4c55-84f1-ed7879d888ea.name"
 msgid "COAT OF ARMS\t"
-msgstr ""
+msgstr "ESCUT HERÀLDIC"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.f7a2703b-a96b-48ef-9ec1-ca6563aa0b05.name"
 msgid "CONTEMPLATE YOUR NAVEL\t"
-msgstr ""
+msgstr "CONTEMPLA EL TEU NOMBIL"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.94c608b5-3be4-46d7-bab0-6a80d77fdbd6.name"
 msgid "CUTE SHOULDER DRAGON\t"
-msgstr ""
+msgstr "DRAIGÓ ADORABLE DE L’ESPATLLA"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.3170e56c-c7c7-43ab-a6db-80fe321f2b2d.name"
 msgid "DRUID FLUID\t"
-msgstr ""
+msgstr "LÍQUID DRUIDIC"
 
 #. category: cards
 #. dlc: unnaturalaxe
@@ -6462,55 +6462,55 @@ msgstr "BARBA FALSA\t2\tFAMILIAR\t3\tPLEGA, GIRAVOL I DEFORMA\t4\tESPASA D’ASP
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.31a4e8f0-3d9c-45b4-b154-d51b041e995d.name"
 msgid "FAMILIAR"
-msgstr ""
+msgstr "FAMILIAR"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.702e5651-3981-4719-a5e3-4f39c79cb3e9.name"
 msgid "FOLD, SPINDLE, AND MUTILATE\t"
-msgstr ""
+msgstr "PLEGA, GIRAVOLTA I MUTILA"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.43cb0752-16ba-46bb-b667-f5acc5aca956.name"
 msgid "FUNNY-LOOKING SWORD\t"
-msgstr ""
+msgstr "ESPASA D’ASPECTE DIVERTIT"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.b9c3691f-b26e-4f13-9790-e294ba69d8df.name"
 msgid "GARAGE SALE\t"
-msgstr ""
+msgstr "VENDA DEL GARATGE"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.434f415f-cd2f-4824-93c7-4869b35263c3.name"
 msgid "HELM OF PERIPHERAL VISION\t"
-msgstr ""
+msgstr "CASCO DE VISIÓ PERIFÈRICA"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.1c0da150-de35-4424-9e9e-dfc73cb274ce.name"
 msgid "ITCHING POWDER\t"
-msgstr ""
+msgstr "POLVO ANTIPRURIGIT"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.49be26be-c312-4d8d-8b5e-7b7d2e4373e0.name"
 msgid "KNIGHT LIGHT\t"
-msgstr ""
+msgstr "LUMINOSITAT DEL CABALER"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.e5e5f07f-e027-4ed8-a70c-efdec2beca86.name"
 msgid "LAWN ROLLER\t"
-msgstr ""
+msgstr "RODADOR DE PRAT"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.d08bc004-b11e-410d-aea9-263b9dac001c.name"
 msgid "LEMMING JUICE\t"
-msgstr ""
+msgstr "SUC DE LEMMINGS"
 
 #. category: cards
 #. dlc: unnaturalaxe
@@ -6522,55 +6522,55 @@ msgstr "PAGA PER LA PIZZA\t2\tPOCIÓ DE COARDÍCIA\t3\tPOCIÓ DE DESCREIXIMENT\t
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.e5d804cc-8f9b-4a3d-851a-94df5c3d672f.name"
 msgid "POTION OF COWARDICE\t"
-msgstr ""
+msgstr "POCIÓ DE COBARDIA"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.50a5b5dc-26ae-4e86-9252-eaa6d6894a29.name"
 msgid "POTION OF DISBELIEF\t"
-msgstr ""
+msgstr "POCIÓ DE DESCREIENTA"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.8b64008b-1a52-4018-bf86-24ec767fc81f.name"
 msgid "POTION OF FLIGHT\t"
-msgstr ""
+msgstr "POCIÓ DE VOL"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.f8532084-dc13-402a-81dc-69f86a6c27b1.name"
 msgid "PROMISE THE GM YOU’LL STOP TELLING HIM ABOUT YOUR CHARACTER"
-msgstr ""
+msgstr "PROMETEU AL GM QUE PARAREU DE PARLAR-LI DEL VOSTRE PERSONATGE"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.921844cc-c1f2-4d96-9a64-bbece37804ee.name"
 msgid "RAINCOAT"
-msgstr ""
+msgstr "ABRIC ANTIPLÚVIA"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.25a2bfdb-3bdc-4505-a2fb-7780fdc9f266.name"
 msgid "SCARY FALSE TEETH"
-msgstr ""
+msgstr "DENTS FALSOS ESPANTOSOS"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.665597dd-fd23-449c-afc7-7cb1fe1e6ca1.name"
 msgid "SIEGE ENGINE\t"
-msgstr ""
+msgstr "MÀQUINA DE SETGE"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.436786b2-a528-46b8-ab69-01f2cc33aaab.name"
 msgid "SKULL HELMET\t"
-msgstr ""
+msgstr "ELM DE CRANI"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.d2f878ca-5ac6-4d35-b935-00a0b8752bc6.name"
 msgid "SLUG THROWER\t"
-msgstr ""
+msgstr "LLANÇAESLIMACS"
 
 #. category: cards
 #. dlc: unnaturalaxe
@@ -6582,175 +6582,175 @@ msgstr "PEDAÇ DE CODA ESPINÓS\t2\tCANVIA ELS FULLLES DEL PERSONATGE\t3\tESPASA
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.0e8d25eb-7c05-4964-bff8-9e85625f9b9e.name"
 msgid "SWITCH CHARACTER SHEETS\t"
-msgstr ""
+msgstr "INTERCANVIEU LES FETXES DE PERSONATGE"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.f622019e-50a7-42ef-b3e7-e798b10680b6.name"
 msgid "SWORD OF SLAYING EVERYTHING EXCEPT SQUID\t"
-msgstr ""
+msgstr "ESPASA PER MATAR TOT MENYS EL CALAMAR"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.9cf473f7-f486-49ff-8432-496c2a705e67.name"
 msgid "TINFOIL HAT\t"
-msgstr ""
+msgstr "BARRETA DE FOLI D’ALUMINI"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.7935b590-2549-4358-8be1-5f90c81c506f.name"
 msgid "TROJAN HORSE\t"
-msgstr ""
+msgstr "CAVALL DE TRIA"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.c4653037-10a0-45c2-8c38-8b9f7a583c20.name"
 msgid "TWEEZERS OF TERROR\t"
-msgstr ""
+msgstr "PINCES DEL TERROR"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.79f77e6c-a83e-4a33-ac29-a017b3cbf6e0.name"
 msgid "UNNATURAL AXE\t"
-msgstr ""
+msgstr "AXA ANORMAL"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.632750c1-710d-4176-8138-eec9bdc3609c.name"
 msgid "UNNECESSARY ROUGHNESS\t"
-msgstr ""
+msgstr "EXCESSIVA BRUTALITAT"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.7866f934-e682-4d2f-a88d-4ac80d800fee.name"
 msgid "VERY HOLY BOOK\t"
-msgstr ""
+msgstr "LIBRE MOLT SANT"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.38d9780d-31c9-4357-926b-0a4f7c7b3e67.name"
 msgid "WASH THE GM’S CAR\t"
-msgstr ""
+msgstr "LLAVA EL COCHE DEL GM"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.7bc99f03-5263-4fbd-b2e0-861b4932101a.name"
 msgid "YOUR SHOE’S UNTIED!"
-msgstr ""
+msgstr "TENS LA SABATA DESLIGADA!"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.c749c809-e7ec-4e86-9d2f-d71c4a7cb5a0.text"
 msgid "Play after you roll the die, for any reason. Turn the die so the number of your choice is on top. That's your roll.\\nUsable once only."
-msgstr ""
+msgstr "JUGA després de llançar el dau, per qualsevol motiu. Gira el dau perquè el número que triïs quedi a dalt. Aquesta és la teva tirada.\\nNomés es pot utilitzar una vegada."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.19507843-7edd-487a-b950-d01da9a55040.text"
 msgid "Cancels any Curse. Play at any time. Usable once only."
-msgstr ""
+msgstr "ANUL·LA qualsevol Maleïment. Es pot jugar en qualsevol moment. Només es pot utilitzar una vegada."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.8c1c4136-b842-40a8-ba9c-e3488cf0fc95.text"
 msgid "This card must be placed with an Item that gives a combat bonus. That Item is now the (whatever) Of Doom, and worth an extra +2 in combat. This card goes with the Item if it is lost, stolen, or discarded."
-msgstr ""
+msgstr "Aquesta carta s’ha de col·locar amb un Objecte que doni un bonus de combat. Aquell Objecte ara és el (el que sigui) del Desastre i val +2 addicionals en combat. Aquesta carta va amb l’Objecte si es perd, és robada o es descarta."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.e1ce1e65-ed2d-4566-b51f-19db3d150303.text"
 msgid "Slip away from any combat. This potion makes Running Away automatically successful for one or two characters, even from a monster that cannot normally be escaped. Usable once only."
-msgstr ""
+msgstr "ESCAPA’T de qualsevol combat. Aquesta poció fa que fugir tingui èxit automàticament per a un o dos personatges, fins i tot d’un monstre del qual normalment no es pot escapar. Només es pot utilitzar una vegada."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.795d04bc-a416-4411-ae8c-3f745b35dc42.text"
 msgid "Sprinkle a few on the floor to discourage pursuit. +1 to Run Away."
-msgstr ""
+msgstr "ESPARSA’n uns quants pel terra per desanimar els perseguidors. +1 per fugir."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.5ec9fc79-a625-4821-93ed-09744208c695.text"
 msgid "The wielder of this mallet has the powers of a Cleric with respect to Undead. They may discard up to three cards in combat, getting a +3 bonus for each."
-msgstr ""
+msgstr "El portador d’aquest martellet té els poders d’un Clérig respecte als No Morts. Pot descartar fins a tres cartes en combat, obtenint un bonus de +3 per cadascuna."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.5147254b-85fc-4396-9990-420b1a5b12d3.text"
 msgid "If stolen, lost to a curse, or sold to buy a level, this throwing dagger returns to the owner at the beginning of his next turn. If traded, looted, or given away, it becomes faithful to the new owner. It is only lost permanently to death or Bad Stuff.\\nThe card returns even if it moves again subsequent to being stolen."
-msgstr ""
+msgstr "Si és robada, es perd per una maledicció o es ven per comprar un nivell, aquest ganivet de llançament torna al seu propietari al començament del seu pròxim torn. Si s’intercanvia, saqueja o regala, passa a ser fidel al nou propietari. Només es perd definitivament per mort o per Coses Doltes.\\nLa carta torna fins i tot si es mou de nou després d’haver estat robada."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.0e26eba7-1a19-4c55-84f1-ed7879d888ea.text"
 msgid "Two strong steam-powered arms give you the ability to equip an extra 2 Hands worth of stuff."
-msgstr ""
+msgstr "Dos forts braços funcionats amb vapor et permeten equipar un extra de 2 Mans en material."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.f7a2703b-a96b-48ef-9ec1-ca6563aa0b05.text"
 msgid "Go Up a Level\\nIf you discard your entire hand (minimum of three cards), go up <i>two</i> levels rather than one!"
-msgstr ""
+msgstr "Puja un Nivell\\nSi descartejes tota la teva mà (un mínim de tres cartes), puja <i>dos</i> nivells en lloc d’un!"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.94c608b5-3be4-46d7-bab0-6a80d77fdbd6.text"
 msgid " +2 bonus for Females"
-msgstr ""
+msgstr "+2 de bonus per a Dones"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.3170e56c-c7c7-43ab-a6db-80fe321f2b2d.text"
 msgid "Play during any combat. +3 to either side. Usable once only."
-msgstr ""
+msgstr "Juga durant qualsevol combat. +3 a qualsevol dels dos bàndols. Només es pot utilitzar una vegada."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.7581863c-a4ec-4d4d-988a-9940f3490dd1.text"
 msgid "Allows the wearer to use any Dwarf-only items. Monsters also react as though the wearer was a Dwarf. Does not give any other Dwarf abilities."
-msgstr ""
+msgstr "Permet al portador utilitzar qualsevol objecte exclusiu per a Enans. Els monstres també reaccionen com si el portador fos un Enà. No confereix cap altra habilitat d’Enà."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.702e5651-3981-4719-a5e3-4f39c79cb3e9.text"
 msgid "Go Up a Level"
-msgstr ""
+msgstr "Puja un Nivell"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.b9c3691f-b26e-4f13-9790-e294ba69d8df.text"
 msgid "Play this card as soon as you get it, or at any later time when it’s your turn. Choose one Item and discard it. Then dig through the discards and take any <i>two</i> Items, <i>each</i> of value equal to or less than the one you discarded."
-msgstr ""
+msgstr "Juga aquesta carta tan bon punt la rebeis, o en qualsevol moment posterior quan et toqui el torn. Escull un Objecte i descarta-lo. Després, remena els descartes i agafa qualsevol <i>dos</i> Objectes, <i>cada</i> d’un valor igual o inferior al de l’objecte que has descartat."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.434f415f-cd2f-4824-93c7-4869b35263c3.text"
 msgid "This helmet also gives complete immunity to thiefly powers. The wearer cannot be backstabbed, nor can anything be stolen from him by a Thief."
-msgstr ""
+msgstr "Aquest casc també confereix immunitat completa als poders dels lladres. El portador no pot rebre atacs per l’esquena, ni cap Lladre li pot robar res."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.1c0da150-de35-4424-9e9e-dfc73cb274ce.text"
 msgid "Play during any combat. The victim must discard any one item of clothing or Armor which <i>you</i> specify. (Weapons and shields are not clothing or armor.) Usable once only."
-msgstr ""
+msgstr "Juga durant qualsevol combat. La víctima ha de descartar qualsevol peça de roba o Armadura que <i>tu</i> especifiquis. (Les armes i els escuts no són roba ni armadures.) Només es pot utilitzar una vegada."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.49be26be-c312-4d8d-8b5e-7b7d2e4373e0.text"
 msgid "This item may be worn over another piece of Headgear, but if something makes you lose your Headgear, the Knight Light goes, too."
-msgstr ""
+msgstr "Aquest objecte es pot portar damunt d’una altra peça de cobertura cap, però si alguna cosa et fa perdre la cobertura cap, el Knight Light també desapareix."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.d08bc004-b11e-410d-aea9-263b9dac001c.text"
 msgid "Use to add zest to salads, fish, or pasta dishes. Or play during any combat to make the victim land on their head. +3 to either side. Usable once only."
-msgstr ""
+msgstr "Utilitza-ho per donar més gust a les amanides, al peix o als plats de pasta. O juga-ho durant qualsevol combat perquè la víctima acabi caient sobre el cap. +3 a qualsevol dels dos costats. Només es pot utilitzar una vegada."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.2b023d6d-d8b6-4543-acb9-5f925bfa75fd.text"
 msgid "Go Up a Level"
-msgstr ""
+msgstr "Puja un nivell"
 
 #. category: cards
 #. dlc: unnaturalaxe
@@ -6822,7 +6822,7 @@ msgstr "El portador és completament immune a les Maleïsses llançades per altr
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.7935b590-2549-4358-8be1-5f90c81c506f.text"
 msgid "Play this card, along with a Monster from your hand, when someone is <i>about</i> to draw Treasure cards after combat. They don’t get any Treasure. Instead, they must fight your monster; all normal combat rules apply, including Treasure for <i>that</i> monster. (Or play this card with no monster just to deprive them of their Treasure.)"
-msgstr ""
+msgstr "Juga aquesta carta, juntament amb un Monstre de la teva mà, quan algú estigui <i>a punt</i> de treure cartes de Tresor després del combat. No rebrà cap Tresor. En lloc d’això, haurà de lluitar contra el teu monstre; s’aplicaran totes les normes normals de combat, inclosos els Tresors per a <i>aquell</i> monstre. (O juga aquesta carta sense cap monstre, simplement per privar-lo del seu Tresor.)"
 
 #. category: cards
 #. dlc: unnaturalaxe
@@ -6978,7 +6978,7 @@ msgstr "Escolliu els objectes que voleu descartar."
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.door.deckoftoomanythings.decks"
 msgid "n/a"
-msgstr ""
+msgstr "n/a"
 
 #. category: messages
 #. dlc: unnaturalaxe
@@ -7056,19 +7056,19 @@ msgstr "Tireu el dau i desfeu-vos d’aquell nombre de cartes de la vostra mà."
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.door.catgirl.discard"
 msgid "Choose cards to discard."
-msgstr ""
+msgstr "Escull quines cartes descartar."
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.door.crawlinghand.bribe"
 msgid "Befriend"
-msgstr ""
+msgstr "Fes-te amic"
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.unnaturalaxe.door.grassygnoll.discard"
 msgid "Choose how many potions to discard to regain levels."
-msgstr ""
+msgstr "Escull quantes pocions vols descartar per recuperar nivells."
 
 #. category: messages
 #. dlc: unnaturalaxe
@@ -7080,37 +7080,37 @@ msgstr "Espera que els jugadors triïn per a Coses Dolentes."
 #. dlc: base
 msgctxt "kin.hydrant.roll"
 msgid "Bad Stuff Roll"
-msgstr ""
+msgstr "Tirada de coses dolentes"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.hydrant.roll.loadedDie"
 msgid "Roll a die and lose that many levels."
-msgstr ""
+msgstr "Tira un dau i perd tants nivells com el resultat del tiratge."
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.door.jabberwock.choose"
 msgid "Choose whether to go back to level 1 or lose all your Items."
-msgstr ""
+msgstr "Eligeix si vols tornar al nivell 1 o perdre tots els teus objectes."
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.door.jabberwock.button.level1"
 msgid "Go back to level 1"
-msgstr ""
+msgstr "Torna al nivell 1"
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.door.jabberwock.button.loseallitems"
 msgid "Lose all Items"
-msgstr ""
+msgstr "Perdeu tots els objectes"
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.unnaturalaxe.door.monsterthegmmadeuphimself.discard"
 msgid "Choose a card to discard."
-msgstr ""
+msgstr "Eligeix una carta per descartar-la."
 
 #. category: messages
 #. dlc: unnaturalaxe
@@ -7182,13 +7182,13 @@ msgstr "Munta-hi"
 #. dlc: unnaturalaxe
 msgctxt "kin.unnaturalaxe.treasure.siege.button.ride.description"
 msgid "(+4 <sprite name=\"Strength\">, -1 to Run Away)"
-msgstr ""
+msgstr "(+4 <sprite name=\"Strength\">, -1 a Escapar-se)"
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.unnaturalaxe.treasure.siege.button.noride"
 msgid "No"
-msgstr ""
+msgstr "No"
 
 #. category: messages
 #. dlc: unnaturalaxe
@@ -7572,7 +7572,7 @@ msgstr "[name] opta per muntar dins la seva Màquina de Setge."
 #. dlc: base
 msgctxt "log.sword.no.squid.flee"
 msgid "[name]'s Sword of Slaying Everything Except Squid forces them to flee from Squidzilla!"
-msgstr ""
+msgstr "L’Espasa de Matar-ho-Tot-Menos-Calmars de [name] els obliga a fugir de Squidzilla!"
 
 #. category: messages
 #. dlc: base
@@ -7716,55 +7716,55 @@ msgstr "Dungeon del General Amabilitat"
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.challenge.generalfriendliness.normal.description"
 msgid "All monsters are Friendly! They'll give you their treasures, but if you offend them by choosing to fight, beware their two dice of bonus strength..."
-msgstr ""
+msgstr "Tots els monstres són Amables! Et donaran els seus tresors, però si els ofenses triant lluitar, vigila els seus dos daus de força addicional..."
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.challenge.generalfriendliness.heroic.description"
 msgid "All monsters are Friendly! They'll give you their treasures, but if you offend them by choosing to fight, beware their two dice of bonus strength... This time, your opponents also start at level 3!"
-msgstr ""
+msgstr "Tots els monstres són Amables! Et donaran els seus tresors, però si els ofenses triant lluitar, vigila els seus dos daus de força addicional... Aquesta vegada, els teus oponents també comencen al nivell 3!"
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.challenge.thievesparadise.name"
 msgid "Thieves' Paradise"
-msgstr ""
+msgstr "El Paradís dels Lladres"
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.challenge.thievesparadise.normal.description"
 msgid "All Curses players draw from the deck go into their hand. Curses that would normally discard a card steal that card instead!"
-msgstr ""
+msgstr "Tots els jugadors Maleïts que treuen cartes del munt les posen a la mà. Les maleïsses que normalment descartarien una carta l’roben en canvi!"
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.challenge.thievesparadise.heroic.description"
 msgid "All Curses players draw from the deck go into their hand. Curses that would normally discard a card steal that card instead! The deck is full of Curses!"
-msgstr ""
+msgstr "Tots els jugadors Maleïts que treuen cartes del munt les posen a la mà. Les maleïsses que normalment descartarien una carta l’roben en canvi! El munt està ple de maleïsses!"
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.challenge.labyrinth.name"
 msgid "Labyrinth"
-msgstr ""
+msgstr "Labrint"
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.challenge.labyrinth.normal.description"
 msgid "The Door and Treasure decks got mixed together! Cards you draw could be anything."
-msgstr ""
+msgstr "Els munts de Porta i Tresor s’han barrejat! Les cartes que treus poden ser qualsevol cosa."
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.challenge.labyrinth.heroic.description"
 msgid "You start the game with 4 Treasure cards but no Door cards. The Door and Treasure decks got mixed together! Cards you draw could be anything. Opponents draw 2 cards when Looting the Room."
-msgstr ""
+msgstr "Comences la partida amb 4 cartes de Tresor, però sense cap carta de Porta. Els munts de Porta i Tresor s’han barrejat! Les cartes que treus poden ser qualsevol cosa. Els oponents treuen 2 cartes quan saquegen l’habitació."
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.challenge.graveyardshift.name"
 msgid "Graveyard Shift"
-msgstr ""
+msgstr "Turn de Cementiri"
 
 #. category: messages
 #. dlc: unnaturalaxe
@@ -7956,7 +7956,7 @@ msgstr "Coses Dolentes de la Piñata"
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.f230a2b1-3b96-40ae-b366-cb39149c0671.name"
 msgid "ELF"
-msgstr ""
+msgstr "ELF"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -7968,7 +7968,7 @@ msgstr "+1 per fugir-te.\\nGanys un nivell per cada monstre que <i>ajudes algú 
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.ab4a6724-79a1-4940-af9c-963b6f2b4f21.name"
 msgid "DWARF"
-msgstr ""
+msgstr "NAN"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -7980,7 +7980,7 @@ msgstr "Pots portar i equipar qualsevol nombre d'objectes Grans.<br>Pots tenir s
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.f3d496af-bbff-4a7d-886c-4ec11fa943a2.name"
 msgid "HALFLING"
-msgstr ""
+msgstr "MITJÀ"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -7992,7 +7992,7 @@ msgstr "Pots vendre un objecte cada torn al doble de preu (la resta d'objectes t
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.63942123-061a-4370-88aa-23eb716d7d7d.name"
 msgid "ORC"
-msgstr ""
+msgstr "ORC"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8004,7 +8004,7 @@ msgstr "Unc Orc que rep una Maleïció sempre pot optar per ignorar-la i perdre 
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.efa230c9-f974-47a2-b104-61587afc3eff.name"
 msgid "GNOME"
-msgstr ""
+msgstr "GNOME"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8016,7 +8016,7 @@ msgstr "En combat <i>sol</i>, pots jugar un monstre de la teva mà com una Il·l
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.25dedfb0-d17c-42e7-b697-fc6bdddd259c.name"
 msgid "WIZARD"
-msgstr ""
+msgstr "MAG"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8028,7 +8028,7 @@ msgstr "<b>Encanteri de Vol:</b> Pots descartar fins a tres cartes després de l
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.70dc0a31-7157-4e98-bc86-6a86635ef4ad.name"
 msgid "CLERIC"
-msgstr ""
+msgstr "CLÈRIC"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8064,7 +8064,7 @@ msgstr "<b>Atac per l’esquena:</b> Pots descartar una carta per atacar per l�
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.6e83fed8-343c-41ff-a90c-8b8ade2d44c4.name"
 msgid "BARD"
-msgstr ""
+msgstr "BARD"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8076,7 +8076,7 @@ msgstr "<b>Encantament:</b> En combat, durant el teu torn, pots descartar una ca
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.50897944-144e-4ddb-8954-23f94efab510.name"
 msgid "SUPER MUNCHKIN"
-msgstr ""
+msgstr "SUPER MUNCHKIN"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8136,7 +8136,7 @@ msgstr "Un cop al cap us fa oblidar la vostra Classe o Classes i Raça o Raçes.
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.41a48c9f-e45a-46bd-bcf8-6370005947bc.name"
 msgid "DWARVEN ALE"
-msgstr ""
+msgstr "CLAVERA ENANA"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8196,7 +8196,7 @@ msgstr "Ja no et permeten Cercar Problemes. Aquesta Maledicció continua fins qu
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.d75aebc2-27e4-4055-a419-1cae692b883c.name"
 msgid "TEQUILA MOCKINGBIRD"
-msgstr ""
+msgstr "OCELL BURLADOR DE TEQUILA"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8340,7 +8340,7 @@ msgstr "S’esculp les seves inicials en tu. Perds la teva Armadura."
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.e96ddad6-842e-4d30-ac77-a6df081a8c34.name"
 msgid "GOTHYANKI"
-msgstr ""
+msgstr "GOTHYANKI"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8376,7 +8376,7 @@ msgstr "Subida de sucre! Has d’oferir ajuda en <i>tot combat</i>, sense accept
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.ea1c9394-bde4-496b-ad66-1ded5e3aeacb.name"
 msgid "LORD YAHOO"
-msgstr ""
+msgstr "SENYOR YAHOO"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8484,7 +8484,7 @@ msgstr "Desfà tots els objectes que et donin més d’un bonus de +2."
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.61c47818-9afd-4752-880a-0746ad6f4bd7.name"
 msgid "DOPPLEGANGSTERS"
-msgstr ""
+msgstr "DOPPLEGANGSTERS"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8646,7 +8646,7 @@ msgstr "Treu-te l’armadura i doblega’t. Has estat malvat . . . Perds l’Arm
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.690a7a45-94d5-4828-83ad-9ef49165d0dc.name"
 msgid "MEDUSA"
-msgstr ""
+msgstr "MEDUSA"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8664,7 +8664,7 @@ msgstr "Quedes convertit en pedra. Estàs mort . . . i els teus béns també es 
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.c92e9412-881e-4814-9e5f-f67b3ffc5f5a.name"
 msgid "KALI"
-msgstr ""
+msgstr "KALI"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8736,61 +8736,61 @@ msgstr ".. DE L’INFERN"
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.38bd0451-071e-447a-b2a0-8a3311a97cb4.text"
 msgid "+5 to Monster\\n\\nAn extra +5 against Clerics!\\nPlay during any combat. If the monster is defeated, draw one extra Treasure."
-msgstr ""
+msgstr "+5 al Monstre\\n\\nUn +5 extra contra els Clerics!\\nJuga durant qualsevol combat. Si el monstre és derrotat, tira un Tresor extra."
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.faf54c76-58fa-42c3-a5ee-106fc349bc27.name"
 msgid "BIG HONKING SWORD OF CHARACTER WHOOPING"
-msgstr ""
+msgstr "GRAN ESPASA RUGIENT DE BASTONADA DE PERSONATGE"
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.faf54c76-58fa-42c3-a5ee-106fc349bc27.text"
 msgid "+10 to Monster\\nPlay during any combat. If the monster is defeated, draw two extra Treasures.\\nNo, you cannot take this if you defeat the monster. Good try."
-msgstr ""
+msgstr "+10 al Monstre\\nJuga durant qualsevol combat. Si el monstre és derrotat, tira dos Tresors extras.\\nNo, no pots agafar-la si derrotes el monstre. Bon intent."
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.3e45ed16-a806-4a87-8409-a13a8e600de7.name"
 msgid "UNDEAD"
-msgstr ""
+msgstr "MORT VIVENT"
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.3e45ed16-a806-4a87-8409-a13a8e600de7.text"
 msgid "+5 to Monster\\n\\nPlay during any combat, on any monster except one that is already Undead. The monster now counts as Undead for all purposes.\\nIf the monster is defeated, draw two extra Treasures."
-msgstr ""
+msgstr "+5 al Monstre\\n\\nJuga durant qualsevol combat, en qualsevol monstre tret d’un que ja sigui Mort Vivent. El monstre ara compta com a Mort Vivent per a tots els propòsits.\\nSi el monstre és derrotat, tira dos Tresors extras."
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.2f7d1ee9-72b0-4c48-b68f-afc0911949e4.name"
 msgid "EXPLODING KNEECAPS"
-msgstr ""
+msgstr "CAPS DE GENOLL EXPLOSIUS"
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.2f7d1ee9-72b0-4c48-b68f-afc0911949e4.text"
 msgid "Lose a level. If you are wearing any Item <i>specifically</i> on the knees (such as the <b>Kneepads of Allure</b>), lose the Item and <i>two</i> levels."
-msgstr ""
+msgstr "Perd un nivell. Si portes qualsevol Objecte <i>específicament</i> als genolls (com ara els <b>Genollers d’Atrecció</b>), perds l’Objecte i <i>dos</i> nivells."
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.b0d8e314-bcce-410b-9607-e631ef9ebebf.name"
 msgid "CHEAT!"
-msgstr ""
+msgstr "ENGANXA!"
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.b0d8e314-bcce-410b-9607-e631ef9ebebf.text"
 msgid "Play this card with an Item card you have in play, or when you play an Item card from your hand. This Item is legal for you to use even if it otherwise would not be. Discard this card when you lose (sell, etc.) the attached Item."
-msgstr ""
+msgstr "Juga aquesta carta amb una carta d’Objecte que tinguis en joc, o quan juguis una carta d’Objecte des de la mà. Aquest Objecte és vàlid per a tu encara que, altrament, no ho fos. Descarta aquesta carta quan perdais (venguis, etc.) l’Objecte connectat."
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.c2782d8b-4e3c-42e0-bfac-83ace43205fc.name"
 msgid "MONSTERS ARE BUSY"
-msgstr ""
+msgstr "Els MONSTRES ESTAN OCUPATS"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -9894,7 +9894,7 @@ msgstr "Calçat Freudià - Fluiditat de Gènere"
 #. dlc: clericalerrors
 msgctxt "kin.set3.duck.view"
 msgid "There are no cards to take from either discard pile."
-msgstr ""
+msgstr "No hi ha cap carta que es pugui agafar de cap dels dos munts de descart."
 
 #. category: messages
 #. dlc: clericalerrors
@@ -9906,7 +9906,7 @@ msgstr "Ànec de Moltes Coses - Agafa de la Pila de Descart"
 #. dlc: clericalerrors
 msgctxt "kin.set3.duck.view.subheader"
 msgid "There are no cards to take from either discard pile."
-msgstr ""
+msgstr "No hi ha cap carta que es pugui agafar de cap dels dos munts de descart."
 
 #. category: messages
 #. dlc: base
@@ -10056,7 +10056,7 @@ msgstr "[card] queda convertit en no mort gràcies a Les coses dolentes del dimo
 #. dlc: base
 msgctxt "log.badstuff.addundead.resolve"
 msgid "[card] is granted +10 in combat by Sandpoint Devil's Bad Stuff!"
-msgstr ""
+msgstr "[card] rep +10 en combat gràcies a les Coses Dolentes del Dimoni de Sandpoint!"
 
 #. category: messages
 #. dlc: base
@@ -10422,7 +10422,7 @@ msgstr "Estàs mort."
 #. dlc: pathfinder
 msgctxt "pathfinder.door.0e92cebd-768b-4da8-bb56-f1962c5b6e0b.name"
 msgid "SINSPAWN"
-msgstr ""
+msgstr "SINSPAWN"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10440,7 +10440,7 @@ msgstr "Perd l’Objecte que valgui més Peces d’Or. (En cas d’empat, n’el
 #. dlc: pathfinder
 msgctxt "pathfinder.door.10f180f5-ecd5-4889-9600-e63b11b8864d.name"
 msgid "TENGU"
-msgstr ""
+msgstr "TENGU"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10518,7 +10518,7 @@ msgstr "Descarta totes les cartes de Tresor que tinguis a la mà."
 #. dlc: pathfinder
 msgctxt "pathfinder.door.257e4e22-182e-482a-a617-1bc2e0666516.name"
 msgid "LINNORM"
-msgstr ""
+msgstr "LINNORM"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10536,7 +10536,7 @@ msgstr "Eeeuw, llengua de granota. Perds un nivell."
 #. dlc: pathfinder
 msgctxt "pathfinder.door.35502536-8c3c-42c9-a38c-de604065a938.name"
 msgid "MOBOGO"
-msgstr ""
+msgstr "MOBOGO"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10632,7 +10632,7 @@ msgstr "Està <i>extremadament</i> carregat. +1 per Escapar."
 #. dlc: pathfinder
 msgctxt "pathfinder.door.3e2d9ac6-3188-43fc-913a-37b450c47101.name"
 msgid "FIREGUT"
-msgstr ""
+msgstr "FIREGUT"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10650,7 +10650,7 @@ msgstr "T’agulla. Estàs mort."
 #. dlc: pathfinder
 msgctxt "pathfinder.door.3eefae8a-d140-49f6-b308-8a29a1ea65cb.name"
 msgid "BEEHEMOTH"
-msgstr ""
+msgstr "BEEHEMOTH"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10740,7 +10740,7 @@ msgstr "Perd tres nivells. Els personatges per sobre del Nivell 4 perden un nive
 #. dlc: pathfinder
 msgctxt "pathfinder.door.4fd5a27f-ca3e-4a91-9272-1fc8378d4418.name"
 msgid "TREERAZER"
-msgstr ""
+msgstr "TREERAZER"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10788,7 +10788,7 @@ msgstr "Perd el teu accessori per al cap."
 #. dlc: pathfinder
 msgctxt "pathfinder.door.5a365253-10b2-4116-9517-37286127edcc.name"
 msgid "BOGGARD"
-msgstr ""
+msgstr "BOGGARD"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10806,7 +10806,7 @@ msgstr "Perd un objecte."
 #. dlc: pathfinder
 msgctxt "pathfinder.door.5c888f09-5616-4fd2-9fcc-1240c6c16e53.name"
 msgid "GOBLIN"
-msgstr ""
+msgstr "GOBLIN"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10818,7 +10818,7 @@ msgstr "Absolutament cap poder o habilitat especial, tret de ser un goblin."
 #. dlc: pathfinder
 msgctxt "pathfinder.door.5fbf7eff-5ac1-40cc-95bd-c163106deadf.name"
 msgid "CHELISH"
-msgstr ""
+msgstr "CHELISH"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10854,7 +10854,7 @@ msgstr "Fins que no mates amb èxit un monstre o moris, tots els monstres tenen 
 #. dlc: pathfinder
 msgctxt "pathfinder.door.6593073c-6888-4378-bdbd-204ff1b64719.name"
 msgid "LAMASHTU"
-msgstr ""
+msgstr "LAMASHTU"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10920,7 +10920,7 @@ msgstr "Perd un objecte gran. Si no en tens cap de gran, perd <i>dos</i> objecte
 #. dlc: pathfinder
 msgctxt "pathfinder.door.79d8314b-3272-409f-ae28-89ce88073c10.name"
 msgid "CHARAU-KA"
-msgstr ""
+msgstr "CHARAU-KA"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10938,7 +10938,7 @@ msgstr "Perds dos nivells."
 #. dlc: pathfinder
 msgctxt "pathfinder.door.7a1bfd83-c32c-4348-8ba5-9ca4fea2b402.name"
 msgid "BLOATMAGE"
-msgstr ""
+msgstr "MAG DE LA INFLACIÓ"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11016,61 +11016,61 @@ msgstr "Us saqueja el rebost! Mostreu la vostra mà i desfeu-vos de tots els vos
 #. dlc: pathfinder
 msgctxt "pathfinder.door.8aa02fe3-06b4-4c64-a8a9-3388f4e3e02f.name"
 msgid "COPPER CHEF"
-msgstr ""
+msgstr "COQUET DE COBRE"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.8aa02fe3-06b4-4c64-a8a9-3388f4e3e02f.text"
 msgid "+4 against Alchemists, but -3 against Necromancers."
-msgstr ""
+msgstr "+4 contra els Alquimistes, però -3 contra els Necromants."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.8c436d2f-7f54-4874-b95b-af4de4b8066b.name"
 msgid "BOOT SOUP"
-msgstr ""
+msgstr "SOPA DE BOTES"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.8c436d2f-7f54-4874-b95b-af4de4b8066b.text"
 msgid "LOSE YOUR FOOTGEAR"
-msgstr ""
+msgstr "PERDS EL CALÇAT"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.91598d6f-c8dc-4a57-855e-be441af3e765.name"
 msgid "UNDEAD"
-msgstr ""
+msgstr "MORT-VIVENT"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.91598d6f-c8dc-4a57-855e-be441af3e765.text"
 msgid " +5 to Monster<br>Play during any combat, on any monster except one that is already Undead. The monster now counts as Undead for all purposes.  If the monster is defeated, draw two extra Treasures."
-msgstr ""
+msgstr "+5 al Monstre<br>Juga durant qualsevol combat, sobre qualsevol monstre tret d’un que ja sigui Mort-vivent. El monstre ara compta com a Mort-vivent per a tots els efectes. Si el monstre és derrotat, tira dos Tresors addicionals."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.99bfa3fc-70bd-4cab-ab92-0727b658bdd2.name"
 msgid "PLAGUE-STRICKEN"
-msgstr ""
+msgstr "AFECTAT PER LA PLAGA"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.99bfa3fc-70bd-4cab-ab92-0727b658bdd2.text"
 msgid "-5 to Monster. Play during any combat. If the monster is defeated, draw one <i>fewer</i> Treasure (minimum of 1)."
-msgstr ""
+msgstr "5 al Monstre. Juga durant qualsevol combat. Si el monstre és derrotat, tira un Treball <i>menys</i> (mínim de 1)."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.9c462337-3d54-4786-8bca-d3c997c280ad.badstuff"
 msgid "They attack from above. Lose your Headgear; if you have no Headgear, lose a level."
-msgstr ""
+msgstr "Ataquen des de dalt. Perds el Cobertor de Cap; si no en tens cap, perds un nivell."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.9c462337-3d54-4786-8bca-d3c997c280ad.name"
 msgid "STRIX"
-msgstr ""
+msgstr "ESTRITX"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11130,7 +11130,7 @@ msgstr "Perdeu un nivell. Els exploradors poden descartar la seva Facció en llo
 #. dlc: pathfinder
 msgctxt "pathfinder.door.ac13b2f5-013a-4430-8a0d-21cd7a98f49e.name"
 msgid "SUPER MUNCHKIN"
-msgstr ""
+msgstr "SUPER MUNCHKIN"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11172,7 +11172,7 @@ msgstr "+3 contra qualsevol que estigui jugant a Munchkin en un dispositiu elect
 #. dlc: pathfinder
 msgctxt "pathfinder.door.b308b3e0-964a-40c3-a0cc-b1ddabeb52e4.name"
 msgid "NECROMANCER"
-msgstr ""
+msgstr "NECROMANT"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11226,7 +11226,7 @@ msgstr "Vol jugar al «porta-ho», tant si voleu com si no. Perdeu un objecte qu
 #. dlc: pathfinder
 msgctxt "pathfinder.door.c2428384-d07c-405a-9a4c-ec1854fbb485.name"
 msgid "PUGWAMPI"
-msgstr ""
+msgstr "PUGWAMPI"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11334,7 +11334,7 @@ msgstr "«XOMP.» Perds tres nivells tret que tinguis Armadura; en aquest cas, n
 #. dlc: pathfinder
 msgctxt "pathfinder.door.d30a49fe-d682-4a17-ab0a-5f6b21ad3d19.name"
 msgid "AKATA"
-msgstr ""
+msgstr "AKATA"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11352,7 +11352,7 @@ msgstr "Aplica la Maldicció superior del munt de descart a <i>tots</i>. Qualsev
 #. dlc: pathfinder
 msgctxt "pathfinder.door.d6aee277-dfaf-4654-8b73-4f6ffa52f0c5.name"
 msgid "DIV"
-msgstr ""
+msgstr "DIV"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11376,7 +11376,7 @@ msgstr "Fracassaràs automàticament en el teu pròxim intent de Fugir, encara q
 #. dlc: pathfinder
 msgctxt "pathfinder.door.d9de2263-d9cb-4320-a5e7-088191466050.name"
 msgid "SUMMONER"
-msgstr ""
+msgstr "INVOCAADOR"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11388,7 +11388,7 @@ msgstr "<b>Eidolon:</b> Durant qualsevol combat, pots jugar monstres de la teva 
 #. dlc: pathfinder
 msgctxt "pathfinder.door.e61a59a0-b44e-4bc7-97a1-b54aa00971a7.name"
 msgid "ALCHEMIST"
-msgstr ""
+msgstr "ALQUIMISTA"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11400,7 +11400,7 @@ msgstr "<b>Maestres de les Pocions:</b> Els objectes que juguis en qualsevol com
 #. dlc: pathfinder
 msgctxt "pathfinder.door.e967bb33-1389-40ed-90ff-95163ea6384d.name"
 msgid "ANTHRAKITIS"
-msgstr ""
+msgstr "ANTHRAKITIS"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11430,7 +11430,7 @@ msgstr "Mordiscada d’un mite! Perds el teu Calçat."
 #. dlc: pathfinder
 msgctxt "pathfinder.door.eee83b0c-bfb5-426c-8b6e-340f0d1390ea.name"
 msgid "MITE"
-msgstr ""
+msgstr "MITE"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11448,7 +11448,7 @@ msgstr "Erupció de goblins! Perds l’Armadura perquè et puguis gratar allà o
 #. dlc: pathfinder
 msgctxt "pathfinder.door.f4d4fe39-6805-40b8-8f57-0412aea5c8a5.name"
 msgid "GOBLIN DOG"
-msgstr ""
+msgstr "GOS GÒBOL"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11496,61 +11496,61 @@ msgstr "..AMB MUNTES DE GOBLINS"
 #. dlc: pathfinder
 msgctxt "pathfinder.door.fc476f2f-2973-4dae-8fd2-d36d7b2f122e.text"
 msgid "+10 to Monster. Play during any combat. The monster now counts as a Goblin for all purposes. If the monster is defeated, draw two extra Treasures.<br>(Yes, you may play this on a Goblin!)"
-msgstr ""
+msgstr "+10 al Monstre. Juga durant qualsevol combat. El monstre ara compta com un Goblin per a tots els efectes. Si el monstre és derrotat, agafeu dos Tresors addicionals.<br>(Sí, podeu jugar això contra un Goblin!)"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.fe9047a9-1548-4c66-a694-9e2a6a938440.name"
 msgid "LOSE YOUR FACTION!"
-msgstr ""
+msgstr "PERDEU LA VOSTRA FACCIÓ!"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.fe9047a9-1548-4c66-a694-9e2a6a938440.text"
 msgid "Discard any Faction(s) you have in play."
-msgstr ""
+msgstr "Desfàs qualsevol Facció que tinguis en joc."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.feb7804f-1964-417e-8fed-b4c9169181fc.badstuff"
 msgid "You are dead."
-msgstr ""
+msgstr "Estàs mort."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.feb7804f-1964-417e-8fed-b4c9169181fc.name"
 msgid "DEATHWEB"
-msgstr ""
+msgstr "XARXA DE LA MORT"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.feb7804f-1964-417e-8fed-b4c9169181fc.text"
 msgid "Oh, what tangled webs they weave. -4 against Pathfinders. -1 to Run Away."
-msgstr ""
+msgstr "Uh, quines xarxes tan embolicades teixeixen. -4 contra els Buscadors de Camins. -1 per Escapar."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.0883a660-77ca-45a0-ad14-eeb40f4ea60f.name"
 msgid "FIDDLEBACK VENOM"
-msgstr ""
+msgstr "VENÍFEC DE FIDDLEBACK"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.0883a660-77ca-45a0-ad14-eeb40f4ea60f.text"
 msgid "Use during any combat. +5 to either side. Usable once only."
-msgstr ""
+msgstr "Utilitza-ho durant qualsevol combat. +5 a qualsevol dels dos bàndols. Només es pot utilitzar una vegada."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.0ed02c61-d50e-4a4b-b629-4e380e779828.name"
 msgid "BLAZE A TRAIL"
-msgstr ""
+msgstr "OBRE UN CAMÍ"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.0ed02c61-d50e-4a4b-b629-4e380e779828.text"
 msgid "Go Up a Level"
-msgstr ""
+msgstr "Puja un Nivell"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11688,7 +11688,7 @@ msgstr "Si rebes aquesta carta descoberta, joga-la immediatament. En cas contrar
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.3173c029-c93c-4970-8d23-90871da3c537.name"
 msgid "PESH"
-msgstr ""
+msgstr "PESH"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11790,13 +11790,13 @@ msgstr "Puja un nivell"
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.4e44a1fb-6c9b-467a-9a14-9a512e47c452.name"
 msgid "BLACKAXE"
-msgstr ""
+msgstr "BLACKAXE"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.5329dd37-b8f6-4730-94fe-b9f5fd300d3d.name"
 msgid "HIRELING"
-msgstr ""
+msgstr "SERVITORI"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11808,7 +11808,7 @@ msgstr "Et permet portar i utilitzar un objecte addicional, encara que normalmen
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.5703f7cf-febd-4d8b-871d-e9e847a32c98.name"
 msgid "TRIPELGANGERS"
-msgstr ""
+msgstr "TRIPLES GANGSTERS"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11862,7 +11862,7 @@ msgstr "ESSENCIA DE LA MORT"
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.64808cbb-22c2-4dea-be81-d72c5274c6f3.text"
 msgid "Use during any combat. +3 to the monsters only, and anyone may play Undead from their hand to join the monsters in combat. Usable once only."
-msgstr ""
+msgstr "Utilitza-ho durant qualsevol combat. +3 només als monstres, i qualsevol jugador pot jugar un Mort Vivent de la mà perquè s’uneixi als monstres en el combat. Només es pot utilitzar una vegada."
 
 #. category: cards
 #. dlc: pathfinder
@@ -11874,7 +11874,7 @@ msgstr "BASTÓ DELS MORTS"
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.651fed0b-cfa0-48d6-be25-5e06bf0310bb.text"
 msgid "Pathfinders get an extra +3 during the day, but cannot use the Staff of the Slain at night. <i>Night is between 7pm and 7am at the Steve Jackson Games headquarters (GMT-5).</i>"
-msgstr ""
+msgstr "Els Buscadors de Camins obtenen un +3 extra durant el dia, però no poden utilitzar el Bastó dels Assassinats a la nit. <i>La nit va de les 19:00 a les 7:00 al quarter general de Steve Jackson Games (GMT-5).</i>"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11886,7 +11886,7 @@ msgstr "ELIXIR DE L’ORQUÍDEA SOLAR"
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.6539f189-da23-46d0-a8cb-5d800dadb4f1.text"
 msgid "You are immune to level loss from Curses or Bad Stuff. You <i>may</i> play this card to cancel such an effect, even during combat.<br>Keep the Sun Orchid Elixir in play unless it is taken from you by theft, a Curse, or Bad Stuff, or you sell it for a level.<br>When the Sun Orchid Elixir is discarded for any reason, it's removed from the game."
-msgstr ""
+msgstr "Ets immune a la pèrdua de nivells per Maleïcions o Coses Dolentes. Pots <i>jugar</i> aquesta carta per anul·lar aquest efecte, fins i tot durant un combat.<br>Mantén l’Elixir d’Orquídia Solar en joc tret que t’el prenguin per robatori, una Maleïció o una Cosa Dolenta, o que el vagis a vendre per obtenir un nivell.<br>Quan es descarti l’Elixir d’Orquídia Solar per qualsevol motiu, s’elimina del joc."
 
 #. category: cards
 #. dlc: pathfinder
@@ -11898,7 +11898,7 @@ msgstr "POCIÓ DE CYTILLESH"
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.65e10fa1-076b-4878-a820-00edbd20c207.text"
 msgid "Use during any combat where the main fighter has a helper. The helper forgets he’s fighting and wanders off, leaving the main fighter to fight alone. He may not ask for another helper. Usable once only."
-msgstr ""
+msgstr "Utilitza-ho durant qualsevol combat en què el lluitador principal tingui un ajudant. L’ajudant oblida que està lluitant i se’n va, deixant el lluitador principal tot sol. No pot demanar cap altre ajudant. Només es pot utilitzar una vegada."
 
 #. category: cards
 #. dlc: pathfinder
@@ -11910,7 +11910,7 @@ msgstr "FOLI D’ALUMINI"
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.6a356104-b6ac-4106-ab73-c328fe2f3195.text"
 msgid "You win ties in combat."
-msgstr ""
+msgstr "Guanyes els empats en combat."
 
 #. category: cards
 #. dlc: pathfinder
@@ -12066,7 +12066,7 @@ msgstr "Pot utilitzar-se durant qualsevol combat. +3 per a tots dos bàndols. No
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.9574a551-f406-4a60-b7ad-bf63c58ee8aa.name"
 msgid "BLAZER"
-msgstr ""
+msgstr "BLAZER"
 
 #. category: cards
 #. dlc: pathfinder
@@ -12150,13 +12150,13 @@ msgstr "Utilitza-lo durant qualsevol combat, però només si tens almenys una M�
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.d2c29e2f-8643-45ec-b150-2a2916e046d4.name"
 msgid "OVINRBAANE"
-msgstr ""
+msgstr "OVINRBAANE"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.d922a402-3ee1-424a-8355-ece82a79b267.name"
 msgid "LILY POLLEN"
-msgstr ""
+msgstr "POL·LEN DE LLÍRIA"
 
 #. category: cards
 #. dlc: pathfinder
@@ -12168,7 +12168,7 @@ msgstr "Utilitza-lo durant qualsevol combat contra un monstre No Mort perquè pe
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.da9e8953-e323-4837-b89e-c0754ae2ede3.name"
 msgid "SCEPTER OF AGES"
-msgstr ""
+msgstr "SCEPTRE DE LES ÈPOQUES"
 
 #. category: cards
 #. dlc: pathfinder
@@ -12204,19 +12204,19 @@ msgstr "Puja un nivell. Si es juga amb <b>Clear the Dungeon</b>, puges un total 
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.dcef6912-ccb6-42df-98c4-ec58e902a253.name"
 msgid "SHREDSKIN"
-msgstr ""
+msgstr "PEL ESQUERÇAT"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.dd7f3935-ad65-4dfb-9661-726f63df7a77.name"
 msgid "THORNCROWN OF IOMEDAE"
-msgstr ""
+msgstr "CORONA D’ESPINES D’IOMEDAE"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.debbcafd-9e12-4141-a46d-97d58a494ba8.name"
 msgid "BANEBERRY JUICE"
-msgstr ""
+msgstr "ZUMIT DE BANYERA VERINOSA"
 
 #. category: cards
 #. dlc: pathfinder
@@ -12360,7 +12360,7 @@ msgstr "Escolliu un nombre per modificar-lo en un dau."
 #. dlc: pixelsandpaperpromos
 msgctxt "pixelsandpaperpromos.treasure.f81e0f54-194a-4c7c-8c2e-e7f25aae4d00.name"
 msgid "REDI-FLOW"
-msgstr ""
+msgstr "REFLOW"
 
 #. category: cards
 #. dlc: pixelsandpaperpromos
@@ -12570,7 +12570,7 @@ msgstr "Certes cartes, anomenades potenciadors de monstres, augmenten o disminue
 #. dlc: base
 msgctxt "rules.monsters.5"
 msgid "Fighting Multiple Monsters"
-msgstr ""
+msgstr "Lluita contra Múltiples Monstres"
 
 #. category: rules
 #. dlc: base
@@ -12732,7 +12732,7 @@ msgstr "Algunes cartes són Milloradors d’Objectes. Aquests s’han de jugar s
 #. dlc: base
 msgctxt "rules.variants.1"
 msgid "Variants"
-msgstr ""
+msgstr "Variantes"
 
 #. category: rules
 #. dlc: base
@@ -12762,55 +12762,55 @@ msgstr "Escolliu una Raça i/o Classe inicials?"
 #. dlc: base
 msgctxt "rules.variants.8"
 msgid "\"Gender matters\" cards are removed from the game."
-msgstr ""
+msgstr "Els cartes de «El gènere importa» es retiren del joc."
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.combatoverview.1"
 msgid "Combat Overview"
-msgstr ""
+msgstr "Visió General del Combat"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.combatoverview.2"
 msgid "To fight a monster, compare its combat strength to yours. Combat strength is the total of Level plus all modifiers – positive or negative – given by Items and other cards. If the monster’s combat strength is equal to yours, or greater, you lose the combat and must Run Away. If your combat strength totals more than the monster’s – note that monsters win ties! – you kill it and go up a level (two levels for some big monsters). You’ll also get the number of Treasures shown on its card.<br><br>Sometimes a card will let you get rid of the monster without killing it. This is still “winning,” but you don’t get a level. Unless the ability says otherwise, you don’t get the Treasures, either. If the last monster is removed from a combat, it ends instantly.<br><br>You and the other players may play one-shot Treasures or use Class or Race abilities to help or harm you in your combat. Some Door cards may also be played into a combat, such as monster enhancers.<br><br>If you kill a monster (or monsters!), discard the monster(s) and any other cards played, and claim your rewards."
-msgstr ""
+msgstr "Per lluitar contra un monstre, compara la seva força de combat amb la teva. La força de combat és el total del Nivell més tots els modificadors –positius o negatius– proporcionats pels Objectes i altres cartes. Si la força de combat del monstre és igual a la teva, o superior, perds el combat i has de Fugir. Si la teva força de combat total supera la del monstre –recorda que els monstres guanyen els empats!– l’elimines i puja un nivell (dos nivells en el cas d’alguns monstres grossos). També obtindràs el nombre de Tresors indicat a la seva carta.<br><br>De vegades, una carta et permetrà desfer-te del monstre sense matar-lo. Això continua sent «guanyar», però no obtindràs cap nivell. Llevat que l’habilitat digui el contrari, tampoc no obtindràs els Tresors. Si l’últim monstre és eliminat d’un combat, aquest s’acaba immediatament.<br><br>Tu i els altres jugadors podeu jugar Tresors d’ús únic o utilitzar habilitats de Classe o Raça per ajudar-te o perjudicar-te durant el combat. Algunes cartes de Porta també es poden jugar en un combat, com ara les que reforcen els monstres.<br><br>Si mates un monstre (o més d’un!), descarta’l (o els) i qualsevol altra carta jugada, i reclama les teves recompenses."
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.combatoverview.3"
 msgid "Interfering With Combat"
-msgstr ""
+msgstr "Interferència en el Combat"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.combatoverview.4"
 msgid "You can interfere with others’ combats in several ways, including:<br><br>•Use a one-shot card. You could help another player by using a one-shot to strengthen their side. Of course, you can “accidentally” strengthen the monster with it, instead . . .<br>•Play a monster enhancer. These cards (usually) make a monster stronger . . . and give it more Treasure. You can play these either during your own combats or during someone else’s combat.<br>•Add a monster from your hand to join the combat, either with a Wandering Monster card or by using the special Undead rule.<br>•Backstab a player in combat, if you’re a Thief.<br>•Curse them, if you have a Curse card."
-msgstr ""
+msgstr "Pots interferir en els combats dels altres de diverses maneres, entre elles:<br><br>•Utilitza una carta d’ús únic. Podries ajudar un altre jugador fent servir una carta d’aquest tipus per reforçar el seu bàndol. És clar que també podries «accidentalment» reforçar-hi el monstre . . .<br>•Juga una carta de reforç de monstres. Aquestes cartes (normalment) fan més fort un monstre . . . i li donen més Tresors. Pots jugar-les tant durant els teus propis combats com durant els d’algú altre.<br>•Afegeix un monstre de la teva mà al combat, ja sigui amb una carta de Monstre Errant o utilitzant la regla especial dels No Morts.<br>•Ataca per l’esquena un jugador que estigui en combat, si ets un Lladre.<br>•Maleïx-los, si tens una carta de Maleïment."
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.curses.1"
 msgid "Curses"
-msgstr ""
+msgstr "Maleïments"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.curses.2"
 msgid "If drawn face-up during the Kick Open The Door phase, Curse cards apply to the person who drew them. If acquired some other way, such as by Looting The Room, Curse cards go into your hand and may be played on any player at any time during your turn or whenever you have a jump-in window.<br><br>Usually, a Curse affects its victim immediately (if it can) and is then discarded. However, some Curses give a penalty later in the game or have a continuing effect. These Curses stay in play until you get rid of the Curse or the penalty takes effect. <br><br>Note: If someone plays a “your next combat” Curse on you while you are in combat, it counts in that combat! The same is true for a “your next turn” Curse played during your turn. "
-msgstr ""
+msgstr "Si es barallen descobertes durant la fase d’Obertura Forçada de la Porta, les cartes de Maleïment s’apliquen a qui les ha tret. Si s’aconsegueixen per qualsevol altre mitjà, com ara saquejant l’habitació, passen a la teva mà i es poden jugar contra qualsevol jugador en qualsevol moment durant el teu torn o sempre que disposis d’una finestra d’intervenció.<br><br>Normalment, un Maleïment afecta immediatament la seva víctima (si pot fer-ho) i després es descarta. Tanmateix, alguns Maleïments imposen una penalització més endavant o tenen un efecte continuu. Aquests Maleïments romanen en joc fins que t’hi desfas o la penalització entra en vigor. <br><br>Nota: si algú et juga un Maleïment de «el teu pròxim combat» mentre estàs en ple combat, s’aplica a aquell combat! El mateix passa amb un Maleïment de «el teu pròxim torn» jugat durant el teu torn."
 
 #. category: rules
 #. dlc: pathfinder
 msgctxt "rules.monsters.pathfinder.8"
 msgid "Goblins"
-msgstr ""
+msgstr "Gòbols"
 
 #. category: rules
 #. dlc: pathfinder
 msgctxt "rules.monsters.pathfinder.9"
 msgid "Likewise, some monsters in Pathfinder are tagged Goblin. You may play any Goblin from your hand into combat to help any other Goblin, without using a Wandering Monster card. If you have a card that can be used to turn a monster into a Goblin, you may play it with a non-Goblin monster to use this rule. One monster, the Hemogoblin, is both Undead and a Goblin! Yes, that means it gets to use both rules . . . hope you haven’t made too many enemies!"
-msgstr ""
+msgstr "De la mateixa manera, alguns monstres de Pathfinder tenen l’etiqueta Goblin. Pots jugar qualsevol Goblin de la teva mà en un combat per ajudar qualsevol altre Goblin, sense necessitat d’utilitzar una carta de Monstre Errant. Si tens una carta que et permeti convertir un monstre en Goblin, pots jugar-la amb un monstre que no ho sigui per aplicar aquesta regla. Un monstre concret, l’Hemogoblin, és alhora No Mort i Goblin! Sí, això vol dir que pot utilitzar totes dues regles . . . espero que no t’hagis fet massa enemics!"
 
 #. category: messages
 #. dlc: base
@@ -13050,7 +13050,7 @@ msgstr "Salta Dins"
 #. dlc: base
 msgctxt "kin.combat.begin"
 msgid "Combat"
-msgstr ""
+msgstr "Combat"
 
 #. category: messages
 #. dlc: base
@@ -13176,49 +13176,49 @@ msgstr "Perd [num] objectes o cartes de la teva mà: tu triïs."
 #. dlc: base
 msgctxt "kin.base.door.stonedgolem.avoid"
 msgid "Fight or Wave to the Stoned Golem and walk past."
-msgstr ""
+msgstr "Lluita o fes un gest de salutació al Golem de Pedra i passa de llarg."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.base.door.thief.theft.discard"
 msgid "Choose a card to discard for Theft."
-msgstr ""
+msgstr "Tria una carta per descartar-la a fi de cometre un Robatori."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.base.door.thief.theft.steal"
 msgid "Choose a small Item to steal."
-msgstr ""
+msgstr "Tria un objecte petit per robar-lo."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.base.door.thief.backstab.discard"
 msgid "Choose a card to discard for Backstab."
-msgstr ""
+msgstr "Tria una carta per descartar-la i cometre un Cop Per Dagueres."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.base.door.thief.backstab.player"
 msgid "Choose an opponent."
-msgstr ""
+msgstr "Tria un oponent."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.base.door.tonguedemon.loseitem"
 msgid "Choose an Item to discard because of the Tongue Demon."
-msgstr ""
+msgstr "Tria un objecte per descartar-lo a causa del Dimoni de la Llengua."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.base.door.tonguedemon.loseitem.opponent"
 msgid "Waiting for player to discard a card to Tongue Demon."
-msgstr ""
+msgstr "S’espera que el jugador descarti una carta al Dimoni de la Llengua."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.base.door.wanderingmonster.monster"
 msgid "Choose a monster card to add to combat."
-msgstr ""
+msgstr "Tria una carta de monstre per afegir-la al combat."
 
 #. category: messages
 #. dlc: base
@@ -13230,7 +13230,7 @@ msgstr "Elige fins a [X] cartes per descartar i obtenir +1 de Força."
 #. dlc: base
 msgctxt "kin.base.door.wizard.charm.monster"
 msgid "Choose a monster to charm."
-msgstr ""
+msgstr "Tria un monstre per encantar-lo."
 
 #. category: messages
 #. dlc: base
@@ -14814,13 +14814,13 @@ msgstr "L’oponent està triant si vol enfrontar-se al Rat de la Banda."
 #. dlc: base
 msgctxt "kin.munchkin.header"
 msgid "Munchkin"
-msgstr ""
+msgstr "Munchkin"
 
 #. category: messages
 #. dlc: pathfinder
 msgctxt "kin.pathfinder.header"
 msgid "Pathfinder <sprite name=\"Pathfinder\">"
-msgstr ""
+msgstr "Buscador de Camins <sprite name=\"Pathfinder\">"
 
 #. category: messages
 #. dlc: base
@@ -14868,7 +14868,7 @@ msgstr "S’es juga pel Bonus"
 #. dlc: base
 msgctxt "prompt.eidolon"
 msgid "Eidolon"
-msgstr ""
+msgstr "Eidolon"
 
 #. category: messages
 #. dlc: pathfinder
@@ -15120,7 +15120,7 @@ msgstr "Desbanya la Facció?"
 #. dlc: base
 msgctxt "set.name.munchkin"
 msgid "Munchkin"
-msgstr ""
+msgstr "Munchkin"
 
 #. category: terms
 #. dlc: unnaturalaxe
@@ -15138,7 +15138,7 @@ msgstr "Cercador de Camins"
 #. dlc: clericalerrors
 msgctxt "set.name.clericalerrors"
 msgid "Clerical Errors"
-msgstr ""
+msgstr "Errors Clericals"
 
 #. category: messages
 #. dlc: base
@@ -15276,61 +15276,61 @@ msgstr "L’adversari està preparant un Hex."
 #. dlc: base
 msgctxt "kin.tooltip.1"
 msgid "kin.tooltip.1"
-msgstr ""
+msgstr "kin.tooltip.1"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.tooltip.gender.Male"
 msgid "Male"
-msgstr ""
+msgstr "Masculí"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.tooltip.gender.Female"
 msgid "Female"
-msgstr ""
+msgstr "Femení"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.tooltip.editcharacter"
 msgid "Edit Character"
-msgstr ""
+msgstr "Edita Personatge"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.tooltip.GenderNeutral"
 msgid "<b>Gender Neutral</b><br>Cards that care about gender are removed from the game."
-msgstr ""
+msgstr "<b>Neutre de Gènere</b><br>Les cartes que tenen en compte el gènere es retiren del joc."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.tooltip.FastPlay"
 msgid "<b>Fast Play</b><br>For players wishing to play a faster game.<br>At the start of each players turn they draw a face-down Door card, which they may play or not. When players Loot The Room, they draw from the treasure deck instead of the door deck."
-msgstr ""
+msgstr "<b>Joc Ràpid</b><br>Per als jugadors que vulguin jugar una partida més ràpida.<br>A l'inici del torn de cada jugador, aquest treu una carta Porta tapada, que pot jugar o no. Quan els jugadors saquegen la sala, treuen cartes del muller de tresors en lloc del muller de portes."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.tooltip.sharedvictory"
 msgid "Shared Victory"
-msgstr ""
+msgstr "Victòria Compartida"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.tooltip.playerhud.strength"
 msgid "Strength"
-msgstr ""
+msgstr "Fortalesa"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.tooltip.race.human"
 msgid "<b>Human:</b><br>No Special Abilities"
-msgstr ""
+msgstr "<b>Humà:</b><br>Sense habilitats especials"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.tooltip.race.dwarf"
 msgid "<b>Dwarf:</b><br>You can carry any number of Big Items.<br>You can have six cards in your hand."
-msgstr ""
+msgstr "<b>Nano:</b><br>Pots portar qualsevol nombre d'Objectes Grans.<br>Pots tenir sis cartes a la mà."
 
 #. category: messages
 #. dlc: base
@@ -15420,7 +15420,7 @@ msgstr "Joga un monstre de la teva mà i lluita contra ell."
 #. dlc: base
 msgctxt "kin.tooltip.aimood.neutral"
 msgid "Neutral"
-msgstr ""
+msgstr "Neutral"
 
 #. category: messages
 #. dlc: base
@@ -15534,7 +15534,7 @@ msgstr "Té un Munchkin"
 #. dlc: base
 msgctxt "tooltip.friendslist.unowned"
 msgid "Doesn't Own Munchkin"
-msgstr ""
+msgstr "No posseeix cap Munchkin"
 
 #. category: messages
 #. dlc: base
@@ -15660,19 +15660,19 @@ msgstr "Expansió Clerical Errors"
 #. dlc: base
 msgctxt "kin.tooltip.ability.Backstabbing.StabAMatic"
 msgid "<b>Backstabbing:</b><br>You may discard a card to backstab another player (<b>-3</b> in combat). You may do this only once per victim per combat, but if two players are fighting a monster together, you may backstab each of them."
-msgstr ""
+msgstr "<b>Apunyalament:</b><br>Pots descartar una carta per apunyalar un altre jugador (<b>-3</b> en combat). Només ho pots fer una vegada per víctima i per combat, però si dos jugadors lluiten junts contra un monstre, els pots apunyalar a cadascun d'ells."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.tooltip.ItemEnhancer.attached"
 msgid "Affected by {0}"
-msgstr ""
+msgstr "Afectat per {0}"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.tooltip.gender.Agender"
 msgid "Agender"
-msgstr ""
+msgstr "Sense gènere"
 
 #. category: messages
 #. dlc: base
@@ -15684,7 +15684,7 @@ msgstr "<b>Gnom:</b><br>En combat <i>tot sol</i>, pots jugar un monstre de la te
 #. dlc: pathfinder
 msgctxt "kin.tooltip.expansion.pathfinder"
 msgid "Pathfinder"
-msgstr ""
+msgstr "Buscador de camins"
 
 #. category: messages
 #. dlc: base
@@ -15870,7 +15870,7 @@ msgstr "[name] i [name2] han derrotat els [cardlist]."
 #. dlc: base
 msgctxt "log.lose.combat"
 msgid "[name] has lost their combat and must Run Away."
-msgstr ""
+msgstr "[name] ha perdut el seu combat i s'ha de Fugir."
 
 #. category: messages
 #. dlc: base
@@ -16800,7 +16800,7 @@ msgstr "El vostre Martell de Colpejos a Genolls només pot ser equipat per un Na
 #. dlc: base
 msgctxt "t1.op1.chainsaw"
 msgid "Can't wait to chop some monsters up with this bad boy!"
-msgstr ""
+msgstr "No puc esperar a fer miques uns quants monstres amb aquest colossal!"
 
 #. category: tutorial
 #. dlc: base
@@ -17274,7 +17274,7 @@ msgstr "Les faccions són un nou tipus de carta. Funcionen igual que les cartes 
 #. dlc: base
 msgctxt "ai.avatar.floatingnose"
 msgid "NOSY NED"
-msgstr ""
+msgstr "NED CURIÓS"
 
 #. category: messages
 #. dlc: base
@@ -17286,19 +17286,19 @@ msgstr "ELS GERMANOS WIGHT"
 #. dlc: base
 msgctxt "ai.avatar.plutoniumdragon"
 msgid "DR. DRAGON"
-msgstr ""
+msgstr "DR. DRACÓ"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.bullrog"
 msgid "FRED"
-msgstr ""
+msgstr "FRED"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.pottedplant"
 msgid "PEATY POTTER"
-msgstr ""
+msgstr "PEATY POTTER"
 
 #. category: messages
 #. dlc: base
@@ -17310,67 +17310,67 @@ msgstr "L’OMBRA"
 #. dlc: base
 msgctxt "ai.avatar.fredflametoe"
 msgid "TERRY FLAMETOE"
-msgstr ""
+msgstr "TERRY FLAMETOE"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.largeangrychicken"
 msgid "MR. CHICKEN"
-msgstr ""
+msgstr "SR. POLLET"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.mrbones"
 msgid "BEN BONESLY"
-msgstr ""
+msgstr "BEN BONESLY"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.tonguedemon"
 msgid "LANA LONGTON"
-msgstr ""
+msgstr "LANA LONGTON"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.nettroll"
 msgid "TED TROLLBOOTH"
-msgstr ""
+msgstr "TED TROLLBOOTH"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.carolcatsuit"
 msgid "CAROL CATSUIT"
-msgstr ""
+msgstr "CAROL CATSUIT"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.slimysal"
 msgid "SLIMY SAL"
-msgstr ""
+msgstr "SAL LLISCOS"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.harriethippietin"
 msgid "HARRIET HIPPIETIN"
-msgstr ""
+msgstr "HARRIET HIPPIETIN"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.sallyswording"
 msgid "SALLY BUTTERKNIFE"
-msgstr ""
+msgstr "SALLY BUTTERKNIFE"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.earlyuppiedink"
 msgid "EARL YUPPIEDINK"
-msgstr ""
+msgstr "EARL YUPPIEDINK"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.debbieaxerow"
 msgid "DEBBIE AXEROW"
-msgstr ""
+msgstr "DEBBIE AXEROW"
 
 #. category: messages
 #. dlc: base
@@ -17388,7 +17388,7 @@ msgstr "SAL DE LES VENTES"
 #. dlc: base
 msgctxt "ai.avatar.stonedgolem"
 msgid "ROCKY"
-msgstr ""
+msgstr "ROCKY"
 
 #. category: messages
 #. dlc: base
@@ -17400,7 +17400,7 @@ msgstr "COMTE WANNABEE"
 #. dlc: base
 msgctxt "ai.avatar.pierrearrlington"
 msgid "PIERRE ARRLINGTON"
-msgstr ""
+msgstr "PIERRE ARRLINGTON"
 
 #. category: messages
 #. dlc: base
@@ -17418,7 +17418,7 @@ msgstr "RANDY TROBA-REGLES"
 #. dlc: base
 msgctxt "ai.avatar.ottoorcington"
 msgid "OTTO ORCINGTON"
-msgstr ""
+msgstr "OTTO ORCINGTON"
 
 #. category: messages
 #. dlc: base
@@ -17430,49 +17430,49 @@ msgstr "WELBY CALB"
 #. dlc: base
 msgctxt "ai.avatar.pandolfpocus"
 msgid "PANDOLF POCUS"
-msgstr ""
+msgstr "PANDOLF POCUS"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.maulrat"
 msgid "MAULERY RATSTUFF"
-msgstr ""
+msgstr "MAULERY RATSTUFF"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.breehornshield"
 msgid "BRIE HORNSHIELD"
-msgstr ""
+msgstr "BRIE HORNSHIELD"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.sueshorterly"
 msgid "SUE SHORTERLY"
-msgstr ""
+msgstr "SUE SHORTERLY"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.morwengreenfoot"
 msgid "MORWEN GREENFOOT"
-msgstr ""
+msgstr "MORWEN GREENFOOT"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.brunhildebattleaxe"
 msgid "BRUNHILDE BATTLEAXE"
-msgstr ""
+msgstr "BRUNHILDE BATTLEAXE"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.gromhairyfoot"
 msgid "GROM HAIRYFOOT"
-msgstr ""
+msgstr "GROM HAIRYFOOT"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.cousinling"
 msgid "COUSIN LING"
-msgstr ""
+msgstr "COUSIN LING"
 
 #. category: messages
 #. dlc: base
@@ -17484,7 +17484,7 @@ msgstr "FLUFF, EL \"DRAC\""
 #. dlc: base
 msgctxt "ai.avatar.ungarskullshield"
 msgid "UNGAR SKULLSHIELD"
-msgstr ""
+msgstr "UNGAR SKULLSHIELD"
 
 #. category: messages
 #. dlc: base
@@ -17502,7 +17502,7 @@ msgstr "GNOSTRIX LA VALENT"
 #. dlc: base
 msgctxt "ai.avatar.bunchkin"
 msgid "BUNCHKIN"
-msgstr ""
+msgstr "BUNCHKIN"
 
 #. category: messages
 #. dlc: base
@@ -17514,13 +17514,13 @@ msgstr "GNATALIX, ENANIT DE LA NIT"
 #. dlc: base
 msgctxt "ai.avatar.maulbart"
 msgid "MAUL BART"
-msgstr ""
+msgstr "MAUL BART"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.billybling"
 msgid "BILLY BLING"
-msgstr ""
+msgstr "BILLY BLING"
 
 #. category: messages
 #. dlc: base
@@ -17532,31 +17532,31 @@ msgstr "VALORIE VALENTINA"
 #. dlc: base
 msgctxt "ai.avatar.sallypeter"
 msgid "SALLY PETER"
-msgstr ""
+msgstr "SALLY PETER"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.rheaamanita"
 msgid "RHEA AMANITA"
-msgstr ""
+msgstr "RHEA AMANITA"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.wizbangwondermix"
 msgid "WIZBANG WONDERMIX"
-msgstr ""
+msgstr "WIZBANG WONDERMIX"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.psychopompous"
 msgid "PSYCHO POMPOUS"
-msgstr ""
+msgstr "PSYCHO POMPOUS"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.sersandraslicey"
 msgid "SER SANDRA SLICEY"
-msgstr ""
+msgstr "SER SANDRA SLICEY"
 
 #. category: messages
 #. dlc: base
@@ -17568,19 +17568,19 @@ msgstr "GREG EL PERDUT"
 #. dlc: base
 msgctxt "ai.avatar.achooekek"
 msgid "ACHOOEKEK"
-msgstr ""
+msgstr "ACHOOEKEK"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.serheck"
 msgid "SER HECK"
-msgstr ""
+msgstr "SER HECK"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.perryeidolon"
 msgid "PERRY EIDOLON"
-msgstr ""
+msgstr "PERRY EIDOLON"
 
 #. category: messages
 #. dlc: base
@@ -17592,13 +17592,13 @@ msgstr "SER TROBADE DE CAMINS"
 #. dlc: base
 msgctxt "ai.avatar.boblin"
 msgid "BOBLIN"
-msgstr ""
+msgstr "BOBLIN"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.vid"
 msgid "VID"
-msgstr ""
+msgstr "VID"
 
 #. category: messages
 #. dlc: base
@@ -17622,7 +17622,7 @@ msgstr "QUAN UN JUGADOR ESCAPA AMB ÈXIT, GUANYA UN NÍVEL (NO POT SER EL NÍVEL
 #. dlc: base
 msgctxt "kin.challenge.superduper.name"
 msgid "Super-Duper"
-msgstr ""
+msgstr "Super-Duper"
 
 #. category: messages
 #. dlc: base
@@ -17736,55 +17736,55 @@ msgstr "Confusió Amb La Fitxa De Personatge"
 #. dlc: base
 msgctxt "kin.challenge.charactersheetconfusion.normal.description"
 msgid "At the start of your turn, you randomly become a different Race, Class, or gender."
-msgstr ""
+msgstr "Al començament del teu torn, et converteixes aleatòriament en una Raça, Classe o gènere diferent."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.challenge.charactersheetconfusion.heroic.description"
 msgid "At the start of your turn, you randomly become a different Race, Class, or gender. Your opponents start at Level 3."
-msgstr ""
+msgstr "Al començament del teu torn, et converteixes aleatòriament en una Raça, Classe o gènere diferent. Els teus adversaris comencen al Nivell 3."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.challenge.merchantofmenace.name"
 msgid "Merchant of Menace"
-msgstr ""
+msgstr "Mercader de l’Amenaça"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.challenge.merchantofmenace.normal.description"
 msgid "The AI will never refuse a trade if it’s receiving an Item of equal or greater value. Buying level ups costs 500 Gold Pieces more."
-msgstr ""
+msgstr "L’IA mai no refusarà un intercanvi si rep un Objecte d’un valor igual o superior. Comprar pujades de nivell costa 500 Peces D’Or més."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.challenge.merchantofmenace.heroic.description"
 msgid "The AI will never refuse a trade if it’s receiving an Item of equal or greater value. You cannot sell Items to level up."
-msgstr ""
+msgstr "L’IA mai no refusarà un intercanvi si rep un Objecte d’un valor igual o superior. No pots vendre Objectes per pujar de nivell."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.challenge.loner.name"
 msgid "Loner"
-msgstr ""
+msgstr "Solitari"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.challenge.loner.normal.description"
 msgid "You start with a Rat on a Stick and a Nasty Tasting Sports Drink in play. You cannot Ask For Help from other players this game."
-msgstr ""
+msgstr "Comences amb una Rata En Un Bastó i una Beguda Esportiva De Gust Afagador en joc. No pots Demanar Ajuda als altres jugadors durant aquesta partida."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.challenge.loner.heroic.description"
 msgid "You start with a Rat on a Stick and a Nasty Tasting Sports Drink in play. You cannot Ask For Help from other players this game. Opponents start out as hostile to you."
-msgstr ""
+msgstr "Comences amb una Rata En Un Bastó i una Beguda Esportiva De Gust Afagador en joc. No pots Demanar Ajuda als altres jugadors durant aquesta partida. Els adversaris comencen sent hostils envers tu."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.challenge.doubletrouble.name"
 msgid "Double Trouble"
-msgstr ""
+msgstr "Doble Problema"
 
 #. category: messages
 #. dlc: base
@@ -17916,55 +17916,55 @@ msgstr "Inspiració Bàrdica"
 #. dlc: clericalerrors
 msgctxt "kin.set3.challenge.bardicinspiration.normal.description"
 msgid "You start as a Bard. Your Bardic Luck power triggers when you help another player win a combat."
-msgstr ""
+msgstr "Comences com a Bard. El teu poder Sort Bàrdica s’activa quan ajudes un altre jugador a guanyar un combat, però perds un nivell extra cada vegada que pateixes Coses Dolentes."
 
 #. category: messages
 #. dlc: clericalerrors
 msgctxt "kin.set3.challenge.bardicinspiration.heroic.description"
 msgid "You start as a Bard. Your Bardic Luck power triggers when you help another player win a combat, but you lose an extra level whenever you suffer Bad Stuff."
-msgstr ""
+msgstr "Comences com a Bard. El teu poder Sort Bàrdica s’activa quan ajudes un altre jugador a guanyar un combat, però perds un nivell extra cada vegada que pateixes Coses Dolentes."
 
 #. category: messages
 #. dlc: clericalerrors
 msgctxt "kin.set3.challenge.bardicshuffle.name"
 msgid "Bardic Shuffle"
-msgstr ""
+msgstr "Baralla Bàrdica"
 
 #. category: messages
 #. dlc: clericalerrors
 msgctxt "kin.set3.challenge.bardicshuffle.normal.description"
 msgid "You start as a Gnome Bard with no Door cards. Your Bardic Luck power triggers when you help another player win a combat. The Clerical Errors cards are shuffled into the top half of each deck."
-msgstr ""
+msgstr "Comences com a Gnome Bard sense cap carta de Porta. El teu poder Sort Bàrdica s’activa quan ajudes un altre jugador a guanyar un combat. Les cartes Errors Clericals es barregen a la meitat superior de cada mullada."
 
 #. category: messages
 #. dlc: clericalerrors
 msgctxt "kin.set3.challenge.bardicshuffle.heroic.description"
 msgid "You start as a Gnome Bard with no Door cards. Your Bardic Luck power triggers when you help another player win a combat. The Clerical Errors cards are shuffled into the top half of each deck.  You get -1 to Run Away from Clerical Errors monsters."
-msgstr ""
+msgstr "Comences com a Gnome Bard sense cap carta de Porta. El teu poder Sort Bàrdica s’activa quan ajudes un altre jugador a guanyar un combat. Les cartes Errors Clericals es barregen a la meitat superior de cada mullada. Reps -1 per fugir dels monstres d’Errors Clericals."
 
 #. category: messages
 #. dlc: clericalerrors
 msgctxt "kin.set3.challenge.balanced.name"
 msgid "Perfectly Balanced Encounter Design"
-msgstr ""
+msgstr "Disseny d’Enfrontaments Perfectament Equilibrat"
 
 #. category: messages
 #. dlc: clericalerrors
 msgctxt "kin.set3.challenge.balanced.normal.description"
 msgid "Monsters players encounter when Kicking Open the Door will always be within 8 strength of them (if able)."
-msgstr ""
+msgstr "Els monstres que els jugadors troben en Obrir la Porta a Patades sempre tindran una força màxima de 8 punts més o menys respecte a la seva (si és possible)."
 
 #. category: messages
 #. dlc: clericalerrors
 msgctxt "kin.set3.challenge.balanced.heroic.description"
 msgid "Monsters your opponents encounter when Kicking Open the Door will always be within 8 strength of them (if able). Monsters you encounter will never be less than 4 strength below yours (if able)."
-msgstr ""
+msgstr "Els monstres que els teus adversaris trobin en Obrir la Porta a Patades sempre tindran una força màxima de 8 punts més o menys respecte a la seva (si és possible). Els monstres que tu trobis mai no tindran una força inferior a 4 punts per sota de la teva (si és possible)."
 
 #. category: messages
 #. dlc: clericalerrors
 msgctxt "kin.set3.challenge.clergy.name"
 msgid "Clergy Conundrum"
-msgstr ""
+msgstr "Enigma del Clergat"
 
 #. category: messages
 #. dlc: clericalerrors
@@ -18048,7 +18048,7 @@ msgstr "Cada vegada que guanyis un combat, llança un dau. Si surt un 5 o un 6, 
 #. dlc: pathfinder
 msgctxt "kin.path.challenge.SeatingDerangement.heroic.description"
 msgid "Whenever you win a combat, roll a die. On a 5 or 6, everyone's in-play cards rotate clockwise, as does <i>your</i> entire hand."
-msgstr ""
+msgstr "Cada vegada que guanyis un combat, llança un dau. Si surt un 5 o un 6, totes les cartes en joc giren en sentit horari, igual que <i>tota</i> la teva mà."
 
 #. category: messages
 #. dlc: pathfinder
@@ -18144,7 +18144,7 @@ msgstr "QUAN es juga per primera vegada un Objecte amb un bonus permanent però 
 #. dlc: pathfinder
 msgctxt "kin.path.challenge.PVP.name"
 msgid "PVP"
-msgstr ""
+msgstr "PVP"
 
 #. category: messages
 #. dlc: pathfinder
@@ -18162,7 +18162,7 @@ msgstr "Al final del teu segon torn, i cada tres rondes després, has d’enfron
 #. dlc: pathfinder
 msgctxt "kin.path.challenge.DungeonOfCatchUp.name"
 msgid "Dungeon of Catch-Up"
-msgstr ""
+msgstr "Dungeon de Recuperació"
 
 #. category: messages
 #. dlc: pathfinder
@@ -18336,61 +18336,61 @@ msgstr "Goblin del Botí - Fes-te ric o morint-ho intentant!"
 #. dlc: clericalerrors
 msgctxt "marketing.clericalerrors.12"
 msgid "112 new Munchkin cards to expand your dungeon-delving mischief!"
-msgstr ""
+msgstr "112 cartes noves de Munchkin per ampliar les teves travessures explorant el dungeon!"
 
 #. category: ui
 #. dlc: pixelsandpaperpromos
 msgctxt "marketing.pixelspaper.1"
 msgid "For the [i]Munchkin[/i] who has everything! [i]Pixels & Paper Promos[/i] introduces five exciting new cards that you can use to destroy your enemies and irritate your friends!"
-msgstr ""
+msgstr "Per al [i]Munchkin[/i] que ja ho té tot! [i]Pixels & Paper Promos[/i] presenta cinc cartes noves i emocionants que pots utilitzar per destruir els teus enemics i irritar els teus amics!"
 
 #. category: ui
 #. dlc: pixelsandpaperpromos
 msgctxt "marketing.pixelspaper.2"
 msgid "Includes:"
-msgstr ""
+msgstr "Inclou:"
 
 #. category: ui
 #. dlc: pixelsandpaperpromos
 msgctxt "marketing.pixelspaper.3"
 msgid "Redi-Flow: Get ready for the hurt-gun fight."
-msgstr ""
+msgstr "Redi-Flow: Prepara’t per al combat amb la pistola de ferits."
 
 #. category: ui
 #. dlc: pixelsandpaperpromos
 msgctxt "marketing.pixelspaper.4"
 msgid "Box of Air: It's not empty...it's FULL of air!"
-msgstr ""
+msgstr "Caixa d’Aire: No està buida... està PLENA d’aire!"
 
 #. category: ui
 #. dlc: pixelsandpaperpromos
 msgctxt "marketing.pixelspaper.5"
 msgid "Mecha Dire Wolf: C'mon...it's not that scary!"
-msgstr ""
+msgstr "Llop Dire Mecànic: Va, va... no fa tanta por!"
 
 #. category: ui
 #. dlc: pixelsandpaperpromos
 msgctxt "marketing.pixelspaper.6"
 msgid "Exclusive: There can be only one. (Your mom always said you were special!)"
-msgstr ""
+msgstr "Exclusiu: Només en pot haver-hi un. (La teva mare sempre deia que eres especial!)"
 
 #. category: ui
 #. dlc: pixelsandpaperpromos
 msgctxt "marketing.pixelspaper.7"
 msgid "Steam Code: Just open up the valve..."
-msgstr ""
+msgstr "Codi Steam: Només cal obrir la vàlvula..."
 
 #. category: ui
 #. dlc: pixelsandpaperpromos
 msgctxt "marketing.pixelspaper.8"
 msgid "Kick open the door with five new cards for Munchkin Digital!"
-msgstr ""
+msgstr "Obre la porta d’una puntada amb cinc cartes noves per a Munchkin Digital!"
 
 #. category: ui
 #. dlc: pathfinder
 msgctxt "marketing.pathfinder.1"
 msgid "Bring your Munchkin Digital adventures to the world of Pathfinder!"
-msgstr ""
+msgstr "Porta les teves aventures de Munchkin Digital al món de Pathfinder!"
 
 #. category: ui
 #. dlc: pathfinder
@@ -18421,4 +18421,3 @@ msgstr "Desafiaments i assoliments"
 msgctxt "marketing.pathfinder.6"
 msgid "10 new Challenges, including the new Draft Challenge!<br>18 new Achievements!<br>12 new Avatars!"
 msgstr "10 desafiaments nous, inclòs el nou Desafiament de Draft!<br>18 assoliments nous!<br>12 avatars nous!"
-

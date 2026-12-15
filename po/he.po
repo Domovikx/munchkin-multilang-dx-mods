@@ -714,7 +714,7 @@ msgstr "אתם בטוחים?"
 #. dlc: base
 msgctxt "friends.category.count.label"
 msgid "({0})"
-msgstr ""
+msgstr "({0})"
 
 #. category: ui
 #. dlc: base
@@ -1476,7 +1476,7 @@ msgstr "מחכה לשחקן..."
 #. dlc: base
 msgctxt "playonline.async.description"
 msgid "<size=125%><b>Async</b></size><br>Best for those who want to play a game over multiple days. Players have 3 days to complete a turn in an Async game. If a player exceeds that time, they are removed from the game and replaced by an AI."
-msgstr ""
+msgstr "<size=125%><b>אסינכרוני</b></size><br>הכי מתאים למי שרוצים לשחק במשחק לאורך כמה ימים. לשחקנים יש 3 ימים כדי להשלים תור במשחק אסינכרוני. אם שחקן חורג מהזמן הזה, הוא מוסר מהמשחק ומתחלף ב-AI."
 
 #. category: ui
 #. dlc: base
@@ -1494,7 +1494,7 @@ msgstr "אתה בטוח שאתה רוצה לוותר על המשחק הזה?"
 #. dlc: base
 msgctxt "playonline.cpuplayer.label"
 msgid "AI"
-msgstr ""
+msgstr "AI"
 
 #. category: ui
 #. dlc: base
@@ -2016,31 +2016,31 @@ msgstr "שלח צילום מסך של חלון המשחק"
 #. dlc: base
 msgctxt "settings.gameplay.animationspeed.0"
 msgid "0.75x"
-msgstr ""
+msgstr "0.75x"
 
 #. category: ui
 #. dlc: base
 msgctxt "settings.gameplay.animationspeed.1"
 msgid "1x"
-msgstr ""
+msgstr "1x"
 
 #. category: ui
 #. dlc: base
 msgctxt "settings.gameplay.animationspeed.2"
 msgid "2x"
-msgstr ""
+msgstr "2x"
 
 #. category: ui
 #. dlc: base
 msgctxt "settings.gameplay.animationspeed.3"
 msgid "3x"
-msgstr ""
+msgstr "3x"
 
 #. category: ui
 #. dlc: base
 msgctxt "settings.gameplay.animationspeed.4"
 msgid "4x"
-msgstr ""
+msgstr "4x"
 
 #. category: ui
 #. dlc: base
@@ -2106,7 +2106,7 @@ msgstr "בינוני"
 #. dlc: base
 msgctxt "settings.pc.vsync"
 msgid "VSync"
-msgstr ""
+msgstr "VSync"
 
 #. category: ui
 #. dlc: base
@@ -3444,7 +3444,7 @@ msgstr "DRAGON מ-PLUTONIUM"
 #. dlc: base
 msgctxt "base.door.278b4940-f066-4019-a0e5-4f9a5cc09f0e.name"
 msgid "MR. BONES"
-msgstr ""
+msgstr "מר בונס"
 
 #. category: cards
 #. dlc: base
@@ -3756,7 +3756,7 @@ msgstr "הרפיות"
 #. dlc: base
 msgctxt "base.door.4a0ad1cf-01bf-423a-9328-e983d188032f.name"
 msgid "LEPERCHAUN"
-msgstr ""
+msgstr "LEPERCHAUN"
 
 #. category: cards
 #. dlc: base
@@ -4296,37 +4296,37 @@ msgstr "+6 נגד לוחמים."
 #. dlc: base
 msgctxt "base.door.2f0b14f5-4aab-4855-b9c6-3a340349af8a.text"
 msgid "They resist magic. +5 against Wizards."
-msgstr ""
+msgstr "הם עמידים לקסמים. +5 נגד קוסמים."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.4a0ad1cf-01bf-423a-9328-e983d188032f.text"
 msgid "He’s gross! +5 against Elves."
-msgstr ""
+msgstr "הוא מגעיל! +5 נגד אלפים."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.f906cf16-5a1a-422c-b3fa-9ec583e54c4e.text"
 msgid "-2 to Run Away."
-msgstr ""
+msgstr "2 לברוח."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.63df5d66-f885-4e54-94f7-2cf4e1a8b8d0.text"
 msgid "+5 against Dwarves."
-msgstr ""
+msgstr "+5 נגד גמדים."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.b9d66767-ceee-47bb-a428-691cb557c716.text"
 msgid "-1 to Run Away."
-msgstr ""
+msgstr "1 לברוח."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.cc935bfb-40a1-42c0-9c14-d89f91662971.text"
 msgid "+1 to Run Away."
-msgstr ""
+msgstr "+1 לברוח."
 
 #. category: cards
 #. dlc: base
@@ -4338,19 +4338,19 @@ msgstr "צלייה של עוף טעימה. קבל <i>רמה נוספת</i> אם 
 #. dlc: base
 msgctxt "base.door.93a5ec2f-ee7f-4654-a28d-fcf045fa0f97.text"
 msgid "If you can’t defeat it, you may distract it (automatic escape) by dropping any wand, pole, or staff. (Fetch, Fido!)"
-msgstr ""
+msgstr "אם אינך יכול להביס אותו, אתה יכול להסיח את דעתו (בריחה אוטומטית) באמצעות השלכת כל מקל קסמים, מוט או עץ קסם. (פצ'י, פידו!)"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.25586aec-1ac3-4b4b-9c9a-bead276efac1.text"
 msgid "Cannot be Outrun!"
-msgstr ""
+msgstr "אי אפשר להימלט ממנו!"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.96f29253-b3f9-483f-8028-2e96e2aa519f.text"
 msgid "Yucky slime! +4 against Elves."
-msgstr ""
+msgstr "חלודה מגעילה! +4 נגד אלפים."
 
 #. category: cards
 #. dlc: base
@@ -5136,43 +5136,43 @@ msgstr "עלייה ברמה"
 #. dlc: base
 msgctxt "base.treasure.0e5c6c75-98ab-4bee-b3d8-98018b63a50d.text"
 msgid "Go Up a Level"
-msgstr ""
+msgstr "עלייה ברמה"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.53998110-a846-46d9-8e0f-3986f5a3038d.text"
 msgid "Go Up a Level"
-msgstr ""
+msgstr "עלייה ברמה"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.22f8ccc0-072b-4c86-ab72-0d12bec6fe01.text"
 msgid "Go Up a Level<br>You can use this card only if a Hireling is in play (no matter who owns them). Discard the Hireling."
-msgstr ""
+msgstr "עלייה ברמה<br>אתה יכול להשתמש בכרטיס הזה רק אם יש שכיר במשחק (לא משנה מי הבעלים שלו). השלך את השכיר."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.11a0ccea-b9ac-4a91-a00e-a6a227da377c.text"
 msgid "Go Up a Level<br>This card can be played only after combat, but it does not have to be your combat."
-msgstr ""
+msgstr "עלייה ברמה<br>אפשר לשחק בכרטיס הזה רק אחרי קרב, אבל לא חייב שזה יהיה הקרב שלך."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.b7770f9c-5ec6-40a3-813c-45ecec1758ca.text"
 msgid "Go Up a Level"
-msgstr ""
+msgstr "עלייה ברמה"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.9957a953-ba2b-4dd6-b74e-a74a0421c672.text"
 msgid "Go Up a Level<br>You can’t use this if you are currently the highest-Level player, or tied for highest."
-msgstr ""
+msgstr "עלייה ברמה<br>אי אפשר להשתמש בכרטיס הזה אם אתה כרגע השחקן בעל הרמה הגבוהה ביותר, או תied עם מישהו אחר."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.1c542973-9445-452b-8bb9-c8de9c5e431b.text"
 msgid "Gives you +2 to Run Away."
-msgstr ""
+msgstr "נותן לך +2 לברוח."
 
 #. category: cards
 #. dlc: base
@@ -5184,13 +5184,13 @@ msgstr "שימוש במהלך כל קרב. +3 לשני הצדדים. ניתן ל
 #. dlc: base
 msgctxt "base.treasure.572c199d-5ef9-4e96-be7b-1878fc121faf.text"
 msgid "Summons your exact duplicate, who fights beside you, so you double your combat strength. You may use the Doppleganger only when you are the only player in the combat. Usable once only."
-msgstr ""
+msgstr "מזמן העתק מדויק שלך, שנלחם לצדך, כך שאתה מכפיל את כוח הלחימה שלך. אפשר להשתמש בדופלגנגר רק כאשר אתה השחקן היחיד בקרב. ניתן לשימוש פעם אחת בלבד."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.b493204a-28ba-4ff5-b17f-22bf0e0241b1.text"
 msgid "Use during any combat. +5 to either side. Usable once only."
-msgstr ""
+msgstr "אפשר להשתמש במהלך כל קרב. +5 לשני הצדדים. ניתן לשימוש פעם אחת בלבד."
 
 #. category: cards
 #. dlc: base
@@ -5976,181 +5976,181 @@ msgstr "שיחקו במהלך כל קרב. למפלצת הזאת אין שום �
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.a6f163da-dcd9-4794-a595-2709f30e6d9d.text"
 msgid "Play this card at any time during your turn.\\nNow discard any or all of the cards remaining in your hand, and draw the same number, face down, from either deck(s)."
-msgstr ""
+msgstr "שחק בכרטיס הזה בכל עת במהלך תורך.\\nעכשיו השלך כל או את כל הכרטיסים שנשארו בידך, ומשך מספר שווה של כרטיסים, פנים למטה, מכל אחד מהמזוודות."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.d0393cf7-793f-414b-befa-4de568ffef46.text"
 msgid "You can carry and equip any number of Big items.<br>You can have six cards in your hand."
-msgstr ""
+msgstr "אתה יכול לשאת ולהציב כל מספר של פריטים גדולים.<br>אפשר להיות לך שישה כרטיסים ביד."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.f3c0a8a4-a0d4-4753-9d11-980efdae1964.text"
 msgid "Play this card at any time during your turn to look at the next three Door cards in the deck and arrange them in any order that you like.\\nDon’t show them to the other players."
-msgstr ""
+msgstr "שחק בכרטיס הזה בכל עת במהלך תורך כדי לבחון את שלושת כרטיסי הדלת הבאים במזוודה ולסדר אותם בכל סדר שתרצה.\\nאל תראה אותם לשאר השחקנים."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.13ecd85a-5fa9-46d1-ab51-635f73ad64f1.text"
 msgid "Play during combat. All the monsters here will give you their treasure without fighting. If you choose to fight anyway, roll the die twice <i>after</i> deciding to fight, and add that number of levels to each insulted monster.\\nNot compatible with <b>Enraged</b> or <b>Sleeping</b> -- if either one is played, then Friendly may not be played in the same combat."
-msgstr ""
+msgstr "שחק במהלך קרב. כל המפלצות כאן ייתנו לך את האוצר שלהן בלי להילחם. אם בכל זאת תבחר להילחם, ה掷 את הקובייה פעמיים <i>אחרי</i> שהחלטת להילחם, והוסף מספר זה של רמות לכל מפלצת שנעלבה.\\nלא תואם עם <b>זועם</b> או <b>רדום</b> -- אם אחד מהם נשחק, אי אפשר לשחק את ידידותי באותו קרב."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.6556649d-6af9-45b0-acd1-fd4ec9f7116c.text"
 msgid "Any fire or flame Item does double damage against it."
-msgstr ""
+msgstr "כל פריט אש או להבות גורם לו נזק כפול."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.32aff1b5-69ea-45bd-bac8-b1162bee6f13.text"
 msgid "If the Fungus becomes Humongous, it gains, not the normal +10 bonus, but +25! Do not truffle with the Humongous Fungus."
-msgstr ""
+msgstr "אם הפטריות הופך לענקי, הוא מקבל לא את הבונוס הרגיל של +10, אלא +25! אל תתעסק עם הפטרייה הענקית."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.00fb3af3-d485-42f0-a04a-956c990f55e4.text"
 msgid "+5 against Elves or Humans."
-msgstr ""
+msgstr "+5 נגד אלפים או בני אדם."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.a8d0abb8-23d8-489f-b122-664dd4465e9b.text"
 msgid "Your “friends” won’t get within 20 yards while you fight the Giant Skunk. They may not help you, backstab you, or use any cards either for or against you -- except for <b>Wandering Monsters</b> and Monster Enhancers."
-msgstr ""
+msgstr "ה\"חברים\" שלך לא יבואו בטווח של 20 יארדים בזמן שתילחם בסקונק הענקי. הם גם לא יכולים לעזור לך, לפגוע לך מאחור, או להשתמש בכרטיסים כלשהם למעןך או נגדך -- חוץ מ<b>מפלצות נודדות</b> ומשפרי מפלצות."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.0286857d-ce4e-402f-8154-51143ab16963.text"
 msgid "+5 against Humans."
-msgstr ""
+msgstr "+5 נגד בני אדם."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.dbe53898-4246-457f-89cf-aa22283ad4a6.text"
 msgid "Attacks with multiple heads. It gets +5 if you do not have someone to help you.\\nWill not pursue anyone of Level 2 or below."
-msgstr ""
+msgstr "מתקפה עם כמה ראשים. הוא מקבל +5 אם אין לך מישהו שיעזור לך.\\nלא ירדוף אחרי איש ברמה 2 או פחות."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.56d0c585-a3be-4f9c-83ab-bb48831403bd.text"
 msgid "+3 against Dwarves or Wizards. Yes, that’s +6 against Dwarf Wizards. Will not pursue anyone of Level 4 or below."
-msgstr ""
+msgstr "+3 נגד גמדים או קוסמים. כן, זה אומר +6 נגד גמדיים קוסמים. לא ירדף אחרי איש ברמה 4 או פחות."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.382c19e9-d735-4da0-b4bd-fc11ab56c796.text"
 msgid "+5 against Thieves."
-msgstr ""
+msgstr "+5 נגד גנבים."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.897a0aa1-1b1c-46f5-b170-973d3052d7b9.text"
 msgid "You <i>must</i> get the aid of a character of the opposite sex, to stand with you and protect your virtue, or you cannot defeat the Lust Monster. If there is no such character, too bad; you must flee."
-msgstr ""
+msgstr "אתה <i>חייב</i> לקבל את עזרתו של דמות מהמין השני, שתעמוד לצדך ותגן על הצניעות שלך; אחרת לא תוכל להביס את מפלש התאווה. אם אין דמות כזאת, חבל — עליך לברוח."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.6d230485-142d-430b-ba98-38b544efc504.text"
 msgid "+5 against Wizards or Thieves."
-msgstr ""
+msgstr "+5 נגד קוסמים או גנבים."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.d5f665d8-3c04-483d-ae67-348e6ed36603.text"
 msgid "May be played only on a monster of Level 5 or below, or one that is a <b>Baby</b>.\\nAnother monster appears, of the same kind but 10 levels higher. Mommy is a <i>separate</i> monster, affected by all enhancements to its baby <i>except</i> the <b>Baby</b> card itself. Its Bad Stuff is the same.\\nIf the Mommy is defeated, draw treasure and go up levels as for the Baby, plus one extra Treasure and one extra level."
-msgstr ""
+msgstr "ניתן לשחק רק על מפלצת ברמה 5 או פחות, או על אחת שהיא <b>תינוק</b>.\\nמפיעה מפלצת נוספת מאותו סוג אך ב-10 רמות גבוהה יותר. אמא היא מפלצת <i>נפרדת</i>, המושפעת מכל השדרוגים של תינוקה <i>חוץ</i> מקרט ה-<b>תינוק</b> עצמו. הדברים הרעים שלה זהים.\\nאם אמא מובסת, משכים אוצר ועולים ברמות כמו עבור התינוק, בתוספת אוצר נוסף ורמה נוספת אחת."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.d2ebcfda-0ddf-4957-8a3f-583ff6b420f3.text"
 msgid "+4 against Dwarves, +2 against females, -3 against Wizards, -2 if it’s Saturday."
-msgstr ""
+msgstr "+4 נגד גמדים, +2 נגד נשים, -3 נגד קוסמים, -2 אם זה יום שבת."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.2608cecf-8072-4dc0-9b12-7c8cf4aab48a.text"
 msgid "You must chastise them empty-handed. You get no benefits from weapons in this fight."
-msgstr ""
+msgstr "עליך להעניש אותם בידים ריקות. אין לך שום יתרון מזרועות במאבק הזה."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.d6a72a05-e576-46b3-a635-5ce0c9d2ce66.text"
 msgid "An Orc who is hit with a Curse can always choose to ignore the Curse and lose a level instead -- unless they're already at Level 1.\\nWhen an Orc fighting alone defeats a monster by more than 10, he goes up an extra level."
-msgstr ""
+msgstr "אורק שנפגע מקללה יכול תמיד לבחור להתעלם מהקללה ולהפסיד רמה במקום — אלא אם הוא כבר ברמה 1.\\nכשאורק שנלחם לבדו מביס מפלצת בפער של יותר מ-10, הוא עולה רמה נוספת."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.7399b5c4-66d1-42e4-9fe4-182cd93c26a4.text"
 msgid "If the Piñata is defeated, each party member draws one Treasure face up. It doesn’t matter who participated in the combat."
-msgstr ""
+msgstr "אם הפינייה מובסת, כל חבר בצוות משך אוצר אחד פנים למעלה. לא חשוב מי השתתף בקרב."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.41e09e30-2b2b-4740-992a-ae46d8b9e950.text"
 msgid "Will flee from Orcs rather than attacking, leaving their treasure behind. Anyone else must fight, and is -1 to Run Away."
-msgstr ""
+msgstr "יתברח מאורקים במקום לתקוף, ותשאיר את האוצר שלהם מאחור. כל אדם אחר חייב להילחם, ויש לו -1 לברוח."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.52bf26e0-274a-4731-96c5-054a3046ec99.text"
 msgid "Will not attack females or wearers of the Spiked Codpiece."
-msgstr ""
+msgstr "לא יתקוף נשים או מי שנלבש את החיפוי המושך הקוץ."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.398c80e7-adf2-48e6-adc4-e618e855810b.text"
 msgid "+5 against tender, yummy Halflings."
-msgstr ""
+msgstr "+5 נגד האלפים הקטנים והעדינים והטעימים."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.c5f292dd-687d-444b-9d20-19722347e7dd.text"
 msgid "-5 against Elves. He <i>trusts</i> elves, the fool."
-msgstr ""
+msgstr "5 נגד אלפים. הוא <i>מסתמך</i> על אלפים, איזה טיפש."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.4a563b3d-b814-40f3-8741-20da7183e80e.text"
 msgid "+5 against Halflings."
-msgstr ""
+msgstr "+5 נגד האלפים הקטנים."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.a4ce96e7-32e3-43bd-a6fb-06913e035593.text"
 msgid " -5 to Monster\\nPlay during any combat. If the monster is defeated, draw one <i>fewer</i> Treasure (minimum of 1). Not compatible with <b>Enraged</b> or <b>Friendly</b> – if either one is played, then Sleeping may not be played in the same combat."
-msgstr ""
+msgstr "5 למוניטר\\nניתן לשחק במהלך כל קרב. אם המוניטר מובס, משכים <i>פחות אחד</i> אוצר (מינימום 1). אינו תואם עם <b>זועם</b> או <b>ידידותי</b> – אם משחקים באחד מהם, אי אפשר לשחק בשינה באותו קרב."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.bff778f8-3093-4892-8c0d-184fbf989141.text"
 msgid " +4 against Elves (eeeeuuuuw).\\nIf it combines forces with the <b>Floating Nose</b> (or its <b>Shadow</b>), each one gets a +10 bonus."
-msgstr ""
+msgstr "+4 נגד אלפים (אוווווווו).\\nאם הוא מאחד כוחות עם ה<b>אף הצף</b> (או עם <b>הצל</b>ו), כל אחד מהם מקבל בונוס של +10."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.6a784535-4673-4b64-a935-7c9587ebee69.text"
 msgid "Disgustingly cute. +5 against Orcs."
-msgstr ""
+msgstr "חמוד בצורה מגעילה. +5 נגד אורקים."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.736418dc-57ee-4268-b865-a922c7700eec.text"
 msgid "A creature from Hell. +5 against Clerics.\\nWill not pursue anyone of Level 2 or below."
-msgstr ""
+msgstr "יצור מהגיהינום. +5 נגד כמרים.\\nלא ירדף אחר איש ברמה 2 או פחות."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.a9b358e9-f165-4c8e-b4b3-41d7fa9dc517.text"
 msgid "Halflings can just stomp it, killing it automatically."
-msgstr ""
+msgstr "האלפים הקטנים יכולים פשוט לדאγκ עליו ולהרוג אותו באופן אוטומטי."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.b4fc6d65-458a-458e-a67e-d8d7fdb5c4b1.text"
 msgid "Anything affecting the <b>Floating Nose</b> will work on its Undead shadow, too. But the shadow won’t take bribes."
-msgstr ""
+msgstr "כל דבר המשפיע על ה<b>אף הצף</b> יפעל גם על הצל המת שלו. אבל הצל לא יקבל שוחד."
 
 #. category: cards
 #. dlc: unnaturalaxe
@@ -6402,55 +6402,55 @@ msgstr ".. של האסון!        2\tשמן תינוקות\t3\tשקית קלט�
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.e1ce1e65-ed2d-4566-b51f-19db3d150303.name"
 msgid "BABY OIL\t"
-msgstr ""
+msgstr "שמן תינוקות"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.795d04bc-a416-4411-ae8c-3f745b35dc42.name"
 msgid "BAG OF CALTROPS\t"
-msgstr ""
+msgstr "שקית קלטרופים"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.7860dddd-011f-4c93-95c1-cba3a470b9d9.name"
 msgid "BARBECUE FORK\t"
-msgstr ""
+msgstr "הַפָּתֵעַ לברביקיו"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.5ec9fc79-a625-4821-93ed-09744208c695.name"
 msgid "BLESSED MALLET OF ST. EEEEEEUUUUUUUUW\t"
-msgstr ""
+msgstr "הַמַּטְחָה הַמְבֹרָכַת של סנט אֶה-אֶה-אֶה-אֶה-אֶה-אֶה-אֶה-אֶה"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.5147254b-85fc-4396-9990-420b1a5b12d3.name"
 msgid "BOOMDAGGER\t"
-msgstr ""
+msgstr "פצץ-סכין"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.0e26eba7-1a19-4c55-84f1-ed7879d888ea.name"
 msgid "COAT OF ARMS\t"
-msgstr ""
+msgstr "סמל המשפחה"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.f7a2703b-a96b-48ef-9ec1-ca6563aa0b05.name"
 msgid "CONTEMPLATE YOUR NAVEL\t"
-msgstr ""
+msgstr "התבונן בטבורך"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.94c608b5-3be4-46d7-bab0-6a80d77fdbd6.name"
 msgid "CUTE SHOULDER DRAGON\t"
-msgstr ""
+msgstr "דרקון כתף חמוד"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.3170e56c-c7c7-43ab-a6db-80fe321f2b2d.name"
 msgid "DRUID FLUID\t"
-msgstr ""
+msgstr "נוזל דרואיד"
 
 #. category: cards
 #. dlc: unnaturalaxe
@@ -6462,55 +6462,55 @@ msgstr "זקן מזויף\t2\tחבר קרוב\t3\tקָפְּה, סַבֵּב ו�
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.31a4e8f0-3d9c-45b4-b154-d51b041e995d.name"
 msgid "FAMILIAR"
-msgstr ""
+msgstr "חבר קרוב"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.702e5651-3981-4719-a5e3-4f39c79cb3e9.name"
 msgid "FOLD, SPINDLE, AND MUTILATE\t"
-msgstr ""
+msgstr "קָפְּשׂו, סַבְּבו וְהַרְגִּילו"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.43cb0752-16ba-46bb-b667-f5acc5aca956.name"
 msgid "FUNNY-LOOKING SWORD\t"
-msgstr ""
+msgstr "חרב מוזרה למראה"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.b9c3691f-b26e-4f13-9790-e294ba69d8df.name"
 msgid "GARAGE SALE\t"
-msgstr ""
+msgstr "מכירת מרתף"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.434f415f-cd2f-4824-93c7-4869b35263c3.name"
 msgid "HELM OF PERIPHERAL VISION\t"
-msgstr ""
+msgstr "כיפת ראיית שוליים"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.1c0da150-de35-4424-9e9e-dfc73cb274ce.name"
 msgid "ITCHING POWDER\t"
-msgstr ""
+msgstr "אבקת גירודים"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.49be26be-c312-4d8d-8b5e-7b7d2e4373e0.name"
 msgid "KNIGHT LIGHT\t"
-msgstr ""
+msgstr "אור אבירי"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.e5e5f07f-e027-4ed8-a70c-efdec2beca86.name"
 msgid "LAWN ROLLER\t"
-msgstr ""
+msgstr "גליל דשא"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.d08bc004-b11e-410d-aea9-263b9dac001c.name"
 msgid "LEMMING JUICE\t"
-msgstr ""
+msgstr "מיץ למהינג"
 
 #. category: cards
 #. dlc: unnaturalaxe
@@ -6522,55 +6522,55 @@ msgstr "תַּחְלוּסוּ עַל הַפִּצָה\t2\tמַשְׁקָאַת 
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.e5d804cc-8f9b-4a3d-851a-94df5c3d672f.name"
 msgid "POTION OF COWARDICE\t"
-msgstr ""
+msgstr "משקה פחדנות"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.50a5b5dc-26ae-4e86-9252-eaa6d6894a29.name"
 msgid "POTION OF DISBELIEF\t"
-msgstr ""
+msgstr "משחק חוסר אמון"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.8b64008b-1a52-4018-bf86-24ec767fc81f.name"
 msgid "POTION OF FLIGHT\t"
-msgstr ""
+msgstr "משקה טיסה"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.f8532084-dc13-402a-81dc-69f86a6c27b1.name"
 msgid "PROMISE THE GM YOU’LL STOP TELLING HIM ABOUT YOUR CHARACTER"
-msgstr ""
+msgstr "הבטח למנהל המשחק שתפסיק לספר לו על הדמות שלך"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.921844cc-c1f2-4d96-9a64-bbece37804ee.name"
 msgid "RAINCOAT"
-msgstr ""
+msgstr "מעיל גשם"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.25a2bfdb-3bdc-4505-a2fb-7780fdc9f266.name"
 msgid "SCARY FALSE TEETH"
-msgstr ""
+msgstr "שיניים מזויפות מפחידות"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.665597dd-fd23-449c-afc7-7cb1fe1e6ca1.name"
 msgid "SIEGE ENGINE\t"
-msgstr ""
+msgstr "מכונת מצור"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.436786b2-a528-46b8-ab69-01f2cc33aaab.name"
 msgid "SKULL HELMET\t"
-msgstr ""
+msgstr "קסדת גולגולת"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.d2f878ca-5ac6-4d35-b935-00a0b8752bc6.name"
 msgid "SLUG THROWER\t"
-msgstr ""
+msgstr "מטיל חלזונות"
 
 #. category: cards
 #. dlc: unnaturalaxe
@@ -6582,175 +6582,175 @@ msgstr "חתיכת קודפיס מושקפת\t2\tהחלפו דפי דמויות\
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.0e8d25eb-7c05-4964-bff8-9e85625f9b9e.name"
 msgid "SWITCH CHARACTER SHEETS\t"
-msgstr ""
+msgstr "החלף דפי דמויות"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.f622019e-50a7-42ef-b3e7-e798b10680b6.name"
 msgid "SWORD OF SLAYING EVERYTHING EXCEPT SQUID\t"
-msgstr ""
+msgstr "חרב להרג הכול מלבד צדפות"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.9cf473f7-f486-49ff-8432-496c2a705e67.name"
 msgid "TINFOIL HAT\t"
-msgstr ""
+msgstr "כובע פחית אλουמיניום"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.7935b590-2549-4358-8be1-5f90c81c506f.name"
 msgid "TROJAN HORSE\t"
-msgstr ""
+msgstr "סוס טרויאני"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.c4653037-10a0-45c2-8c38-8b9f7a583c20.name"
 msgid "TWEEZERS OF TERROR\t"
-msgstr ""
+msgstr "מלקחיי אימה"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.79f77e6c-a83e-4a33-ac29-a017b3cbf6e0.name"
 msgid "UNNATURAL AXE\t"
-msgstr ""
+msgstr "גרזן לא טבעי"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.632750c1-710d-4176-8138-eec9bdc3609c.name"
 msgid "UNNECESSARY ROUGHNESS\t"
-msgstr ""
+msgstr "חוסר רכות מיותר"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.7866f934-e682-4d2f-a88d-4ac80d800fee.name"
 msgid "VERY HOLY BOOK\t"
-msgstr ""
+msgstr "ספר קדוש מאוד"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.38d9780d-31c9-4357-926b-0a4f7c7b3e67.name"
 msgid "WASH THE GM’S CAR\t"
-msgstr ""
+msgstr "שטפו את המכונית של ה-GM"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.7bc99f03-5263-4fbd-b2e0-861b4932101a.name"
 msgid "YOUR SHOE’S UNTIED!"
-msgstr ""
+msgstr "הנעל שלך לא קשורה!"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.c749c809-e7ec-4e86-9d2f-d71c4a7cb5a0.text"
 msgid "Play after you roll the die, for any reason. Turn the die so the number of your choice is on top. That's your roll.\\nUsable once only."
-msgstr ""
+msgstr "שיחקו אחרי ששילפתם את הקוביה, מכל סיבה שהיא. סובבו את הקוביה כך שמספר הבחירה שלכם יהיה למעלה. זהו השלכה שלכם.\\nניתן להשתמש פעם אחת בלבד."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.19507843-7edd-487a-b950-d01da9a55040.text"
 msgid "Cancels any Curse. Play at any time. Usable once only."
-msgstr ""
+msgstr "מבטל כל קללה. אפשר לשחק בכל עת. ניתן להשתמש פעם אחת בלבד."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.8c1c4136-b842-40a8-ba9c-e3488cf0fc95.text"
 msgid "This card must be placed with an Item that gives a combat bonus. That Item is now the (whatever) Of Doom, and worth an extra +2 in combat. This card goes with the Item if it is lost, stolen, or discarded."
-msgstr ""
+msgstr "יש להציב כרטיס זה יחד עם פריט שמעניק בונוס לקרב. הפריט הזה הוא עכשיו ה-(מה שזה לא יהיה) של האפלה, ושווה +2 נוספים בקרב. כרטיס זה מצטרף לפריט אם הוא אבוד, נגנב או מושלך."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.e1ce1e65-ed2d-4566-b51f-19db3d150303.text"
 msgid "Slip away from any combat. This potion makes Running Away automatically successful for one or two characters, even from a monster that cannot normally be escaped. Usable once only."
-msgstr ""
+msgstr "עברו בשקט מכל קרב. תכשיר זה מבטיח שהבריחה תצליח באופן אוטומטי עבור דמות אחת או שתיים, אפילו מפני מפלצת שאי אפשר להימלט ממנה בדרך רגילה. ניתן להשתמש פעם אחת בלבד."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.795d04bc-a416-4411-ae8c-3f745b35dc42.text"
 msgid "Sprinkle a few on the floor to discourage pursuit. +1 to Run Away."
-msgstr ""
+msgstr "זרקו כמה על הרצפה כדי להרתיע רודפים. +1 לברח."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.5ec9fc79-a625-4821-93ed-09744208c695.text"
 msgid "The wielder of this mallet has the powers of a Cleric with respect to Undead. They may discard up to three cards in combat, getting a +3 bonus for each."
-msgstr ""
+msgstr "למי שמחזיק בפטיש הזה יש כוחות של כומר ביחס למתים חיים. הוא יכול להשליך עד שלושה כרטיסים בקרב, ולקבל בונוס של +3 על כל אחד מהם."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.5147254b-85fc-4396-9990-420b1a5b12d3.text"
 msgid "If stolen, lost to a curse, or sold to buy a level, this throwing dagger returns to the owner at the beginning of his next turn. If traded, looted, or given away, it becomes faithful to the new owner. It is only lost permanently to death or Bad Stuff.\\nThe card returns even if it moves again subsequent to being stolen."
-msgstr ""
+msgstr "אם נגנב, אבוד בגלל קללה או נמכר כדי לקנות רמה, הפגיון הזורק הזה חוזר לבעלים בתחילת תורו הבא. אם הוא הוחלף, נשדד או ניתן לאחרים, הוא נעשה נאמן לבעלים החדש. הוא אבוד לצמיתות רק בגלל מוות או דברים רעים.\\nהכרטיס חוזר גם אם הוא עובר שוב לאחר שנגנב."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.0e26eba7-1a19-4c55-84f1-ed7879d888ea.text"
 msgid "Two strong steam-powered arms give you the ability to equip an extra 2 Hands worth of stuff."
-msgstr ""
+msgstr "שתי זרועות חזקות המונעות באדי מעניקות לכם אפשרות להצטייד בעוד 2 ידיים של ציוד."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.f7a2703b-a96b-48ef-9ec1-ca6563aa0b05.text"
 msgid "Go Up a Level\\nIf you discard your entire hand (minimum of three cards), go up <i>two</i> levels rather than one!"
-msgstr ""
+msgstr "עלו רמה\\nאם תשליכו את כל היד שלכם (לפחות שלושה כרטיסים), תעלו <i>שתי</i> רמות במקום אחת!"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.94c608b5-3be4-46d7-bab0-6a80d77fdbd6.text"
 msgid " +2 bonus for Females"
-msgstr ""
+msgstr "בונוס של +2 לנשים"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.3170e56c-c7c7-43ab-a6db-80fe321f2b2d.text"
 msgid "Play during any combat. +3 to either side. Usable once only."
-msgstr ""
+msgstr "השתמשו בכרטיס הזה במהלך כל קרב. +3 לשני הצדדים. ניתן להשתמש פעם אחת בלבד."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.7581863c-a4ec-4d4d-988a-9940f3490dd1.text"
 msgid "Allows the wearer to use any Dwarf-only items. Monsters also react as though the wearer was a Dwarf. Does not give any other Dwarf abilities."
-msgstr ""
+msgstr "מאפשר ללובש להשתמש בכל פריטים המיועדים לגמדים בלבד. גם מפלצות מתנהגות כאילו הלובש הוא גמד. אינו מעניק יכולות אחרות של גמדים."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.702e5651-3981-4719-a5e3-4f39c79cb3e9.text"
 msgid "Go Up a Level"
-msgstr ""
+msgstr "עלו רמה"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.b9c3691f-b26e-4f13-9790-e294ba69d8df.text"
 msgid "Play this card as soon as you get it, or at any later time when it’s your turn. Choose one Item and discard it. Then dig through the discards and take any <i>two</i> Items, <i>each</i> of value equal to or less than the one you discarded."
-msgstr ""
+msgstr "השתמשו בכרטיס הזה מיד כשקיבלתם אותו, או בכל זמן מאוחר יותר בתורכם. בחרו פריט אחד והשליכו אותו. לאחר מכן חפשו בין הכרטיסים שהושלכו וקחו כל <i>שני</i> פריטים, <i>כל אחד</i> בשווה השווה לפריט שהשלכתם או נמוך ממנו."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.434f415f-cd2f-4824-93c7-4869b35263c3.text"
 msgid "This helmet also gives complete immunity to thiefly powers. The wearer cannot be backstabbed, nor can anything be stolen from him by a Thief."
-msgstr ""
+msgstr "כובע ראש זה גם מעניק חסינות מלאה לכוחות גנבים. האדם הלבוש בו אינו יכול להיפגע מהתקפת גב, ואף דבר אינו יכול להיגזול ממנו בידי גנב."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.1c0da150-de35-4424-9e9e-dfc73cb274ce.text"
 msgid "Play during any combat. The victim must discard any one item of clothing or Armor which <i>you</i> specify. (Weapons and shields are not clothing or armor.) Usable once only."
-msgstr ""
+msgstr "ניתן לשחק במהלך כל קרב. הקורבן חייב להשליך פריט לבוש או שריון כלשהו שתحدد <i>אתה</i>. (נשקים ומגינים אינם בגדים או שריון.) ניתן לשימוש פעם אחת בלבד."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.49be26be-c312-4d8d-8b5e-7b7d2e4373e0.text"
 msgid "This item may be worn over another piece of Headgear, but if something makes you lose your Headgear, the Knight Light goes, too."
-msgstr ""
+msgstr "ניתן ללבוש פריט זה מעל לחפץ ראש אחר, אך אם משהו גורם לכם לאבד את חפץ הראש שלכם, גם אור האביר ייעלם."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.d08bc004-b11e-410d-aea9-263b9dac001c.text"
 msgid "Use to add zest to salads, fish, or pasta dishes. Or play during any combat to make the victim land on their head. +3 to either side. Usable once only."
-msgstr ""
+msgstr "השתמשו כדי להוסיף טעם לסלטים, לדגים או למנות פסטה. או שימו במהלך כל קרב כדי לגרום לקורבן לנחות על ראשו. +3 לשני הצדדים. ניתן לשימוש פעם אחת בלבד."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.2b023d6d-d8b6-4543-acb9-5f925bfa75fd.text"
 msgid "Go Up a Level"
-msgstr ""
+msgstr "עלו רמה"
 
 #. category: cards
 #. dlc: unnaturalaxe
@@ -7056,19 +7056,19 @@ msgstr "הגר את הקובייה והשלך מספר זה של קלפים מה
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.door.catgirl.discard"
 msgid "Choose cards to discard."
-msgstr ""
+msgstr "בחרו כרטיסים להשלכה."
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.door.crawlinghand.bribe"
 msgid "Befriend"
-msgstr ""
+msgstr "התיידדו"
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.unnaturalaxe.door.grassygnoll.discard"
 msgid "Choose how many potions to discard to regain levels."
-msgstr ""
+msgstr "בחרו כמה תכשירים להשליך כדי להחזיר לעצמכם רמות."
 
 #. category: messages
 #. dlc: unnaturalaxe
@@ -7080,37 +7080,37 @@ msgstr "מחכים שהשחקנים יבחרו עבור דברים רעים."
 #. dlc: base
 msgctxt "kin.hydrant.roll"
 msgid "Bad Stuff Roll"
-msgstr ""
+msgstr "הגרלת דברים רעים"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.hydrant.roll.loadedDie"
 msgid "Roll a die and lose that many levels."
-msgstr ""
+msgstr "הגרילו קובייה ואבדו מספר שווה של רמות."
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.door.jabberwock.choose"
 msgid "Choose whether to go back to level 1 or lose all your Items."
-msgstr ""
+msgstr "בחר אם לחזור לרמה 1 או לאבד את כל הפריטים שלך."
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.door.jabberwock.button.level1"
 msgid "Go back to level 1"
-msgstr ""
+msgstr "חזרו לרמה 1"
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.door.jabberwock.button.loseallitems"
 msgid "Lose all Items"
-msgstr ""
+msgstr "אבדו את כל הפריטים"
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.unnaturalaxe.door.monsterthegmmadeuphimself.discard"
 msgid "Choose a card to discard."
-msgstr ""
+msgstr "בחרו קלף שתרצו להשליך."
 
 #. category: messages
 #. dlc: unnaturalaxe
@@ -7182,7 +7182,7 @@ msgstr "לרכוב"
 #. dlc: unnaturalaxe
 msgctxt "kin.unnaturalaxe.treasure.siege.button.ride.description"
 msgid "(+4 <sprite name=\"Strength\">, -1 to Run Away)"
-msgstr ""
+msgstr "(+4 <sprite name=\"Strength\">, -1 לברוח)"
 
 #. category: messages
 #. dlc: unnaturalaxe
@@ -7662,7 +7662,7 @@ msgstr "בחרו אילו שחקנים להגן מפני הקללה!"
 #. dlc: unnaturalaxe
 msgctxt "store.product.unnaturalaxe.description"
 msgid "\\nMunchkin: Unnatural Axe shuffles up 112 new cards to help you kill monsters and take their stuff.\\nUnleash your inner Orc as a new playable race! Battle the fearsome Monster the GM Made Up Himself with your new Spiked Codpiece ...Of Doom! Test your mettle with 14 new in-game achievements!\\n\\n\\n"
-msgstr ""
+msgstr "\\nמאנצ'קין: גרזן לא טבעי מערבב 112 קלפים חדשים כדי לעזור לכם להרוג מפלצות ולגנוב את החפצים שלהן.\\nשחררו את האורק הפנימי שלכם כגזע חדש שניתן לשחק בו! התמודדו עם המפלצת המפחידה שהמאסטר המציא בעצמו באמצעות השריון הקוצי החדש שלכם... של האבדון! בדקו את העוז שלכם עם 14 הישגים חדשים בתוך המשחק!\\n\\n\\n"
 
 #. category: ui
 #. dlc: unnaturalaxe
@@ -7680,7 +7680,7 @@ msgstr "שחררו את האורק הפנימי שלכם כגזע חדש וני�
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.challenge.pinataparty.normal.description"
 msgid "All monsters give 1 Treasure to each player when defeated (in addition to their usual rewards)."
-msgstr ""
+msgstr "כל המפלצות מעניקות אוצר אחד לכל שחקן כשהן מובסות (בנוסף לפרסים הרגילים שלהן)."
 
 #. category: messages
 #. dlc: unnaturalaxe
@@ -7716,55 +7716,55 @@ msgstr "מבוך של ידידותיות כללית"
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.challenge.generalfriendliness.normal.description"
 msgid "All monsters are Friendly! They'll give you their treasures, but if you offend them by choosing to fight, beware their two dice of bonus strength..."
-msgstr ""
+msgstr "כל המפלצות ידידותיות! הן יתנו לכם את האוצרות שלהן, אבל אם תעליבו אותן באמצעות בחירה להילחם בהן, היזהרו משני הקוביות של כוח הבונוס שלהן..."
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.challenge.generalfriendliness.heroic.description"
 msgid "All monsters are Friendly! They'll give you their treasures, but if you offend them by choosing to fight, beware their two dice of bonus strength... This time, your opponents also start at level 3!"
-msgstr ""
+msgstr "כל המפלצות ידידותיות! הן יתנו לכם את האוצרות שלהן, אבל אם תעליבו אותן באמצעות בחירה להילחם בהן, היזהרו משני הקוביות של כוח הבונוס שלהן... הפעם גם היריבים שלכם מתחילים ברמה 3!"
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.challenge.thievesparadise.name"
 msgid "Thieves' Paradise"
-msgstr ""
+msgstr "גן עדן לגנבים"
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.challenge.thievesparadise.normal.description"
 msgid "All Curses players draw from the deck go into their hand. Curses that would normally discard a card steal that card instead!"
-msgstr ""
+msgstr "כל קללות ששחקנים מושכים מהמחיצה נכנסות ליד שלהם. קללות שבדרך כלל היו מאפשרות להיפטר מקלף גונבות אותו במקום!"
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.challenge.thievesparadise.heroic.description"
 msgid "All Curses players draw from the deck go into their hand. Curses that would normally discard a card steal that card instead! The deck is full of Curses!"
-msgstr ""
+msgstr "כל קללות ששחקנים מושכים מהמחיצה נכנסות ליד שלהם. קללות שבדרך כלל היו מאפשרות להיפטר מקלף גונבות אותו במקום! המחיצה מלאה בקללות!"
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.challenge.labyrinth.name"
 msgid "Labyrinth"
-msgstr ""
+msgstr "מבוך"
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.challenge.labyrinth.normal.description"
 msgid "The Door and Treasure decks got mixed together! Cards you draw could be anything."
-msgstr ""
+msgstr "מחיצות הדלת והאוצר התערבבו יחד! הקלפים שתמשכו יכולים להיות כל דבר."
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.challenge.labyrinth.heroic.description"
 msgid "You start the game with 4 Treasure cards but no Door cards. The Door and Treasure decks got mixed together! Cards you draw could be anything. Opponents draw 2 cards when Looting the Room."
-msgstr ""
+msgstr "אתם מתחילים את המשחק עם 4 קלפי אוצר, אבל בלי קלפי דלת. מחיצות הדלת והאוצר התערבבו יחד! הקלפים שתמשכו יכולים להיות כל דבר. היריבים מושכים 2 קלפים בעת שודדו את החדר."
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.challenge.graveyardshift.name"
 msgid "Graveyard Shift"
-msgstr ""
+msgstr "מחלפת בית העלמין"
 
 #. category: messages
 #. dlc: unnaturalaxe
@@ -7818,19 +7818,19 @@ msgstr "היריב מחליט אילו מפלצות ידידותיות להיל�
 #. dlc: base
 msgctxt "log.set2.badstuff.thing.with.a.name"
 msgid "[name] loses all Items which give a bonus to their Class!"
-msgstr ""
+msgstr "[name] מאבד את כל הפריטים שמעניקים בונוס למחלקה שלו!"
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.door.jabberwock.choose.opponent"
 msgid "[name] is choosing Bad Stuff for Jabberwock."
-msgstr ""
+msgstr "[name] בוחר דברים רעים עבור ג'אברווק."
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.door.findamap.reveal.opponent"
 msgid "[name] is looking at cards with Find a Map."
-msgstr ""
+msgstr "[name] בוחן קלפים באמצעות \"מצא מפה\"."
 
 #. category: messages
 #. dlc: unnaturalaxe
@@ -8022,55 +8022,55 @@ msgstr "Sופר מונצ'קין"
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.25dedfb0-d17c-42e7-b697-fc6bdddd259c.text"
 msgid "<b>Flight Spell:</b> You may discard up to three cards after rolling the die to Run Away; each one gives you a +1 bonus to flee.\\n<b>Charm Spell:</b> You may discard your whole hand (minimum three cards) to charm a single Monster instead of fighting it. Discard the Monster and take its Treasure, but don’t gain levels. If there are other monsters in the combat, fight them normally."
-msgstr ""
+msgstr "<b>קסם מעוף:</b> לאחר השלכת הקובייה, תוכלו להיפטר מכדי שלושה קלפים כדי לברוח; כל אחד מהם מעניק לכם בונוס של +1 לבריחה.\\n<b>קסם כישוף:</b> תוכלו להיפטר מכל היד שלכם (לפחות שלושה קלפים) כדי לכשף מפלצת אחת במקום להילחם בה. הפכו את המפלצת וקחו את האוצר שלה, אך לא תקבלו רמות. אם יש מפלצות אחרות בקרב, נאבקו בהן כרגיל."
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.70dc0a31-7157-4e98-bc86-6a86635ef4ad.name"
 msgid "CLERIC"
-msgstr ""
+msgstr "כוהן"
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.70dc0a31-7157-4e98-bc86-6a86635ef4ad.text"
 msgid "<b>Resurrection:</b> When it is time for you to draw cards face-up, you may instead take some or all from the top of the appropriate <i>discard</i> pile.\\nYou must then discard one card from your hand for each card so drawn.\\n<b>Turning:</b> You may discard up to three cards in combat against an Undead creature. Each discard gives you a +3 bonus."
-msgstr ""
+msgstr "<b>תחיית המתים:</b> כשמגיע הזמן שלכם למשוך קלפים פני מעלה, תוכלו במקום זאת לקחת חלק מהם או את כולם מראש ערמת <i>הפסול</i> המתאימה.\\nלאחר מכן עליכם לפסול קלף אחד מהיד שלכם על כל קלף שמשת. \\n<b>הפיכה:</b> במהלך קרב נגד יצור לא־מת, תוכלו לפסול עד שלושה קלפים. כל קלף מעניק לכם בונוס של +3."
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.c1a8fb40-3b07-45f6-8a52-101271bb4e15.name"
 msgid "WARRIOR"
-msgstr ""
+msgstr "לוחם"
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.c1a8fb40-3b07-45f6-8a52-101271bb4e15.text"
 msgid "<b>Berserking:</b> You may discard up to three cards in combat; each one gives you a +1 bonus.\\nYou win ties in combat."
-msgstr ""
+msgstr "<b>השתגעות:</b> במהלך קרב תוכלו לפסול עד שלושה קלפים; כל אחד מהם מעניק לכם בונוס של +1.\\nבשוויון בקרב, אתם מנצחים."
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.db053002-4348-4434-892a-3918c8c1ce3c.name"
 msgid "THIEF"
-msgstr ""
+msgstr "גנב"
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.db053002-4348-4434-892a-3918c8c1ce3c.text"
 msgid "<b>Backstabbing:</b> You may discard a card to backstab another player (-2 in combat). You may do this only once per victim per combat, but if two players are fighting a monster together, you may backstab each of them.<br><b>Theft:</b> When neither you nor your target is in combat, you may discard a card to try to steal a small Item carried by another player. Roll a die; 4 or more succeeds. Otherwise, you get whacked and lose a level."
-msgstr ""
+msgstr "<b>פגיעה בגב:</b> תוכלו לפסול קלף כדי להפגע בגבו של שחקן אחר (-2 בקרב). אפשר לעשות זאת רק פעם אחת לכל קורבן בכל קרב, אך אם שני שחקנים נאבקים יחד במפלצת, תוכלו לפגוע בגב של כל אחד מהם.<br><b>גנבה:</b> כשלא אתם וגם לא היעד שלכם נמצאים בקרב, תוכלו לפסול קלף כדי לנסות לגנוב פריט קטן שנשא שחקן אחר. השליכו קובייה; 4 או יותר מצליחים. אחרת, תקבלו מכה ותאבדו רמה."
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.6e83fed8-343c-41ff-a90c-8b8ade2d44c4.name"
 msgid "BARD"
-msgstr ""
+msgstr "בארד"
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.6e83fed8-343c-41ff-a90c-8b8ade2d44c4.text"
 msgid "<b>Enthrall:</b> In combat on your turn, you may discard a card and select a rival. Each of you rolls a die; if your roll beats his, he <i>must</i> help you and cannot ask for a reward. If you fail, you may discard again and try to enthrall another rival, continuing until you succeed, give up, or run out of cards or opponents. You may not win the game with this power.\\n<b>Bardic Luck:</b> When you win a combat on your turn, draw one extra Treasure. Look at them all and immediately discard one (your choice)."
-msgstr ""
+msgstr "<b>הכשפה:</b> בקרב במהלך התור שלכם, תוכלו לפסול קלף ולבחור יריב. כל אחד מכם משליך קובייה; אם התוצאה שלכם גבוהה מהתוצאה שלו, הוא <i>חייב</i> לעזור לכם ואינו רשאי לבקש תגמול. אם נכשלתם, תוכלו לפסול שוב ולנסות להכשף יריב אחר, ולהמשיך עד שתצליחו, תתייאשו או ייגמרו לכם הקלפים או היריבים. אינכם רשאים לזכות במשחק באמצעות כוח זה.\\n<b>מזל הברד:</b> כשאתם מנצחים קרב בתורכם, משכו אוצר נוסף אחד. הביטו בכל האוצרות ומיד פסלו אחד (לבחירתכם)."
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8736,61 +8736,61 @@ msgstr ".. מן הגיהינום"
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.38bd0451-071e-447a-b2a0-8a3311a97cb4.text"
 msgid "+5 to Monster\\n\\nAn extra +5 against Clerics!\\nPlay during any combat. If the monster is defeated, draw one extra Treasure."
-msgstr ""
+msgstr "+5 למפלצת\\n\\nעוד +5 נגד כוהנים!\\nאפשר לשחק במהלך כל קרב. אם המפלצת מובסת, משכו אוצר נוסף אחד."
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.faf54c76-58fa-42c3-a5ee-106fc349bc27.name"
 msgid "BIG HONKING SWORD OF CHARACTER WHOOPING"
-msgstr ""
+msgstr "חרב ענקית ורועשת של חיסול דמויות"
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.faf54c76-58fa-42c3-a5ee-106fc349bc27.text"
 msgid "+10 to Monster\\nPlay during any combat. If the monster is defeated, draw two extra Treasures.\\nNo, you cannot take this if you defeat the monster. Good try."
-msgstr ""
+msgstr "+10 למפלצת\\nאפשר לשחק במהלך כל קרב. אם המפלצת מובסת, משכו שני אוצרות נוספים.\\nלא, אינכם יכולים לקחת זאת אם תביסו את המפלצת. ניסיון טוב."
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.3e45ed16-a806-4a87-8409-a13a8e600de7.name"
 msgid "UNDEAD"
-msgstr ""
+msgstr "אי-מתים"
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.3e45ed16-a806-4a87-8409-a13a8e600de7.text"
 msgid "+5 to Monster\\n\\nPlay during any combat, on any monster except one that is already Undead. The monster now counts as Undead for all purposes.\\nIf the monster is defeated, draw two extra Treasures."
-msgstr ""
+msgstr "+5 למפלצת\\n\\nאפשר לשחק במהלך כל קרב, על כל מפלצת חוץ מאחת שכבר היא אי-מתה. המפלצת נחשבת מעכשיו לאי-מתה לכל דבר.\\nאם המפלצת מובסת, משכו שני אוצרות נוספים."
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.2f7d1ee9-72b0-4c48-b68f-afc0911949e4.name"
 msgid "EXPLODING KNEECAPS"
-msgstr ""
+msgstr "כפות רגליים מתפוצצות"
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.2f7d1ee9-72b0-4c48-b68f-afc0911949e4.text"
 msgid "Lose a level. If you are wearing any Item <i>specifically</i> on the knees (such as the <b>Kneepads of Allure</b>), lose the Item and <i>two</i> levels."
-msgstr ""
+msgstr "אבדו רמה אחת. אם אתם לובשים פריט כלשהו <i>ספציפית</i> על הברכיים (כמו <b>מיגוני הברכיים של הפיתוי</b>), תאבדו את הפריט וכן <i>שתי</i> רמות."
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.b0d8e314-bcce-410b-9607-e631ef9ebebf.name"
 msgid "CHEAT!"
-msgstr ""
+msgstr "רמית!"
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.b0d8e314-bcce-410b-9607-e631ef9ebebf.text"
 msgid "Play this card with an Item card you have in play, or when you play an Item card from your hand. This Item is legal for you to use even if it otherwise would not be. Discard this card when you lose (sell, etc.) the attached Item."
-msgstr ""
+msgstr "שיחקו בכרטיס הזה יחד עם כרטיס פריט שיש לכם במשחק, או כאשר אתם משחקים בכרטיס פריט מהיד שלכם. הפריט הזה חוקי לשימוש עבורכם גם אם אחרת הוא לא היה חוקי. השליכו את הכרטיס הזה כאשר מאבדים (מוכרים וכו') את הפריט המחובר אליו."
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.c2782d8b-4e3c-42e0-bfac-83ace43205fc.name"
 msgid "MONSTERS ARE BUSY"
-msgstr ""
+msgstr "למפלצות יש עבודה"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -9216,7 +9216,7 @@ msgstr "יש להציב כרטיס זה לצד פריט שמעניק בונוס 
 #. dlc: clericalerrors
 msgctxt "clericalerrors.treasure.d9176b0b-8a65-4678-902d-8d7dca0469be.name"
 msgid "DWARF TOSSING"
-msgstr ""
+msgstr "הטלת גמד"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -9786,7 +9786,7 @@ msgstr "[name] חושף [cardlist] בפני הדברים הרעים של Bad Ass
 #. dlc: clericalerrors
 msgctxt "kin.ce.door.sugarrush.compelled"
 msgid "[name] compels you to help them in combat due to your Sugar Rush. They're offering the following reward:"
-msgstr ""
+msgstr "[name] מאלץ אתכם לעזור להם בקרב בגלל התקפי הסוכר שלכם. הם מציעים את הפרס הבא:"
 
 #. category: ui
 #. dlc: clericalerrors
@@ -10056,7 +10056,7 @@ msgstr "[card] נעשה לא-מת בזכות הדברים הרעים של שד �
 #. dlc: base
 msgctxt "log.badstuff.addundead.resolve"
 msgid "[card] is granted +10 in combat by Sandpoint Devil's Bad Stuff!"
-msgstr ""
+msgstr "[card] מקבלת +10 בקרב בזכות הדברים הרעים של שד סנדפוינט!"
 
 #. category: messages
 #. dlc: base
@@ -10134,7 +10134,7 @@ msgstr "[name] משתמש ב-Kurss! פריחת גובלינים כדי להענ�
 #. dlc: base
 msgctxt "log.curse.effect.loseclasses"
 msgid "[name] is cursed to discard their Class(es): [card list]."
-msgstr ""
+msgstr "[name] ארור להשליך את המעמד/מעמדים שלו: [card list]."
 
 #. category: messages
 #. dlc: base
@@ -10146,7 +10146,7 @@ msgstr "[name] נקלע לקללה ונאלץ להשיל את פקציית ה-[c
 #. dlc: base
 msgctxt "log.curse.effect.losefactions"
 msgid "[name] is cursed to discard their Faction(s): [cardlist]."
-msgstr ""
+msgstr "[name] נקלע לקללה ונאלץ להשיל את פקציית/פקציות ה-[cardlist]."
 
 #. category: messages
 #. dlc: pathfinder
@@ -10482,61 +10482,61 @@ msgstr "MOBOGO"
 #. dlc: pathfinder
 msgctxt "pathfinder.door.16c44dcc-f151-40ee-842c-8a6293fe109b.text"
 msgid "-4 against Eagle Knights and Red Mantis Assassins (he’s already dead, which makes him a legitimate target)."
-msgstr ""
+msgstr "4 מול אבירי העיגל ורוצחי המנטיס האדומים (הוא כבר מת, מה שהופך אותו ליעד לגיטימי)."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.221391b8-1a35-4890-9659-6e5090237675.name"
 msgid "PATHFINDER"
-msgstr ""
+msgstr "PATHFINDER"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.221391b8-1a35-4890-9659-6e5090237675.text"
 msgid "<b>Lay Bare the Secret:</b> Before Kicking Open The Door, look at the top two Door cards in the deck. Put one back on top of the deck, discard the other, then Kick Open The Door as normal."
-msgstr ""
+msgstr "<b>חשוף את הסוד:</b> לפני שפותחים את הדלת בעוצמה, הביטו בשני כרטיסי הדלת העליונים במערכת. החזירו אחד לפסגת המערכת, השליכו את האחר, ואז פתחו את הדלת בעוצמה כרגיל."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.248e0f11-78f0-4c0b-8d06-b1f42cfb9201.name"
 msgid "CHANGE YOUR CLASS"
-msgstr ""
+msgstr "שנה את המעמד שלך"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.248e0f11-78f0-4c0b-8d06-b1f42cfb9201.text"
 msgid "If you have no Class now, this curse has no effect. Otherwise, go back through the discard pile, starting with the top discard. The first Class card you come to replaces your current Class(es). If you go through the discards without finding a Class card, you just lose your own Class(es)."
-msgstr ""
+msgstr "אם אין לך מעמד כעת, לקללה הזאת אין השפעה. אחרת, חזור דרך ערמת ההשלכה, החל מהכרטיס העליון. כרטיס המעמד הראשון שתמצאו יחליף את המעמד(ים) הנוכחי(ים) שלך. אם תסיים לעבור על כל הכרטיסים בלי למצוא כרטיס מעמד, פשוט תאבד את המעמד(ים) שלך."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.257e4e22-182e-482a-a617-1bc2e0666516.badstuff"
 msgid "Discard all Treasure cards in your hand."
-msgstr ""
+msgstr "השליכו את כל כרטיסי האוצר שבידכם."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.257e4e22-182e-482a-a617-1bc2e0666516.name"
 msgid "LINNORM"
-msgstr ""
+msgstr "LINNORM"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.257e4e22-182e-482a-a617-1bc2e0666516.text"
 msgid "-4 against Hellknights. Will not pursue characters of Level 2 or less."
-msgstr ""
+msgstr "4 נגד אבירי הגיהינום. לא ירדוף אחרי דמויות ברמה 2 או פחות."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.35502536-8c3c-42c9-a38c-de604065a938.badstuff"
 msgid "Eeeuw, frog tongue. Lose a level."
-msgstr ""
+msgstr "אווו, לשון צפרדע. תאבד רמה."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.35502536-8c3c-42c9-a38c-de604065a938.name"
 msgid "MOBOGO"
-msgstr ""
+msgstr "MOBOGO"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10788,7 +10788,7 @@ msgstr "אבד את כובע הראש שלך."
 #. dlc: pathfinder
 msgctxt "pathfinder.door.5a365253-10b2-4116-9517-37286127edcc.name"
 msgid "BOGGARD"
-msgstr ""
+msgstr "BOGGARD"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10806,7 +10806,7 @@ msgstr "אבד פריט אחד."
 #. dlc: pathfinder
 msgctxt "pathfinder.door.5c888f09-5616-4fd2-9fcc-1240c6c16e53.name"
 msgid "GOBLIN"
-msgstr ""
+msgstr "GOBLIN"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10818,7 +10818,7 @@ msgstr "בסך הכול אין כוחות או יכולות מיוחדות, חו
 #. dlc: pathfinder
 msgctxt "pathfinder.door.5fbf7eff-5ac1-40cc-95bd-c163106deadf.name"
 msgid "CHELISH"
-msgstr ""
+msgstr "CHELISH"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11136,61 +11136,61 @@ msgstr "סופר מונצ'קין"
 #. dlc: pathfinder
 msgctxt "pathfinder.door.ac13b2f5-013a-4430-8a0d-21cd7a98f49e.text"
 msgid "You may have two Class cards, and have all of the advantages <i>and</i> disadvantages of each. Or you may have one Class card and have all of its advantages and <i>none</i> of its disadvantages (for example, monsters that hate Clerics will have no bonus against a Super Cleric).<br>Lose this card if you lose your Class card(s)."
-msgstr ""
+msgstr "ייתכן שיש לך שני כרטיסי מעמד, ותהיה לך כל היתרונות <i>וגם</i> החסרונות של כל אחד מהם. או שייתכן שיש לך כרטיס מעמד אחד, ותהיה לך כל היתרונות שלו ו<i>אף לא</i> אחד מן החסרונות שלו (למשל, מפלצות ששונאות כוהנים לא יקבלו בונוס נגד סופר-כוהן).<br>תאבד את הכרטיס הזה אם תאבד את כרטיסי המעמד שלך."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.ac794ddc-ffdc-4cee-bf52-edc575c03603.name"
 msgid "RED DRIP"
-msgstr ""
+msgstr "RED DRIP"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.ac794ddc-ffdc-4cee-bf52-edc575c03603.text"
 msgid "LOSE A HAND ITEM<br>If you don't have an Item that requires Hands, lose a level."
-msgstr ""
+msgstr "תאבד פריט ידיים<br>אם אין לך פריט הדורש ידיים, תאבד רמה."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.aece49da-4678-49b9-ab50-2f4b9abcb47a.badstuff"
 msgid "He publishes an exposé on his site. Lose your Armor."
-msgstr ""
+msgstr "הוא מפרסם חשיפה באתר שלו. תאבד את החימוש שלך."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.aece49da-4678-49b9-ab50-2f4b9abcb47a.name"
 msgid "BLOG GOBLIN"
-msgstr ""
+msgstr "BLOG GOBLIN"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.aece49da-4678-49b9-ab50-2f4b9abcb47a.text"
 msgid "+3 against anyone who is playing Munchkin on an electronic device. Wait that's all of you, huh? +3 then."
-msgstr ""
+msgstr "+3 נגד כל מי שמשחק מונצ'קין על מכשיר אלקטרוני. רגע, זה כולכם, הא? אז +3."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.b308b3e0-964a-40c3-a0cc-b1ddabeb52e4.name"
 msgid "NECROMANCER"
-msgstr ""
+msgstr "NECROMANCER"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.b308b3e0-964a-40c3-a0cc-b1ddabeb52e4.text"
 msgid "<b>Reanimation:</b> Once per combat, you may discard three cards to add the top monster from the discards to a fight and make it Undead.<br><b>Secrets of the Dead:</b> Draw a face-down Door card after a combat where you kill an Undead monster."
-msgstr ""
+msgstr "<b>החייאה:</b> פעם אחת בכל קרב, תוכלו להשליך שלושה כרטיסים כדי להוסיף את המפלצת העליונה מערמת ההשלכה לקרב ולהפוך אותה ללא-מorta.<br><b>סודות המתים:</b> משיכו כרטיס דלת הפונה למטה לאחר קרב שבו הרגתם מפלצת לא-מorta."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.b32a77f1-fd2a-49ae-82db-8b91ce5dabc9.name"
 msgid "BRAINWORMS"
-msgstr ""
+msgstr "תולעי מוח"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.b32a77f1-fd2a-49ae-82db-8b91ce5dabc9.text"
 msgid "LOSE YOUR HEADGEAR"
-msgstr ""
+msgstr "אבדו את ציוד הראש שלכם"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11376,7 +11376,7 @@ msgstr "\"תכשלו אוטומטית בניסיון הבא שלכם לברוח,
 #. dlc: pathfinder
 msgctxt "pathfinder.door.d9de2263-d9cb-4320-a5e7-088191466050.name"
 msgid "SUMMONER"
-msgstr ""
+msgstr "מזמן"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11496,61 +11496,61 @@ msgstr "..עם המוני גובלינים"
 #. dlc: pathfinder
 msgctxt "pathfinder.door.fc476f2f-2973-4dae-8fd2-d36d7b2f122e.text"
 msgid "+10 to Monster. Play during any combat. The monster now counts as a Goblin for all purposes. If the monster is defeated, draw two extra Treasures.<br>(Yes, you may play this on a Goblin!)"
-msgstr ""
+msgstr "+10 למפלצת. אפשר לשחק בכל קרב. המפלצת נחשבת מעכשיו לגובלין לכל דבר ועניין. אם המפלצת מובסת, משיכו שני אוצרות נוספים.<br>(כן, אפשר לשחק את זה על גובלין!)"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.fe9047a9-1548-4c66-a694-9e2a6a938440.name"
 msgid "LOSE YOUR FACTION!"
-msgstr ""
+msgstr "אבדו את הפקציה שלכם!"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.fe9047a9-1548-4c66-a694-9e2a6a938440.text"
 msgid "Discard any Faction(s) you have in play."
-msgstr ""
+msgstr "השליכו כל פקציה (או פקציות) שנמצאת אצלכם במשחק."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.feb7804f-1964-417e-8fed-b4c9169181fc.badstuff"
 msgid "You are dead."
-msgstr ""
+msgstr "אתה מת."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.feb7804f-1964-417e-8fed-b4c9169181fc.name"
 msgid "DEATHWEB"
-msgstr ""
+msgstr "רשת המוות"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.feb7804f-1964-417e-8fed-b4c9169181fc.text"
 msgid "Oh, what tangled webs they weave. -4 against Pathfinders. -1 to Run Away."
-msgstr ""
+msgstr "אה, איזו רשת מסובכת הם אורגים. -4 נגד חוקרי דרכים. -1 לברוח."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.0883a660-77ca-45a0-ad14-eeb40f4ea60f.name"
 msgid "FIDDLEBACK VENOM"
-msgstr ""
+msgstr "ארס פידלבק"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.0883a660-77ca-45a0-ad14-eeb40f4ea60f.text"
 msgid "Use during any combat. +5 to either side. Usable once only."
-msgstr ""
+msgstr "שימוש בכל קרב. +5 לשני הצדדים. ניתן להשתמש פעם אחת בלבד."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.0ed02c61-d50e-4a4b-b629-4e380e779828.name"
 msgid "BLAZE A TRAIL"
-msgstr ""
+msgstr "פוסע את הדרך"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.0ed02c61-d50e-4a4b-b629-4e380e779828.text"
 msgid "Go Up a Level"
-msgstr ""
+msgstr "עולה ברמה"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11856,7 +11856,7 @@ msgstr "השתמש בכרטיס זה במהלך כל קרב. +2 למפלצות �
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.64808cbb-22c2-4dea-be81-d72c5274c6f3.name"
 msgid "ESSENCE OF DEATH"
-msgstr ""
+msgstr "מהות המוות"
 
 #. category: cards
 #. dlc: pathfinder
@@ -12156,7 +12156,7 @@ msgstr "אווינרבאן"
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.d922a402-3ee1-424a-8355-ece82a79b267.name"
 msgid "LILY POLLEN"
-msgstr ""
+msgstr "אבקה של לילי"
 
 #. category: cards
 #. dlc: pathfinder
@@ -12168,7 +12168,7 @@ msgstr "השתמש במהלך כל קרב עם מפלצת לא־מתה כדי ל
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.da9e8953-e323-4837-b89e-c0754ae2ede3.name"
 msgid "SCEPTER OF AGES"
-msgstr ""
+msgstr "מקל השושלת"
 
 #. category: cards
 #. dlc: pathfinder
@@ -12360,7 +12360,7 @@ msgstr "בחר מספר לשנות עבור קובייה אחת."
 #. dlc: pixelsandpaperpromos
 msgctxt "pixelsandpaperpromos.treasure.f81e0f54-194a-4c7c-8c2e-e7f25aae4d00.name"
 msgid "REDI-FLOW"
-msgstr ""
+msgstr "זרימה מחדש"
 
 #. category: cards
 #. dlc: pixelsandpaperpromos
@@ -12372,7 +12372,7 @@ msgstr "אם מפלצת בקרב חסינה לתקיפות אש/להבות, או
 #. dlc: pixelsandpaperpromos
 msgctxt "pixelsandpaperpromos.treasure.6506cd56-74b7-44f9-9e72-74b792df6258.name"
 msgid "STEAM CODE"
-msgstr ""
+msgstr "קוד אדים"
 
 #. category: cards
 #. dlc: pixelsandpaperpromos
@@ -12384,7 +12384,7 @@ msgstr "שימוש בכל קרב. +3 לשני הצדדים. ניתן לשימו�
 #. dlc: pixelsandpaperpromos
 msgctxt "pixelsandpaperpromos.treasure.1b45c036-0569-4179-b9a7-0dabbbeb8a90.name"
 msgid "BOX OF AIR"
-msgstr ""
+msgstr "קופסת אוויר"
 
 #. category: cards
 #. dlc: pixelsandpaperpromos
@@ -12456,13 +12456,13 @@ msgstr "קופסת האוויר חוזרת לידו של [name]."
 #. dlc: base
 msgctxt "log.exclusive.discard"
 msgid "[playerlist] discard their [card] because it is now Exclusive to [name]."
-msgstr ""
+msgstr "[playerlist] זורקים את ה-[card] שלהם כי הוא עכשיו בלעדי ל-[name]."
 
 #. category: messages
 #. dlc: base
 msgctxt "log.badstuff.mechadirewolf"
 msgid "[name] discards [cardlist] after being bitten by the Mecha Dire Wolf!"
-msgstr ""
+msgstr "[name] זורק את [cardlist] אחרי שננשך על ידי הזאב המכני הענק!"
 
 #. category: messages
 #. dlc: pixelsandpaperpromos
@@ -12516,61 +12516,61 @@ msgstr "סטטיסטיים של הדמות"
 #. dlc: base
 msgctxt "rules.characterstats.2"
 msgid "Each character is basically a collection of weapons, armor, and magic items, with three stats: Level, Race, and Class.<br><br>Level: This is a measure of how generally buff and studly you are. When the rules or cards refer to your Level, capitalized, they mean this number. You gain a level when you kill a monster, or when a card says that you do. You can also sell Items to buy levels (see Items).Your Level can never go below 1. However, your combat strength can be negative, if you get hit by a Curse or suffer some other kind of penalty.<br><br>Class: In the base set, characters may be Warriors, Wizards, Thieves, or Clerics. If you have no Class card in front of you, you have no class. Yeah, I know, we did that one already. Each Class has special abilities, shown on the cards. You gain the abilities of a Class the moment you play its card in front of you, and lose them as soon as you discard that card. Some Class abilities are powered by discards. You may discard any card, in play or in your hand, to power a special ability, unless the ability specifies otherwise. See the Class cards for when abilities can be used. You can discard a Class card at any time during your turn, or whenever you have a jump-in window, even during combat: “I don’t wanna be a wizard anymore.” When you discard a Class card, you become classless until you play another Class card. You may not belong to more than one Class at once unless you play the Super Munchkin card.<br><br>Race: In the base set, characters may be Humans, Elves, Dwarves, or Halflings. If you have no Race card in front of you, you are human. Humans have no special abilities. The rules for Classes, above, also apply to Races. You may not belong to more than one Race at once unless you play the Half-Breed card."
-msgstr ""
+msgstr "כל דמות היא בעצם אוסף של נשקים, חליפות שריון ופריטי קסם, עם שלושה סטטיסטים: רמה, גזע ומחלקה.<br><br>רמה: זהו מדד לכמה חזק וגברי אתה באופן כללי. כשהכללים או הקלפים מציגים את הרמה שלך בכיתוב גדול, הם מתכוונים למספר הזה. אתה מקבל רמה כשאתה הורג מפלצת, או כשקלף אומר שזה כך. אפשר גם למכור פריטים כדי לקנות רמות (ראו פריטים). הרמה שלך לעולם לא יכולה לרדת מתחת ל-1. עם זאת, עוצמת הלחימה שלך יכולה להיות שלילית אם אתה נפגע מקללת או סובל מעונש אחר.<br><br>מחלקה: בערכת הבסיס, הדמויות יכולות להיות לוחמים, קוסמים, גנבים או כוהנים. אם אין לפניך קלף מחלקה, אין לך מחלקה. כן, אני יודע, כבר עברנו על זה. לכל מחלקה יש יכולות מיוחדות המוצגות על הקלפים. אתה מקבל את היכולות של מחלקה ברגע שאתה משחק את קלף המחלקה שלה לפניך, ומאבד אותן ברגע שאתה זורק אותו. חלק מיכולות המחלקות מופעלות באמצעות הקלפים שזרקת. אפשר לזרוק כל קלף, בין אם הוא במשחק ובין אם הוא ביד שלך, כדי להפעיל יכולת מיוחדת, אלא אם כן היכולת קובעת אחרת. ראו את קלפי המחלקות כדי לדעת מתי אפשר להשתמש ביכולות. אפשר לזרוק קלף מחלקה בכל עת במהלך הסיבוב שלך, או בכל פעם שיש לך חלון כניסה, אפילו במהלך קרב: “אני כבר לא רוצה להיות קוסם.” כשאתה זורק קלף מחלקה, אתה נעשה ללא מחלקה עד שתשחק קלף מחלקה אחר. אי אפשר להשתייך ליותר ממחלקה אחת בעת ובעונה אחת, אלא אם משחקים את הקלף סופר מונצ'קין.<br><br>גזע: בערכת הבסיס, הדמויות יכולות להיות בני אדם, אלפים, גמדים או האלפינגים. אם אין לפניך קלף גזע, אתה בן אדם. לבני אדם אין יכולות מיוחדות. הכללים למחלקות שלעיל חלים גם על הגזעים. אי אפשר להשתייך ליותר מגזע אחד בעת ובעונה אחת, אלא אם משחקים את הקלף מעור גזעי."
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.characterstats.3"
 msgid "Super Munchkin and Half-Breed"
-msgstr ""
+msgstr "סופר מונצ'קין ומעור גזעי"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.characterstats.4"
 msgid "These cards may be played whenever it is legal to play a Class or Race, as long as you have an appropriate card (Class for Super Munchkin, Race for Half-Breed) to attach it to. You cannot have more than one of the same Class or Race card in play at once.<br><br>If you play Super Munchkin with one Class, you get all the advantages of being that Class (the ability to equip Class-only Items, monsters with penalties against that Class suffer those penalties) and none of the disadvantages (you can equip Items forbidden to that Class, and monsters do not get bonuses because of your Class). If the Class has an ability that has a cost, however, you must still pay it – you aren’t that Super! If you play Super Munchkin  while you have two Classes, you have all the normal advantages and disadvantages of both Classes. (All of the above is also true for Half-Breed, just for Races.)"
-msgstr ""
+msgstr "אפשר לשחק קלפים אלה בכל פעם שמותר לשחק מחלקה או גזע, כל עוד יש לך קלף מתאים (מחלקה עבור סופר מונצ'קין, גזע עבור מעור גזעי) שאליו תוכל לחבר אותם. אי אפשר להחזיק בו-זמנית יותר מקלף אחד מאותה מחלקה או גזע במשחק.<br><br>אם משחקים סופר מונצ'קין עם מחלקה אחת, מקבלים את כל היתרונות של המחלקה הזאת (יכולת להצייד בפריטים שמיועדים למחלקה בלבד; מפלצות שיש להן עונשים נגד המחלקה הזאת יקבלו אותם עונשים), ואת אף אחד מהחסרונות (אפשר להצייד בפריטים שאסורים למחלקה הזאת, ומפלצות לא מקבלות בונוסים בגלל המחלקה שלך). עם זאת, אם למחלקה יש יכולת שמעוררת עלות, עדיין חייבים לשלם אותה – אתה לא באמת “סופר” כל כך! אם משחקים סופר מונצ'קין בעוד מחזיקים בשתי מחלקות, מקבלים את כל היתרונות והחסרונות הרגילים של שתי המחלקות. (כל האמור לעיל נכון גם עבור מעור גזעי, רק לגבי גזעים.)"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.death.1"
 msgid "Death"
-msgstr ""
+msgstr "מוות"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.death.2"
 msgid "If you die, you lose all your stuff. You keep your Classes, Races, and Level (and any Curses that were affecting you when you died) – your new character will look just like your old one. If you have Half-Breed or Super Munchkin, keep those as well. Once you have died, you don’t have to Run Away from any remaining monsters.<br><br>Looting The Body: The rest of your cards are presented to other players for looting. Starting with the player with the highest Level, everyone else chooses one card. Once everyone gets one card, discard the rest. If your corpse runs out of cards, tough. Looted cards go into players’ hands. Dead characters cannot receive cards for any reason, not even Charity, and cannot level up or win the game.<br><br>When the next player begins their turn, your newly revived character appears and can help others in combat with your Level and Class or Race abilities . . . but you have no cards, unless you receive Charity or gifts from other players. On your next turn, you draw four face-down cards from each deck and play any legal cards you want to, just as when you started the game. Then your turn continues as normal."
-msgstr ""
+msgstr "אם מתים, מאבדים את כל החפצים. מחזיקים במחלקות, בגזע וברמה (וגם בכל קללות שהשפיעו עליך בעת המוות) – הדמות החדשה שלך תיראה בדיוק כמו הישנה. אם יש לך מעור גזעי או סופר מונצ'קין, גם אותם מחזיקים. אחרי שמת, כבר לא חייבים להימלט ממפלצות שנשארו.<br><br>לשדוד את הגופה: שאר הקלפים שלך מוצגים לשאר השחקנים כדי שישדדו מהם. החל מהשחקן בעל הרמה הגבוהה ביותר, כל השאר בוחרים קלף אחד. אחרי שכל אחד מקבל קלף אחד, זורקים את השאר. אם הגופה שלך נשארה ללא קלפים, מזל רע. הקלפים שנשדדו עוברים לידי השחקנים. דמויות מתות לא יכולות לקבל קלפים מכל סיבה שהיא, אפילו לא מחסד, ואינן יכולות להתקדם ברמה או לזכות במשחק.<br><br>כשהשחקן הבא מתחיל את הסיבוב שלו, הדמות שלך שחזרה לחיים מופיעה ויכולה לעזור לאחרים בקרב באמצעות הרמה והיכולות של המחלקה או הגזע שלך... אבל אין לך קלפים, אלא אם מקבלים חסד או מתנות משחקנים אחרים. בסיבוב הבא שלך, מושכים ארבעה קלפים הפוכים מכל ערימה ומשחקים כל קלף חוקי שרוצים, בדיוק כמו בהתחלת המשחק. לאחר מכן הסיב"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.monsters.1"
 msgid "Monsters"
-msgstr ""
+msgstr "מפלצות"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.monsters.2"
 msgid "If drawn face-up, during the Kick Open The Door phase, monsters immediately attack the person who drew them.<br><br>If you get a monster card any other way, it goes into your hand and may be played during your own turn to Look For Trouble, or played to join another player’s fight with the Wandering Monster card. (See Fighting Multiple Monsters)<br><br>Each monster card is a single monster, even if the name on the card is plural."
-msgstr ""
+msgstr "אם נמשכה פני מעלה, בשלב פתיחת הדלת בכוח, המפלצות תוקפות מיד את מי שמשך אותן.<br><br>אם מקבלים כרטיס מפלצה בדרך אחרת כלשהי, הוא עובר לידכם ואפשר לשחק אותו במהלך התור שלכם כדי לחפש צרות, או להשתמש בו כדי להצטרף לקרב של שחקן אחר עם כרטיס המפלצה הנודדת. (ראו: לחימה בכמה מפלצות)<br><br>כל כרטיס מפלצה הוא מפלצה אחת בלבד, גם אם השם שעל הכרטיס בצורת רבים."
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.monsters.3"
 msgid "Monster Enhancers"
-msgstr ""
+msgstr "מחזקי מפלצות"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.monsters.4"
 msgid "Certain cards, called monster enhancers, raise or lower the combat strength of individual monsters. They also affect the number of Treasures the monsters are worth. Monster enhancers may be played by any player during any combat.<br><br><br>All enhancers on a single monster add together. If there are multiple monsters in a combat, the person who plays each enhancer must choose which monster it applies to.<br><br><br>Exception: Anything that enhances a monster also enhances its Mate . . . if Ancient, Enraged, and Mate are played on a single monster, in any order, you are facing an Ancient Enraged monster and its Ancient Enraged Mate. Good luck . . ."
-msgstr ""
+msgstr "כרטיסים מסוימים, המכונים מחזקי מפלצות, מעלים או מורידים את עוצמת הלחימה של כל מפלצה בנפרד. הם משפיעים גם על מספר האוצרות שהמפלצות שוות להן. כל שחקן יכול לשחק מחזקי מפלצות במהלך כל קרב.<br><br><br>כל המחזקים שעל אותה מפלצה מתווספים זה לזה. אם יש כמה מפלצות בקרב, מי שמשחק כל מחזק חייב לבחור לאיזו מפלצה הוא יחול.<br><br><br>חריגה: כל דבר שמחזק מפלצה מחזק גם את הזוגת שלה... אם הכרטיסים עתיקה, זועמת וזוגה נשחקים על אותה מפלצה, בכל סדר שיהיה, אתם מתמודדים עם מפלצה עתיקה וזועמת ועם הזוגה העתיקה והזועמת שלה. בהצלחה..."
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.monsters.5"
 msgid "Fighting Multiple Monsters"
-msgstr ""
+msgstr "לחימה בכמה מפלצות"
 
 #. category: rules
 #. dlc: base
@@ -12636,61 +12636,61 @@ msgstr "התור שלכם מתחיל מיד עם סיום התור של השחק
 #. dlc: base
 msgctxt "rules.overview.8"
 msgid "(2) Look For Trouble/Loot The Room<br><br>If you fought a monster in phase 1, skip this phase and go to phase 3. If you did NOT draw a monster when you first opened the door, you have two choices: either Look For Trouble or Loot The Room.<br><br>Look For Trouble: Play a monster from your hand and fight it, just as if you had found it when you kicked open the door. Don’t play a monster you can’t handle, unless you’re sure you can count on getting help!<br><br>Loot The Room: Draw a second card from the Door deck, face down, and place it in your hand."
-msgstr ""
+msgstr "(2) לחפש צרות/לשדוד את החדר<br><br>אם נלחמתם במפלצה בשלב 1, דלגו על השלב הזה ועברו לשלב 3. אם לא משכתם מפלצה כשפתחתם את הדלת בפעם הראשונה, יש לכם שתי אפשרויות: או לחפש צרות או לשדוד את החדר.<br><br>לחפש צרות: שיחקו מפלצה מהיד שלכם ונאבקו בה, ממש כאילו מצאתם אותה כשפתחתם בכוח את הדלת. אל תשימו מפלצה שאינכם מסוגלים להתמודד איתה, אלא אם אתם בטוחים שתקבלו עזרה!<br><br>לשדוד את החדר: משכו כרטיס שני ממערכת הכרטיסים של הדלת, פנים למטה, והניחו אותו בידכם."
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.overview.9"
 msgid "(3) Charity<br><br>If you have more than five cards in your hand, you must play enough cards to get you to five or below – for instance, you can play Curses, sell Items from your hand, or play Items to the table. If you cannot reduce your hand to five cards, or do not want to, you must give the excess cards to the player with the lowest Level. If players are tied for lowest,  the cards are divided as evenly as possible, but it’s up to you who gets the bigger set of leftovers. If YOU are the lowest or tied for lowest, just discard the excess. As soon as you are finished with Charity, the next player’s turn begins."
-msgstr ""
+msgstr "(3) צדקה<br><br>אם יש לכם יותר מחמישה כרטיסים ביד, עליכם לשחק מספיק כרטיסים כדי להגיע לחמישה או פחות – לדוגמה, תוכלו לשחק קללות, למכור פריטים מהיד שלכם, או לשחק פריטים על השולחן. אם אינכם יכולים לצמצם את היד לחמישה כרטיסים, או שאינכם רוצים לעשות זאת, עליכם להעביר את הכרטיסים העודפים לשחקן בעל הרמה הנמוכה ביותר. אם כמה שחקנים חולקים את המקום האחרון, יחלקו את הכרטיסים באופן השווה האפשרי, אבל זה תלוי בכם מי יקבל את החבילה הגדולה יותר של השאריות. אם אתם אלה שהרמה שלכם נמוכה ביותר או חולקים את המקום האחרון, פשוט השליכו את הכרטיסים העודפים. מיד לאחר שתסיימו עם הצדקה, יתחיל תורו של השחקן הבא."
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.overview.10"
 msgid "When You May Take Actions"
-msgstr ""
+msgstr "מתי רשאים לבצע פעולות"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.overview.11"
 msgid "You may perform these actions at any time during your turn or whenever you have a jump-in window:<br><br>•Discard a Class or Race.<br>•Play a Go Up a Level or Hireling.<br>•Play a Curse."
-msgstr ""
+msgstr "אתם רשאים לבצע פעולות אלה בכל עת במהלך התור שלכם או בכל פעם שיש לכם חלון להצטרפות:<br><br>•להשליך מעמד או גזע.<br>•לשחק עלייה ברמה או שכיר חרב.<br>•לשחק קללה."
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.overview.12"
 msgid "You may perform these actions at any time during your turn or whenever you have a jump-in window, as long as you are not in combat:<br><br>•Trade an Item with another player (the other player may not be in combat, either).<br>•Change which Items you have equipped.<br>•Play a card that you have just received (some cards may be played even during combat; see above)."
-msgstr ""
+msgstr "אתם רשאים לבצע פעולות אלה בכל עת במהלך התור שלכם או בכל פעם שיש לכם חלון להצטרפות, כל עוד אינכם בקרב:<br><br>•להחליף פריט עם שחקן אחר (גם השחקן האחר אסור להיות בקרב).<br>•לשנות את הפריטים שעליהם הצטיידתם.<br>•לשחק כרטיס שקיבלתם זה עתה (כרטיסים מסוימים אפשר לשחק גם במהלך קרב; ראו לעיל)."
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.overview.13"
 msgid "You may perform these actions on your own turn:<br><br>•Play a new Class or Race card (at any time).<br>•Sell Items for levels (except when you are in combat).     <br>•Play an Item (most Items cannot be played during combat, but some one-shot Items can if they say so)"
-msgstr ""
+msgstr "אתם רשאים לבצע פעולות אלה בתור שלכם:<br><br>•לשחק כרטיס מעמד או גזע חדש (בכל עת).<br>•למכור פריטים כדי להשיג רמות (חוץ מבעת קרב).     <br>•לשחק פריט (רוב הפריטים אינם ניתנים לשימוש במהלך קרב, אך יש פריטים חד־פעמיים שאפשר לשחק בהם אם כך כתוב עליהם)"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.treasures.1"
 msgid "Treasures"
-msgstr ""
+msgstr "אוצרות"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.treasures.2"
 msgid "Treasure cards include permanent and “one-shot” cards. Any Treasure card may be played as soon as you get it, or at any time on your own turn except during combat (unless the rules below or the card itself says otherwise)."
-msgstr ""
+msgstr "כרטיסי אוצר כוללים כרטיסים קבועים ו\"חד־פעמיים\". כל כרטיס אוצר אפשר לשחק מיד עם קבלתו, או בכל עת בתור שלכם חוץ מבעת קרב (אלא אם הכללים שלהלן או הכרטיס עצמו אומרים אחרת)."
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.treasures.3"
 msgid "Items"
-msgstr ""
+msgstr "פריטים"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.treasures.4"
 msgid "Most Treasures are Items. Items have a Gold Piece value. All Items you have in play are considered “carried.” Items that are actually giving you a bonus are “equipped.” You may not alter the status of your Items during a combat or while running away.<br><br>Anyone can carry any Item (except for extra Big items; see below), but you may equip only one Headgear, one suit of Armor, one pair of Footgear, and two “1 Hand” Items (or one “2 Hands” Item) . . . unless you have a card that lets you ignore these limits, such as Hireling or Cheat!, or unless one of the cards says otherwise. If you are carrying two Headgear cards, for instance, you can equip only one of them at a time.<br><br>Likewise, some Items have restrictions: for instance, the Mace of Sharpness can only be wielded by a Cleric. Its bonus only counts for someone who is, at the moment, a Cleric.<br><br>You may sell Items for a level, trade Items with other players, or give an Item to another player who wants it (see below). You may discard Items to power certain Class and Race abilities. And a Curse or a monster’s Bad Stuff may force you to get rid of something!<br><br>Big Items: You may carry any number of small items, but only one Big one. (Any item not marked Big is considered small.) You may not discard one Big item to play another; you must sell the first Item, trade it, lose it to a Curse or Bad Stuff, or discard it to power a Class or Race ability.<br><br>If something lets you have more than one Big item (for instance, the Dwarf race) and you lose that ability, you must either correct the problem immediately or get rid of all but one Big item. If it’s your turn and you’re not in combat, you can sell the excess Big items (as long as you have at least 1,000 Gold Pieces of Items to sell). Otherwise, you must give them to the lowest-Level player(s) who can carry them! If any Big items are still left over, discard them.<br><br>Trading: You may trade Items (but no other cards) with other players. You may only trade Items in play – not from your hand. You may trade at any time except when you or your trading partner are in combat – in fact, the best time to trade is when it’s not your turn. Any Item you receive in a trade must remain in play. You may also give Items away without a trade, to bribe other players not to offer help in combat this turn. <br><br>Selling Items for Levels: At any point during your turn except during combat or Running Away, you may discard Items worth a total of at least 1,000 Gold Pieces and immediately go up one level. If you discard (for instance) 1,100 Gold Pieces worth, you don’t get change. But if you can manage 2,000 worth, you can go up two levels at once, and so on. You may sell Items from your hand as well as those you are carrying. You may not sell Items to go to Level 10."
-msgstr ""
+msgstr "רוב האוצרות הם פריטים. לפריטים יש ערך מטבעות זהב. כל הפריטים שבידכם נחשבים ל\"נשארים\". פריטים שמעניקים לכם בונוס בפועל נחשבים ל\"מאולתרים\". אינכם רשאים לשנות את מצב הפריטים שלכם במהלך קרב או בעת בריחה.<br><br>כל אחד יכול לשאת כל פריט (חוץ מפריטים גדולים נוספים; ראו בהמשך), אך אפשר לאולתר רק כובע ראש אחד, חליפת שריון אחת, זוג נעליים אחד ושני פריטי \"1 יד\" (או פריט אחד של \"2 ידיים\") . . . אלא אם יש לכם כרטיס המאפשר להתעלם מהגבלות האלה, כמו שכיר או רמאות!, או אם אחד הכרטיסים אומר אחרת. לדוגמה, אם אתם נושאים שני כרטיסי כובעי ראש, תוכלו לאולתר רק אחד מהם בכל פעם.<br><br>באופן דומה, לפריטים מסוימים יש הגבלות: למשל, את המטה של החדות יכול להחזיק רק כומר. הבונוס שלו חל רק על מי שביקש הוא כומר.<br><br>אפשר למכור פריטים כדי להשיג רמה, לסחור בפריטים עם שחקנים אחרים או לתת פריט לשחקן אחר שמעוניין בו (ראו בהמשך). אפשר גם לזרוק פריטים כדי להפעיל יכולות של מעמדים וגזעים. וכן, קללה או \"דברים רעים\" של מפלצת עלולים לכפות עליכם להיפטר ממשהו!<br><br>פריטים גדולים: אפשר לשאת כל מספר פריטים קטנים, אך רק פריט גדול אחד. (כל פריט שאינו מצויין כגדול נחשב לקטן.) אינכם רשאים לזרוק פריט גדול אחד כדי לשחק אחר; עליכם למכור את הפריט הראשון, לסחור בו, להפסיד אותו לקללה או לדברים רעים, או לזרוק אותו כדי להפעיל יכולת של מעמד או גזע.<br><br>אם משהו מאפשר לכם להחזיק יותר מפריט גדול אחד (למשל, הגזע הצמתי) ואיבדתם את היכולת הזאת, עליכם לתקן את הבעיה מיד או להיפטר מכל הפריטים הגדולים חוץ מאחד. אם זה התור שלכם ואתם לא בקרב, תוכלו למכור את הפריטים הגדולים העודפים (בشرط שיש לכם לפחות 1,000 מטבעות זהב בפריטים שברצונכם למכור). אחרת, עליכם לתת אותם לשחקן או לשחקנים בעלי הרמה הנמוכה ביותר שיכולים לשאתם! אם נשארו פריטים גדולים, זרקו אותם.<br><br>מסחר: אפשר לסחור בפריטים (אך לא בכרטיסים אחרים) עם שחקנים אחרים. אפשר לסחור רק בפריטים הנמצאים במשחק – לא מן היד. אפשר לסחור בכל עת חוץ מבעת קרב שלכם או של השותף למסחר – ולמעשה, הזמן הטוב ביותר לסחור הוא כשזה אינו התור שלכם. כל פריט שקיבלתם במסחר חייב להישאר במשחק. אפשר גם לתת פריטים ללא מסחר, כדי לשחד שחקנים אחרים שלא לעזור בקרב בתור הזה. <br><br>מכירת פריטים עבור רמות: בכל שלב בתור שלכם, חוץ מבעת קרב או בריחה, אפשר לזרוק פריטים בשווי כולל של לפחות 1,000 מטבעות זהב ולהעלות מיד רמה אחת. אם זרקתם (למשל) פריטים בשווי 1,100 מטבעות זהב, לא תקבלו עודף. אך אם הצלחתם להגיע לשווי של 2,000, תוכלו לעלות שתי רמות בבת אחת, וכן הלאה. אפשר למכור גם פריטים מן היד וגם אלה שאתם נושאים. אינכם רשאים למכור פריטים כדי להגיע לרמה 10."
 
 #. category: rules
 #. dlc: base
@@ -13176,49 +13176,49 @@ msgstr "אבדו [num] פריטים או קלפים מהיד שלכם – הבח
 #. dlc: base
 msgctxt "kin.base.door.stonedgolem.avoid"
 msgid "Fight or Wave to the Stoned Golem and walk past."
-msgstr ""
+msgstr "הילחמו בגולם האבן או נפנו אליו ביד ועברו הלאה."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.base.door.thief.theft.discard"
 msgid "Choose a card to discard for Theft."
-msgstr ""
+msgstr "בחרו כרטיס לזרוק לצורך גניבה."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.base.door.thief.theft.steal"
 msgid "Choose a small Item to steal."
-msgstr ""
+msgstr "בחרו פריט קטן לגנוב."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.base.door.thief.backstab.discard"
 msgid "Choose a card to discard for Backstab."
-msgstr ""
+msgstr "בחרו כרטיס לזרוק לצורך דקירה בגב."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.base.door.thief.backstab.player"
 msgid "Choose an opponent."
-msgstr ""
+msgstr "בחרו יריב."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.base.door.tonguedemon.loseitem"
 msgid "Choose an Item to discard because of the Tongue Demon."
-msgstr ""
+msgstr "בחרו פריט לזרוק בגלל שד הלשון."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.base.door.tonguedemon.loseitem.opponent"
 msgid "Waiting for player to discard a card to Tongue Demon."
-msgstr ""
+msgstr "מחכים שהשחקן יזרוק כרטיס לשד הלשון."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.base.door.wanderingmonster.monster"
 msgid "Choose a monster card to add to combat."
-msgstr ""
+msgstr "בחרו כרטיס מפלצת להוספה לקרב."
 
 #. category: messages
 #. dlc: base
@@ -14376,13 +14376,13 @@ msgstr "{0} אינו שווה זהב כלל. האם אתה בטוח שאתה ר�
 #. dlc: base
 msgctxt "kin.warning.DieFail"
 msgid "That dice selection isn't enough to escape. Are you sure you want to set it to that number?"
-msgstr ""
+msgstr "בחירת הקוביות הזאת לא מספיקה כדי להימלט. האם אתם בטוחים שתרצו להגדיר אותה למספר הזה?"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.warning.AskDop"
 msgid "If someone helps, your Doppleganger will be removed. Are you sure?"
-msgstr ""
+msgstr "אם מישהו יעזור, הדופלגנגר שלכם יוסר. האם אתם בטוחים?"
 
 #. category: messages
 #. dlc: base
@@ -14394,43 +14394,43 @@ msgstr "כבר יש לך את הכוח הנדרש כדי להביס את המפ�
 #. dlc: base
 msgctxt "kin.warning.FiendBuff"
 msgid "You can't raise your strength with items or bonuses against Ghoulfiends. Are you sure you want to use {1}?"
-msgstr ""
+msgstr "אי אפשר להעלות את הכוח שלכם באמצעות פריטים או בונוסים נגד גולפינדס. האם אתם בטוחים שתרצו להשתמש ב-{1}?"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.warning.MalignBuff"
 msgid "The card you played will have no effect because of the curse Malign Mirror. Are you sure you want to use {1}?"
-msgstr ""
+msgstr "לכרטיס ששיחקתם לא תהיה השפעה בגלל הקללה של המראה המזיק. האם אתם בטוחים שתרצו להשתמש ב-{1}?"
 
 #. category: messages
 #. dlc: base
 msgctxt "prompt.leaderboards.explanation"
 msgid "This leaderboard tracks your performance in online Munchkin games. You earn points equal to your final level when you finish a game. If you resign or time out you earn zero points. The leaderboard resets at the end of each month."
-msgstr ""
+msgstr "לוח הדירוג הזה עוקב אחר הביצועים שלכם במשחקי מונצ'קין מקוונים. כשאתם מסיימים משחק, אתם זוכים בציון השווה לרמתכם הסופית. אם אתם נסגרים או חוטפים טיימ-אאוט, אתם זוכים באפס נקודות. לוח הדירוג מתאפס בסוף כל חודש."
 
 #. category: ui
 #. dlc: base
 msgctxt "leaderboard.help.modal"
 msgid "This leaderboard tracks your performance in online Munchkin games. You earn points equal to your final level when you finish a game. If you resign or time out you earn zero points. The leaderboard resets at the end of each month."
-msgstr ""
+msgstr "לוח הדירוג הזה עוקב אחר הביצועים שלכם במשחקי מונצ'קין מקוונים. כשאתם מסיימים משחק, אתם זוכים בציון השווה לרמתכם הסופית. אם אתם נסגרים או חוטפים טיימ-אאוט, אתם זוכים באפס נקודות. לוח הדירוג מתאפס בסוף כל חודש."
 
 #. category: ui
 #. dlc: base
 msgctxt "multiplayer.timeroptions"
 msgid "Timer Options"
-msgstr ""
+msgstr "אפשרויות טיימר"
 
 #. category: ui
 #. dlc: base
 msgctxt "header.waiting"
 msgid "Waiting"
-msgstr ""
+msgstr "מחכה"
 
 #. category: messages
 #. dlc: base
 msgctxt "prompt.cursed.sandals"
 msgid "Curse Prevented by Sandals of Protection"
-msgstr ""
+msgstr "קללה מונעת על ידי סנדלי הגנה"
 
 #. category: messages
 #. dlc: base
@@ -14820,7 +14820,7 @@ msgstr "מאנקין"
 #. dlc: pathfinder
 msgctxt "kin.pathfinder.header"
 msgid "Pathfinder <sprite name=\"Pathfinder\">"
-msgstr ""
+msgstr "מגלה דרכים <sprite name=\"Pathfinder\">"
 
 #. category: messages
 #. dlc: base
@@ -15276,61 +15276,61 @@ msgstr "היריב מכין הקסם."
 #. dlc: base
 msgctxt "kin.tooltip.1"
 msgid "kin.tooltip.1"
-msgstr ""
+msgstr "kin.tooltip.1"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.tooltip.gender.Male"
 msgid "Male"
-msgstr ""
+msgstr "זכר"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.tooltip.gender.Female"
 msgid "Female"
-msgstr ""
+msgstr "נקבה"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.tooltip.editcharacter"
 msgid "Edit Character"
-msgstr ""
+msgstr "עריכת דמות"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.tooltip.GenderNeutral"
 msgid "<b>Gender Neutral</b><br>Cards that care about gender are removed from the game."
-msgstr ""
+msgstr "<b>ניטרלי מבחינת מגדר</b><br>קלפים התלויים במגדר מוסרים מהמשחק."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.tooltip.FastPlay"
 msgid "<b>Fast Play</b><br>For players wishing to play a faster game.<br>At the start of each players turn they draw a face-down Door card, which they may play or not. When players Loot The Room, they draw from the treasure deck instead of the door deck."
-msgstr ""
+msgstr "<b>משחק מהיר</b><br>לשחקנים המעדיפים משחק מהיר יותר.<br>בתחילת תורו של כל שחקן, הוא מוציא קלף דלת הפונה למטה, שאותו הוא יכול לשחק או לא. כאשר שחקנים \"מנדבים את החדר\", הם מוציאים מקלפי האוצר במקום מקלפי הדלתות."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.tooltip.sharedvictory"
 msgid "Shared Victory"
-msgstr ""
+msgstr "ניצחון משותף"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.tooltip.playerhud.strength"
 msgid "Strength"
-msgstr ""
+msgstr "כוח"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.tooltip.race.human"
 msgid "<b>Human:</b><br>No Special Abilities"
-msgstr ""
+msgstr "<b>אדם:</b><br>ללא יכולות מיוחדות"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.tooltip.race.dwarf"
 msgid "<b>Dwarf:</b><br>You can carry any number of Big Items.<br>You can have six cards in your hand."
-msgstr ""
+msgstr "<b>גמד:</b><br>אתה יכול לשאת כל מספר של פריטים גדולים.<br>יכולות להיות לך שישה קלפים ביד."
 
 #. category: messages
 #. dlc: base
@@ -15474,7 +15474,7 @@ msgstr "<b>פגיעה בגב:</b><br>אתה יכול לפסול קלף כדי ל
 #. dlc: base
 msgctxt "kin.tooltip.ability.Theft"
 msgid "<b>Theft:</b> When neither you nor your target is in combat, you may discard a card to try to steal a small Item carried by another player. Roll a die; 4 or more succeeds. Otherwise, you get whacked and lose a level."
-msgstr ""
+msgstr "<b>גניבה:</b> כאשר לא אתה וגם לא היעד שלך נמצאים בקרב, תוכל להשליך קלף כדי לנסות לגנוב פריט קטן שנשא שחקן אחר. השתהו זריקת קובייה; 4 או יותר מצליחים. אחרת, תקבל מכה ותאבד רמה."
 
 #. category: messages
 #. dlc: base
@@ -15870,7 +15870,7 @@ msgstr "[name] ו-[name2] הביסו את ה-[cardlist]."
 #. dlc: base
 msgctxt "log.lose.combat"
 msgid "[name] has lost their combat and must Run Away."
-msgstr ""
+msgstr "[name] איבד את הקרב שלו ונאלץ לברוח."
 
 #. category: messages
 #. dlc: base
@@ -17436,7 +17436,7 @@ msgstr "פנדולף פוקוס"
 #. dlc: base
 msgctxt "ai.avatar.maulrat"
 msgid "MAULERY RATSTUFF"
-msgstr ""
+msgstr "חולדות מתעלפות ומתעלפות"
 
 #. category: messages
 #. dlc: base
@@ -17556,55 +17556,55 @@ msgstr "פסיכו פומפוס"
 #. dlc: base
 msgctxt "ai.avatar.sersandraslicey"
 msgid "SER SANDRA SLICEY"
-msgstr ""
+msgstr "השר סנדרה סליסיי"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.gregthelost"
 msgid "GREG THE LOST"
-msgstr ""
+msgstr "גרג האבוד"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.achooekek"
 msgid "ACHOOEKEK"
-msgstr ""
+msgstr "אצ'ואו-אק"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.serheck"
 msgid "SER HECK"
-msgstr ""
+msgstr "השר הלק"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.perryeidolon"
 msgid "PERRY EIDOLON"
-msgstr ""
+msgstr "פריי איידולון"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.serfinderofway"
 msgid "SER FINDER OF WAY"
-msgstr ""
+msgstr "סר מוצא הדרך"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.boblin"
 msgid "BOBLIN"
-msgstr ""
+msgstr "בובלין"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.vid"
 msgid "VID"
-msgstr ""
+msgstr "ויד"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.challenge.trackmeet.name"
 msgid "Track Meet"
-msgstr ""
+msgstr "תחרות מעקבים"
 
 #. category: messages
 #. dlc: base
@@ -17916,55 +17916,55 @@ msgstr "השראת הברד"
 #. dlc: clericalerrors
 msgctxt "kin.set3.challenge.bardicinspiration.normal.description"
 msgid "You start as a Bard. Your Bardic Luck power triggers when you help another player win a combat."
-msgstr ""
+msgstr "אתה מתחיל כבארד. כוח מזל הבארד שלך פעיל כאשר אתה עוזר לשחקן אחר לנצח בקרב."
 
 #. category: messages
 #. dlc: clericalerrors
 msgctxt "kin.set3.challenge.bardicinspiration.heroic.description"
 msgid "You start as a Bard. Your Bardic Luck power triggers when you help another player win a combat, but you lose an extra level whenever you suffer Bad Stuff."
-msgstr ""
+msgstr "אתה מתחיל כבארד. כוח מזל הבארד שלך פעיל כאשר אתה עוזר לשחקן אחר לנצח בקרב, אבל אתה מאבד רמה נוספת בכל פעם שאתה סובל מדברים רעים."
 
 #. category: messages
 #. dlc: clericalerrors
 msgctxt "kin.set3.challenge.bardicshuffle.name"
 msgid "Bardic Shuffle"
-msgstr ""
+msgstr "ערבול בארדי"
 
 #. category: messages
 #. dlc: clericalerrors
 msgctxt "kin.set3.challenge.bardicshuffle.normal.description"
 msgid "You start as a Gnome Bard with no Door cards. Your Bardic Luck power triggers when you help another player win a combat. The Clerical Errors cards are shuffled into the top half of each deck."
-msgstr ""
+msgstr "אתה מתחיל כבארד גנום בלי קלפי דלתות. כוח מזל הבארד שלך פעיל כאשר אתה עוזר לשחקן אחר לנצח בקרב. קלפי השגיאות הכמניות מעורבלים לחצי העליון של כל חפיסה."
 
 #. category: messages
 #. dlc: clericalerrors
 msgctxt "kin.set3.challenge.bardicshuffle.heroic.description"
 msgid "You start as a Gnome Bard with no Door cards. Your Bardic Luck power triggers when you help another player win a combat. The Clerical Errors cards are shuffled into the top half of each deck.  You get -1 to Run Away from Clerical Errors monsters."
-msgstr ""
+msgstr "אתה מתחיל כבארד גנום בלי קלפי דלתות. כוח מזל הבארד שלך פעיל כאשר אתה עוזר לשחקן אחר לנצח בקרב. קלפי השגיאות הכמניות מעורבלים לחצי העליון של כל חפיסה.  יש לך -1 בברירה להימלט ממפלצות שגיאות כמניות."
 
 #. category: messages
 #. dlc: clericalerrors
 msgctxt "kin.set3.challenge.balanced.name"
 msgid "Perfectly Balanced Encounter Design"
-msgstr ""
+msgstr "עיצוב מפגשים מאוזן באופן מושלם"
 
 #. category: messages
 #. dlc: clericalerrors
 msgctxt "kin.set3.challenge.balanced.normal.description"
 msgid "Monsters players encounter when Kicking Open the Door will always be within 8 strength of them (if able)."
-msgstr ""
+msgstr "המפלצות ששחקנים ייתקלו בהן בעת פתיחת הדלת בבעיטה תמיד יהיו בתוך 8 כוח מהם (אם אפשר)."
 
 #. category: messages
 #. dlc: clericalerrors
 msgctxt "kin.set3.challenge.balanced.heroic.description"
 msgid "Monsters your opponents encounter when Kicking Open the Door will always be within 8 strength of them (if able). Monsters you encounter will never be less than 4 strength below yours (if able)."
-msgstr ""
+msgstr "המפלצות שיריבים ייתקלו בהן בעת פתיחת הדלת בבעיטה תמיד יהיו בתוך 8 כוח מהם (אם אפשר). המפלצות שאתה תיתקל בהן לעולם לא יהיו חלשות יותר מ-4 כוחים ממך (אם אפשר)."
 
 #. category: messages
 #. dlc: clericalerrors
 msgctxt "kin.set3.challenge.clergy.name"
 msgid "Clergy Conundrum"
-msgstr ""
+msgstr "חידת הכמנים"
 
 #. category: messages
 #. dlc: clericalerrors
@@ -18144,253 +18144,253 @@ msgstr "כשפריט עם בונוס קבוע אך ללא טקסט נוסף מו
 #. dlc: pathfinder
 msgctxt "kin.path.challenge.PVP.name"
 msgid "PVP"
-msgstr ""
+msgstr "PVP"
 
 #. category: messages
 #. dlc: pathfinder
 msgctxt "kin.path.challenge.PVP.normal.description"
 msgid "At the end of your second turn, and every three rounds after, you must brawl a random opponent. If you win, you gain a level and steal a small Item from them. Otherwise, you lose a level and they steal a small Item from you, unless you are able to Run Away. You can't Ask For Help."
-msgstr ""
+msgstr "בסוף הסיבוב השני שלך, וכל שלוש סבבים לאחר מכן, עלייך להילחם ביריב אקראי. אם תנצח, תקבל רמה ותגזול ממנו פריט קטן. אחרת, תאבד רמה והוא יגזול ממך פריט קטן, אלא אם כן תוכל להימלט. אי אפשר לבקש עזרה."
 
 #. category: messages
 #. dlc: pathfinder
 msgctxt "kin.path.challenge.PVP.heroic.description"
 msgid "At the end of your second turn, and every three rounds after, you must brawl the highest strength opponent. If you win, you gain a level and steal a small Item from them. Otherwise, you lose a level and they steal <i>any</i> Item from you. You can't Ask For Help or Run Away."
-msgstr ""
+msgstr "בסוף הסיבוב השני שלך, וכל שלוש סבבים לאחר מכן, עלייך להילחם ביריב בעל הכוח הגבוה ביותר. אם תנצח, תקבל רמה ותגזול ממנו פריט קטן. אחרת, תאבד רמה והוא יגזול ממך <i>כל</i> פריט. אי אפשר לבקש עזרה או להימלט."
 
 #. category: messages
 #. dlc: pathfinder
 msgctxt "kin.path.challenge.DungeonOfCatchUp.name"
 msgid "Dungeon of Catch-Up"
-msgstr ""
+msgstr "מערת המרדף"
 
 #. category: messages
 #. dlc: pathfinder
 msgctxt "kin.path.challenge.DungeonOfCatchUp.normal.description"
 msgid "Whenever you end your turn, if you have a lower level <i>and</i> lower strength than each opponent, you take an extra turn, but you can't unequip Items (even to trade or sell them).<br>Opponents start at Level 3."
-msgstr ""
+msgstr "בכל פעם שאתה מסיים את הסיבוב שלך, אם הרמה שלך <i>וגם</i> הכוח שלך נמוכים משל כל יריב, תקבל סיבוב נוסף, אבל לא תוכל להסיר פריטים (אפילו כדי להחליף או למכור אותם).<br>היריבים מתחילים ברמה 3."
 
 #. category: messages
 #. dlc: pathfinder
 msgctxt "kin.path.challenge.DungeonOfCatchUp.heroic.description"
 msgid "Whenever you end your turn, if you have a lower level and lower strength than each opponent, you take an extra turn, but you can't unequip Items (even to trade or sell them).<br>Opponents start at Level 5 with a Sun Orchid Elixir in play."
-msgstr ""
+msgstr "בכל פעם שסיימת את הסיבוב שלך, אם ברמתך ובעוצמתך נמוכים מכל יריב, תקבל סיבוב נוסף, אך לא תוכל להסיר פריטים (אפילו כדי להחליף או למכור אותם).<br>היריבים מתחילים ברמה 5 עם אקסיר סנפורכידיה במשחק."
 
 #. category: ui
 #. dlc: base
 msgctxt "marketing.1"
 msgid "Kill the monsters! Steal the treasure! Stab your buddy!"
-msgstr ""
+msgstr "הרגו את המפלצות! גזלו את האוצר! דקרו את החבר שלכם!"
 
 #. category: ui
 #. dlc: base
 msgctxt "marketing.2"
 msgid "In partnership with Steve Jackson Games, the iconic tabletop card game Munchkin brings its murderous mischief to digital devices!"
-msgstr ""
+msgstr "בשיתוף פעולה עם סטיב ג'קסון גיימס, משחק הקלפים הדיגיטלי האגדי Munchkin מביא את המהומת הרצחנית שלו למכשירים דיגיטליים!"
 
 #. category: ui
 #. dlc: base
 msgctxt "marketing.3"
 msgid "Go down to the dungeon. Kick in the door. Kill everything you find. Backstab your friends. Steal the treasure and run."
-msgstr ""
+msgstr "ירדו למבוך. פוצצו את הדלת. הרגו כל דבר שתמצאו. דקרו את החברים שלכם בגב. גזלו את האוצר וברחו."
 
 #. category: ui
 #. dlc: base
 msgctxt "marketing.4"
 msgid "With millions of copies sold around the world, Munchkin is the mega-hit card game about dungeon adventure...with none of that stupid roleplaying stuff. You and your friends compete to kill monsters and grab magic items. Don the Horny Helmet and the Boots of Butt-Kicking. Wield the Staff of Napalm...or maybe the Chainsaw of Bloody Dismemberment. Start by slaughtering the Potted Plant and the Drooling Slime, and work your way up to the Plutonium Dragon!"
-msgstr ""
+msgstr "עם מיליוני עותקים שנמכרו ברחבי העולם, Munchkin הוא משחק הקלפים הענקי על הרפתקה במבוך... בלי כל הדברים המטומטמים של משחק תפקידים. אתם והחברים שלכם מתחרים בהרג מפלצות ובאיסוף פריטים קסומים. לבשו את הכובע הממין ואת מגפי בעיטת הישבן. השתמשו במקל הנפאל... או אולי במשרת החיתוך הדממתי. התחילו בהרג הצמד הפוט והסליים המריר, ואז התקדמו עד לדרקון הפלוטוניום!"
 
 #. category: ui
 #. dlc: base
 msgctxt "marketing.5"
 msgid "Shuffle Up an Adventure!"
-msgstr ""
+msgstr "ערבבו וצאו להרפתקה!"
 
 #. category: ui
 #. dlc: base
 msgctxt "marketing.6"
 msgid "You're a Munchkin...and Munchkins love treasure! But a stack of pesky monster and Curse cards are between you and your hard-earned loot!"
-msgstr ""
+msgstr "אתם מונצ'קינים... ומונצ'קינים אוהבים אוצרות! אבל ערימה של קלפי מפלצות ומקלות קללה מעצבנים נמצאים ביןכם לבין השלל ששגחתם עליו!"
 
 #. category: ui
 #. dlc: base
 msgctxt "marketing.7"
 msgid "Munchkin is played in a series of rounds using Door cards and Treasure cards to explore a dungeon."
-msgstr ""
+msgstr "את Munchkin משחקים בסדרת סבבים, באמצעות קלפי דלתות וקלפי אוצר כדי לחקור מבוך."
 
 #. category: ui
 #. dlc: base
 msgctxt "marketing.8"
 msgid "Build a character by combining Race and Class cards, then gear up to face the lurking monsters!"
-msgstr ""
+msgstr "בנו דמות באמצעות שילוב של קלפי גזע ומחלקה, ואז התארגנו להתמודד עם המפלצות הארורות!"
 
 #. category: ui
 #. dlc: base
 msgctxt "marketing.9"
 msgid "Kill monsters and collect Treasure to level up! The first Munchkin to reach Level 10 wins!"
-msgstr ""
+msgstr "הרגו מפלצות וסבבו אוצר כדי לעלות ברמה! הראשון שמגיע לרמה 10 מנצח!"
 
 #. category: ui
 #. dlc: base
 msgctxt "marketing.10"
 msgid "But wait...there's more!"
-msgstr ""
+msgstr "אבל חכו... יש עוד!"
 
 #. category: ui
 #. dlc: base
 msgctxt "marketing.11"
 msgid "Cross-platform, online multiplayer shenanigans!"
-msgstr ""
+msgstr "השתוללויות רב-פלטפורמיות של משחק רב־שחקנים מקוון!"
 
 #. category: ui
 #. dlc: base
 msgctxt "marketing.12"
 msgid "Learn the tricks of the adventuring trade in a dungeon-delving tutorial!"
-msgstr ""
+msgstr "למדו את טריקי המסחר של עולם ההרפתקנים במחברת הכניסה למבוך!"
 
 #. category: ui
 #. dlc: base
 msgctxt "marketing.13"
 msgid "Sharpen your blade in Solo Challenges with special rules!"
-msgstr ""
+msgstr "חדדו את הלהב שלכם באתגרים יחידים עם חוקים מיוחדים!"
 
 #. category: ui
 #. dlc: base
 msgctxt "marketing.14"
 msgid "Go looking for trouble in Munchkin. Hey, we're all going to get roasted and eaten sometime."
-msgstr ""
+msgstr "צאו לחפש צרות במאנצ'קין. היי, כולנו נשרף ונאכל פעם כלשהי."
 
 #. category: ui
 #. dlc: base
 msgctxt "marketing.15"
 msgid "Kill the monsters & grab the loot in the classic card game!"
-msgstr ""
+msgstr "הרגו את המפלצות & תפסו את השלל במשחק הקלפים הקלאסי!"
 
 #. category: ui
 #. dlc: clericalerrors
 msgctxt "marketing.clericalerrors.1"
 msgid "Even More Munchkin!"
-msgstr ""
+msgstr "עוד ועוד מאנצ'קין!"
 
 #. category: ui
 #. dlc: clericalerrors
 msgctxt "marketing.clericalerrors.2"
 msgid "Another 112 cards for your collection of dastardly monsters and zany loot! Become a [b]Gnome Bard[/b] and sing your way along your tiny warpath! Don your [b]Chainmail Bikini[/b] and do battle with the terrible [b]Tequila Mockingbird[/b]! Test your mettle with new challenges, and may the Clerical Errors be in your favor!"
-msgstr ""
+msgstr "עוד 112 קלפים לאוסף שלכם ממפלצות מרושעות ומשלל משוגע! הפכו ל[b]בארד גנום[/b] ושרו את דרככם לאורך נתיב המלחמה הקטן שלכם! לבשו את ה[b]ביקיני השריון[/b] והילכו לקרב עם ה[b]תקילה מוקינגברד[/b] הנוראה! בחנו את העוצמה שלכם באתגרים חדשים, ויהיו שגיאות הכתיב לטובתכם!"
 
 #. category: ui
 #. dlc: clericalerrors
 msgctxt "marketing.clericalerrors.3"
 msgid "New Challenges!"
-msgstr ""
+msgstr "אתגרים חדשים!"
 
 #. category: ui
 #. dlc: clericalerrors
 msgctxt "marketing.clericalerrors.4"
 msgid "Test your Munchkin-y mettle with seven new challenges to overcome!"
-msgstr ""
+msgstr "בחנו את העוצמה המאנצ'קנית שלכם בשבעה אתגרים חדשים שעליכם להתגבר עליהם!"
 
 #. category: ui
 #. dlc: clericalerrors
 msgctxt "marketing.clericalerrors.5"
 msgid "Bardic Shuffle - Sometimes it's better to be lucky than good!"
-msgstr ""
+msgstr "ערבול בארדי - לפעמים עדיף להיות מזל טוב מאשר טוב!"
 
 #. category: ui
 #. dlc: clericalerrors
 msgctxt "marketing.clericalerrors.6"
 msgid "Munchkin Roulette - It's time to spin the wheel!"
-msgstr ""
+msgstr "רוולט מאנצ'קין - הגיע הזמן לסובב את הגלגל!"
 
 #. category: ui
 #. dlc: clericalerrors
 msgctxt "marketing.clericalerrors.7"
 msgid "Mimic Infestation - Everybody loves mimics!"
-msgstr ""
+msgstr "מגפת המימיקים - כולם אוהבים מימיקים!"
 
 #. category: ui
 #. dlc: clericalerrors
 msgctxt "marketing.clericalerrors.8"
 msgid "The Illusion of Choice - Hmmmm...which will it be?"
-msgstr ""
+msgstr "אשליית הבחירה - הммм...מה תבחרו?"
 
 #. category: ui
 #. dlc: clericalerrors
 msgctxt "marketing.clericalerrors.9"
 msgid "Perfectly Balanced Encounter Design - Ready for a suitably fair challenge?"
-msgstr ""
+msgstr "עיצוב מפגשים מאוזן באופן מושלם - מוכנים לאתגר הוגן בהתאם?"
 
 #. category: ui
 #. dlc: clericalerrors
 msgctxt "marketing.clericalerrors.10"
 msgid "Clergy Conundrum - Have faith...whether you want to or not!"
-msgstr ""
+msgstr "חידת הכמורה - תהיו אמינים...בין אם רוצים ובין אם לא!"
 
 #. category: ui
 #. dlc: clericalerrors
 msgctxt "marketing.clericalerrors.11"
 msgid "Loot Goblin - Get rich or die trying!"
-msgstr ""
+msgstr "גובלין השלל - התעשרו או מתו בניסיון!"
 
 #. category: ui
 #. dlc: clericalerrors
 msgctxt "marketing.clericalerrors.12"
 msgid "112 new Munchkin cards to expand your dungeon-delving mischief!"
-msgstr ""
+msgstr "112 קלפי מאנצ'קין חדשות להרחבת המרד שלכם במרתף!"
 
 #. category: ui
 #. dlc: pixelsandpaperpromos
 msgctxt "marketing.pixelspaper.1"
 msgid "For the [i]Munchkin[/i] who has everything! [i]Pixels & Paper Promos[/i] introduces five exciting new cards that you can use to destroy your enemies and irritate your friends!"
-msgstr ""
+msgstr "ל-[i]מאנצ'קין[/i] שיש לו הכול! [i]Pixels & Paper Promos[/i] מציגים חמש קלפים חדשים ומרגשים שתוכלו להשתמש בהם כדי להשמיד את אויביכם ולהרגיז את חבריכם!"
 
 #. category: ui
 #. dlc: pixelsandpaperpromos
 msgctxt "marketing.pixelspaper.2"
 msgid "Includes:"
-msgstr ""
+msgstr "כולל:"
 
 #. category: ui
 #. dlc: pixelsandpaperpromos
 msgctxt "marketing.pixelspaper.3"
 msgid "Redi-Flow: Get ready for the hurt-gun fight."
-msgstr ""
+msgstr "Redi-Flow: התכוננו לקרב אקדח הכאב."
 
 #. category: ui
 #. dlc: pixelsandpaperpromos
 msgctxt "marketing.pixelspaper.4"
 msgid "Box of Air: It's not empty...it's FULL of air!"
-msgstr ""
+msgstr "קופסת אוויר: היא לא ריקה... היא מלאה באוויר!"
 
 #. category: ui
 #. dlc: pixelsandpaperpromos
 msgctxt "marketing.pixelspaper.5"
 msgid "Mecha Dire Wolf: C'mon...it's not that scary!"
-msgstr ""
+msgstr "זאב מכני מפלצתי: נו באמת... זה בכלל לא מפחיד כל כך!"
 
 #. category: ui
 #. dlc: pixelsandpaperpromos
 msgctxt "marketing.pixelspaper.6"
 msgid "Exclusive: There can be only one. (Your mom always said you were special!)"
-msgstr ""
+msgstr "בלעדי: יכול להיות רק אחד. (אימא שלך תמיד אמרה שאתה מיוחד!)"
 
 #. category: ui
 #. dlc: pixelsandpaperpromos
 msgctxt "marketing.pixelspaper.7"
 msgid "Steam Code: Just open up the valve..."
-msgstr ""
+msgstr "קוד אדים: פשוט פתחו את השסתום..."
 
 #. category: ui
 #. dlc: pixelsandpaperpromos
 msgctxt "marketing.pixelspaper.8"
 msgid "Kick open the door with five new cards for Munchkin Digital!"
-msgstr ""
+msgstr "פתחו את הדלת בעוצמה עם חמש קלפים חדשים ל-Munchkin Digital!"
 
 #. category: ui
 #. dlc: pathfinder
 msgctxt "marketing.pathfinder.1"
 msgid "Bring your Munchkin Digital adventures to the world of Pathfinder!"
-msgstr ""
+msgstr "הביאו את ההרפתקות של Munchkin Digital לעולם של Pathfinder!"
 
 #. category: ui
 #. dlc: pathfinder
@@ -18421,4 +18421,3 @@ msgstr "אתגרים והישגים"
 msgctxt "marketing.pathfinder.6"
 msgid "10 new Challenges, including the new Draft Challenge!<br>18 new Achievements!<br>12 new Avatars!"
 msgstr "10 אתגרים חדשים, כולל אתגר הדראפט החדש!<br>18 הישגים חדשים!<br>12 אבטאר חדשים!"
-

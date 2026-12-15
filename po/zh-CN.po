@@ -2718,7 +2718,7 @@ msgstr "嗯，这没按计划进行……"
 #. dlc: base
 msgctxt "emote.wellplayed"
 msgid "Well played "
-msgstr ""
+msgstr "玩得不错！"
 
 #. category: terms
 #. dlc: base
@@ -4068,49 +4068,49 @@ msgstr "<b>狂暴：</b>你可以在战斗中最多弃掉三张牌；每张牌�
 #. dlc: base
 msgctxt "base.door.388e4af8-ba44-4715-9962-455838bfbe73.text"
 msgid "<b>Flight Spell:</b> You may discard up to three cards after rolling the die to Run Away; each one gives you a +1 bonus to flee.<br><b>Charm Spell:</b> You may discard your whole hand (minimum three cards) to charm a single Monster instead of fighting it. Discard the Monster and take its Treasure, but don’t gain levels. If there are other monsters in the combat, fight them normally."
-msgstr ""
+msgstr "<b>飞行法术：</b>掷骰子后，你可以弃掉最多三张卡牌来“逃跑”；每弃一张，你的逃跑值就+1。<br><b>魅惑法术：</b>你可以弃掉整手牌（至少三张），用魅惑代替与单个怪物战斗。弃掉该怪物并拿走它的宝藏，但不会获得等级。如果战斗中还有其他怪物，则照常与之战斗。"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.dda0c66f-0b6b-40dc-bd2c-4f0728c8089a.text"
 msgid "<b>Flight Spell:</b> You may discard up to three cards after rolling the die to Run Away; each one gives you a +1 bonus to flee.<br><b>Charm Spell:</b> You may discard your whole hand (minimum three cards) to charm a single Monster instead of fighting it. Discard the Monster and take its Treasure, but don’t gain levels. If there are other monsters in the combat, fight them normally."
-msgstr ""
+msgstr "<b>飞行法术：</b>掷骰子后，你可以弃掉最多三张卡牌来“逃跑”；每弃一张，你的逃跑值就+1。<br><b>魅惑法术：</b>你可以弃掉整手牌（至少三张），用魅惑代替与单个怪物战斗。弃掉该怪物并拿走它的宝藏，但不会获得等级。如果战斗中还有其他怪物，则照常与之战斗。"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.3427143b-61fc-4317-a299-6c5333462a70.text"
 msgid "<b>Flight Spell:</b> You may discard up to three cards after rolling the die to Run Away; each one gives you a +1 bonus to flee.<br><b>Charm Spell:</b> You may discard your whole hand (minimum three cards) to charm a single Monster instead of fighting it. Discard the Monster and take its Treasure, but don’t gain levels. If there are other monsters in the combat, fight them normally."
-msgstr ""
+msgstr "<b>飞行法术：</b>掷骰子后，你可以弃掉最多三张卡牌来“逃跑”；每弃一张，你的逃跑值就+1。<br><b>魅惑法术：</b>你可以弃掉整手牌（至少三张），用魅惑代替与单个怪物战斗。弃掉该怪物并拿走它的宝藏，但不会获得等级。如果战斗中还有其他怪物，则照常与之战斗。"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.b1cc599b-1ab0-4980-ad9a-f99882647fb0.text"
 msgid "You may have two Class cards, and have all of the advantages <i>and</i> disadvantages of each. Or you may have one Class card and have all of its advantages and <i>none</i> of its disadvantages (for example, monsters that hate Clerics will have no bonus against a Super Cleric).<br>Lose this card if you lose your Class card(s)."
-msgstr ""
+msgstr "你可以拥有两张职业卡，并获得每张职业的所有优势<i>和</i>劣势。或者，你也可以只拥有一张职业卡，获得它所有的优势，但<i>完全没有</i>其劣势（例如，讨厌牧师类的怪物对“超级牧师”不会有任何加成）。<br>如果你失去了职业卡，这张卡也会消失。"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.26a21bc0-e8c9-49df-b088-67d1232fb7b6.text"
 msgid "You may have two Class cards, and have all of the advantages <i>and</i> disadvantages of each. Or you may have one Class card and have all of its advantages and <i>none</i> of its disadvantages (for example, monsters that hate Clerics will have no bonus against a Super Cleric).<br>Lose this card if you lose your Class card(s)."
-msgstr ""
+msgstr "你可以拥有两张职业卡，并获得每张职业的所有优势<i>和</i>劣势。或者，你也可以只拥有一张职业卡，获得它所有的优势，但<i>完全没有</i>其劣势（例如，讨厌牧师类的怪物对“超级牧师”不会有任何加成）。<br>如果你失去了职业卡，这张卡也会消失。"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.ff722a55-5407-439d-b7af-57f633e0dbf3.text"
 msgid "You can carry and equip any number of Big items.<br>You can have six cards in your hand."
-msgstr ""
+msgstr "你可以携带并装备任意数量的大型物品。<br>你的手牌最多可以保留六张。"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.11906a8f-4622-47bd-91ba-a6f5bedb0e5d.text"
 msgid "You can carry and equip any number of Big items.<br>You can have six cards in your hand."
-msgstr ""
+msgstr "你可以携带并装备任意数量的大型物品。<br>你的手牌最多可以保留六张。"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.2faaf8ea-2915-42dc-a71a-91f7ef6c2b9f.text"
 msgid "You can carry and equip any number of Big items.<br>You can have six cards in your hand."
-msgstr ""
+msgstr "你可以携带并装备任意数量的大型物品。<br>你的手牌最多可以保留六张。"
 
 #. category: cards
 #. dlc: base
@@ -4380,7 +4380,7 @@ msgstr "对怪物造成+10伤害<br>可在任何战斗中使用。如果怪物�
 #. dlc: base
 msgctxt "base.door.bf631030-1e99-4ccc-ae8f-a538a9038c0b.text"
 msgid "-5 To Monster<br>Play during any combat. If the monster is defeated, draw one <i>fewer</i> Treasure (minimum of 1)."
-msgstr ""
+msgstr "5 对怪物<br>可在任何战斗中使用。如果该怪物被击败，你将抽取<i>少一张</i>宝藏（至少1张）。"
 
 #. category: cards
 #. dlc: base
@@ -4488,61 +4488,61 @@ msgstr "你的等级降至1级。"
 #. dlc: base
 msgctxt "base.door.af48c486-1888-4e7e-ad55-0b48d227af3c.badstuff"
 msgid "You buy insurance. Lose 1,000 Gold Pieces’ worth of items. If you don’t have that much, lose all you have."
-msgstr ""
+msgstr "你买了保险。要损失价值 1000 金币的物品。如果不够，就失去所有物品。"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.65dee751-4508-4804-8faa-b17fa9c4ed79.badstuff"
 msgid "He has the munchies. He eats you. You’re dead."
-msgstr ""
+msgstr "他馋虫上脑了。他把你吃了。你死了。"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.aa5584c1-fd5d-49a5-8cc0-75f3422c8e6a.badstuff"
 msgid "Unspeakably awful death for anyone but a Wizard. A Wizard merely loses his powers – discard the Wizard card."
-msgstr ""
+msgstr "除了法师之外，任何人都会遭遇这种难以形容的惨死。而法师只会失去能力——弃掉“法师”卡牌即可。"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.37b667a1-23ac-4a5f-9427-afff2dad4705.badstuff"
 msgid "Stomps you flat and eats your hat. Lose the Headgear you were wearing."
-msgstr ""
+msgstr "它把你踩得粉碎，还吃掉了你的帽子。失去你佩戴的头饰。"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.4977fc4f-66df-40a6-b5ca-562bb4c8b112.badstuff"
 msgid "A really disgusting kiss costs you two levels (three for Elves)."
-msgstr ""
+msgstr "一个真正恶心的吻会让你损失两级（精灵则损失三级）。"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.3ee0b351-54f2-4480-9aa3-380d2593e84a.badstuff"
 msgid "Blocks the door and tells you about <i>his</i> character. Lose three levels."
-msgstr ""
+msgstr "它堵住了门，还跟你大谈<i>他</i>的角色设定。损失三级。"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.55e5c91e-a987-4900-abec-0f502175288a.badstuff"
 msgid "Roll a die. On a 2 or less, they stomp you to death. Otherwise, lose as many levels as the die shows."
-msgstr ""
+msgstr "掷一次骰子。如果掷出 2 或更小，它们就会把你踩死。否则，就损失与骰点数相等的等级。"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.db29801c-5fe4-4a6c-9e41-35752d1a36bb.badstuff"
 msgid "It can sniff you out anywhere. If you lose, you <i>cannot</i> flee; nothing will help you. Lose three levels."
-msgstr ""
+msgstr "它能随时随地嗅到你的踪迹。如果你输了，就<i>无法</i>逃跑；任何方法都救不了你。损失三级。"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.43b16c0e-49ac-4688-8db8-5737cbd50eef.badstuff"
 msgid "Screws up the game balance by forcing you to let the player(s) of the highest Level take any one Item (each) from you."
-msgstr ""
+msgstr "它破坏了游戏平衡：你必须让等级最高的玩家从你身上拿走任意一件物品（每人一件）。"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.3fb5c60b-98a1-4775-b7b7-7c02910732f2.badstuff"
 msgid "You have had your butt kicked by a woman. Your macho munchkin pride is lost. Lose your Class(es). If you already had no Class, lose three levels."
-msgstr ""
+msgstr "你被一个女人狠狠教训了。你那自以为是的“猛男”小怪尊严荡然无存。失去你的职业。如果你原本没有职业，就损失三级。"
 
 #. category: cards
 #. dlc: base
@@ -4788,61 +4788,61 @@ msgstr "和平奶酪刨丝器"
 #. dlc: base
 msgctxt "base.treasure.d2e348c6-1d45-4de2-b4ba-f1b5299594f7.name"
 msgid "CLOAK OF OBSCURITY"
-msgstr ""
+msgstr "黑暗斗篷"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.9b45cc0d-e712-40df-b3f6-f8367737a241.name"
 msgid "COTION OF PONFUSION"
-msgstr ""
+msgstr "混淆药水"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.b7b46f34-6a41-46ec-8931-df8080fc7e91.name"
 msgid "DAGGER OF TREACHERY"
-msgstr ""
+msgstr "背叛匕首"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.572c199d-5ef9-4e96-be7b-1878fc121faf.name"
 msgid "DOPPLEGANGER"
-msgstr ""
+msgstr "变形怪"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.b493204a-28ba-4ff5-b17f-22bf0e0241b1.name"
 msgid "ELECTRIC RADIOACTIVE ACID POTION"
-msgstr ""
+msgstr "放射性酸液电击瓶"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.8ff92ccf-abcf-4190-b405-828766f21113.name"
 msgid "ELEVEN-FOOT POLE"
-msgstr ""
+msgstr "十一英尺长杆"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.c6fe1a3b-7c10-4703-b4fb-497bb375389f.name"
 msgid "FLAMING ARMOR"
-msgstr ""
+msgstr "火焰铠甲"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.f7cd336c-60b8-4e61-a4fe-cb1e6dce2c39.name"
 msgid "FLAMING POISON POTION"
-msgstr ""
+msgstr "火焰毒液瓶"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.bab711fd-f1c8-4524-8ab4-6ad7ad2a78c4.name"
 msgid "FLASK OF GLUE"
-msgstr ""
+msgstr "胶水小瓶"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.fd24ac44-4967-4a73-b8aa-06079d2b0905.name"
 msgid "FREEZING EXPLOSIVE POTION"
-msgstr ""
+msgstr "冰冻爆炸药水"
 
 #. category: cards
 #. dlc: base
@@ -4914,55 +4914,55 @@ msgstr "林伯根和凤尾鱼三明治<BR>2\t加满的骰子<BR>3\t锋利战锤<
 #. dlc: base
 msgctxt "base.treasure.63f73b7d-acc0-4122-a612-4840df4d776a.name"
 msgid "LOADED DIE"
-msgstr ""
+msgstr "加满的骰子"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.465e86f2-0caf-40cc-a01d-28009a2aaf4c.name"
 msgid "MACE OF SHARPNESS"
-msgstr ""
+msgstr "锋利战锤"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.c75e93c1-aa61-4183-b61b-4e6865310279.name"
 msgid "MAGIC LAMP"
-msgstr ""
+msgstr "魔法神灯"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.4a31ba6f-b418-4549-91a2-2ff916079b76.name"
 msgid "MAGIC MISSILE"
-msgstr ""
+msgstr "魔法飞弹"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.e712b749-e3ea-4d07-9169-72c33baea44f.name"
 msgid "MITHRIL ARMOR"
-msgstr ""
+msgstr "秘银铠甲"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.38254fbc-79f9-48fc-ae10-ebe6ee0fbb4d.name"
 msgid "NASTY-TASTING SPORTS DRINK"
-msgstr ""
+msgstr "难以下咽的运动饮料"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.a4b9df0f-71ad-4e20-9c61-cc2e6822d44d.name"
 msgid "PANTYHOSE OF GIANT STRENGTH"
-msgstr ""
+msgstr "巨力丝袜"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.e0b9571f-352f-4728-b29c-eee1d4870e7b.name"
 msgid "POINTY HAT OF POWER"
-msgstr ""
+msgstr "权力尖顶帽"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.0c2c5abd-aea7-418e-9e9e-a2e19fe3d2ef.name"
 msgid "POLLYMORPH POTION"
-msgstr ""
+msgstr "变形药水"
 
 #. category: cards
 #. dlc: base
@@ -5118,31 +5118,31 @@ msgstr "偷升一级"
 #. dlc: base
 msgctxt "base.treasure.809a7b83-272b-4f46-9e6e-8b7db792beb6.text"
 msgid "Go Up a Level"
-msgstr ""
+msgstr "升级！"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.9ea3a17f-97f6-4aa7-a1c0-a287ce74e8f7.text"
 msgid "Go Up a Level"
-msgstr ""
+msgstr "升级一级"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.4eef09b0-311c-4a21-bed3-b8b320618218.text"
 msgid "Go Up a Level"
-msgstr ""
+msgstr "升级一级"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.0e5c6c75-98ab-4bee-b3d8-98018b63a50d.text"
 msgid "Go Up a Level"
-msgstr ""
+msgstr "升级一级"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.53998110-a846-46d9-8e0f-3986f5a3038d.text"
 msgid "Go Up a Level"
-msgstr ""
+msgstr "升级一级"
 
 #. category: cards
 #. dlc: base
@@ -5688,25 +5688,25 @@ msgstr "贾伯沃克"
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.382c19e9-d735-4da0-b4bd-fc11ab56c796.name"
 msgid "JUDGE FREDD"
-msgstr ""
+msgstr "弗雷德法官"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.897a0aa1-1b1c-46f5-b170-973d3052d7b9.name"
 msgid "LUST MONSTER"
-msgstr ""
+msgstr "欲望怪物"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.6d230485-142d-430b-ba98-38b544efc504.name"
 msgid "M.T. SUIT"
-msgstr ""
+msgstr "M.T. 套装"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.d5f665d8-3c04-483d-ae67-348e6ed36603.name"
 msgid "MOMMY"
-msgstr ""
+msgstr "妈妈"
 
 #. category: cards
 #. dlc: unnaturalaxe
@@ -5718,31 +5718,31 @@ msgstr "游戏主持人自己编出来的怪物\t"
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.2608cecf-8072-4dc0-9b12-7c8cf4aab48a.name"
 msgid "MOON MAIDENS"
-msgstr ""
+msgstr "月之少女们"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.d6a72a05-e576-46b3-a635-5ce0c9d2ce66.name"
 msgid "ORC"
-msgstr ""
+msgstr "兽人"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.7399b5c4-66d1-42e4-9fe4-182cd93c26a4.name"
 msgid "PIÑATA"
-msgstr ""
+msgstr "皮纳塔"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.41e09e30-2b2b-4740-992a-ae46d8b9e950.name"
 msgid "PLAGUE RATS"
-msgstr ""
+msgstr "瘟疫鼠群"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.52bf26e0-274a-4731-96c5-054a3046ec99.name"
 msgid "PSYCHO SQUIRREL"
-msgstr ""
+msgstr "疯狂松鼠"
 
 #. category: cards
 #. dlc: unnaturalaxe
@@ -5868,361 +5868,361 @@ msgstr "混血儿\t"
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.caf7ee85-a0db-4d1f-8298-7d5de86071da.text"
 msgid "+10 to Monster\\nPlay during any combat. The monster is surrounded by its loathsome offspring.\\nThey do not count as separate creatures. If the monster is defeated, draw two extra Treasures."
-msgstr ""
+msgstr "+10 怪物伤害\\n可在任何战斗中使用。怪物被它令人作呕的幼崽包围。\\n它们不算作独立的生物。如果怪物被击败，额外抽取两张宝藏卡。"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.4fa8cee0-cd75-4e4f-b28c-97e5c0bb8fc2.text"
 msgid "Lethally cute. +5 against Orcs."
-msgstr ""
+msgstr "致命可爱。对兽人造成 +5 伤害。"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.941f05dc-69f5-42a0-95c5-b4e41a4ab087.text"
 msgid "Play this card with an Item card you have in play, or when you play an Item card from your hand. This Item is legal for you to use even if it otherwise would not be. Discard this card when you lose (sell, etc.) the attached Item."
-msgstr ""
+msgstr "将这张牌与一张你已使用的物品卡一起打出，或者在你从手牌中打出物品卡时使用。即使该物品原本无法使用，你也可以合法地使用它。当你失去（出售等）所附的物品时，需弃置此牌。"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.533ed8b4-61a8-4a9e-8f08-10ce770b1f2a.text"
 msgid "<b>Resurrection:</b> When it is time for you to draw cards face-up, you may instead take some or all from the top of the appropriate <i>discard</i> pile.\\nYou must then discard one card from your hand for each card so drawn.\\n<b>Turning:</b> You may discard up to three cards in combat against an Undead creature. Each discard gives you a +3 bonus."
-msgstr ""
+msgstr "<b>复活：</b>轮到你公开抽取卡牌时，你可以选择从相应的<i>弃置</i>堆顶抽取部分或全部卡牌。\\n随后，你必须为每张抽到的卡牌弃置一张手牌。\\n<b>转向：</b>在与不死生物战斗时，你可以弃置最多三张卡牌。每张弃置的卡牌为你提供 +3 的额外伤害。"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.066c5450-9e85-4ec5-84df-338efe715fff.text"
 msgid "If you give the Crawling Hand a <b>Wishing Ring</b> instead of fighting it, it will be your little friend. \\nDiscard the ring; keep this card and count the Hand as a small Item that gives a +3 bonus in combat."
-msgstr ""
+msgstr "如果你用<b>许愿环</b>代替与爬行之手战斗，它将成为你的小伙伴。\\n弃置该戒指；保留此牌，并将爬行之手视为一个在战斗中提供 +3 伤害的小型物品。"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.b76dd4d2-cba7-4590-972c-e8260c603e89.text"
 msgid "Item that gives a +3 bonus in combat"
-msgstr ""
+msgstr "在战斗中提供 +3 伤害的物品"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.2f1e7a30-a24d-4c9a-bac5-eb53743418b1.text"
 msgid "No one will help you in your next combat.\\nIf someone is helping you in a combat at the moment this card is played, they back out without penalty, and you must fight alone.\\n(But if the <b>Floating Nose</b>, or its <b>Shadow</b>, are in the combat, they will flee instantly, leaving their treasure behind.)"
-msgstr ""
+msgstr "在下一次战斗中，没有人会帮助你。\\n如果这张牌打出时正有盟友协助你战斗，他们会毫无惩罚地撤退，你必须独自应战。\\n（但如果<b>漂浮鼻子</b>或它的<b>影子</b>正在参与战斗，它们会立刻逃跑，留下自己的宝藏。）"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.1141da13-8739-42ab-9312-41e2344cd19f.text"
 msgid "You cannot wear Footgear. If you are wearing any Footgear now, they are destroyed . . . discard them."
-msgstr ""
+msgstr "你不能穿戴足部装备。如果你现在正穿着任何足部装备，它们将被摧毁……请将其弃掉。"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.c1b3c178-9b4d-4551-be76-9ba96b3b558a.text"
 msgid "One Item which gives you a combat bonus or special power is now cursed. It loses its powers, but you cannot put it down or get rid of it in any way until the Curse is lifted.\\nThe item can be destroyed by another Curse (for instance, <b>Lose Your Headgear</b> would get rid of a cursed helmet).\\nA <b>Wishing Ring</b> can restore it to normal. And if you die, the Curse is lifted for whoever loots it from your body. Big help that is."
-msgstr ""
+msgstr "你拥有的某件提供战斗加成或特殊能力的物品现在被诅咒了。它会失去所有能力，但在诅咒解除之前，你都无法卸下它或以任何方式摆脱它。\\n该物品可能被其他诅咒摧毁（例如，<b>丢掉你的头饰</b>就能让一个被诅咒的头盔消失）。\\n<b>许愿戒指</b>可以将其恢复为正常状态。如果你死亡，从你身上搜刮到这件物品的玩家将解除其诅咒。这可真是帮大忙了。"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.766d3874-0992-44ed-9c5f-499f990f43b8.text"
 msgid "You get no treasure from your next combat. If you are in combat when given this curse, you get no treasure from <i>this</i> combat."
-msgstr ""
+msgstr "你在下一次战斗中不会获得任何宝藏。如果你在受到此诅咒时正在战斗，那么<i>这场</i>战斗也不会给你任何宝藏。"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.ff4be565-5154-4f79-b106-1f4e3087ec11.text"
 msgid "You must give every other player one Item from those you have in play.\\nIf you run out of Items, anyone who didn’t get something may draw two cards from your hand, until you run out of cards.\\nYou choose the order in which you will be generous."
-msgstr ""
+msgstr "你必须向其他每位玩家交出你当前装备中的一项物品。\\n如果你没有可交出的物品了，任何未得到物品的玩家都可以从你的手牌中抽取两张牌，直到你的手牌耗尽为止。\\n你可以选择自己施舍的顺序。"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.61b6dd4e-4879-453c-b83d-95dd71249c16.text"
 msgid "Choose one Big item to discard."
-msgstr ""
+msgstr "选择一件大型物品弃掉。"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.8c4c7944-bb3f-4ba2-9ae2-f4b43a30a544.text"
 msgid "Choose one Small Item to discard. Any Item that is not designated Big is Small."
-msgstr ""
+msgstr "选择一件小型物品弃掉。未被指定为“大型”的任何物品都是“小型”。"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.05e9b4ff-b025-4d0c-9bf6-1e5e9869226c.text"
 msgid "You become terrified of the Undead. You may not help someone else fight Undead.\\nIf Undead join a combat where you were helping, you must leave that combat (no penalty).\\nIf you are faced with Undead, no one can help you! You <i>must</i> Run Away, even if you could have defeated the monster."
-msgstr ""
+msgstr "你对不死生物感到极度恐惧。你不得帮助他人对抗不死生物。\\n如果有不死生物加入你正在协助的战斗，你必须立即退出该战斗（无惩罚）。\\n如果你面对的是不死生物，任何人都无法帮助你！你<i>必须</i>逃跑，即使你有能力击败这个怪物。"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.b23af1fe-1e2d-4b3a-b1d8-1fa60ce32b43.text"
 msgid "This Curse affects <i>everyone</i> in the party.\\nEveryone loses a level.\\nIf any player has a <b>Wishing Ring</b>, they may use it right then to cancel the effects of the Curse for all of the players, or just some of them, as they choose."
-msgstr ""
+msgstr "此诅咒会影响队伍中的<i>所有人</i>。\\n所有人的等级都会下降一级。\\n如果任何玩家拥有<b>许愿戒指</b>，他们可以在当时立即使用它来取消该诅咒对所有或部分玩家的影响（由他们自行决定）。"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.c647f1d8-c763-4004-9e93-db4687c5aeb3.text"
 msgid "You cannot carry any Item that requires more than one Hand."
-msgstr ""
+msgstr "你不能携带任何需要占用超过一个手牌槽位的物品。"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.7ab2bff0-9fc4-47db-9ff1-0ecab3ab728b.text"
 msgid "Monster Does Not Fight\\nIt’s dead, Jim. Take its stuff.\\nPlay on any <i>one</i> monster. Those who were fighting it can now take its Treasure without combat.\\nSince it’s already dead, nobody gets levels for killing it."
-msgstr ""
+msgstr "怪物不再战斗\\n它已经死了，吉姆。拿走它的东西吧。\\n可以作用于<i>任意一只</i>怪物。原本正在与它战斗的玩家现在无需战斗即可获取其宝藏。\\n由于它已经死亡，因此没有人会因杀死它而获得等级提升。"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.cba01cfd-0ef5-4ff8-99d9-362a45dbfea6.text"
 msgid "Play during any combat. This monster has no Treasure at all."
-msgstr ""
+msgstr "可在任何战斗中使用。这个怪物完全没有宝藏。"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.a6f163da-dcd9-4794-a595-2709f30e6d9d.text"
 msgid "Play this card at any time during your turn.\\nNow discard any or all of the cards remaining in your hand, and draw the same number, face down, from either deck(s)."
-msgstr ""
+msgstr "你可以在自己的回合中随时打出这张卡。\\n现在，丢弃你手中剩余的任何一张或所有卡牌，然后从任一牌组中抽取同样数量的面朝下的卡牌。"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.d0393cf7-793f-414b-befa-4de568ffef46.text"
 msgid "You can carry and equip any number of Big items.<br>You can have six cards in your hand."
-msgstr ""
+msgstr "你可以携带和装备任意数量的大型物品。<br>你的手牌最多可以持有六张。"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.f3c0a8a4-a0d4-4753-9d11-980efdae1964.text"
 msgid "Play this card at any time during your turn to look at the next three Door cards in the deck and arrange them in any order that you like.\\nDon’t show them to the other players."
-msgstr ""
+msgstr "你可以在自己的回合中随时打出这张卡，查看牌组中接下来的三张门牌，并按你喜欢的顺序重新排列。\\n不要向其他玩家展示这些牌。"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.13ecd85a-5fa9-46d1-ab51-635f73ad64f1.text"
 msgid "Play during combat. All the monsters here will give you their treasure without fighting. If you choose to fight anyway, roll the die twice <i>after</i> deciding to fight, and add that number of levels to each insulted monster.\\nNot compatible with <b>Enraged</b> or <b>Sleeping</b> -- if either one is played, then Friendly may not be played in the same combat."
-msgstr ""
+msgstr "可在战斗中使用。这里的所有怪物都会在不战斗的情况下把宝藏给你。如果你仍然选择战斗，请在决定战斗<i>之后</i>掷两次骰子，并将所得点数加到每个被冒犯的怪物身上。\\n与<b>暴怒</b>或<b>沉睡</b>不兼容——如果其中任何一张卡已使用，则“友好”不能在同一场战斗中打出。"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.6556649d-6af9-45b0-acd1-fd4ec9f7116c.text"
 msgid "Any fire or flame Item does double damage against it."
-msgstr ""
+msgstr "任何火焰类物品对其造成的伤害都会翻倍。"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.32aff1b5-69ea-45bd-bac8-b1162bee6f13.text"
 msgid "If the Fungus becomes Humongous, it gains, not the normal +10 bonus, but +25! Do not truffle with the Humongous Fungus."
-msgstr ""
+msgstr "如果真菌变得巨大化，它将获得的不是普通的+10奖励，而是+25！不要招惹巨型真菌。"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.00fb3af3-d485-42f0-a04a-956c990f55e4.text"
 msgid "+5 against Elves or Humans."
-msgstr ""
+msgstr "对精灵或人类造成+5伤害。"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.a8d0abb8-23d8-489f-b122-664dd4465e9b.text"
 msgid "Your “friends” won’t get within 20 yards while you fight the Giant Skunk. They may not help you, backstab you, or use any cards either for or against you -- except for <b>Wandering Monsters</b> and Monster Enhancers."
-msgstr ""
+msgstr "在你与巨型臭鼬战斗时，你的“朋友”不会靠近到20码以内。他们既不能帮助你，也不能背后偷袭你，更不能使用任何对你有利或不利的卡牌——<b>游荡怪物</b>和怪物强化卡除外。"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.0286857d-ce4e-402f-8154-51143ab16963.text"
 msgid "+5 against Humans."
-msgstr ""
+msgstr "对人类造成+5伤害。"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.dbe53898-4246-457f-89cf-aa22283ad4a6.text"
 msgid "Attacks with multiple heads. It gets +5 if you do not have someone to help you.\\nWill not pursue anyone of Level 2 or below."
-msgstr ""
+msgstr "它会用多个头颅发起攻击。如果你没有帮手，它还会获得+5。\\n它不会追击任何2级或以下的角色。"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.56d0c585-a3be-4f9c-83ab-bb48831403bd.text"
 msgid "+3 against Dwarves or Wizards. Yes, that’s +6 against Dwarf Wizards. Will not pursue anyone of Level 4 or below."
-msgstr ""
+msgstr "对矮人或法师造成+3伤害。没错，对矮人法师就是+6。它不会追击任何4级或以下的角色。"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.382c19e9-d735-4da0-b4bd-fc11ab56c796.text"
 msgid "+5 against Thieves."
-msgstr ""
+msgstr "对盗贼造成+5伤害。"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.897a0aa1-1b1c-46f5-b170-973d3052d7b9.text"
 msgid "You <i>must</i> get the aid of a character of the opposite sex, to stand with you and protect your virtue, or you cannot defeat the Lust Monster. If there is no such character, too bad; you must flee."
-msgstr ""
+msgstr "你<i>必须</i>获得异性角色的帮助——他们要站到你身边保护你的美德；否则你就无法击败欲望怪物。如果没有这样的角色，那也真可惜——你必须逃跑。"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.6d230485-142d-430b-ba98-38b544efc504.text"
 msgid "+5 against Wizards or Thieves."
-msgstr ""
+msgstr "对法师或盗贼造成+5伤害。"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.d5f665d8-3c04-483d-ae67-348e6ed36603.text"
 msgid "May be played only on a monster of Level 5 or below, or one that is a <b>Baby</b>.\\nAnother monster appears, of the same kind but 10 levels higher. Mommy is a <i>separate</i> monster, affected by all enhancements to its baby <i>except</i> the <b>Baby</b> card itself. Its Bad Stuff is the same.\\nIf the Mommy is defeated, draw treasure and go up levels as for the Baby, plus one extra Treasure and one extra level."
-msgstr ""
+msgstr "这张卡只能用于5级或以下的怪物，或是<b>宝宝</b>类型的怪物。\\n随后会出现另一种同类型但高10级的怪物。“妈妈”是<i>独立</i>的怪物，会受到所有对其宝宝的强化效果影响，<i>除了</i><b>宝宝</b>卡本身。它的“坏东西”属性不变。\\n如果“妈妈”被击败，则像击败宝宝一样抽取宝藏并提升等级，此外还能获得1个额外宝藏和1级额外提升。"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.d2ebcfda-0ddf-4957-8a3f-583ff6b420f3.text"
 msgid "+4 against Dwarves, +2 against females, -3 against Wizards, -2 if it’s Saturday."
-msgstr ""
+msgstr "对矮人造成+4伤害，对女性角色造成+2伤害，对法师造成-3伤害；如果是周六，则造成-2伤害。"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.2608cecf-8072-4dc0-9b12-7c8cf4aab48a.text"
 msgid "You must chastise them empty-handed. You get no benefits from weapons in this fight."
-msgstr ""
+msgstr "你必须空手惩戒他们。在这场战斗中，武器不会给你带来任何好处。"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.d6a72a05-e576-46b3-a635-5ce0c9d2ce66.text"
 msgid "An Orc who is hit with a Curse can always choose to ignore the Curse and lose a level instead -- unless they're already at Level 1.\\nWhen an Orc fighting alone defeats a monster by more than 10, he goes up an extra level."
-msgstr ""
+msgstr "被诅咒击中的兽人可以随时选择无视诅咒，转而损失1级——除非它已经是1级。\\n当独自战斗的兽人击败比自己高超过10级的怪物时，它会额外提升1级。"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.7399b5c4-66d1-42e4-9fe4-182cd93c26a4.text"
 msgid "If the Piñata is defeated, each party member draws one Treasure face up. It doesn’t matter who participated in the combat."
-msgstr ""
+msgstr "如果皮纳塔被击败，每位玩家都需公开抽取1个宝藏。谁参与了战斗并不重要。"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.41e09e30-2b2b-4740-992a-ae46d8b9e950.text"
 msgid "Will flee from Orcs rather than attacking, leaving their treasure behind. Anyone else must fight, and is -1 to Run Away."
-msgstr ""
+msgstr "宁愿逃跑也不攻击兽人，还会留下自己的宝藏。其他人则必须战斗，且“逃跑”能力-1。"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.52bf26e0-274a-4731-96c5-054a3046ec99.text"
 msgid "Will not attack females or wearers of the Spiked Codpiece."
-msgstr ""
+msgstr "不会攻击女性或佩戴“带刺护身甲”的玩家。"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.398c80e7-adf2-48e6-adc4-e618e855810b.text"
 msgid "+5 against tender, yummy Halflings."
-msgstr ""
+msgstr "对娇嫩美味的哈比人造成 +5 伤害。"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.c5f292dd-687d-444b-9d20-19722347e7dd.text"
 msgid "-5 against Elves. He <i>trusts</i> elves, the fool."
-msgstr ""
+msgstr "对精灵造成 -5 伤害。这个傻瓜<i>信任</i>精灵。"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.4a563b3d-b814-40f3-8741-20da7183e80e.text"
 msgid "+5 against Halflings."
-msgstr ""
+msgstr "对哈比人造成 +5 伤害。"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.a4ce96e7-32e3-43bd-a6fb-06913e035593.text"
 msgid " -5 to Monster\\nPlay during any combat. If the monster is defeated, draw one <i>fewer</i> Treasure (minimum of 1). Not compatible with <b>Enraged</b> or <b>Friendly</b> – if either one is played, then Sleeping may not be played in the same combat."
-msgstr ""
+msgstr "对怪物造成-5。\\n可在任何战斗中使用。若怪物被击败，则少抽一张<i>宝藏</i>（至少1张）。与<b>暴怒</b>或<b>友善</b>不兼容——如果其中任意一张已打出，则“睡眠”不能在同一场战斗中使用。"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.bff778f8-3093-4892-8c0d-184fbf989141.text"
 msgid " +4 against Elves (eeeeuuuuw).\\nIf it combines forces with the <b>Floating Nose</b> (or its <b>Shadow</b>), each one gets a +10 bonus."
-msgstr ""
+msgstr "对精灵造成 +4 伤害（呕——）。\\n如果它与<b>漂浮鼻子</b>（或其<b>影子</b>）联手，每个都能获得 +10 的加成。"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.6a784535-4673-4b64-a935-7c9587ebee69.text"
 msgid "Disgustingly cute. +5 against Orcs."
-msgstr ""
+msgstr "恶心地可爱。对兽人造成 +5 伤害。"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.736418dc-57ee-4268-b865-a922c7700eec.text"
 msgid "A creature from Hell. +5 against Clerics.\\nWill not pursue anyone of Level 2 or below."
-msgstr ""
+msgstr "来自地狱的生物。对牧师造成 +5 伤害。\\n不会追击任何等级为 2 或以下的角色。"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.a9b358e9-f165-4c8e-b4b3-41d7fa9dc517.text"
 msgid "Halflings can just stomp it, killing it automatically."
-msgstr ""
+msgstr "半身人可以直接把它踩死，自动消灭它。"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.b4fc6d65-458a-458e-a67e-d8d7fdb5c4b1.text"
 msgid "Anything affecting the <b>Floating Nose</b> will work on its Undead shadow, too. But the shadow won’t take bribes."
-msgstr ""
+msgstr "任何影响<b>漂浮鼻子</b>的效果，同样也能作用于它的亡灵影子。但这个影子不会接受贿赂。"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.3a8e6845-ee3e-4703-a6fc-4000c60f76b1.text"
 msgid "<b>Backstabbing:</b> You may discard a card to backstab another player (-2 in combat). You may do this only once per victim per combat, but if two players are fighting a monster together, you may backstab each of them.<br><b>Theft:</b> When neither you nor your target is in combat, you may discard a card to try to steal a small Item carried by another player. Roll a die; 4 or more succeeds. Otherwise, you get whacked and lose a level."
-msgstr ""
+msgstr "<b>背后偷袭：</b>你可以弃掉一张牌来从背后攻击其他玩家（战斗中减2）。每场战斗中，你只能对每个受害者使用一次这个效果；但如果两名玩家正一起对抗怪物，你就可以分别对他们发动背后偷袭。<br><b>偷窃：</b>当你和目标都不在战斗状态时，你可以弃掉一张牌来尝试偷走其他玩家携带的一件小物品。掷一个骰子：4点或以上则成功。否则，你就会被揍得失去一级。"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.d439c672-2626-44b2-ad07-422861051a56.text"
 msgid "+5 against Warriors."
-msgstr ""
+msgstr "对战士造成+5伤害。"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.d9489114-374a-45f0-a402-184ae66c3360.text"
 msgid " +5 to Monster\\nPlay during any combat, on any monster except one that is already Undead. The monster now counts as Undead for all purposes.\\nIf the monster is defeated, draw two extra Treasures."
-msgstr ""
+msgstr "对怪物造成+5伤害。\\n可在任何战斗中使用，作用对象为除已变为“不死”以外的任意怪物。此后该怪物在所有判定中均视为“不死”。\\n若该怪物被击败，则额外抽取两张宝藏卡。"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.48f618b9-7452-4678-92d9-96847082b5fd.text"
 msgid "Play this card, with a monster from your hand, when someone (including you!) is in combat. Your monster joins the one already fighting – add their combat strengths. If the character(s) must flee, resolve the Run Away attempts separately, <i>in the order the victim chooses.</i>"
-msgstr ""
+msgstr "当有人（包括你自己！）处于战斗中时，将此牌与手中的一张怪物卡一同打出。你的怪物将加入正在战斗的怪物——将其战斗力量相加。如果角色必须逃跑，则需分别执行“逃跑”尝试，<i>顺序由受害者自行选择。</i>"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.816e29bb-3974-4059-a456-362e6e0a7366.text"
 msgid "<b>Berserking:</b> You may discard up to three cards in combat; each one gives you a +1 bonus.\\nYou win ties in combat."
-msgstr ""
+msgstr "<b>狂暴：</b>你可以在战斗中弃掉最多三张牌；每张牌都能为你带来+1的加成。\\n在战斗平局时，你将获胜。"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.b0d6012c-e420-4133-9ddd-4a090e1982f6.text"
 msgid "Pursues verrrry slowly. You are at +2 to Run Away."
-msgstr ""
+msgstr "追得超——级——慢。你的“逃跑”能力获得+2加成。"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.77cee052-5c18-4f95-beb7-c606886c5e2b.text"
 msgid "<b>Flight Spell:</b> You may discard up to three cards after rolling the die to Run Away; each one gives you a +1 bonus to flee.\\n<b>Charm Spell:</b> You may discard your whole hand (minimum three cards) to charm a single Monster instead of fighting it. Discard the Monster and take its Treasure, but don’t gain levels. If there are other monsters in the combat, fight them normally."
-msgstr ""
+msgstr "<b>飞行法术：</b>掷骰子后，你可以弃掉最多三张牌来“逃跑”；每张牌都能让你获得+1的逃跑加成。\\n<b>魅惑法术：</b>你可以弃掉整手牌（至少三张），用魅惑代替与单个怪物战斗。将这只怪物弃置并拿走它的宝藏，但不会获得等级提升。如果战斗中还有其他怪物，则照常与它们战斗。"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.ee09327a-b471-11ed-afa1-0242ac120002.text"
 msgid " +1 to Run Away.\\nYou go up one level for every monster you <i>help someone else</i> kill."
-msgstr ""
+msgstr "“逃跑”能力获得+1加成。\\n每当你<i>帮别人</i>杀死一个怪物，你的等级就会提升一级。"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.ee09363a-b471-11ed-afa1-0242ac120002.text"
 msgid "You may sell one Item each turn for double price (other Items are at normal price).\\nIf you fail your initial Run Away roll, you may discard a card and try once more."
-msgstr ""
+msgstr "每回合你可以将一件道具以双倍价格出售（其他道具按正常价格）。\\n如果最初的“逃跑”掷骰失败，你可以弃掉一张牌再试一次。"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.ee093a54-b471-11ed-afa1-0242ac120002.text"
 msgid "You may have two Class cards, and have all of the advantages <i>and</i> disadvantages of each. Or you may have one Class card and have all of its advantages and <i>none</i> of its disadvantages (for example, monsters that hate Clerics will have no bonus against a Super Cleric).<br>Lose this card if you lose your Class card(s)."
-msgstr ""
+msgstr "你可以拥有两张职业卡，并获得每张职业的所有<i>优点和</i>缺点。或者，你也可以只拥有一张职业卡，获得其所有优点，但<i>完全没有</i>任何缺点（例如，讨厌神官的怪物对“超级神官”将没有任何额外优势）。<br>如果你失去了职业卡，这张牌也会随之失效。"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.ee093c3e-b471-11ed-afa1-0242ac120002.text"
 msgid "You may have two Race cards, and have all the advantages <i>and</i> disadvantages of each. Or you may have one Race card and have all of its advantages and <i>none</i> of its disadvantages (for example, monsters that hate Elves will have no bonus against a half-Elf).<br>Lose this card if you lose your Race card(s)."
-msgstr ""
+msgstr "你可以拥有两张种族卡，并获得每张种族的所有<i>优点和</i>缺点。或者，你也可以只拥有一张种族卡，获得其所有优点，但<i>完全没有</i>任何缺点（例如，讨厌精灵的怪物对“半精灵”将没有任何额外优势）。<br>如果你失去了种族卡，这张牌也会随之失效。"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.4fa8cee0-cd75-4e4f-b28c-97e5c0bb8fc2.badstuff"
 msgid "Scratches and allergies. Roll the die and discard that many cards from your hand."
-msgstr ""
+msgstr "抓痕和过敏。掷骰子，然后从你的手牌中弃掉等数量的卡牌。"
 
 #. category: cards
 #. dlc: unnaturalaxe
@@ -7068,7 +7068,7 @@ msgstr "结盟"
 #. dlc: unnaturalaxe
 msgctxt "kin.unnaturalaxe.door.grassygnoll.discard"
 msgid "Choose how many potions to discard to regain levels."
-msgstr ""
+msgstr "选择要丢弃多少瓶药水以恢复等级。"
 
 #. category: messages
 #. dlc: unnaturalaxe
@@ -7080,49 +7080,49 @@ msgstr "等待玩家选择“坏事”。"
 #. dlc: base
 msgctxt "kin.hydrant.roll"
 msgid "Bad Stuff Roll"
-msgstr ""
+msgstr "“坏事”骰子"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.hydrant.roll.loadedDie"
 msgid "Roll a die and lose that many levels."
-msgstr ""
+msgstr "掷一次骰子，然后失去相应数量的等级。"
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.door.jabberwock.choose"
 msgid "Choose whether to go back to level 1 or lose all your Items."
-msgstr ""
+msgstr "选择是回到第1级，还是失去你所有的物品。"
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.door.jabberwock.button.level1"
 msgid "Go back to level 1"
-msgstr ""
+msgstr "回到第1级"
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.door.jabberwock.button.loseallitems"
 msgid "Lose all Items"
-msgstr ""
+msgstr "失去所有物品"
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.unnaturalaxe.door.monsterthegmmadeuphimself.discard"
 msgid "Choose a card to discard."
-msgstr ""
+msgstr "选择一张牌弃掉。"
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.unnaturalaxe.door.monsterthegmmadeuphimself.discard.opponent"
 msgid "Waiting for players to choose for Bad Stuff."
-msgstr ""
+msgstr "等待玩家选择“坏事”。"
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.door.moonmaidens.steal"
 msgid "Choose an Item to steal."
-msgstr ""
+msgstr "选择一个道具来偷走。"
 
 #. category: messages
 #. dlc: unnaturalaxe
@@ -7182,7 +7182,7 @@ msgstr "乘坐"
 #. dlc: unnaturalaxe
 msgctxt "kin.unnaturalaxe.treasure.siege.button.ride.description"
 msgid "(+4 <sprite name=\"Strength\">, -1 to Run Away)"
-msgstr ""
+msgstr "（+4 <sprite name=\"Strength\">，-1 逃跑）"
 
 #. category: messages
 #. dlc: unnaturalaxe
@@ -8082,7 +8082,7 @@ msgstr "超级蒙奇金人"
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.50897944-144e-4ddb-8954-23f94efab510.text"
 msgid "You may have two Class cards, and have all of the advantages <i>and</i> disadvantages of each. Or you may have one Class card and have all of its advantages and <i>none</i> of its disadvantages (for example, monsters that hate Clerics will have no bonus against a Super Cleric).<br>Lose this card if you lose your Class card(s)."
-msgstr ""
+msgstr "你可以拥有两张职业卡，并获得每张职业的所有优势<i>和</i>劣势。或者你也可以只拥有一张职业卡，获得它所有的优势以及<i>零个</i>劣势（例如，讨厌神官的怪物面对超级神官时将没有任何加成）。<br>如果你失去了你的职业卡，这张卡也会消失。"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8688,61 +8688,61 @@ msgstr "穿得太少"
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.e242555c-0ad8-4f99-a5f1-2462ed4f6623.text"
 msgid "+5 to Monster\\n\\nQuit staring and bash it!\\nPlay during any combat. If the monster is defeated, draw one extra Treasure."
-msgstr ""
+msgstr "对怪物造成 +5 伤害\\n\\n别盯着看了，快揍它！\\n可在任何战斗中使用。如果该怪物被击败，你将多抽一张宝藏。"
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.50f6a9d4-d521-4da1-bc8a-b50c78c2e810.name"
 msgid "VERY DEPRESSED"
-msgstr ""
+msgstr "极度沮丧"
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.50f6a9d4-d521-4da1-bc8a-b50c78c2e810.text"
 msgid "-5 to Monster\\n\\nPlay during any combat. If the monster is defeated, draw one <i>fewer</i> Treasure (minimum of 1). Not compatible with <b>Enraged</b> – if either one is played, the other may not be played in the same combat."
-msgstr ""
+msgstr "对怪物造成 -5 伤害\\n\\n可在任何战斗中使用。如果该怪物被击败，你将<i>少</i>抽一张宝藏（最少为1张）。与<b>暴怒</b>不兼容——如果其中一张已使用，则另一张不能在同一场战斗中再次使用。"
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.5c8eb0b3-306d-45c7-bd54-29ab08829f73.name"
 msgid "FILTHY RICH"
-msgstr ""
+msgstr "富得流油"
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.5c8eb0b3-306d-45c7-bd54-29ab08829f73.text"
 msgid "Play on one monster during combat. If its Treasure is captured, the player(s) who get it have the option of discarding each Treasure card after looking at it, and drawing a replacement, once only."
-msgstr ""
+msgstr "在战斗中对一个怪物使用此卡。如果它的宝藏被夺取，获得该宝藏的玩家可以选择：查看每张宝藏卡后将其丢弃，并仅能替换一次。"
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.4e29b2ee-2698-4a8f-83b9-7dd23a4192f1.name"
 msgid "TYPOGRAPHICAL ERROR"
-msgstr ""
+msgstr "排版错误"
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.4e29b2ee-2698-4a8f-83b9-7dd23a4192f1.text"
 msgid "Play during any combat. One monster has a typo in its description; as a result, it is treated for all purposes as being Level 1. Its powers and Treasure are unchanged."
-msgstr ""
+msgstr "在任何战斗中使用。一个怪物的描述存在错别字；因此，它在所有方面都被视为等级 1。它的能力和宝藏保持不变。"
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.38bd0451-071e-447a-b2a0-8a3311a97cb4.name"
 msgid ". . . FROM HELL"
-msgstr ""
+msgstr "……来自地狱！"
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.38bd0451-071e-447a-b2a0-8a3311a97cb4.text"
 msgid "+5 to Monster\\n\\nAn extra +5 against Clerics!\\nPlay during any combat. If the monster is defeated, draw one extra Treasure."
-msgstr ""
+msgstr "对怪物 +5\\n\\n对抗牧师额外 +5！\\n在任何战斗中使用。如果该怪物被击败，则多抽取一张宝藏卡。"
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.faf54c76-58fa-42c3-a5ee-106fc349bc27.name"
 msgid "BIG HONKING SWORD OF CHARACTER WHOOPING"
-msgstr ""
+msgstr "巨型轰鸣巨剑——角色痛击者"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -9342,7 +9342,7 @@ msgstr "[name]被诅咒，必须承受[card]带来的厄运！"
 #. dlc: base
 msgctxt "log.curse.exploding.knees.no.item"
 msgid "[name]'s kneecaps explode, causing them to lose 1 level!"
-msgstr ""
+msgstr "[name] 的膝盖骨爆炸了，导致他们失去 1 级！"
 
 #. category: messages
 #. dlc: base
@@ -9768,7 +9768,7 @@ msgstr "偶尔可靠的护身符"
 #. dlc: clericalerrors
 msgctxt "kin.set3.occasionally.reliable.amulet.roll.loadedDie"
 msgid "4-6: blocks the curse. 6: you also go up a level!"
-msgstr ""
+msgstr "4-6：阻止诅咒生效。6：你还能提升一级！"
 
 #. category: messages
 #. dlc: clericalerrors
@@ -9780,49 +9780,49 @@ msgstr "选择要替换的宝藏。"
 #. dlc: base
 msgctxt "log.badass.reveal"
 msgid "[name] reveals [cardlist] to Bad Ass's Bad Stuff.        "
-msgstr ""
+msgstr "[name] 向“狠角色的狠招”展示 [cardlist]。"
 
 #. category: messages
 #. dlc: clericalerrors
 msgctxt "kin.ce.door.sugarrush.compelled"
 msgid "[name] compels you to help them in combat due to your Sugar Rush. They're offering the following reward:"
-msgstr ""
+msgstr "由于你的“糖分飙升”，[name] 被迫在战斗中帮助你。他们提供以下奖励："
 
 #. category: ui
 #. dlc: clericalerrors
 msgctxt "store.product.clericalerrors.description"
 msgid "Another 112 cards for your collection of dastardly monsters and zany loot! Become a Gnome Bard and sing your way along your tiny warpath! Don your Chainmail Bikini and do battle with the terrible Tequila Mockingbird! Test your mettle with new challenges, and may the Clerical Errors be in your favor!"
-msgstr ""
+msgstr "又多了 112 张卡牌，加入你那邪恶怪物和疯狂战利品的收藏！成为侏儒吟游诗人，用歌声铺就你微小的战争之路！穿上链甲比基尼，与可怕的龙舌兰嘲笑鸟展开对决！通过新的挑战考验你的勇气——愿“神职错误”对你有利！"
 
 #. category: ui
 #. dlc: clericalerrors
 msgctxt "store.product.clericalerrors.name"
 msgid "Set 3 - Clerical Errors"
-msgstr ""
+msgstr "第 3 套——神职错误"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.item.requirements.race.gnome"
 msgid "Usable by Gnome Only"
-msgstr ""
+msgstr "仅限侏儒使用"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.item.requirements.notrace.gnome"
 msgid "Not Usable by Gnome"
-msgstr ""
+msgstr "侏儒无法使用"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.item.requirements.class.bard"
 msgid "Usable by Bard Only"
-msgstr ""
+msgstr "仅限吟游诗人使用"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.item.requirements.notclass.bard"
 msgid "Not Usable by Bard"
-msgstr ""
+msgstr "吟游诗人无法使用"
 
 #. category: messages
 #. dlc: clericalerrors
@@ -10518,7 +10518,7 @@ msgstr "弃掉你手中所有的宝藏卡。"
 #. dlc: pathfinder
 msgctxt "pathfinder.door.257e4e22-182e-482a-a617-1bc2e0666516.name"
 msgid "LINNORM"
-msgstr ""
+msgstr "林诺姆巨虫"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10536,7 +10536,7 @@ msgstr "呃……青蛙舌头！失去一级。"
 #. dlc: pathfinder
 msgctxt "pathfinder.door.35502536-8c3c-42c9-a38c-de604065a938.name"
 msgid "MOBOGO"
-msgstr ""
+msgstr "莫博戈"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10566,7 +10566,7 @@ msgstr "除了是个极其邋遢的哥布林之外，它绝对没有任何特殊
 #. dlc: pathfinder
 msgctxt "pathfinder.door.370a6c0e-72e0-4f31-8974-f69a7325d7d0.badstuff"
 msgid "You are paralyzed! You cannot play or receive any cards or help anyone in combat until the start of your next turn. (You do still have to give Charity <i>this</i> turn, however.)"
-msgstr ""
+msgstr "你瘫痪了！在下一回合开始之前，你不能出牌、收卡，也不能在战斗中帮助任何人。（不过，你还是得在本回合进行慈善行动 <i>this</i>。）"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10668,61 +10668,61 @@ msgstr "口袋交换"
 #. dlc: pathfinder
 msgctxt "pathfinder.door.47371755-4141-49a1-94a9-2c1d78a8c650.text"
 msgid "Play at any time except during combat. Trade any Item that you have in play and are not using for any Item that an opponent has in play and is not using."
-msgstr ""
+msgstr "可在战斗以外的任何时刻使用。将你已打出且未使用的任意物品，与对手已打出且未使用的任意物品进行交换。"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.4a59831d-8983-4ff1-a5fd-3565c56965df.name"
 msgid "WITCH"
-msgstr ""
+msgstr "女巫"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.4a59831d-8983-4ff1-a5fd-3565c56965df.text"
 msgid "<b>Hex:</b> Discard a Monster and another card from your hand to inflict the monster's Bad Stuff (except Death) as a Curse on another player.<br><b>Familiarity:</b> You have a familiar that protects you from Curses found when you Kick Open The Door; put them on the bottom of the Door deck."
-msgstr ""
+msgstr "<b>诅咒：</b>弃掉一张怪物卡和你的手牌中的另一张卡，将这张怪物的“负面效果”（死亡除外）作为诅咒施加给其他玩家。<br><b>熟悉度：</b>你拥有一只能保护你的伙伴，让你在被“踢开大门”时不会发现任何诅咒；将这些诅咒置于大门牌堆的底部。"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.4c6d9231-5744-4615-a0b3-76c6a48df759.badstuff"
 msgid "You are dead."
-msgstr ""
+msgstr "你死了。"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.4c6d9231-5744-4615-a0b3-76c6a48df759.name"
 msgid "WHISPERING TYRANT"
-msgstr ""
+msgstr "低语暴君"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.4c6d9231-5744-4615-a0b3-76c6a48df759.text"
 msgid "-4 against Necromancers and Summoners. Will not pursue characters of Level 4 or below."
-msgstr ""
+msgstr "对亡灵法师和召唤师造成-4伤害。不会追击等级为4或以下的角色。"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.4c866c25-b5f5-4d08-8035-eb0ecedd80ab.name"
 msgid "LOSE YOUR CLASS!"
-msgstr ""
+msgstr "失去你的职业！"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.4c866c25-b5f5-4d08-8035-eb0ecedd80ab.text"
 msgid "Discard any Class(es) you have in play."
-msgstr ""
+msgstr "弃掉你所有已使用的职业卡。"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.4eca8963-5c4f-4bc2-bc99-f0b7ce9fa87e.badstuff"
 msgid "Lose <i>two</i> Items."
-msgstr ""
+msgstr "失去<i>两张</i>物品卡。"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.4eca8963-5c4f-4bc2-bc99-f0b7ce9fa87e.name"
 msgid "TWO GOBLINS"
-msgstr ""
+msgstr "两个哥布林"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10788,7 +10788,7 @@ msgstr "失去你的头饰。"
 #. dlc: pathfinder
 msgctxt "pathfinder.door.5a365253-10b2-4116-9517-37286127edcc.name"
 msgid "BOGGARD"
-msgstr ""
+msgstr "博加德"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10920,7 +10920,7 @@ msgstr "失去一个大件物品。如果没有大件物品，就失去<i>两件
 #. dlc: pathfinder
 msgctxt "pathfinder.door.79d8314b-3272-409f-ae28-89ce88073c10.name"
 msgid "CHARAU-KA"
-msgstr ""
+msgstr "查劳-卡"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10998,7 +10998,7 @@ msgstr "对亡灵法师和寻路者+4。没错，对两者都是+8！"
 #. dlc: pathfinder
 msgctxt "pathfinder.door.88ea276c-951a-4ba9-80fd-720a79c370eb.name"
 msgid "GREENSCALE"
-msgstr ""
+msgstr "绿鳞"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11682,7 +11682,7 @@ msgstr "隐藏宝藏！"
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.2d5d02e1-9ff7-46d2-8835-9c85dc10da8d.text"
 msgid "If you receive this card face-up, play it immediately. Otherwise, you may play it at any time on your turn except during combat.<br>Draw three face-down Treasures. Discard this card <i>after</i> you have drawn."
-msgstr ""
+msgstr "如果你正面朝上收到这张卡，请立刻使用它。否则，你可以在自己的回合中随时使用它（战斗期间除外）。<br>抽取三张背面朝上的宝藏卡。抽完之后丢弃这张卡。<i>在</i>你抽完之后丢弃这张卡。"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11952,7 +11952,7 @@ msgstr "【侮辱护甲】"
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.71c5c5d6-286c-4ae6-9baf-07bc41307c95.text"
 msgid "The monsters you fight are so distracted that they don’t get any bonuses related to your Class, Faction, or sex (or lack thereof)."
-msgstr ""
+msgstr "你战斗的怪物们注意力完全被分散了，因此它们不会获得任何与你的职业、阵营或性别（或者没有性别）相关的加成。"
 
 #. category: cards
 #. dlc: pathfinder
@@ -12306,19 +12306,19 @@ msgstr "选择一个派系进行弃置或跳过，并失去一级。"
 #. dlc: base
 msgctxt "log.play.pocketswap"
 msgid "[name] trades [card] to [name2] for [card2] with Pocket Swap."
-msgstr ""
+msgstr "[name] 使用“口袋交换”将 [card] 交易给 [name2]，换取 [card2]。"
 
 #. category: messages
 #. dlc: base
 msgctxt "log.angrygm.addmonster"
 msgid "[card] added to combat with Angry GM."
-msgstr ""
+msgstr "[card] 因“愤怒的 GM”而被加入战斗。"
 
 #. category: messages
 #. dlc: base
 msgctxt "log.badstuff.lamashtu"
 msgid "[name] suffers Lamashtu Bad Stuff. Until they successfully kill a monster, or die, all monsters are +5 against them."
-msgstr ""
+msgstr "[name] 遭受了拉玛苏的厄运。在他们成功杀死一个怪物或死亡之前，所有怪物对他们造成的伤害都会增加 +5。"
 
 #. category: messages
 #. dlc: base
@@ -12330,19 +12330,19 @@ msgstr "物品卡的战斗加成被“药水大师”翻倍。"
 #. dlc: base
 msgctxt "log.curse.effect.lose.faction"
 msgid "[name] is Cursed to discard their [cardlist] Faction."
-msgstr ""
+msgstr "[name] 被诅咒必须丢弃他们所属的 [cardlist] 阵营的所有卡牌。"
 
 #. category: messages
 #. dlc: base
 msgctxt "log.curse.attached"
 msgid "[name] is Cursed by [card]."
-msgstr ""
+msgstr "[name] 被 [card] 施加了诅咒。"
 
 #. category: messages
 #. dlc: base
 msgctxt "log.curse.effect.scarletleprosy"
 msgid "[name2] is Cursed by [card]."
-msgstr ""
+msgstr "[name2] 被 [card] 施加了诅咒。"
 
 #. category: messages
 #. dlc: base
@@ -12360,7 +12360,7 @@ msgstr "选择一个数字，用于修改一个骰子的结果。"
 #. dlc: pixelsandpaperpromos
 msgctxt "pixelsandpaperpromos.treasure.f81e0f54-194a-4c7c-8c2e-e7f25aae4d00.name"
 msgid "REDI-FLOW"
-msgstr ""
+msgstr "REDI-FLOW"
 
 #. category: cards
 #. dlc: pixelsandpaperpromos
@@ -12372,7 +12372,7 @@ msgstr "如果战斗中的某个怪物免疫火焰攻击，或者它被描绘成
 #. dlc: pixelsandpaperpromos
 msgctxt "pixelsandpaperpromos.treasure.6506cd56-74b7-44f9-9e72-74b792df6258.name"
 msgid "STEAM CODE"
-msgstr ""
+msgstr "STEAM CODE"
 
 #. category: cards
 #. dlc: pixelsandpaperpromos
@@ -12522,7 +12522,7 @@ msgstr "每个角色本质上都是由武器、护甲和魔法物品组成的集
 #. dlc: base
 msgctxt "rules.characterstats.3"
 msgid "Super Munchkin and Half-Breed"
-msgstr ""
+msgstr "超级曼奇金与混血儿"
 
 #. category: rules
 #. dlc: base
@@ -12648,61 +12648,61 @@ msgstr "（3）慈善行动<br><br>如果你手中的卡牌超过五张，就必
 #. dlc: base
 msgctxt "rules.overview.10"
 msgid "When You May Take Actions"
-msgstr ""
+msgstr "你可以在何时执行行动"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.overview.11"
 msgid "You may perform these actions at any time during your turn or whenever you have a jump-in window:<br><br>•Discard a Class or Race.<br>•Play a Go Up a Level or Hireling.<br>•Play a Curse."
-msgstr ""
+msgstr "你可以在自己的回合中随时，或在任何“插入机会”时执行以下行动：<br><br>•丢弃一张职业卡或种族卡。<br>•打出“升级”或“雇佣兵”。<br>•打出诅咒。"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.overview.12"
 msgid "You may perform these actions at any time during your turn or whenever you have a jump-in window, as long as you are not in combat:<br><br>•Trade an Item with another player (the other player may not be in combat, either).<br>•Change which Items you have equipped.<br>•Play a card that you have just received (some cards may be played even during combat; see above)."
-msgstr ""
+msgstr "只要你不处于战斗中，你可以在自己的回合中随时，或在任何“插入机会”时执行以下行动：<br><br>•与其他玩家交换物品（对方也不能处于战斗中）。<br>•更换你已装备的物品。<br>•打出刚收到的卡牌（有些卡牌即使在战斗期间也能使用；见上文）。"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.overview.13"
 msgid "You may perform these actions on your own turn:<br><br>•Play a new Class or Race card (at any time).<br>•Sell Items for levels (except when you are in combat).     <br>•Play an Item (most Items cannot be played during combat, but some one-shot Items can if they say so)"
-msgstr ""
+msgstr "你可以在自己的回合中执行以下行动：<br><br>•在任何时候打出一张新的职业卡或种族卡。<br>•出售物品换取等级（战斗期间除外）。<br>•打出物品（大多数物品不能在战斗中打出，但有些一次性物品若卡牌注明则可以使用）"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.treasures.1"
 msgid "Treasures"
-msgstr ""
+msgstr "宝藏"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.treasures.2"
 msgid "Treasure cards include permanent and “one-shot” cards. Any Treasure card may be played as soon as you get it, or at any time on your own turn except during combat (unless the rules below or the card itself says otherwise)."
-msgstr ""
+msgstr "宝藏卡包括永久卡和“一次性”卡。任何宝藏卡都可以在你获得后立刻使用，或在你自己的回合中随时使用（除非以下规则或卡牌本身另有说明），但战斗期间除外。"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.treasures.3"
 msgid "Items"
-msgstr ""
+msgstr "物品"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.treasures.4"
 msgid "Most Treasures are Items. Items have a Gold Piece value. All Items you have in play are considered “carried.” Items that are actually giving you a bonus are “equipped.” You may not alter the status of your Items during a combat or while running away.<br><br>Anyone can carry any Item (except for extra Big items; see below), but you may equip only one Headgear, one suit of Armor, one pair of Footgear, and two “1 Hand” Items (or one “2 Hands” Item) . . . unless you have a card that lets you ignore these limits, such as Hireling or Cheat!, or unless one of the cards says otherwise. If you are carrying two Headgear cards, for instance, you can equip only one of them at a time.<br><br>Likewise, some Items have restrictions: for instance, the Mace of Sharpness can only be wielded by a Cleric. Its bonus only counts for someone who is, at the moment, a Cleric.<br><br>You may sell Items for a level, trade Items with other players, or give an Item to another player who wants it (see below). You may discard Items to power certain Class and Race abilities. And a Curse or a monster’s Bad Stuff may force you to get rid of something!<br><br>Big Items: You may carry any number of small items, but only one Big one. (Any item not marked Big is considered small.) You may not discard one Big item to play another; you must sell the first Item, trade it, lose it to a Curse or Bad Stuff, or discard it to power a Class or Race ability.<br><br>If something lets you have more than one Big item (for instance, the Dwarf race) and you lose that ability, you must either correct the problem immediately or get rid of all but one Big item. If it’s your turn and you’re not in combat, you can sell the excess Big items (as long as you have at least 1,000 Gold Pieces of Items to sell). Otherwise, you must give them to the lowest-Level player(s) who can carry them! If any Big items are still left over, discard them.<br><br>Trading: You may trade Items (but no other cards) with other players. You may only trade Items in play – not from your hand. You may trade at any time except when you or your trading partner are in combat – in fact, the best time to trade is when it’s not your turn. Any Item you receive in a trade must remain in play. You may also give Items away without a trade, to bribe other players not to offer help in combat this turn. <br><br>Selling Items for Levels: At any point during your turn except during combat or Running Away, you may discard Items worth a total of at least 1,000 Gold Pieces and immediately go up one level. If you discard (for instance) 1,100 Gold Pieces worth, you don’t get change. But if you can manage 2,000 worth, you can go up two levels at once, and so on. You may sell Items from your hand as well as those you are carrying. You may not sell Items to go to Level 10."
-msgstr ""
+msgstr "大多数宝藏都是物品。物品都有金币价值。你所有已打出的物品都被视为“携带”。真正为你提供加成的物品则称为“装备”。在战斗或逃跑期间，你不能更改物品的状态。<br><br>任何人都可以携带任何物品（大型物品除外；见下文），但你只能装备一件头饰、一套护甲、一双鞋和两个“1手”物品（或一个“2手”物品）……除非你有卡牌让你无视这些限制，例如“雇佣兵”或“作弊！”，或者某张卡牌另有说明。比如，如果你携带了两张头饰卡，你一次只能装备其中一张。<br><br>同样，某些物品也有限制：例如，“锋利战锤”只有牧师才能使用。它的加成仅对当前是牧师的玩家有效。<br><br>你可以出售物品换取等级，与其他玩家交换物品，或把物品给想要它的其他玩家（见下文）。你也可以丢弃物品来触发某些职业和种族的能力。此外，诅咒或怪物的“坏效果”也可能强迫你丢掉某些东西！<br><br>大型物品：你可以携带任意数量的小型物品，但只能携带一件大型物品。（未标记为“大型”的物品均为小型。）你不能丢弃一件大型物品来打出另一件；你必须先出售、交换、因诅咒或“坏效果”而失去它，或者丢弃它以触发职业或种族的能力。<br><br>如果某些机制让你拥有多件大型物品（例如矮人种族），而你失去了这个能力，你必须立即纠正问题，或丢掉所有多余的大型物品。如果此时是你的回合且你不在战斗中，你可以出售多余的物品（只要你至少拥有价值1000金币的物品可供出售）。否则，你必须把它们给能携带这些物品的最低等级玩家！如果仍有大型物品剩余，则必须丢弃它们。<br><br>交换：你可以与其他玩家交换物品（但不能交换其他卡牌）。你只能交换已打出的物品——不能从手牌中交换。除了你和交易对象处于战斗中的时候外，任何时间都可以进行交换——事实上，最佳交换时机正是在你的回合之外。通过交换获得的任何物品都必须留在场上。你也可以在没有交换的情况下赠送物品，以此贿赂其他玩家，让他们在本回合的战斗中不提供帮助。<br><br>出售物品换取等级：在你自己的回合中（除战斗或逃跑期间），你可以丢弃总价值至少为1000金币的物品，并立即升级一级。如果你丢弃了（例如）价值1100金币的物品，你将不会得到找零。但如果你能凑齐2000金币的价值，就可以一次性升两级，以此类推。你既可以出售手牌中的物品，也可以出售已携带的物品。你不能通过出售物品升到10级。"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.treasures.5"
 msgid "“One-Shot” Treasures"
-msgstr ""
+msgstr "“一次性”宝藏"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.treasures.6"
 msgid "A Treasure card that says “Usable once only” is referred to as a “one-shot” Treasure. Most of these are used during combat to strengthen the munchkins or the monsters, and may be played from your hand or from your carry area. One-shot items are discarded after use. One-shot Items with a Gold Piece value may be sold for levels, just like other Items."
-msgstr ""
+msgstr "标有“仅可使用一次”的宝藏卡被称为“一次性”宝藏。大多数此类卡牌在战斗中用于强化角色或怪物，可以从手牌或已携带区域打出。一次性物品使用后会被丢弃。具有金币价值的一次性物品也可以像其他物品一样出售以换取等级。"
 
 #. category: rules
 #. dlc: base
@@ -12726,7 +12726,7 @@ msgstr "物品增强器"
 #. dlc: base
 msgctxt "rules.treasures.10"
 msgid "Some cards are Item Enhancers. These must be played on an Item you already have in play; they cannot be played by themselves. They add to the combat bonus of the Item or give the Item new abilities. You cannot move an Item Enhancer to a new Item once you have played it."
-msgstr ""
+msgstr "某些卡牌是物品增强器。这些卡牌必须打在你已经打出的一件物品上；它们不能单独使用。它们会提升该物品的战斗加成，或赋予它新的能力。一旦你将某个物品增强器打出，就不能再将其移到其他物品上。"
 
 #. category: rules
 #. dlc: base
@@ -12738,13 +12738,13 @@ msgstr "变体规则"
 #. dlc: base
 msgctxt "rules.variants.2"
 msgid "The following variant rules can be toggled on and off when creating a game."
-msgstr ""
+msgstr "创建游戏时，可以开启或关闭以下变体规则。"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.variants.3"
 msgid "Faster Play Rules"
-msgstr ""
+msgstr "快速游玩规则"
 
 #. category: rules
 #. dlc: base
@@ -12756,13 +12756,13 @@ msgstr "“性别重要”类卡牌将从游戏中移除。"
 #. dlc: base
 msgctxt "rules.variants.7"
 msgid "Gender Neutral"
-msgstr ""
+msgstr "性别中立"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.variants.8"
 msgid "\"Gender matters\" cards are removed from the game."
-msgstr ""
+msgstr "移除所有“性别重要”卡牌。"
 
 #. category: rules
 #. dlc: base
@@ -14820,7 +14820,7 @@ msgstr "蒙奇金"
 #. dlc: pathfinder
 msgctxt "kin.pathfinder.header"
 msgid "Pathfinder <sprite name=\"Pathfinder\">"
-msgstr ""
+msgstr "路径探索者 <sprite name=\"Pathfinder\">"
 
 #. category: messages
 #. dlc: base
@@ -15276,7 +15276,7 @@ msgstr "对手正在准备一个“诅咒”。"
 #. dlc: base
 msgctxt "kin.tooltip.1"
 msgid "kin.tooltip.1"
-msgstr ""
+msgstr "kin.tooltip.1"
 
 #. category: messages
 #. dlc: base
@@ -17718,55 +17718,55 @@ msgstr "绝不无聊"
 #. dlc: base
 msgctxt "kin.challenge.neveradullmoment.normal.description"
 msgid "At the start of turn, players draw a non-monster door card face down. Players will ALWAYS draw a Monster when Kicking Open The Door."
-msgstr ""
+msgstr "回合开始时，玩家需面朝下抽取一张非怪物门牌。当选择“踢开大门”时，玩家必定会抽到一张怪物卡。"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.challenge.neveradullmoment.heroic.description"
 msgid "At the start of turn, other players draw a non-monster door card face down. Yours will be face up instead (watch out for curses!). Players will ALWAYS draw a Monster when Kicking Open The Door."
-msgstr ""
+msgstr "回合开始时，其他玩家需面朝下抽取一张非怪物门牌。而你的门牌则会面朝上（小心诅咒！）。当选择“踢开大门”时，玩家必定会抽到一张怪物卡。"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.challenge.charactersheetconfusion.name"
 msgid "Character Sheet Confusion"
-msgstr ""
+msgstr "角色表混乱"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.challenge.charactersheetconfusion.normal.description"
 msgid "At the start of your turn, you randomly become a different Race, Class, or gender."
-msgstr ""
+msgstr "在你的回合开始时，你会随机变成不同的种族、职业或性别。"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.challenge.charactersheetconfusion.heroic.description"
 msgid "At the start of your turn, you randomly become a different Race, Class, or gender. Your opponents start at Level 3."
-msgstr ""
+msgstr "在你的回合开始时，你会随机变成不同的种族、职业或性别。你的对手则从3级开始。"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.challenge.merchantofmenace.name"
 msgid "Merchant of Menace"
-msgstr ""
+msgstr "威胁商人"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.challenge.merchantofmenace.normal.description"
 msgid "The AI will never refuse a trade if it’s receiving an Item of equal or greater value. Buying level ups costs 500 Gold Pieces more."
-msgstr ""
+msgstr "如果AI获得的物品价值相等或更高，它绝不会拒绝交易。购买升级则需要额外花费500金币。"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.challenge.merchantofmenace.heroic.description"
 msgid "The AI will never refuse a trade if it’s receiving an Item of equal or greater value. You cannot sell Items to level up."
-msgstr ""
+msgstr "如果AI获得的物品价值相等或更高，它绝不会拒绝交易。但你无法出售物品来升级。"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.challenge.loner.name"
 msgid "Loner"
-msgstr ""
+msgstr "独行侠"
 
 #. category: messages
 #. dlc: base
@@ -18144,7 +18144,7 @@ msgstr "当一张带有永久加成但无其他说明的物品首次被使用时
 #. dlc: pathfinder
 msgctxt "kin.path.challenge.PVP.name"
 msgid "PVP"
-msgstr ""
+msgstr "PVP"
 
 #. category: messages
 #. dlc: pathfinder
@@ -18168,7 +18168,7 @@ msgstr "追平地牢"
 #. dlc: pathfinder
 msgctxt "kin.path.challenge.DungeonOfCatchUp.normal.description"
 msgid "Whenever you end your turn, if you have a lower level <i>and</i> lower strength than each opponent, you take an extra turn, but you can't unequip Items (even to trade or sell them).<br>Opponents start at Level 3."
-msgstr ""
+msgstr "每当你结束回合时，如果你的等级<i>和</i>力量都低于每一位对手，你将获得一个额外回合，但你无法卸下物品（即便是为了交易或出售它们）。<br>对手的初始等级为 3。"
 
 #. category: messages
 #. dlc: pathfinder
@@ -18421,4 +18421,3 @@ msgstr "挑战与成就"
 msgctxt "marketing.pathfinder.6"
 msgid "10 new Challenges, including the new Draft Challenge!<br>18 new Achievements!<br>12 new Avatars!"
 msgstr "10 项全新挑战，包括全新的“抽选挑战”！<br>18 项全新成就！<br>12 个全新头像！"
-

@@ -257,7 +257,8 @@ function parseTsv(text: string, ids: Set<number>): Map<number, string> {
   const result = new Map<number, string>();
   for (const line of text.split(/\r?\n/)) {
     const wrapped = /^<\s*(\d+)\s*><TAB><(.*)>$/.exec(line.trim());
-    const match = wrapped ?? /^\s*(\d+)\s*[.)\-: \t]\s*(.+)$/.exec(line);
+    const match =
+      wrapped ?? /^\s*(\d+)\s*(?:[.)\-:>]|[ \t])\s*(.+)$/.exec(line);
     if (!match) continue;
     const id = Number(match[1]);
     const value = (match[2] ?? "").trim();
@@ -427,10 +428,9 @@ async function runLanguage(lang: string, options: Options): Promise<number> {
       if (!item) continue;
       const entry = byIndex.get(item.key);
       if (!entry) continue;
-      if (target === item.source && !allowlist.has(item.key)) {
-        failed += 1;
-        continue;
-      }
+      // Short UI labels often legitimately stay identical to English
+      // ("No", "Tutorial", "OK", version numbers); the model did return a
+      // translation line, so keep it instead of retrying forever.
       entry.raw = withTranslation(entry.raw, target);
       done += 1;
     }

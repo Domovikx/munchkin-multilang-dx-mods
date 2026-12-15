@@ -155,9 +155,14 @@ export function parsePo(text: string): PoStats {
     const lines = block.split("\n");
     let msgid = "";
     let msgstr = "";
+    let msgctxt = "";
     let target: "msgid" | "msgstr" | null = null;
     for (const raw of lines) {
       const line = raw.trim();
+      if (line.startsWith("msgctxt ")) {
+        msgctxt = unquotePo(line.slice(8));
+        continue;
+      }
       if (line.startsWith("msgid ")) {
         target = "msgid";
         msgid = unquotePo(line.slice(6));
@@ -174,6 +179,9 @@ export function parsePo(text: string): PoStats {
       }
     }
     if (!msgid.trim()) continue; // header / empty entry
+    // EULA text is never translated (legal rule in EULA-RISK.md); exclude it
+    // from coverage so a complete non-EULA locale reads 100%.
+    if (msgctxt.startsWith("eula.")) continue;
     total += 1;
     if (msgstr.trim()) translated += 1;
   }

@@ -48,7 +48,7 @@ msgstr "Een update is vereist om verder te gaan."
 #. dlc: base
 msgctxt "auto.update.confirm"
 msgid "Update"
-msgstr ""
+msgstr "Update"
 
 #. category: ui
 #. dlc: base
@@ -138,7 +138,7 @@ msgstr "Klaar"
 #. dlc: base
 msgctxt "button.emote"
 msgid "Emote"
-msgstr ""
+msgstr "Emote"
 
 #. category: ui
 #. dlc: base
@@ -204,7 +204,7 @@ msgstr "Hoofdmenu"
 #. dlc: base
 msgctxt "button.menu"
 msgid "Menu"
-msgstr ""
+msgstr "Menu"
 
 #. category: ui
 #. dlc: base
@@ -336,7 +336,7 @@ msgstr "Indienen"
 #. dlc: base
 msgctxt "button.tutorial"
 msgid "Tutorial"
-msgstr ""
+msgstr "Tutorial"
 
 #. category: ui
 #. dlc: base
@@ -366,7 +366,7 @@ msgstr "Nieuw wachtwoord"
 #. dlc: base
 msgctxt "changePassword.oldPassword"
 msgid "Old Password"
-msgstr ""
+msgstr "Oud Wachtwoord"
 
 #. category: ui
 #. dlc: base
@@ -618,7 +618,7 @@ msgstr "Dire Wolf Nieuws"
 #. dlc: base
 msgctxt "direbytes.link"
 msgid "Link"
-msgstr ""
+msgstr "Link"
 
 #. category: other
 #. dlc: base
@@ -714,7 +714,7 @@ msgstr "Weet je het zeker?"
 #. dlc: base
 msgctxt "friends.category.count.label"
 msgid "({0})"
-msgstr ""
+msgstr "({0})"
 
 #. category: ui
 #. dlc: base
@@ -726,13 +726,13 @@ msgstr "Uitnodigingen"
 #. dlc: base
 msgctxt "friends.category.offline"
 msgid "Offline"
-msgstr ""
+msgstr "Offline"
 
 #. category: ui
 #. dlc: base
 msgctxt "friends.category.online"
 msgid "Online"
-msgstr ""
+msgstr "Online"
 
 #. category: ui
 #. dlc: base
@@ -804,7 +804,7 @@ msgstr "Moeilijk"
 #. dlc: base
 msgctxt "gameoptions.AIdifficultyMedium"
 msgid "Medium"
-msgstr ""
+msgstr "Medium"
 
 #. category: ui
 #. dlc: base
@@ -834,7 +834,7 @@ msgstr "Start spel"
 #. dlc: base
 msgctxt "gameoptions.timer.fast"
 msgid "Live"
-msgstr ""
+msgstr "Live"
 
 #. category: ui
 #. dlc: base
@@ -876,7 +876,7 @@ msgstr "Prestaties"
 #. dlc: base
 msgctxt "landing.grm"
 msgid "Open Dire Wolf Game Room App"
-msgstr ""
+msgstr "Open de Dire Wolf-spelkamer-app"
 
 #. category: ui
 #. dlc: base
@@ -906,7 +906,7 @@ msgstr "Geen games"
 #. dlc: base
 msgctxt "lobby.timerdisplay.daysformat"
 msgid "{0}d"
-msgstr ""
+msgstr "{0}d"
 
 #. category: ui
 #. dlc: base
@@ -918,7 +918,7 @@ msgstr "{0}u"
 #. dlc: base
 msgctxt "lobby.timerdisplay.minsformat"
 msgid "{0}m"
-msgstr ""
+msgstr "{0}m"
 
 #. category: ui
 #. dlc: base
@@ -1086,7 +1086,7 @@ msgstr "Het blokkeren van {0} zal hun berichten verbergen. Deze actie kan niet o
 #. dlc: base
 msgctxt "multiplayer.browsertab"
 msgid "Browser"
-msgstr ""
+msgstr "Browser"
 
 #. category: ui
 #. dlc: base
@@ -1104,7 +1104,7 @@ msgstr "Spelers"
 #. dlc: base
 msgctxt "multiplayer.columntimer"
 msgid "Timer"
-msgstr ""
+msgstr "Timer"
 
 #. category: ui
 #. dlc: base
@@ -1176,7 +1176,7 @@ msgstr "Je bent uit deze wedstrijd verwijderd vanwege inactiviteit."
 #. dlc: base
 msgctxt "multiplayer.matchchat"
 msgid "Match Chat"
-msgstr ""
+msgstr "Matchchat"
 
 #. category: ui
 #. dlc: base
@@ -1248,7 +1248,7 @@ msgstr "Crossplay is uitgeschakeld in de instellingen van je Xbox-account. Om he
 #. dlc: base
 msgctxt "multiplayer.passandplay"
 msgid "Pass and Play"
-msgstr ""
+msgstr "Pass en Speel"
 
 #. category: ui
 #. dlc: base
@@ -1476,13 +1476,13 @@ msgstr "Wachtend op speler..."
 #. dlc: base
 msgctxt "playonline.async.description"
 msgid "<size=125%><b>Async</b></size><br>Best for those who want to play a game over multiple days. Players have 3 days to complete a turn in an Async game. If a player exceeds that time, they are removed from the game and replaced by an AI."
-msgstr ""
+msgstr "<size=125%><b>Async</b></size><br>Perfect voor wie een spel over meerdere dagen wil spelen. Spelers hebben 3 dagen om een beurt in een Async-spel af te ronden. Als een speler die tijd overschrijdt, wordt hij uit het spel verwijderd en vervangen door een AI."
 
 #. category: ui
 #. dlc: base
 msgctxt "playonline.availablegames.game"
 msgid "{0}'s Game"
-msgstr ""
+msgstr "Het spel van {0}"
 
 #. category: ui
 #. dlc: base
@@ -1512,7 +1512,7 @@ msgstr "Je wacht al tot een ander spel begint."
 #. dlc: base
 msgctxt "playonline.error.cannotjoingame"
 msgid "You are already waiting on another game to start."
-msgstr ""
+msgstr "Je wacht al tot een ander spel begint."
 
 #. category: ui
 #. dlc: base
@@ -1530,7 +1530,7 @@ msgstr "Wachtwoord onjuist"
 #. dlc: base
 msgctxt "playonline.error.wrongpassword"
 msgid "Password Incorrect"
-msgstr ""
+msgstr "Wachtwoord onjuist"
 
 #. category: ui
 #. dlc: base
@@ -1548,7 +1548,7 @@ msgstr "Geen vrienden online"
 #. dlc: base
 msgctxt "playonline.humanplayer.label"
 msgid "Open"
-msgstr ""
+msgstr "Openen"
 
 #. category: ui
 #. dlc: base
@@ -1752,7 +1752,7 @@ msgstr "Sneltoets"
 #. dlc: base
 msgctxt "prompt.leaderboard.bronzerank.label"
 msgid "Bronze"
-msgstr ""
+msgstr "Bronzen"
 
 #. category: messages
 #. dlc: base
@@ -1788,7 +1788,7 @@ msgstr "Recente Rang"
 #. dlc: base
 msgctxt "prompt.leaderboard.score.label"
 msgid "Score"
-msgstr ""
+msgstr "Score"
 
 #. category: messages
 #. dlc: base
@@ -1902,7 +1902,7 @@ msgstr "UI-schaal"
 #. dlc: base
 msgctxt "settings.android.uiscale.0"
 msgid "Medium"
-msgstr ""
+msgstr "Medium"
 
 #. category: ui
 #. dlc: base
@@ -1950,7 +1950,7 @@ msgstr "Dempen"
 #. dlc: base
 msgctxt "settings.audio.title"
 msgid "Audio"
-msgstr ""
+msgstr "Audio"
 
 #. category: ui
 #. dlc: base
@@ -1980,19 +1980,19 @@ msgstr "Waarschuwingen uitschakelen"
 #. dlc: base
 msgctxt "settings.eula"
 msgid "EULA"
-msgstr ""
+msgstr "EULA"
 
 #. category: ui
 #. dlc: base
 msgctxt "settings.faq"
 msgid "FAQ"
-msgstr ""
+msgstr "FAQ"
 
 #. category: ui
 #. dlc: base
 msgctxt "settings.feedback"
 msgid "Feedback"
-msgstr ""
+msgstr "Feedback"
 
 #. category: ui
 #. dlc: base
@@ -2016,31 +2016,31 @@ msgstr "Screenshot van het spelvenster verzenden"
 #. dlc: base
 msgctxt "settings.gameplay.animationspeed.0"
 msgid "0.75x"
-msgstr ""
+msgstr "0,75x"
 
 #. category: ui
 #. dlc: base
 msgctxt "settings.gameplay.animationspeed.1"
 msgid "1x"
-msgstr ""
+msgstr "1x"
 
 #. category: ui
 #. dlc: base
 msgctxt "settings.gameplay.animationspeed.2"
 msgid "2x"
-msgstr ""
+msgstr "2x"
 
 #. category: ui
 #. dlc: base
 msgctxt "settings.gameplay.animationspeed.3"
 msgid "3x"
-msgstr ""
+msgstr "3x"
 
 #. category: ui
 #. dlc: base
 msgctxt "settings.gameplay.animationspeed.4"
 msgid "4x"
-msgstr ""
+msgstr "4x"
 
 #. category: ui
 #. dlc: base
@@ -2106,7 +2106,7 @@ msgstr "Gemiddeld"
 #. dlc: base
 msgctxt "settings.pc.vsync"
 msgid "VSync"
-msgstr ""
+msgstr "VSync"
 
 #. category: ui
 #. dlc: base
@@ -2160,7 +2160,7 @@ msgstr "Opplossing"
 #. dlc: base
 msgctxt "settings.video.title"
 msgid "Video"
-msgstr ""
+msgstr "Video"
 
 #. category: ui
 #. dlc: base
@@ -2256,7 +2256,7 @@ msgstr "Observeer"
 #. dlc: base
 msgctxt "tooltip.openchat"
 msgid "Open Chat"
-msgstr ""
+msgstr "Chat openen"
 
 #. category: terms
 #. dlc: base
@@ -2430,7 +2430,7 @@ msgstr "Negeer gevecht"
 #. dlc: base
 msgctxt "button.mustaccept"
 msgid "OK"
-msgstr ""
+msgstr "OK"
 
 #. category: ui
 #. dlc: base
@@ -2454,7 +2454,7 @@ msgstr "REGELS"
 #. dlc: base
 msgctxt "button.scare"
 msgid "Booga Booga"
-msgstr ""
+msgstr "Booga Booga"
 
 #. category: ui
 #. dlc: base
@@ -2586,31 +2586,31 @@ msgstr "Dief"
 #. dlc: base
 msgctxt "character.class.warrior"
 msgid "Warrior"
-msgstr ""
+msgstr "Krijger"
 
 #. category: terms
 #. dlc: base
 msgctxt "character.class.wizard"
 msgid "Wizard"
-msgstr ""
+msgstr "Toveraar"
 
 #. category: terms
 #. dlc: base
 msgctxt "character.race.dwarf"
 msgid "Dwarf"
-msgstr ""
+msgstr "Dwerg"
 
 #. category: terms
 #. dlc: base
 msgctxt "character.race.elf"
 msgid "Elf"
-msgstr ""
+msgstr "Elf"
 
 #. category: terms
 #. dlc: base
 msgctxt "character.race.halfling"
 msgid "Halfling"
-msgstr ""
+msgstr "Halfeling"
 
 #. category: terms
 #. dlc: base
@@ -2736,7 +2736,7 @@ msgstr "Grote Pantsering"
 #. dlc: base
 msgctxt "equip.footgear"
 msgid "Footgear"
-msgstr ""
+msgstr "Schoeisel"
 
 #. category: terms
 #. dlc: base
@@ -2748,7 +2748,7 @@ msgstr "Grote Footgear"
 #. dlc: base
 msgctxt "equip.headgear"
 msgid "Headgear"
-msgstr ""
+msgstr "Hoofddeksel"
 
 #. category: terms
 #. dlc: base
@@ -3012,7 +3012,7 @@ msgstr "Verraderlijke steek"
 #. dlc: base
 msgctxt "prompt.berserk"
 msgid "Berserk"
-msgstr ""
+msgstr "Berserk"
 
 #. category: messages
 #. dlc: base
@@ -3036,7 +3036,7 @@ msgstr "Sjarmeerij-spreuk"
 #. dlc: base
 msgctxt "prompt.cheat.header"
 msgid "Cheat!"
-msgstr ""
+msgstr "Valsspelen!"
 
 #. category: messages
 #. dlc: base
@@ -3132,7 +3132,7 @@ msgstr "Uitgerust"
 #. dlc: base
 msgctxt "prompt.inventory.inhand"
 msgid "In Hand"
-msgstr ""
+msgstr "In de Hand"
 
 #. category: messages
 #. dlc: base
@@ -3276,43 +3276,43 @@ msgstr "{0} Biedt Aan"
 #. dlc: base
 msgctxt "prompt.turning"
 msgid "Turning"
-msgstr ""
+msgstr "Omdraaien"
 
 #. category: messages
 #. dlc: base
 msgctxt "prompt.unequip.header"
 msgid "Choose Items"
-msgstr ""
+msgstr "Kies Items"
 
 #. category: messages
 #. dlc: base
 msgctxt "prompt.unitdetails.subheader"
 msgid "Cards Applied"
-msgstr ""
+msgstr "Kaarten Toegepast"
 
 #. category: messages
 #. dlc: base
 msgctxt "prompt.unitdetails.title.monster"
 msgid "Monster Status"
-msgstr ""
+msgstr "Monsterstatus"
 
 #. category: messages
 #. dlc: base
 msgctxt "prompt.unitdetails.title.player"
 msgid "Player Status"
-msgstr ""
+msgstr "Status Speler"
 
 #. category: messages
 #. dlc: base
 msgctxt "prompt.used"
 msgid "Used"
-msgstr ""
+msgstr "Gebruikt"
 
 #. category: ui
 #. dlc: base
 msgctxt "savedgames.joinGame"
 msgid "Join Game"
-msgstr ""
+msgstr "Doe mee aan het spel"
 
 #. category: terms
 #. dlc: base
@@ -3360,7 +3360,7 @@ msgstr "Verzenden"
 #. dlc: base
 msgctxt "sex.agender"
 msgid "Agender"
-msgstr ""
+msgstr "Agender"
 
 #. category: terms
 #. dlc: base
@@ -3444,7 +3444,7 @@ msgstr "PLUTONIUMDRAGON"
 #. dlc: base
 msgctxt "base.door.278b4940-f066-4019-a0e5-4f9a5cc09f0e.name"
 msgid "MR. BONES"
-msgstr ""
+msgstr "MR. BONES"
 
 #. category: cards
 #. dlc: base
@@ -3588,7 +3588,7 @@ msgstr "TOVENAAR"
 #. dlc: base
 msgctxt "base.door.b1cc599b-1ab0-4980-ad9a-f99882647fb0.name"
 msgid "SUPER MUNCHKIN"
-msgstr ""
+msgstr "SUPER MUNCHKIN"
 
 #. category: cards
 #. dlc: base
@@ -3600,49 +3600,49 @@ msgstr "DWERG"
 #. dlc: base
 msgctxt "base.door.9fa924db-5b36-4831-9f6e-de8303b001b0.name"
 msgid "ELF"
-msgstr ""
+msgstr "ELF"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.d9952bfe-f65d-4d46-881a-7e1a2e46f06f.name"
 msgid "HALFLING"
-msgstr ""
+msgstr "HALFLING"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.4e25e9b2-f39b-426e-9fc0-134d00226b98.name"
 msgid "HALF-BREED"
-msgstr ""
+msgstr "HALF-BREED"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.a3f1f98e-27d1-4bd5-b97f-203a89114790.name"
 msgid "BULLROG"
-msgstr ""
+msgstr "BULLROG"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.e93e7b43-62bd-4ab3-be4c-506c8a6a621c.name"
 msgid "SQUIDZILLA"
-msgstr ""
+msgstr "SQUIDZILLA"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.8ab95f50-2c7a-4e6b-ae43-51a51b64b5d3.name"
 msgid "HIPPOGRIFF"
-msgstr ""
+msgstr "HIPPOGRIFF"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.afed7786-e2e9-4ca2-a0a6-d30d6df3702b.name"
 msgid "KING TUT"
-msgstr ""
+msgstr "KING TUT"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.cd3f3f05-8317-450c-86e4-fd91e0c06bb4.name"
 msgid "WIGHT BROTHERS"
-msgstr ""
+msgstr "WIGHT BROERS"
 
 #. category: cards
 #. dlc: base
@@ -3666,7 +3666,7 @@ msgstr "ONUITSPREKELIJK VERSCHRIKKELIJKE ONBESCHRIJVELIJKE HORROR"
 #. dlc: base
 msgctxt "base.door.37b667a1-23ac-4a5f-9427-afff2dad4705.name"
 msgid "BIGFOOT"
-msgstr ""
+msgstr "BIGFOOT"
 
 #. category: cards
 #. dlc: base
@@ -3696,121 +3696,121 @@ msgstr "DRIVENDE NEUS"
 #. dlc: base
 msgctxt "base.door.43b16c0e-49ac-4688-8db8-5737cbd50eef.name"
 msgid "NET TROLL"
-msgstr ""
+msgstr "NETTROLL"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.3fb5c60b-98a1-4775-b7b7-7c02910732f2.name"
 msgid "AMAZON"
-msgstr ""
+msgstr "AMAZON"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.4d052f9a-2def-4ab8-b100-fde850b71507.name"
 msgid "GAZEBO"
-msgstr ""
+msgstr "GAZEBO"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.88716968-ead5-4473-9db2-85b9e9f69ef0.name"
 msgid "GHOULFIENDS"
-msgstr ""
+msgstr "GHOULFIENDS"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.6832d810-5af2-40f9-9877-0dfe91d808f2.name"
 msgid "FACE SUCKER"
-msgstr ""
+msgstr "GEZICHTSUIGER"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.79d7e37c-ad44-460e-a1e9-e65bceeaed00.name"
 msgid "LAWYERS"
-msgstr ""
+msgstr "ADVOCATEN"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.ef2c8c7e-3043-46a6-ba47-c69ab67f7f2f.name"
 msgid "PLATYCORE"
-msgstr ""
+msgstr "PLATYCORE"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.739ed395-dbbd-4108-92c3-4cbfd317e9c5.name"
 msgid "PUKACHU"
-msgstr ""
+msgstr "PUKACHU"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.83ddfb20-2791-40bb-ba58-c051ae2eae9c.name"
 msgid "SHRIEKING GEEK"
-msgstr ""
+msgstr "SCHRIJENDE GEEK"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.2f0b14f5-4aab-4855-b9c6-3a340349af8a.name"
 msgid "HARPIES"
-msgstr ""
+msgstr "HARPIEËN"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.4a0ad1cf-01bf-423a-9328-e983d188032f.name"
 msgid "LEPERCHAUN"
-msgstr ""
+msgstr "LEPERGEEST"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.f906cf16-5a1a-422c-b3fa-9ec583e54c4e.name"
 msgid "SNAILS ON SPEED"
-msgstr ""
+msgstr "SLUKEN OP SPOED"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.63df5d66-f885-4e54-94f7-2cf4e1a8b8d0.name"
 msgid "UNDEAD HORSE"
-msgstr ""
+msgstr "ONDODE PAARD"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.b9d66767-ceee-47bb-a428-691cb557c716.name"
 msgid "FLYING FROGS"
-msgstr ""
+msgstr "VLIEGENDE KIKKERS"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.cc935bfb-40a1-42c0-9c14-d89f91662971.name"
 msgid "GELATINOUS OCTAHEDRON"
-msgstr ""
+msgstr "GELATINEUS OCTAHEDRON"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.53f277b6-ed4b-498d-a582-a2d31c38bf52.name"
 msgid "LARGE ANGRY CHICKEN"
-msgstr ""
+msgstr "GROTE BOZE KIP"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.93a5ec2f-ee7f-4654-a28d-fcf045fa0f97.name"
 msgid "PIT BULL"
-msgstr ""
+msgstr "PITBULL"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.25586aec-1ac3-4b4b-9c9a-bead276efac1.name"
 msgid "CRABS"
-msgstr ""
+msgstr "KRABBen"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.96f29253-b3f9-483f-8028-2e96e2aa519f.name"
 msgid "DROOLING SLIME"
-msgstr ""
+msgstr "DREVELSLEIM"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.da9241e2-ed86-4ee1-9a5b-637c95598d4d.name"
 msgid "LAME GOBLIN"
-msgstr ""
+msgstr "LAME GOBLIN"
 
 #. category: cards
 #. dlc: base
@@ -3870,7 +3870,7 @@ msgstr "Swerwend monster"
 #. dlc: base
 msgctxt "base.door.db238a1c-81ef-4b02-8bc2-4dcb50577ab3.name"
 msgid "CHEAT!"
-msgstr ""
+msgstr "CHEAT!"
 
 #. category: cards
 #. dlc: base
@@ -3906,91 +3906,91 @@ msgstr "Zal niemand van Niveau 5 of lager achtervolgen.<br>Als je dit monster ti
 #. dlc: base
 msgctxt "base.door.278b4940-f066-4019-a0e5-4f9a5cc09f0e.text"
 msgid "If you must flee, you lose a level even if you escape."
-msgstr ""
+msgstr "Als je moet vluchten, verlies je een niveau, zelfs als je ontsnapt."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.51ae062a-ebff-11ec-8ea0-0242ac120002.text"
 msgid "If you have no Class now, this curse has no effect. Otherwise, go back through the discard pile, starting with the top discard. The first Class card you come to replaces your current Class(es). If you go through the discards without finding a Class card, you just lose your own Class(es)."
-msgstr ""
+msgstr "Als je nu geen Klasse hebt, heeft deze vloek geen effect. Anders ga je terug door de aflegstapel, beginnend bij de bovenste kaart. De eerste Klassenkaart die je tegenkomt, vervangt je huidige Klasse(n). Als je door alle afgelegde kaarten gaat zonder een Klassenkaart te vinden, verlies je gewoon je eigen Klasse(n)."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.2cdcfcbf-228b-46b9-851e-6d5ba05f8300.text"
 msgid "If you have no Race now, this curse has no effect. Otherwise, go back through the discard pile, starting with the top discard. The first Race card you come to replaces your current Race(s). If you go through the discards without finding a Race card, you just lose your own Race(s)."
-msgstr ""
+msgstr "Als je nu geen Ras hebt, heeft deze vloek geen effect. Anders ga je terug door de aflegstapel, beginnend bij de bovenste kaart. De eerste Raskaart die je tegenkomt, vervangt je huidige Ras(sen). Als je door alle afgelegde kaarten gaat zonder een Raskaart te vinden, verlies je gewoon je eigen Ras(sen)."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.171641c6-ba97-425c-8b65-9d5a04105a04.text"
 msgid "-5 to your next combat due to distraction. After that, there is no further penalty. However, the change is permanent."
-msgstr ""
+msgstr "5 op je volgende gevecht vanwege afleiding. Daarna is er geen verdere straf. De verandering is echter permanent."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.1c9f4659-bc94-4904-ad2c-7cf9b733c88c.text"
 msgid "-1 to all your die rolls. Any Curse or Bad Stuff that removes your Headgear will take the chicken with it."
-msgstr ""
+msgstr "1 op al je dobbelsteenworpen. Elke Vloek of Slechte Kwestie die je Hoofddeksel verwijdert, neemt het kipje ook mee."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.4e2b9d92-2841-4ba8-ac42-8cfe1ab6b519.text"
 msgid "You should know better than to pick up a duck in a dungeon. Lose two levels."
-msgstr ""
+msgstr "Je zou beter moeten weten dan een eend in een kerker op te pakken. Verlies twee niveaus."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.c72b235c-c758-427e-a882-e21aa0a8d351.text"
 msgid "Discard one Item of your choice. Every other player must now discard an Item, or Items, totaling at least as much value as the Item you discarded. If they don’t have enough to pay the full tax, they must discard all their Items and lose a level."
-msgstr ""
+msgstr "Leg één Voorwerp naar keuze af. Elke andere speler moet nu een Voorwerp, of meerdere Voorwerpen, afleggen met een totale waarde van minstens zoveel als het Voorwerp dat jij hebt afgelegd. Als ze niet genoeg hebben om de volledige belasting te betalen, moeten ze al hun Voorwerpen afleggen en een niveau verliezen."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.fd91affd-27ba-4d0c-88b3-bb4313c440cf.text"
 msgid "Choose one Big item to discard."
-msgstr ""
+msgstr "Kies één Groot voorwerp om af te leggen."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.1c83481f-ed9e-4e3f-9d78-72e527693ff7.text"
 msgid "Lose a Level"
-msgstr ""
+msgstr "Verlies een Niveau"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.d6fd9095-d91a-42f3-9004-98181b10eaf0.text"
 msgid "Choose one Small Item to discard. Any Item that is not designated Big is Small."
-msgstr ""
+msgstr "Kies één Klein Voorwerp om af te leggen. Elk Voorwerp dat niet als Groot is aangeduid, is Klein."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.4a26cc13-09e9-4366-97f3-70a176a6c9bc.text"
 msgid "Lose the Armor You Are Wearing"
-msgstr ""
+msgstr "Verlies het Pantser dat je draagt"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.2df75f0c-19e7-42c4-b978-7d41a0042dde.text"
 msgid "Lose the Headgear You Are Wearing"
-msgstr ""
+msgstr "Verlies de Hoofdbedekking die je draagt"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.4d904b4c-d13a-4112-875a-35cfceaede54.text"
 msgid "Lose the Footgear You Are Wearing"
-msgstr ""
+msgstr "Verlies de Voetkleding die je draagt"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.be74d2ee-5455-425d-93ea-dbb443ea778a.text"
 msgid "The first player after the victim in turn order draws a card from the victim's hand and keeps it. Then the player before the victim in turn order does the same. "
-msgstr ""
+msgstr "De eerste speler na het slachtoffer in de beurtvolgorde trekt een kaart uit de hand van het slachtoffer en houdt deze. Daarna doet de speler vóór het slachtoffer in de beurtvolgorde hetzelfde."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.25b06508-10aa-43de-a3c7-24880b8afd72.text"
 msgid "Discard your Class card, if you have one. If you have two Classes in play, lose one of them (your choice). If you have no Class, lose a level."
-msgstr ""
+msgstr "Gooi je Klasse-kaart weg als je die hebt. Als je twee Klassen in spel hebt, verlies er dan één (jouw keuze). Als je geen Klasse hebt, verlies dan een niveau."
 
 #. category: cards
 #. dlc: base
@@ -4074,13 +4074,13 @@ msgstr "<b>Vluchtspreuken:</b> Na het rollen van de dobbelsteen om weg te rennen
 #. dlc: base
 msgctxt "base.door.dda0c66f-0b6b-40dc-bd2c-4f0728c8089a.text"
 msgid "<b>Flight Spell:</b> You may discard up to three cards after rolling the die to Run Away; each one gives you a +1 bonus to flee.<br><b>Charm Spell:</b> You may discard your whole hand (minimum three cards) to charm a single Monster instead of fighting it. Discard the Monster and take its Treasure, but don’t gain levels. If there are other monsters in the combat, fight them normally."
-msgstr ""
+msgstr "<b>Vliegspreuken:</b> Je mag maximaal drie kaarten weggooien nadat je de dobbelsteen hebt gerold om te Ontsnappen; elke kaart geeft je een +1 bonus om te vluchten.<br><b>Betoveringsspreuk:</b> Je mag je hele hand (minimaal drie kaarten) weggooien om één enkel Monster te betoveren in plaats van het te bevechten. Gooi het Monster weg en neem zijn Schat, maar krijg geen niveaus. Als er andere monsters in de strijd zijn, bevecht ze dan normaal."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.3427143b-61fc-4317-a299-6c5333462a70.text"
 msgid "<b>Flight Spell:</b> You may discard up to three cards after rolling the die to Run Away; each one gives you a +1 bonus to flee.<br><b>Charm Spell:</b> You may discard your whole hand (minimum three cards) to charm a single Monster instead of fighting it. Discard the Monster and take its Treasure, but don’t gain levels. If there are other monsters in the combat, fight them normally."
-msgstr ""
+msgstr "<b>Vliegspreuken:</b> Je mag maximaal drie kaarten weggooien nadat je de dobbelsteen hebt gerold om te Ontsnappen; elke kaart geeft je een +1 bonus om te vluchten.<br><b>Betoveringsspreuk:</b> Je mag je hele hand (minimaal drie kaarten) weggooien om één enkel Monster te betoveren in plaats van het te bevechten. Gooi het Monster weg en neem zijn Schat, maar krijg geen niveaus. Als er andere monsters in de strijd zijn, bevecht ze dan normaal."
 
 #. category: cards
 #. dlc: base
@@ -4296,37 +4296,37 @@ msgstr "+6 tegen Krijgers."
 #. dlc: base
 msgctxt "base.door.2f0b14f5-4aab-4855-b9c6-3a340349af8a.text"
 msgid "They resist magic. +5 against Wizards."
-msgstr ""
+msgstr "Zij weerstaan magie. +5 tegen Toversprekers."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.4a0ad1cf-01bf-423a-9328-e983d188032f.text"
 msgid "He’s gross! +5 against Elves."
-msgstr ""
+msgstr "Hij is vies! +5 tegen Elfen."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.f906cf16-5a1a-422c-b3fa-9ec583e54c4e.text"
 msgid "-2 to Run Away."
-msgstr ""
+msgstr "2 om te Ontsnappen."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.63df5d66-f885-4e54-94f7-2cf4e1a8b8d0.text"
 msgid "+5 against Dwarves."
-msgstr ""
+msgstr "+5 tegen Dwergen."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.b9d66767-ceee-47bb-a428-691cb557c716.text"
 msgid "-1 to Run Away."
-msgstr ""
+msgstr "1 om te Ontsnappen."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.cc935bfb-40a1-42c0-9c14-d89f91662971.text"
 msgid "+1 to Run Away."
-msgstr ""
+msgstr "+1 om te Ontsnappen."
 
 #. category: cards
 #. dlc: base
@@ -4338,19 +4338,19 @@ msgstr "Frituurkip is heerlijk. Krijg een <i>extra</i> niveau als je hem doodt m
 #. dlc: base
 msgctxt "base.door.93a5ec2f-ee7f-4654-a28d-fcf045fa0f97.text"
 msgid "If you can’t defeat it, you may distract it (automatic escape) by dropping any wand, pole, or staff. (Fetch, Fido!)"
-msgstr ""
+msgstr "Als je het niet kunt verslaan, kun je het afleiden (automatische ontsnapping) door een willekeurige toverstaf, stok of staf neer te leggen. (Haal hem, Fido!)"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.25586aec-1ac3-4b4b-9c9a-bead276efac1.text"
 msgid "Cannot be Outrun!"
-msgstr ""
+msgstr "Kan niet worden Ontvlucht!"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.96f29253-b3f9-483f-8028-2e96e2aa519f.text"
 msgid "Yucky slime! +4 against Elves."
-msgstr ""
+msgstr "Joeke-slijm! +4 tegen Elfen."
 
 #. category: cards
 #. dlc: base
@@ -4716,61 +4716,61 @@ msgstr "ROEP ONDUIDELIJKE REGELS AAN"
 #. dlc: base
 msgctxt "base.treasure.22f8ccc0-072b-4c86-ab72-0d12bec6fe01.name"
 msgid "KILL THE HIRELING"
-msgstr ""
+msgstr "DOOD DE HUURLING"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.11a0ccea-b9ac-4a91-a00e-a6a227da377c.name"
 msgid "MUTILATE THE BODIES"
-msgstr ""
+msgstr "VERRUIT DE LICHAMEN"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.b7770f9c-5ec6-40a3-813c-45ecec1758ca.name"
 msgid "POTION OF GENERAL STUDLINESS"
-msgstr ""
+msgstr "DROGJE VOOR ALGEHELE STUDIEELFERSCHAP"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.9957a953-ba2b-4dd6-b74e-a74a0421c672.name"
 msgid "WHINE AT THE GM"
-msgstr ""
+msgstr "GEJANK OVER DE SPELLEIDER"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.377084fc-4baa-4efa-944b-fd090892c031.name"
 msgid "BAD-ASS BANDANA"
-msgstr ""
+msgstr "BAD-ASS BANDANA"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.eb7c59af-c029-4b93-bf65-1cca669e1d1a.name"
 msgid "BOOTS OF BUTT-KICKING"
-msgstr ""
+msgstr "LAARZEN VOOR KONTTRAPPEN"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.1c542973-9445-452b-8bb9-c8de9c5e431b.name"
 msgid "BOOTS OF RUNNING REALLY FAST"
-msgstr ""
+msgstr "LAARZEN OM ÉCHT SNEL TE RENNEN"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.a93afb4f-fc2a-489b-9f94-e5ee450af48f.name"
 msgid "BOW WITH RIBBONS"
-msgstr ""
+msgstr "BOW MET LINTEN"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.f08f4fef-42c6-4b3e-b189-cc5dd37d00a8.name"
 msgid "BROAD SWORD"
-msgstr ""
+msgstr "BREED ZWAARD"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.57f25b88-39fc-448c-b345-bcd6f8cf18d9.name"
 msgid "BUCKLER OF SWASHING"
-msgstr ""
+msgstr "SCHILD VOOR SWASHING"
 
 #. category: cards
 #. dlc: base
@@ -4806,7 +4806,7 @@ msgstr "DOLK VAN VERRAAD"
 #. dlc: base
 msgctxt "base.treasure.572c199d-5ef9-4e96-be7b-1878fc121faf.name"
 msgid "DOPPLEGANGER"
-msgstr ""
+msgstr "DOPPLEGANGER"
 
 #. category: cards
 #. dlc: base
@@ -5136,43 +5136,43 @@ msgstr "Ga Een Niveau Omhoog"
 #. dlc: base
 msgctxt "base.treasure.0e5c6c75-98ab-4bee-b3d8-98018b63a50d.text"
 msgid "Go Up a Level"
-msgstr ""
+msgstr "Ga een Level Omhoog"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.53998110-a846-46d9-8e0f-3986f5a3038d.text"
 msgid "Go Up a Level"
-msgstr ""
+msgstr "Ga een Level Omhoog"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.22f8ccc0-072b-4c86-ab72-0d12bec6fe01.text"
 msgid "Go Up a Level<br>You can use this card only if a Hireling is in play (no matter who owns them). Discard the Hireling."
-msgstr ""
+msgstr "Ga een Level Omhoog<br>Je kunt deze kaart alleen gebruiken als er een Huurling in het spel is (ongeacht wie die bezit). Gooi de Huurling weg."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.11a0ccea-b9ac-4a91-a00e-a6a227da377c.text"
 msgid "Go Up a Level<br>This card can be played only after combat, but it does not have to be your combat."
-msgstr ""
+msgstr "Ga een Level Omhoog<br>Deze kaart kan alleen na een gevecht worden gespeeld, maar het hoeft niet jouw gevecht te zijn."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.b7770f9c-5ec6-40a3-813c-45ecec1758ca.text"
 msgid "Go Up a Level"
-msgstr ""
+msgstr "Ga een Level Omhoog"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.9957a953-ba2b-4dd6-b74e-a74a0421c672.text"
 msgid "Go Up a Level<br>You can’t use this if you are currently the highest-Level player, or tied for highest."
-msgstr ""
+msgstr "Ga een Level Omhoog<br>Dit kun je niet gebruiken als jij op dat moment de speler met het hoogste Level bent, of gedeeld hoogste."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.1c542973-9445-452b-8bb9-c8de9c5e431b.text"
 msgid "Gives you +2 to Run Away."
-msgstr ""
+msgstr "Geeft je +2 om Weg te Rennen."
 
 #. category: cards
 #. dlc: base
@@ -5184,13 +5184,13 @@ msgstr "Gebruik tijdens elk gevecht. +3 voor beide partijen. Alleen eenmaal te g
 #. dlc: base
 msgctxt "base.treasure.572c199d-5ef9-4e96-be7b-1878fc121faf.text"
 msgid "Summons your exact duplicate, who fights beside you, so you double your combat strength. You may use the Doppleganger only when you are the only player in the combat. Usable once only."
-msgstr ""
+msgstr "Roept jouw exacte dubbelganger op, die naast je vecht, zodat je je gevechtskracht verdubbelt. Je mag de Doppleganger alleen gebruiken als jij de enige speler in het gevecht bent. Kan slechts één keer worden gebruikt."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.b493204a-28ba-4ff5-b17f-22bf0e0241b1.text"
 msgid "Use during any combat. +5 to either side. Usable once only."
-msgstr ""
+msgstr "Gebruik tijdens elk gevecht. +5 voor beide kanten. Kan slechts één keer worden gebruikt."
 
 #. category: cards
 #. dlc: base
@@ -5256,67 +5256,67 @@ msgstr "Je mag de Lamp alleen op jouw beurt gebruiken. Hij roept een genie op da
 #. dlc: base
 msgctxt "base.treasure.4a31ba6f-b418-4549-91a2-2ff916079b76.text"
 msgid "Use during any combat. +5 to either side. Usable once only."
-msgstr ""
+msgstr "Gebruik tijdens elk gevecht. +5 voor beide kanten. Kan slechts één keer worden gebruikt."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.38254fbc-79f9-48fc-ae10-ebe6ee0fbb4d.text"
 msgid "Use during any combat. +2 to either side. Usable once only."
-msgstr ""
+msgstr "Gebruik tijdens elk gevecht. +2 voor beide kanten. Kan slechts één keer worden gebruikt."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.0c2c5abd-aea7-418e-9e9e-a2e19fe3d2ef.text"
 msgid "Use during any combat. Turns any one monster into a parrot, which flies away, leaving its treasure behind. Usable once only."
-msgstr ""
+msgstr "Gebruik tijdens elk gevecht. Verandert willekeurig één monster in een papegaai, die wegvlucht en zijn schat achterlaat. Kan slechts één keer worden gebruikt."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.adb879cd-9d2b-408a-bac2-54a0bcad9e18.text"
 msgid "Use during any combat. +2 to either side, or instantly kills the <b>Floating Nose</b>. Usable once only."
-msgstr ""
+msgstr "Gebruik tijdens elk gevecht. +2 voor beide kanten, of doodt onmiddellijk de <b>Zwevende Neus</b>. Kan slechts één keer worden gebruikt."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.89f5f35f-d81e-4a95-8cc5-a9c188522bce.text"
 msgid "Use during any combat. +2 to either side. Usable once only."
-msgstr ""
+msgstr "Gebruik tijdens elk gevecht. +2 voor beide kanten. Kan slechts één keer worden gebruikt."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.ec6ba1d5-3ecf-40a2-82b1-592fc7799d5c.text"
 msgid "Play during any combat, for distraction. +5 to either side. Usable once only."
-msgstr ""
+msgstr "Speel dit tijdens een gevecht, als afleiding. +5 voor beide kanten. Kan slechts één keer worden gebruikt."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.6677b88d-6f08-49e9-adc0-5125f4549f41.text"
 msgid "Hey, it’s better than nothing!<br>You may discard this Item, even if you are only carrying it, for an automatic escape from any monster of Level 8 or below."
-msgstr ""
+msgstr "Hé, het is beter dan niets!<br>Je mag dit Item weggooien, zelfs als je het alleen maar draagt, om automatisch te ontsnappen aan elk monster van Niveau 8 of lager."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.7bc68e56-6b74-4c4e-80f1-d76e7456759b.text"
 msgid "Curse cards which you draw when Kicking Open The Door have no effect. (Curses cast by other players will still affect you.)"
-msgstr ""
+msgstr "Vervloekingskaarten die je trekt wanneer je De Deur Open Trapt hebben geen effect. (Vervloekingen die door andere spelers worden uitgesproken, hebben nog steeds wel effect op jou.)"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.8ca5bc1d-d31a-404f-8a2c-08d684acb661.text"
 msgid "Use during any combat. +2 to either side. Usable once only."
-msgstr ""
+msgstr "Gebruik tijdens elk gevecht. +2 voor beide kanten. Kan slechts één keer worden gebruikt."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.93c7eb95-8657-4ae8-bdb7-21ab2029cbd0.text"
 msgid "Play during any combat. Any other player (your choice) fights the monster(s), may Ask For Help normally, and gets the Treasure and levels if they win. The original player then resumes their turn, and may Loot The Room whether the combat was won or lost. Usable once only."
-msgstr ""
+msgstr "Speel dit tijdens een gevecht. Elke andere speler (jouw keuze) vecht tegen het monster/de monsters, mag Normaal Hulp Vragen en krijgt de Schat en niveaus als ze winnen. De oorspronkelijke speler hervat dan zijn beurt en mag De Kamer Plunderen, ongeacht of het gevecht gewonnen of verloren is. Kan slechts één keer worden gebruikt."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.d6b481cd-18fc-4de3-a5e3-95f0858bf832.text"
 msgid "This melodious instrument captivates your foes, giving you +3 to Run Away. If you successfully escape combat, snag a face-down Treasure on your way out."
-msgstr ""
+msgstr "Dit melodieuze instrument betovert je vijanden, wat je +3 geeft om Weg te Rennen. Als je met succes ontsnapt aan een gevecht, pak dan onderweg nog een ondersteboven liggende Schat mee."
 
 #. category: cards
 #. dlc: base
@@ -5514,7 +5514,7 @@ msgstr "{0} Schat"
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.caf7ee85-a0db-4d1f-8298-7d5de86071da.name"
 msgid "BROOD"
-msgstr ""
+msgstr "BROED"
 
 #. category: cards
 #. dlc: unnaturalaxe
@@ -5550,31 +5550,31 @@ msgstr "KRUIPEND HAND (KLEINE VRIEND)"
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.2f1e7a30-a24d-4c9a-bac5-eb53743418b1.name"
 msgid "B.O."
-msgstr ""
+msgstr "B.O."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.1141da13-8739-42ab-9312-41e2344cd19f.name"
 msgid "BIG FEET"
-msgstr ""
+msgstr "GROTE VOETEN"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.c1b3c178-9b4d-4551-be76-9ba96b3b558a.name"
 msgid "CURSED THINGY"
-msgstr ""
+msgstr "VERVLOEKT DINGETJE"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.766d3874-0992-44ed-9c5f-499f990f43b8.name"
 msgid "FOOL’S GOLD"
-msgstr ""
+msgstr "DWAASGULDEN"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.ff4be565-5154-4f79-b106-1f4e3087ec11.name"
 msgid "GENEROSITY"
-msgstr ""
+msgstr "GEHOUDENHEID"
 
 #. category: cards
 #. dlc: unnaturalaxe
@@ -5592,7 +5592,7 @@ msgstr "VERLIES EEN KLEIN ITEM"
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.05e9b4ff-b025-4d0c-9bf6-1e5e9869226c.name"
 msgid "NECROPHOBIA"
-msgstr ""
+msgstr "NECROFOBIE"
 
 #. category: cards
 #. dlc: unnaturalaxe
@@ -5604,7 +5604,7 @@ msgstr "REGELS NIEUWE EDITIE"
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.c647f1d8-c763-4004-9e93-db4687c5aeb3.name"
 msgid "TINY HANDS"
-msgstr ""
+msgstr "KLEINE HANDJES"
 
 #. category: cards
 #. dlc: unnaturalaxe
@@ -5844,25 +5844,25 @@ msgstr "TOVERMEESTER"
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.ee09327a-b471-11ed-afa1-0242ac120002.name"
 msgid "ELF"
-msgstr ""
+msgstr "ELF"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.ee09363a-b471-11ed-afa1-0242ac120002.name"
 msgid "HALFLING"
-msgstr ""
+msgstr "HALFLING"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.ee093a54-b471-11ed-afa1-0242ac120002.name"
 msgid "SUPER MUNCHKIN"
-msgstr ""
+msgstr "SUPER MUNCHKIN"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.ee093c3e-b471-11ed-afa1-0242ac120002.name"
 msgid "HALF-BREED"
-msgstr ""
+msgstr "HALFBLUED"
 
 #. category: cards
 #. dlc: unnaturalaxe
@@ -5976,61 +5976,61 @@ msgstr "Speel dit tijdens een gevecht. Dit monster heeft helemaal geen schatten.
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.a6f163da-dcd9-4794-a595-2709f30e6d9d.text"
 msgid "Play this card at any time during your turn.\\nNow discard any or all of the cards remaining in your hand, and draw the same number, face down, from either deck(s)."
-msgstr ""
+msgstr "Speel deze kaart op elk moment tijdens je beurt.\\nGooi nu alle of een deel van de kaarten die je nog in je hand hebt weg, en trek evenveel kaarten, met de afbeelding naar beneden, uit één of beide decks."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.d0393cf7-793f-414b-befa-4de568ffef46.text"
 msgid "You can carry and equip any number of Big items.<br>You can have six cards in your hand."
-msgstr ""
+msgstr "Je kunt elk aantal Grote items dragen en uitrusten.<br>Je mag zes kaarten in je hand hebben."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.f3c0a8a4-a0d4-4753-9d11-980efdae1964.text"
 msgid "Play this card at any time during your turn to look at the next three Door cards in the deck and arrange them in any order that you like.\\nDon’t show them to the other players."
-msgstr ""
+msgstr "Speel deze kaart op elk moment tijdens je beurt om de volgende drie Deurkaarten uit het deck te bekijken en ze in een willekeurige volgorde te leggen.\\nLaat ze niet aan de andere spelers zien."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.13ecd85a-5fa9-46d1-ab51-635f73ad64f1.text"
 msgid "Play during combat. All the monsters here will give you their treasure without fighting. If you choose to fight anyway, roll the die twice <i>after</i> deciding to fight, and add that number of levels to each insulted monster.\\nNot compatible with <b>Enraged</b> or <b>Sleeping</b> -- if either one is played, then Friendly may not be played in the same combat."
-msgstr ""
+msgstr "Speel dit tijdens een gevecht. Alle monsters hier geven je hun schatten zonder te vechten. Als je toch kiest om te vechten, rol dan de dobbelsteen twee keer <i>nadat</i> je hebt besloten te vechten, en tel dat aantal levels op bij elk beledigd monster.\\nNiet compatibel met <b>Woedend</b> of <b>Slapend</b> -- als een van beide wordt gespeeld, dan mag Vriendelijk niet in hetzelfde gevecht worden gespeeld."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.6556649d-6af9-45b0-acd1-fd4ec9f7116c.text"
 msgid "Any fire or flame Item does double damage against it."
-msgstr ""
+msgstr "Elk vuur- of vlamitem doet dubbele schade aan het."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.32aff1b5-69ea-45bd-bac8-b1162bee6f13.text"
 msgid "If the Fungus becomes Humongous, it gains, not the normal +10 bonus, but +25! Do not truffle with the Humongous Fungus."
-msgstr ""
+msgstr "Als de Paddenstoel Reusachtig wordt, krijgt hij niet de normale +10 bonus, maar +25! Ga geen truffels zoeken bij de Reusachtige Paddenstoel."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.00fb3af3-d485-42f0-a04a-956c990f55e4.text"
 msgid "+5 against Elves or Humans."
-msgstr ""
+msgstr "+5 tegen Elfen of Mensen."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.a8d0abb8-23d8-489f-b122-664dd4465e9b.text"
 msgid "Your “friends” won’t get within 20 yards while you fight the Giant Skunk. They may not help you, backstab you, or use any cards either for or against you -- except for <b>Wandering Monsters</b> and Monster Enhancers."
-msgstr ""
+msgstr "Jouw “vrienden” komen niet binnen 20 meter terwijl je tegen de Reuzenskunk vecht. Ze mogen je niet helpen, je niet in de rug aanvallen, en ook geen kaarten gebruiken voor of tegen jou -- behalve <b>Omzwervende Monsters</b> en Monsterversterkers."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.0286857d-ce4e-402f-8154-51143ab16963.text"
 msgid "+5 against Humans."
-msgstr ""
+msgstr "+5 tegen Mensen."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.dbe53898-4246-457f-89cf-aa22283ad4a6.text"
 msgid "Attacks with multiple heads. It gets +5 if you do not have someone to help you.\\nWill not pursue anyone of Level 2 or below."
-msgstr ""
+msgstr "Aanvallen met meerdere hoofden. Het krijgt +5 als je niemand hebt om je te helpen.\\nZal niemand van Niveau 2 of lager achtervolgen."
 
 #. category: cards
 #. dlc: unnaturalaxe
@@ -6060,7 +6060,7 @@ msgstr "+5 tegen Tovenaars of Dieven."
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.d5f665d8-3c04-483d-ae67-348e6ed36603.text"
 msgid "May be played only on a monster of Level 5 or below, or one that is a <b>Baby</b>.\\nAnother monster appears, of the same kind but 10 levels higher. Mommy is a <i>separate</i> monster, affected by all enhancements to its baby <i>except</i> the <b>Baby</b> card itself. Its Bad Stuff is the same.\\nIf the Mommy is defeated, draw treasure and go up levels as for the Baby, plus one extra Treasure and one extra level."
-msgstr ""
+msgstr "Mag alleen worden gespeeld op een monster van Niveau 5 of lager, of op een dat een <b>Baby</b> is.\\nEr verschijnt nog een monster, van hetzelfde soort maar 10 levels hoger. Mama is een <i>apart</i> monster, beïnvloed door alle verbeteringen voor haar baby <i>behalve</i> de <b>Baby</b>-kaart zelf. Haar Slechte Spullen zijn dezelfde.\\nAls de Mama wordt verslagen, trek dan schatten en stijg in levels zoals bij de Baby, plus één extra Schat en één extra level."
 
 #. category: cards
 #. dlc: unnaturalaxe
@@ -6402,55 +6402,55 @@ msgstr ".. VAN DOOM!        2\tBABY OLIE\t3\tZAK VOL SPIJERS\t4\tBARBECUEVORK\t5
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.e1ce1e65-ed2d-4566-b51f-19db3d150303.name"
 msgid "BABY OIL\t"
-msgstr ""
+msgstr "BABY OLIE"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.795d04bc-a416-4411-ae8c-3f745b35dc42.name"
 msgid "BAG OF CALTROPS\t"
-msgstr ""
+msgstr "ZAK VOL SPIJERS"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.7860dddd-011f-4c93-95c1-cba3a470b9d9.name"
 msgid "BARBECUE FORK\t"
-msgstr ""
+msgstr "BARBECUEVORK"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.5ec9fc79-a625-4821-93ed-09744208c695.name"
 msgid "BLESSED MALLET OF ST. EEEEEEUUUUUUUUW\t"
-msgstr ""
+msgstr "GEZEGENDE MALLET VAN ST. EEEEEEUUUUUUUUW"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.5147254b-85fc-4396-9990-420b1a5b12d3.name"
 msgid "BOOMDAGGER\t"
-msgstr ""
+msgstr "BOOMDAGGER"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.0e26eba7-1a19-4c55-84f1-ed7879d888ea.name"
 msgid "COAT OF ARMS\t"
-msgstr ""
+msgstr "WAPENSCHILD"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.f7a2703b-a96b-48ef-9ec1-ca6563aa0b05.name"
 msgid "CONTEMPLATE YOUR NAVEL\t"
-msgstr ""
+msgstr "BEDOEK JE NAVEL"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.94c608b5-3be4-46d7-bab0-6a80d77fdbd6.name"
 msgid "CUTE SHOULDER DRAGON\t"
-msgstr ""
+msgstr "SCHATTIGE SCHOUDERDRAGON"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.3170e56c-c7c7-43ab-a6db-80fe321f2b2d.name"
 msgid "DRUID FLUID\t"
-msgstr ""
+msgstr "DRUIDENVLOEISTOF"
 
 #. category: cards
 #. dlc: unnaturalaxe
@@ -6462,55 +6462,55 @@ msgstr "NEPBAARD\t2\tFAMILIAIR\t3\tVOUWEN, SPINNEN EN VERMALLEN\t4\tLACHWEKKEND 
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.31a4e8f0-3d9c-45b4-b154-d51b041e995d.name"
 msgid "FAMILIAR"
-msgstr ""
+msgstr "FAMILIAR"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.702e5651-3981-4719-a5e3-4f39c79cb3e9.name"
 msgid "FOLD, SPINDLE, AND MUTILATE\t"
-msgstr ""
+msgstr "VOUWEN, SPINNEN EN VERMALLEN"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.43cb0752-16ba-46bb-b667-f5acc5aca956.name"
 msgid "FUNNY-LOOKING SWORD\t"
-msgstr ""
+msgstr "LACHWEKKEND ZWAARD"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.b9c3691f-b26e-4f13-9790-e294ba69d8df.name"
 msgid "GARAGE SALE\t"
-msgstr ""
+msgstr "GARAGEVERKOOP"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.434f415f-cd2f-4824-93c7-4869b35263c3.name"
 msgid "HELM OF PERIPHERAL VISION\t"
-msgstr ""
+msgstr "HELM VOOR PERIFERIE-ZIEN"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.1c0da150-de35-4424-9e9e-dfc73cb274ce.name"
 msgid "ITCHING POWDER\t"
-msgstr ""
+msgstr "JUKPOEIER"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.49be26be-c312-4d8d-8b5e-7b7d2e4373e0.name"
 msgid "KNIGHT LIGHT\t"
-msgstr ""
+msgstr "RIDDERLICHT"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.e5e5f07f-e027-4ed8-a70c-efdec2beca86.name"
 msgid "LAWN ROLLER\t"
-msgstr ""
+msgstr "GRASROLLEUR"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.d08bc004-b11e-410d-aea9-263b9dac001c.name"
 msgid "LEMMING JUICE\t"
-msgstr ""
+msgstr "LEMMING-SAP"
 
 #. category: cards
 #. dlc: unnaturalaxe
@@ -6522,55 +6522,55 @@ msgstr "BETAAL VOOR DE PIZZA\t2\tPOTION VAN LAFHEID\t3\tPOTION VAN ONGLOOF\t4\tP
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.e5d804cc-8f9b-4a3d-851a-94df5c3d672f.name"
 msgid "POTION OF COWARDICE\t"
-msgstr ""
+msgstr "DROGEBODEM VAN LAFHEID"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.50a5b5dc-26ae-4e86-9252-eaa6d6894a29.name"
 msgid "POTION OF DISBELIEF\t"
-msgstr ""
+msgstr "DROGEBODEM VAN ONGLOOF"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.8b64008b-1a52-4018-bf86-24ec767fc81f.name"
 msgid "POTION OF FLIGHT\t"
-msgstr ""
+msgstr "DROGEBODEM VOOR VLUCHT"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.f8532084-dc13-402a-81dc-69f86a6c27b1.name"
 msgid "PROMISE THE GM YOU’LL STOP TELLING HIM ABOUT YOUR CHARACTER"
-msgstr ""
+msgstr "BEZWEREG DE GM DAT JE STOPPT MET VERTELLEN OVER JE PERSONAGE"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.921844cc-c1f2-4d96-9a64-bbece37804ee.name"
 msgid "RAINCOAT"
-msgstr ""
+msgstr "REGENJAS"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.25a2bfdb-3bdc-4505-a2fb-7780fdc9f266.name"
 msgid "SCARY FALSE TEETH"
-msgstr ""
+msgstr "ENGE NEPTEEKEN"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.665597dd-fd23-449c-afc7-7cb1fe1e6ca1.name"
 msgid "SIEGE ENGINE\t"
-msgstr ""
+msgstr "BELEGERINGSMACHINE"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.436786b2-a528-46b8-ab69-01f2cc33aaab.name"
 msgid "SKULL HELMET\t"
-msgstr ""
+msgstr "SKULLHelm"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.d2f878ca-5ac6-4d35-b935-00a0b8752bc6.name"
 msgid "SLUG THROWER\t"
-msgstr ""
+msgstr "SLIMWORPER"
 
 #. category: cards
 #. dlc: unnaturalaxe
@@ -6582,175 +6582,175 @@ msgstr "SPIKED CODPIECE\t2\tWIJZEL KARAKTERBLADEN\t3\tZWAARD VOOR HET DOODSLAAN 
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.0e8d25eb-7c05-4964-bff8-9e85625f9b9e.name"
 msgid "SWITCH CHARACTER SHEETS\t"
-msgstr ""
+msgstr "WISSEL VAN PERSONAGEBLADEN"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.f622019e-50a7-42ef-b3e7-e798b10680b6.name"
 msgid "SWORD OF SLAYING EVERYTHING EXCEPT SQUID\t"
-msgstr ""
+msgstr "ZWAARD DAT ALLES BEHALVE INKTVIS DOODSLAAT"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.9cf473f7-f486-49ff-8432-496c2a705e67.name"
 msgid "TINFOIL HAT\t"
-msgstr ""
+msgstr "ALUMINUMFOILHOED"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.7935b590-2549-4358-8be1-5f90c81c506f.name"
 msgid "TROJAN HORSE\t"
-msgstr ""
+msgstr "TROJAANS PAARD"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.c4653037-10a0-45c2-8c38-8b9f7a583c20.name"
 msgid "TWEEZERS OF TERROR\t"
-msgstr ""
+msgstr "TWEEZERS VAN DE ANGST"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.79f77e6c-a83e-4a33-ac29-a017b3cbf6e0.name"
 msgid "UNNATURAL AXE\t"
-msgstr ""
+msgstr "ONNATUURLIJKE BIJS"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.632750c1-710d-4176-8138-eec9bdc3609c.name"
 msgid "UNNECESSARY ROUGHNESS\t"
-msgstr ""
+msgstr "ONNODIGE GROFHEID"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.7866f934-e682-4d2f-a88d-4ac80d800fee.name"
 msgid "VERY HOLY BOOK\t"
-msgstr ""
+msgstr "ZEER HEILIG BOEK"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.38d9780d-31c9-4357-926b-0a4f7c7b3e67.name"
 msgid "WASH THE GM’S CAR\t"
-msgstr ""
+msgstr "WAS HET AUTO'TJE VAN DE GM"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.7bc99f03-5263-4fbd-b2e0-861b4932101a.name"
 msgid "YOUR SHOE’S UNTIED!"
-msgstr ""
+msgstr "JOUW SCHOEN ZIT NIET VAST!"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.c749c809-e7ec-4e86-9d2f-d71c4a7cb5a0.text"
 msgid "Play after you roll the die, for any reason. Turn the die so the number of your choice is on top. That's your roll.\\nUsable once only."
-msgstr ""
+msgstr "Speel dit na het gooien van de dobbelsteen, om welke reden dan ook. Draai de dobbelsteen zodat het getal van jouw keuze bovenop staat. Dat is je worp.\\nKan slechts één keer worden gebruikt."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.19507843-7edd-487a-b950-d01da9a55040.text"
 msgid "Cancels any Curse. Play at any time. Usable once only."
-msgstr ""
+msgstr "Maakt elke Vloek ongedaan. Kan op elk moment gespeeld worden. Kan slechts één keer worden gebruikt."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.8c1c4136-b842-40a8-ba9c-e3488cf0fc95.text"
 msgid "This card must be placed with an Item that gives a combat bonus. That Item is now the (whatever) Of Doom, and worth an extra +2 in combat. This card goes with the Item if it is lost, stolen, or discarded."
-msgstr ""
+msgstr "Dit kaartje moet bij een Voorwerp worden geplaatst dat een gevechtsbonus geeft. Dat Voorwerp is nu de (wat dan ook) Van het Onheil, en is in gevechten extra +2 waard. Dit kaartje gaat mee met het Voorwerp als het verloren, gestolen of weggegooid wordt."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.e1ce1e65-ed2d-4566-b51f-19db3d150303.text"
 msgid "Slip away from any combat. This potion makes Running Away automatically successful for one or two characters, even from a monster that cannot normally be escaped. Usable once only."
-msgstr ""
+msgstr "Schiet weg uit elk gevecht. Deze drank maakt Wegrennen automatisch succesvol voor één of twee personages, zelfs bij een monster waar je normaal niet aan kunt ontsnappen. Kan slechts één keer worden gebruikt."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.795d04bc-a416-4411-ae8c-3f745b35dc42.text"
 msgid "Sprinkle a few on the floor to discourage pursuit. +1 to Run Away."
-msgstr ""
+msgstr "Strooi er een paar op de vloer om achtervolging af te schrikken. +1 op Wegrennen."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.5ec9fc79-a625-4821-93ed-09744208c695.text"
 msgid "The wielder of this mallet has the powers of a Cleric with respect to Undead. They may discard up to three cards in combat, getting a +3 bonus for each."
-msgstr ""
+msgstr "Diegene die deze hamer hanteert, heeft de krachten van een Cleric ten opzichte van Ondoden. Hij mag tot drie kaarten weggooien tijdens een gevecht en krijgt voor elke kaart een bonus van +3."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.5147254b-85fc-4396-9990-420b1a5b12d3.text"
 msgid "If stolen, lost to a curse, or sold to buy a level, this throwing dagger returns to the owner at the beginning of his next turn. If traded, looted, or given away, it becomes faithful to the new owner. It is only lost permanently to death or Bad Stuff.\\nThe card returns even if it moves again subsequent to being stolen."
-msgstr ""
+msgstr "Als deze werpmes gestolen wordt, verloren gaat door een vloek of verkocht wordt om een level te kopen, keert hij aan het begin van de volgende beurt van de eigenaar terug. Als hij geruild, geplunderd of weggegeven wordt, wordt hij trouw aan de nieuwe eigenaar. Hij gaat alleen permanent verloren door dood of Slechte Spullen.\\nDe kaart komt zelfs terug als deze na diefstal opnieuw verplaatst wordt."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.0e26eba7-1a19-4c55-84f1-ed7879d888ea.text"
 msgid "Two strong steam-powered arms give you the ability to equip an extra 2 Hands worth of stuff."
-msgstr ""
+msgstr "Twee sterke stoomaangedreven armen geven je de mogelijkheid om voor 2 extra Handen aan spullen uit te rusten."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.f7a2703b-a96b-48ef-9ec1-ca6563aa0b05.text"
 msgid "Go Up a Level\\nIf you discard your entire hand (minimum of three cards), go up <i>two</i> levels rather than one!"
-msgstr ""
+msgstr "Ga een Level Omhoog\\nAls je je hele hand weggooit (minimaal drie kaarten), ga je <i>twee</i> levels omhoog in plaats van één!"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.94c608b5-3be4-46d7-bab0-6a80d77fdbd6.text"
 msgid " +2 bonus for Females"
-msgstr ""
+msgstr "+2 bonus voor Vrouwen"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.3170e56c-c7c7-43ab-a6db-80fe321f2b2d.text"
 msgid "Play during any combat. +3 to either side. Usable once only."
-msgstr ""
+msgstr "Speel dit tijdens elk gevecht. +3 voor beide partijen. Kan slechts één keer worden gebruikt."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.7581863c-a4ec-4d4d-988a-9940f3490dd1.text"
 msgid "Allows the wearer to use any Dwarf-only items. Monsters also react as though the wearer was a Dwarf. Does not give any other Dwarf abilities."
-msgstr ""
+msgstr "Maakt het mogelijk dat de drager alle items die alleen voor Dwergen zijn, kan gebruiken. Monsters reageren ook alsof de drager een Dwerg is. Geeft geen andere Dwergvaardigheden."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.702e5651-3981-4719-a5e3-4f39c79cb3e9.text"
 msgid "Go Up a Level"
-msgstr ""
+msgstr "Ga een Level Omhoog"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.b9c3691f-b26e-4f13-9790-e294ba69d8df.text"
 msgid "Play this card as soon as you get it, or at any later time when it’s your turn. Choose one Item and discard it. Then dig through the discards and take any <i>two</i> Items, <i>each</i> of value equal to or less than the one you discarded."
-msgstr ""
+msgstr "Speel deze kaart zodra je hem krijgt, of op een later moment wanneer het jouw beurt is. Kies één Item en gooi het weg. Doorzoek dan de aflegstapel en neem <i>twee</i> Items mee, <i>elk</i> met een waarde gelijk aan of lager dan die van het item dat je hebt weggegooid."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.434f415f-cd2f-4824-93c7-4869b35263c3.text"
 msgid "This helmet also gives complete immunity to thiefly powers. The wearer cannot be backstabbed, nor can anything be stolen from him by a Thief."
-msgstr ""
+msgstr "Deze helm geeft ook volledige immuniteit tegen dievenkrachten. De drager kan niet in de rug worden aangevallen, en er kan niets door een Dief van hem gestolen worden."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.1c0da150-de35-4424-9e9e-dfc73cb274ce.text"
 msgid "Play during any combat. The victim must discard any one item of clothing or Armor which <i>you</i> specify. (Weapons and shields are not clothing or armor.) Usable once only."
-msgstr ""
+msgstr "Speel dit tijdens elk gevecht. Het slachtoffer moet één kledingstuk of Pantser wegleggen dat <i>jij</i> opgeeft. (Wapens en schilden zijn geen kleding of pantser.) Kan slechts eenmaal worden gebruikt."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.49be26be-c312-4d8d-8b5e-7b7d2e4373e0.text"
 msgid "This item may be worn over another piece of Headgear, but if something makes you lose your Headgear, the Knight Light goes, too."
-msgstr ""
+msgstr "Dit item kan over een ander Hoofddeksel worden gedragen, maar als je je Hoofddeksel verliest, gaat het Ridderlicht ook weg."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.d08bc004-b11e-410d-aea9-263b9dac001c.text"
 msgid "Use to add zest to salads, fish, or pasta dishes. Or play during any combat to make the victim land on their head. +3 to either side. Usable once only."
-msgstr ""
+msgstr "Gebruik dit om salades, vis of pastagerechten extra smaak te geven. Of speel dit tijdens een gevecht om ervoor te zorgen dat het slachtoffer op zijn hoofd landt. +3 voor beide partijen. Kan slechts eenmaal worden gebruikt."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.2b023d6d-d8b6-4543-acb9-5f925bfa75fd.text"
 msgid "Go Up a Level"
-msgstr ""
+msgstr "Ga een Level Omhoog"
 
 #. category: cards
 #. dlc: unnaturalaxe
@@ -7038,7 +7038,7 @@ msgstr "Kies een monster om te verwijderen."
 #. dlc: unnaturalaxe
 msgctxt "kin.unnaturalaxe.treasure.torjanhorse.selectmonster"
 msgid "Select up to one monster for the Trojan Horse."
-msgstr ""
+msgstr "Kies maximaal één monster voor het Trojaanse Paard."
 
 #. category: messages
 #. dlc: unnaturalaxe
@@ -7056,19 +7056,19 @@ msgstr "Rol de dobbelsteen en gooi evenveel kaarten uit je hand weg."
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.door.catgirl.discard"
 msgid "Choose cards to discard."
-msgstr ""
+msgstr "Kies kaarten om weg te gooien."
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.door.crawlinghand.bribe"
 msgid "Befriend"
-msgstr ""
+msgstr "Vrienden Worden"
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.unnaturalaxe.door.grassygnoll.discard"
 msgid "Choose how many potions to discard to regain levels."
-msgstr ""
+msgstr "Kies hoeveel drankjes je wilt weggooien om levels terug te krijgen."
 
 #. category: messages
 #. dlc: unnaturalaxe
@@ -7080,37 +7080,37 @@ msgstr "Wachtend tot spelers kiezen voor Slechte Zaken."
 #. dlc: base
 msgctxt "kin.hydrant.roll"
 msgid "Bad Stuff Roll"
-msgstr ""
+msgstr "Slechte Zaken-worp"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.hydrant.roll.loadedDie"
 msgid "Roll a die and lose that many levels."
-msgstr ""
+msgstr "Werp een dobbelsteen en verlies evenveel levels."
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.door.jabberwock.choose"
 msgid "Choose whether to go back to level 1 or lose all your Items."
-msgstr ""
+msgstr "Kies of je teruggaat naar level 1 of al je Items verliest."
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.door.jabberwock.button.level1"
 msgid "Go back to level 1"
-msgstr ""
+msgstr "Ga terug naar level 1"
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.door.jabberwock.button.loseallitems"
 msgid "Lose all Items"
-msgstr ""
+msgstr "Verlies alle Items"
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.unnaturalaxe.door.monsterthegmmadeuphimself.discard"
 msgid "Choose a card to discard."
-msgstr ""
+msgstr "Kies een kaart om weg te gooien."
 
 #. category: messages
 #. dlc: unnaturalaxe
@@ -7182,7 +7182,7 @@ msgstr "Rijd"
 #. dlc: unnaturalaxe
 msgctxt "kin.unnaturalaxe.treasure.siege.button.ride.description"
 msgid "(+4 <sprite name=\"Strength\">, -1 to Run Away)"
-msgstr ""
+msgstr "(+4 <sprite name=\"Strength\">, -1 op Ontsnappen)"
 
 #. category: messages
 #. dlc: unnaturalaxe
@@ -7200,37 +7200,37 @@ msgstr "Kies twee kaarten om uit je hand weg te gooien."
 #. dlc: unnaturalaxe
 msgctxt "kin.unnaturalaxe.door.wereturtle.discard"
 msgid "Choose which race to discard."
-msgstr ""
+msgstr "Kies welke ras je wilt weggooien."
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.unnaturalaxe.door.wereturtle.discard.opponent"
 msgid "Waiting for players to choose for Bad Stuff."
-msgstr ""
+msgstr "Wachtend tot spelers kiezen voor Slechte Zaken."
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.unnaturalaxe.treasure.siege.choose.opponent"
 msgid "Opponent is deciding whether to ride in the Siege Engine."
-msgstr ""
+msgstr "De tegenstander beslist of hij in de Belegeringsmachine wil meereizen."
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.door.themightygerm.discard.opponent"
 msgid "Waiting for players to choose for Bad Stuff."
-msgstr ""
+msgstr "Wachtend tot spelers kiezen voor Slechte Zaken."
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.door.catgirl.roll.opponent"
 msgid "Waiting for players to choose for Bad Stuff."
-msgstr ""
+msgstr "Wachtend tot spelers kiezen voor Slechte Zaken."
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.door.deckoftoomanythings.decks.opponent"
 msgid "Opponent is deciding how many cards to draw from each deck."
-msgstr ""
+msgstr "De tegenstander beslist hoeveel kaarten hij uit elk deck moet trekken."
 
 #. category: messages
 #. dlc: unnaturalaxe
@@ -7260,37 +7260,37 @@ msgstr "De tegenstander kiest een doelwit voor Jeukpoeder."
 #. dlc: base
 msgctxt "log.annihilation"
 msgid "[name]'s Annihilation removes [card] from the game."
-msgstr ""
+msgstr "[name]’s Vernietiging verwijdert [card] uit het spel."
 
 #. category: messages
 #. dlc: base
 msgctxt "log.curse.effect.bo.nose"
 msgid "[name]'s B.O. causes the [card] to flee, leaving its treasure behind."
-msgstr ""
+msgstr "[name]’s B.O. zorgt ervoor dat de [card] vlucht en zijn schatten achterlaat."
 
 #. category: messages
 #. dlc: base
 msgctxt "log.curse.effect.big.feet"
 msgid "[name] is cursed to be unable to wear Footgear. The Footgear they were wearing is discarded."
-msgstr ""
+msgstr "[name] is vervloekt en kan geen Voetkleding dragen. De Voetkleding die hij droeg, wordt weggegooid."
 
 #. category: messages
 #. dlc: base
 msgctxt "log.curse.cursed.thingy.placed"
 msgid "[name]'s [card] is cursed. It loses all its powers and cannot be unequipped."
-msgstr ""
+msgstr "[name]’s [card] is vervloekt. Het verliest al zijn krachten en kan niet worden uitgerust."
 
 #. category: messages
 #. dlc: base
 msgctxt "log.curse.cursed.thingy.lifted"
 msgid "[card] is no longer cursed."
-msgstr ""
+msgstr "[card] is niet langer vervloekt."
 
 #. category: messages
 #. dlc: base
 msgctxt "log.curse.tiny.hands"
 msgid "[name] is cursed to be unable to carry any Item that requires more than one Hand."
-msgstr ""
+msgstr "[name] is vervloekt en kan geen Voorwerp dragen dat meer dan één Hand vereist."
 
 #. category: messages
 #. dlc: base
@@ -7668,13 +7668,13 @@ msgstr "\\nMunchkin: Unnatural Axe voegt 112 nieuwe kaarten toe om je te helpen 
 #. dlc: unnaturalaxe
 msgctxt "store.product.unnaturalaxe.name"
 msgid "Set 2 - Unnatural Axe"
-msgstr ""
+msgstr "Set 2 - Onnatuurlijke Bijl"
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.challenge.pinataparty.name"
 msgid "Piñata Party!"
-msgstr ""
+msgstr "Piñata-feest!"
 
 #. category: messages
 #. dlc: unnaturalaxe
@@ -7716,55 +7716,55 @@ msgstr "Kerker van Generaal Vriendelijkheid"
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.challenge.generalfriendliness.normal.description"
 msgid "All monsters are Friendly! They'll give you their treasures, but if you offend them by choosing to fight, beware their two dice of bonus strength..."
-msgstr ""
+msgstr "Alle monsters zijn Vriendelijk! Ze geven je hun schatten, maar als je ze beledigt door te kiezen voor een gevecht, pas dan op voor hun twee dobbelstenen aan bonuskracht..."
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.challenge.generalfriendliness.heroic.description"
 msgid "All monsters are Friendly! They'll give you their treasures, but if you offend them by choosing to fight, beware their two dice of bonus strength... This time, your opponents also start at level 3!"
-msgstr ""
+msgstr "Alle monsters zijn Vriendelijk! Ze geven je hun schatten, maar als je ze beledigt door te kiezen voor een gevecht, pas dan op voor hun twee dobbelstenen aan bonuskracht... Deze keer beginnen je tegenstanders ook op niveau 3!"
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.challenge.thievesparadise.name"
 msgid "Thieves' Paradise"
-msgstr ""
+msgstr "Dievenparadijs"
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.challenge.thievesparadise.normal.description"
 msgid "All Curses players draw from the deck go into their hand. Curses that would normally discard a card steal that card instead!"
-msgstr ""
+msgstr "Alle Vloek-kaarten die spelers uit het deck trekken, gaan naar hun hand. Vloeken die normaal een kaart zouden weggooien, stelen die kaart in plaats daarvan!"
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.challenge.thievesparadise.heroic.description"
 msgid "All Curses players draw from the deck go into their hand. Curses that would normally discard a card steal that card instead! The deck is full of Curses!"
-msgstr ""
+msgstr "Alle Vloek-kaarten die spelers uit het deck trekken, gaan naar hun hand. Vloeken die normaal een kaart zouden weggooien, stelen die kaart in plaats daarvan! Het deck zit vol met Vloeken!"
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.challenge.labyrinth.name"
 msgid "Labyrinth"
-msgstr ""
+msgstr "Doolhof"
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.challenge.labyrinth.normal.description"
 msgid "The Door and Treasure decks got mixed together! Cards you draw could be anything."
-msgstr ""
+msgstr "Het Deur- en Schatdeck zijn door elkaar gemengd! Kaarten die je trekt, kunnen van alles zijn."
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.challenge.labyrinth.heroic.description"
 msgid "You start the game with 4 Treasure cards but no Door cards. The Door and Treasure decks got mixed together! Cards you draw could be anything. Opponents draw 2 cards when Looting the Room."
-msgstr ""
+msgstr "Je begint het spel met 4 Schatkaarten maar geen Deurkaarten. Het Deur- en Schatdeck zijn door elkaar gemengd! Kaarten die je trekt, kunnen van alles zijn. Tegenstanders trekken 2 kaarten bij het Plunderen van de Kamer."
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.challenge.graveyardshift.name"
 msgid "Graveyard Shift"
-msgstr ""
+msgstr "Gravenverschuiving"
 
 #. category: messages
 #. dlc: unnaturalaxe
@@ -7956,7 +7956,7 @@ msgstr "Piñata Slechte Spullen"
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.f230a2b1-3b96-40ae-b366-cb39149c0671.name"
 msgid "ELF"
-msgstr ""
+msgstr "ELF"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -7980,7 +7980,7 @@ msgstr "Je kunt een willekeurig aantal Grote items dragen en uitrusten.<br>Ju ku
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.f3d496af-bbff-4a7d-886c-4ec11fa943a2.name"
 msgid "HALFLING"
-msgstr ""
+msgstr "HALFLING"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -7992,7 +7992,7 @@ msgstr "Je mag elke beurt één item voor de dubbele prijs verkopen (andere item
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.63942123-061a-4370-88aa-23eb716d7d7d.name"
 msgid "ORC"
-msgstr ""
+msgstr "ORC"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8004,7 +8004,7 @@ msgstr "Een Orc die door een Vloek wordt geraakt, kan altijd kiezen om de Vloek 
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.efa230c9-f974-47a2-b104-61587afc3eff.name"
 msgid "GNOME"
-msgstr ""
+msgstr "GNOME"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8016,7 +8016,7 @@ msgstr "In een gevecht <i>alleen</i>, mag je één monster van je hand spelen al
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.25dedfb0-d17c-42e7-b697-fc6bdddd259c.name"
 msgid "WIZARD"
-msgstr ""
+msgstr "WIZARD"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8028,7 +8028,7 @@ msgstr "<b>Vluchtspreuken:</b> Je mag tot drie kaarten weggooien nadat je met de
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.70dc0a31-7157-4e98-bc86-6a86635ef4ad.name"
 msgid "CLERIC"
-msgstr ""
+msgstr "CLERIC"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8040,7 +8040,7 @@ msgstr "<b>Opstanding:</b> Wanneer het tijd is voor jou om kaarten open te trekk
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.c1a8fb40-3b07-45f6-8a52-101271bb4e15.name"
 msgid "WARRIOR"
-msgstr ""
+msgstr "WARRIOR"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8052,7 +8052,7 @@ msgstr "<b>Berserkmodus:</b> Je mag tot drie kaarten weggooien tijdens een gevec
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.db053002-4348-4434-892a-3918c8c1ce3c.name"
 msgid "THIEF"
-msgstr ""
+msgstr "THIEF"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8064,7 +8064,7 @@ msgstr "<b>Achtersteken:</b> Je mag een kaart weggooien om een andere speler ach
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.6e83fed8-343c-41ff-a90c-8b8ade2d44c4.name"
 msgid "BARD"
-msgstr ""
+msgstr "BARD"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8076,7 +8076,7 @@ msgstr "<b>Betoveren:</b> Tijdens een gevecht op jouw beurt mag je een kaart weg
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.50897944-144e-4ddb-8954-23f94efab510.name"
 msgid "SUPER MUNCHKIN"
-msgstr ""
+msgstr "SUPER MUNCHKIN"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8088,7 +8088,7 @@ msgstr "Je mag twee Klassekaarten hebben en alle voordelen <i>en</i> nadelen van
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.d81c1ff7-555b-4a5c-a895-85ee0dece9d1.name"
 msgid "HALF-BREED"
-msgstr ""
+msgstr "HALF-BREED"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8196,13 +8196,13 @@ msgstr "Je mag niet langer Op Zoek naar Problemen gaan. Deze Vloek blijft actief
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.d75aebc2-27e4-4055-a419-1cae692b883c.name"
 msgid "TEQUILA MOCKINGBIRD"
-msgstr ""
+msgstr "TEQUILA-SPOTHOEKJE"
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.d75aebc2-27e4-4055-a419-1cae692b883c.text"
 msgid "Horrible, drunken singing, very much like that of a Bard. +5 vs. Bards."
-msgstr ""
+msgstr "Horrible, dronken zang, heel erg zoals die van een Bard. +5 tegen Bards."
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8214,7 +8214,7 @@ msgstr "Je hebt de worm opgegeten! Gooi twee kaarten (naar keuze) uit je hand we
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.5542a775-eb68-4b71-8cf3-2a5610f813ba.name"
 msgid "STICK FIGURE"
-msgstr ""
+msgstr "STOKFIGUUR"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8232,7 +8232,7 @@ msgstr "Een stick figure heeft geen geslacht, en nu jij ook niet. Je bent noch m
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.95ca4289-7e5c-4cf3-a612-64ac0a7f909d.name"
 msgid "GOLDFISH"
-msgstr ""
+msgstr "GOLDFISCH"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8250,7 +8250,7 @@ msgstr "Verdraag de spot van de andere spelers."
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.1afbb5c3-c910-4e6b-bdd5-a6e960426094.name"
 msgid "BOBBLE HEAD"
-msgstr ""
+msgstr "KNOPPENHOOFD"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8340,7 +8340,7 @@ msgstr "Hij kerft zijn initialen in jou. Verlies je Pantser."
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.e96ddad6-842e-4d30-ac77-a6df081a8c34.name"
 msgid "GOTHYANKI"
-msgstr ""
+msgstr "GOTHYANKI"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8376,7 +8376,7 @@ msgstr "Suikerpiek! Je moet aanbieden te helpen in <i>elk gevecht</i>, zonder oo
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.ea1c9394-bde4-496b-ad66-1ded5e3aeacb.name"
 msgid "LORD YAHOO"
-msgstr ""
+msgstr "HEER YAHOO"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8484,7 +8484,7 @@ msgstr "Gooi alle voorwerpen weg die je meer dan een +2 bonus geven."
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.61c47818-9afd-4752-880a-0746ad6f4bd7.name"
 msgid "DOPPLEGANGSTERS"
-msgstr ""
+msgstr "DOPPLEGANGSTERS"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8646,7 +8646,7 @@ msgstr "Doe je harnas uit en buig voorover. Je hebt je misdragen . . . Verlies j
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.690a7a45-94d5-4828-83ad-9ef49165d0dc.name"
 msgid "MEDUSA"
-msgstr ""
+msgstr "MEDUSA"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8664,7 +8664,7 @@ msgstr "Je wordt in steen veranderd. Je bent dood . . . en je bezittingen worden
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.c92e9412-881e-4814-9e5f-f67b3ffc5f5a.name"
 msgid "KALI"
-msgstr ""
+msgstr "KALI"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8736,61 +8736,61 @@ msgstr ". . UIT DE HEL"
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.38bd0451-071e-447a-b2a0-8a3311a97cb4.text"
 msgid "+5 to Monster\\n\\nAn extra +5 against Clerics!\\nPlay during any combat. If the monster is defeated, draw one extra Treasure."
-msgstr ""
+msgstr "+5 op Monster\\n\\nEen extra +4 tegen Clerics!\\nSpeel dit tijdens elk gevecht. Als het monster wordt verslagen, trek je één extra Schat."
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.faf54c76-58fa-42c3-a5ee-106fc349bc27.name"
 msgid "BIG HONKING SWORD OF CHARACTER WHOOPING"
-msgstr ""
+msgstr "GROTE KLINKENDEN ZWAARD VAN KARAKTER-WHOOPING"
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.faf54c76-58fa-42c3-a5ee-106fc349bc27.text"
 msgid "+10 to Monster\\nPlay during any combat. If the monster is defeated, draw two extra Treasures.\\nNo, you cannot take this if you defeat the monster. Good try."
-msgstr ""
+msgstr "+10 op Monster\\nSpeel dit tijdens elk gevecht. Als het monster wordt verslagen, trek je twee extra Schatten.\\nNee, je kunt deze kaart niet pakken als je het monster verslaat. Goed geprobeerd."
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.3e45ed16-a806-4a87-8409-a13a8e600de7.name"
 msgid "UNDEAD"
-msgstr ""
+msgstr "UNDEAD"
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.3e45ed16-a806-4a87-8409-a13a8e600de7.text"
 msgid "+5 to Monster\\n\\nPlay during any combat, on any monster except one that is already Undead. The monster now counts as Undead for all purposes.\\nIf the monster is defeated, draw two extra Treasures."
-msgstr ""
+msgstr "+5 op Monster\\n\\nSpeel dit tijdens elk gevecht, op elk monster behalve een dat al Undead is. Het monster telt nu als Undead voor alle doeleinden.\\nAls het monster wordt verslagen, trek je twee extra Schatten."
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.2f7d1ee9-72b0-4c48-b68f-afc0911949e4.name"
 msgid "EXPLODING KNEECAPS"
-msgstr ""
+msgstr "EXPLODEREN KNEEKOEPELS"
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.2f7d1ee9-72b0-4c48-b68f-afc0911949e4.text"
 msgid "Lose a level. If you are wearing any Item <i>specifically</i> on the knees (such as the <b>Kneepads of Allure</b>), lose the Item and <i>two</i> levels."
-msgstr ""
+msgstr "Verlies een level. Als je een Item <i>specifiek</i> op de knieën draagt (zoals de <b>Kniebeschermers van Verleiding</b>), verlies je dat Item en <i>twee</i> levels."
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.b0d8e314-bcce-410b-9607-e631ef9ebebf.name"
 msgid "CHEAT!"
-msgstr ""
+msgstr "VALSPEL!"
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.b0d8e314-bcce-410b-9607-e631ef9ebebf.text"
 msgid "Play this card with an Item card you have in play, or when you play an Item card from your hand. This Item is legal for you to use even if it otherwise would not be. Discard this card when you lose (sell, etc.) the attached Item."
-msgstr ""
+msgstr "Speel deze kaart met een Item-kaart die je in spel hebt, of wanneer je een Item-kaart uit je hand speelt. Dit Item mag jij gebruiken, zelfs als dat anders niet zou mogen. Gooi deze kaart weg wanneer je het aangehechte Item verliest (verkoopt, enz.)."
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.c2782d8b-4e3c-42e0-bfac-83ace43205fc.name"
 msgid "MONSTERS ARE BUSY"
-msgstr ""
+msgstr "MONSTERS HEBBEN HET DROK"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -9096,61 +9096,61 @@ msgstr "Niet alleen is hij prachtig, hij is ook zo glanzend dat hij Vloeken refl
 #. dlc: clericalerrors
 msgctxt "clericalerrors.treasure.09d13e41-cb4d-4a9b-8549-45df439ab747.name"
 msgid "HIRELING"
-msgstr ""
+msgstr "HURELING"
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.treasure.09d13e41-cb4d-4a9b-8549-45df439ab747.text"
 msgid "Allows you to carry and use one extra Item, even if you could not otherwise. If you lose your Hireling, the Item goes, too.<br>You may discard your Hireling for an automatic escape from any monster.<br>Keep this card in front of you, with your treasures."
-msgstr ""
+msgstr "Hiermee kun je één extra Item dragen en gebruiken, ook als dat anders niet zou kunnen. Als je je Hureling verliest, gaat het Item ook mee.<br>Je mag je Hureling weggooien voor een automatische ontsnapping aan elk monster.<br>Houd deze kaart voor je, bij je schatten."
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.treasure.a80cc6ff-cf96-428c-9379-46e7bdf57b10.name"
 msgid "OIL OF BOILING"
-msgstr ""
+msgstr "KOKEND OLIE"
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.treasure.a80cc6ff-cf96-428c-9379-46e7bdf57b10.text"
 msgid "Play during any combat. +3 to either side. This counts as a flame attack. Usable once only.\t"
-msgstr ""
+msgstr "Speel dit tijdens een gevecht. +3 voor beide partijen. Dit telt als een vuur-aanval. Kan slechts één keer worden gebruikt."
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.treasure.770b576b-8478-4415-a1fe-8b2864819386.name"
 msgid "CONVENIENT HANDLES"
-msgstr ""
+msgstr "GEMAKKELIJKE HANDVATTEN"
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.treasure.770b576b-8478-4415-a1fe-8b2864819386.text"
 msgid "Attach permanently to any Big item; the Item is no longer considered Big. This card stays with the Item if it is taken, and is discarded if the Item is.\t"
-msgstr ""
+msgstr "Hecht dit permanent aan elk Groot item; het Item wordt niet langer als Groot beschouwd. Deze kaart blijft bij het Item als het wordt meegenomen, en wordt weggegooid als het Item dat wordt."
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.treasure.393514d3-78c4-40a4-8961-558b73bc2d6a.name"
 msgid "SEMI-FINAL STRIKE"
-msgstr ""
+msgstr "HALFFINALE SLAG"
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.treasure.393514d3-78c4-40a4-8961-558b73bc2d6a.text"
 msgid "Pick one item that you are using that is <i>not</i> “usable once only.” Get 3 times the normal bonus from that item, for a single combat. Then roll a die. On a 6, you get to keep the item; otherwise it is discarded.\\nUsable once only."
-msgstr ""
+msgstr "Kies één item dat je gebruikt en dat <i>niet</i> “slechts eenmalig bruikbaar” is. Krijg 3 keer de normale bonus van dat item voor één enkel gevecht. Rol daarna een dobbelsteen. Bij een 6 mag je het item houden; anders wordt het weggegooid.\\nKan slechts één keer worden gebruikt."
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.treasure.20ab4c61-fad8-4a3e-911c-3e0075e2f788.name"
 msgid "THE OTHER RING"
-msgstr ""
+msgstr "HET ANDERE RING"
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.treasure.20ab4c61-fad8-4a3e-911c-3e0075e2f788.text"
 msgid "You may automatically Run Away from any combat, regardless of other cards played on you, but you lose a level.\\nYou may also use it as a <b>Wishing Ring</b> (i.e., to cancel a Curse), discarding it afterward."
-msgstr ""
+msgstr "Je mag automatisch Wegrennen uit elk gevecht, ongeacht andere kaarten die op je zijn gespeeld, maar je verliest een level.\\nJe kunt het ook gebruiken als een <b>Wensring</b> (d.w.z. om een Vloek te annuleren), waarna je het weggooit."
 
 #. category: cards
 #. dlc: clericalerrors
@@ -9336,61 +9336,61 @@ msgstr "Maakt elke Vloek ongeldig. Speel dit op elk moment. Kan slechts één ke
 #. dlc: base
 msgctxt "log.curse.dying.curse"
 msgid "[name] is cursed to suffer the Bad Stuff of the [card]!"
-msgstr ""
+msgstr "[name] is vervloekt en moet de Slechte Dingen van de [card] ondergaan!"
 
 #. category: messages
 #. dlc: base
 msgctxt "log.curse.exploding.knees.no.item"
 msgid "[name]'s kneecaps explode, causing them to lose 1 level!"
-msgstr ""
+msgstr "De knieschijven van [name] exploderen, waardoor ze 1 level verliezen!"
 
 #. category: messages
 #. dlc: base
 msgctxt "log.curse.exploding.knees.with.item"
 msgid "[name]'s kneecaps explode, causing them to lose 2 levels and their [cardlist]!"
-msgstr ""
+msgstr "De knieschijven van [name] exploderen, waardoor ze 2 levels en hun [cardlist] verliezen!"
 
 #. category: messages
 #. dlc: clericalerrors
 msgctxt "log.curse.clerical.error"
 msgid "[name] is cursed to fight an Undead [card]!"
-msgstr ""
+msgstr "[name] is vervloekt om tegen een Ondode [card] te vechten!"
 
 #. category: messages
 #. dlc: base
 msgctxt "log.curse.dwarven.ale"
 msgid "[name] can't hold their ale, and is cursed with -4 strength in their next combat unless they become a Dwarf!"
-msgstr ""
+msgstr "[name] kan zijn ale niet houden en wordt vervloekt met -4 kracht in hun volgende gevecht, tenzij ze een Dwerg worden!"
 
 #. category: messages
 #. dlc: base
 msgctxt "log.curse.dwarven.ale.plus"
 msgid "[name] is made of stern stuff and gains +4 strength in their next combat unless they stop being a Dwarf!"
-msgstr ""
+msgstr "[name] is gemaakt van sterk materiaal en krijgt +4 kracht in hun volgende gevecht, tenzij ze stoppen met een Dwerg te zijn!"
 
 #. category: messages
 #. dlc: base
 msgctxt "log.curse.hungry.backpack.placed"
 msgid "[name] is cursed with a Hungry Backpack!"
-msgstr ""
+msgstr "[name] wordt vervloekt met een Hongerige Rugzak!"
 
 #. category: messages
 #. dlc: base
 msgctxt "log.curse.hungry.backpack.eat"
 msgid "[name]'s Hungry Backpack eats their [cardlist], causing them to be discarded!"
-msgstr ""
+msgstr "Hongerige Rugzak van [name] eet hun [cardlist], waardoor ze worden weggegooid!"
 
 #. category: messages
 #. dlc: base
 msgctxt "log.curse.hungry.backpack.six.roll"
 msgid "[name]'s Hungry Backpack swallows itself and disappears!"
-msgstr ""
+msgstr "Hongerige Rugzak van [name] verslindt zichzelf en verdwijnt!"
 
 #. category: messages
 #. dlc: base
 msgctxt "log.curse.amnesia.placed"
 msgid "[name] is cursed with amnesia, and has no Class or Race until they defeat a monster!"
-msgstr ""
+msgstr "[name] is vervloekt met amnesie en heeft geen Klasse of Ras totdat ze een monster verslaan!"
 
 #. category: messages
 #. dlc: base
@@ -10422,7 +10422,7 @@ msgstr "Je bent dood."
 #. dlc: pathfinder
 msgctxt "pathfinder.door.0e92cebd-768b-4da8-bb56-f1962c5b6e0b.name"
 msgid "SINSPAWN"
-msgstr ""
+msgstr "SINSPAWN"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10440,7 +10440,7 @@ msgstr "Verlies het Item dat de meeste Goudstukken waard is. (Bij een gelijkspel
 #. dlc: pathfinder
 msgctxt "pathfinder.door.10f180f5-ecd5-4889-9600-e63b11b8864d.name"
 msgid "TENGU"
-msgstr ""
+msgstr "TENGU"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10476,7 +10476,7 @@ msgstr "Je bent dood."
 #. dlc: pathfinder
 msgctxt "pathfinder.door.16c44dcc-f151-40ee-842c-8a6293fe109b.name"
 msgid "GEB"
-msgstr ""
+msgstr "GEB"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10518,7 +10518,7 @@ msgstr "Gooi alle Schatkaarten in je hand weg."
 #. dlc: pathfinder
 msgctxt "pathfinder.door.257e4e22-182e-482a-a617-1bc2e0666516.name"
 msgid "LINNORM"
-msgstr ""
+msgstr "LINNORM"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10536,7 +10536,7 @@ msgstr "Eeeuw, kikkertong. Verlies een niveau."
 #. dlc: pathfinder
 msgctxt "pathfinder.door.35502536-8c3c-42c9-a38c-de604065a938.name"
 msgid "MOBOGO"
-msgstr ""
+msgstr "MOBOGO"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10554,7 +10554,7 @@ msgstr "Verlies een Item."
 #. dlc: pathfinder
 msgctxt "pathfinder.door.36c205a5-c4f2-4dae-b151-c73786376d27.name"
 msgid "SLOB GOBLIN"
-msgstr ""
+msgstr "SLOB GOBLIN"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10566,13 +10566,13 @@ msgstr "Absoluut geen speciale krachten of vaardigheden, behalve dat hij een opm
 #. dlc: pathfinder
 msgctxt "pathfinder.door.370a6c0e-72e0-4f31-8974-f69a7325d7d0.badstuff"
 msgid "You are paralyzed! You cannot play or receive any cards or help anyone in combat until the start of your next turn. (You do still have to give Charity <i>this</i> turn, however.)"
-msgstr ""
+msgstr "Je bent verlamd! Je kunt geen kaarten spelen of ontvangen en niemand helpen in gevechten tot het begin van je volgende beurt. (Je moet echter <i>deze</i> beurt nog wel Liefdadigheid geven.)"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.370a6c0e-72e0-4f31-8974-f69a7325d7d0.name"
 msgid "GHOUL FRIDAY"
-msgstr ""
+msgstr "GHOUL FRIDAY"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10590,7 +10590,7 @@ msgstr "Werp 3 kaarten uit je hand af. Als je geen 3 kaarten hebt, gooi ze dan a
 #. dlc: pathfinder
 msgctxt "pathfinder.door.38042c80-3f59-498a-9653-f98bf3dfe4da.name"
 msgid "NORNS"
-msgstr ""
+msgstr "NORNS"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10788,7 +10788,7 @@ msgstr "Verlies je Hoofddeksel."
 #. dlc: pathfinder
 msgctxt "pathfinder.door.5a365253-10b2-4116-9517-37286127edcc.name"
 msgid "BOGGARD"
-msgstr ""
+msgstr "BOGGARD"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10806,7 +10806,7 @@ msgstr "Verlies een Item."
 #. dlc: pathfinder
 msgctxt "pathfinder.door.5c888f09-5616-4fd2-9fcc-1240c6c16e53.name"
 msgid "GOBLIN"
-msgstr ""
+msgstr "GOBLIN"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10818,7 +10818,7 @@ msgstr "Absoluut geen speciale krachten of vaardigheden, behalve dat je een Gobl
 #. dlc: pathfinder
 msgctxt "pathfinder.door.5fbf7eff-5ac1-40cc-95bd-c163106deadf.name"
 msgid "CHELISH"
-msgstr ""
+msgstr "CHELISH"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10854,7 +10854,7 @@ msgstr "Totdat je met succes een monster doodt, of sterft, zijn alle monsters +5
 #. dlc: pathfinder
 msgctxt "pathfinder.door.6593073c-6888-4378-bdbd-204ff1b64719.name"
 msgid "LAMASHTU"
-msgstr ""
+msgstr "LAMASHTU"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10920,7 +10920,7 @@ msgstr "Verlies een Groot voorwerp. Als je geen Groot voorwerp hebt, verlies dan
 #. dlc: pathfinder
 msgctxt "pathfinder.door.79d8314b-3272-409f-ae28-89ce88073c10.name"
 msgid "CHARAU-KA"
-msgstr ""
+msgstr "CHARAU-KA"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10938,7 +10938,7 @@ msgstr "Verlies twee levels."
 #. dlc: pathfinder
 msgctxt "pathfinder.door.7a1bfd83-c32c-4348-8ba5-9ca4fea2b402.name"
 msgid "BLOATMAGE"
-msgstr ""
+msgstr "BLOATMAGE"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10950,7 +10950,7 @@ msgstr "Eeeeeeuuwww. +5 tegen munchkins zonder Pantser. -3 tegen Necromancers, d
 #. dlc: pathfinder
 msgctxt "pathfinder.door.832c24f8-4691-4af1-80b5-4da79637a2f4.name"
 msgid "BLOOD VEIL"
-msgstr ""
+msgstr "BLOOD VEIL"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10968,7 +10968,7 @@ msgstr "De tijger eet je op. Je bent dood."
 #. dlc: pathfinder
 msgctxt "pathfinder.door.83b4b3f4-4aab-4b52-aebc-875d24c78882.name"
 msgid "HOBBES GOBLIN"
-msgstr ""
+msgstr "HOBBES GOBLIN"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10986,7 +10986,7 @@ msgstr "Het volgende monster dat je tegenkomt, wordt als Ondood beschouwd. Als h
 #. dlc: pathfinder
 msgctxt "pathfinder.door.84a27ef8-d08a-4986-846d-7f7dc98c54ad.name"
 msgid "SANDPOINT DEVIL"
-msgstr ""
+msgstr "SANDPOINT DEVIL"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10998,7 +10998,7 @@ msgstr "+4 tegen Necromancers en Pathfinders. Ja, dat is +8 tegen beiden!"
 #. dlc: pathfinder
 msgctxt "pathfinder.door.88ea276c-951a-4ba9-80fd-720a79c370eb.name"
 msgid "GREENSCALE"
-msgstr ""
+msgstr "GREENSCALE"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11016,61 +11016,61 @@ msgstr "Hij plundert je voorraadkast! Laat je hand zien en gooi al je “slechts
 #. dlc: pathfinder
 msgctxt "pathfinder.door.8aa02fe3-06b4-4c64-a8a9-3388f4e3e02f.name"
 msgid "COPPER CHEF"
-msgstr ""
+msgstr "COPPER CHEF"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.8aa02fe3-06b4-4c64-a8a9-3388f4e3e02f.text"
 msgid "+4 against Alchemists, but -3 against Necromancers."
-msgstr ""
+msgstr "+4 tegen Alchemisten, maar -3 tegen Necromancers."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.8c436d2f-7f54-4874-b95b-af4de4b8066b.name"
 msgid "BOOT SOUP"
-msgstr ""
+msgstr "BOOTSOEP"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.8c436d2f-7f54-4874-b95b-af4de4b8066b.text"
 msgid "LOSE YOUR FOOTGEAR"
-msgstr ""
+msgstr "VERLIES JE VOETUITRUSTING"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.91598d6f-c8dc-4a57-855e-be441af3e765.name"
 msgid "UNDEAD"
-msgstr ""
+msgstr "UNDEAD"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.91598d6f-c8dc-4a57-855e-be441af3e765.text"
 msgid " +5 to Monster<br>Play during any combat, on any monster except one that is already Undead. The monster now counts as Undead for all purposes.  If the monster is defeated, draw two extra Treasures."
-msgstr ""
+msgstr "+5 voor Monster<br>Speel tijdens elk gevecht, op elk monster behalve een dat al Undead is. Het monster telt nu als Undead voor alle doeleinden. Als het monster wordt verslagen, trek je twee extra Schatten."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.99bfa3fc-70bd-4cab-ab92-0727b658bdd2.name"
 msgid "PLAGUE-STRICKEN"
-msgstr ""
+msgstr "PESTGETROFFEN"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.99bfa3fc-70bd-4cab-ab92-0727b658bdd2.text"
 msgid "-5 to Monster. Play during any combat. If the monster is defeated, draw one <i>fewer</i> Treasure (minimum of 1)."
-msgstr ""
+msgstr "5 voor Monster. Speel tijdens elk gevecht. Als het monster wordt verslagen, trek je één <i>minder</i> Schat (minimaal 1)."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.9c462337-3d54-4786-8bca-d3c997c280ad.badstuff"
 msgid "They attack from above. Lose your Headgear; if you have no Headgear, lose a level."
-msgstr ""
+msgstr "Zij vallen van bovenaf aan. Verlies je Hoofddeksel; als je geen Hoofddeksel hebt, verlies je een niveau."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.9c462337-3d54-4786-8bca-d3c997c280ad.name"
 msgid "STRIX"
-msgstr ""
+msgstr "STRIX"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11130,7 +11130,7 @@ msgstr "Verlies een level. Padzoekers mogen hun Factie weggooien in plaats van e
 #. dlc: pathfinder
 msgctxt "pathfinder.door.ac13b2f5-013a-4430-8a0d-21cd7a98f49e.name"
 msgid "SUPER MUNCHKIN"
-msgstr ""
+msgstr "SUPER MUNCHKIN"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11172,7 +11172,7 @@ msgstr "+3 tegen iedereen die Munchkin speelt op een elektronisch apparaat. Wach
 #. dlc: pathfinder
 msgctxt "pathfinder.door.b308b3e0-964a-40c3-a0cc-b1ddabeb52e4.name"
 msgid "NECROMANCER"
-msgstr ""
+msgstr "NECROMANCIER"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11226,7 +11226,7 @@ msgstr "Hij wil 'fetch' spelen, of jij nu wilt of niet. Verlies een Item dat Han
 #. dlc: pathfinder
 msgctxt "pathfinder.door.c2428384-d07c-405a-9a4c-ec1854fbb485.name"
 msgid "PUGWAMPI"
-msgstr ""
+msgstr "PUGWAMPI"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11244,7 +11244,7 @@ msgstr "Ze schoppen je weg. Verlies je Voetkleding. Als je geen Voetkleding hebt
 #. dlc: pathfinder
 msgctxt "pathfinder.door.c5c86d02-b012-4ce4-b577-33ff7a4d76f7.name"
 msgid "MOB GOBLINS"
-msgstr ""
+msgstr "MOB GOBLINS"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11316,7 +11316,7 @@ msgstr "VERLIES JE PANTSER<br>Deze kaart kan tijdens elk gevecht waarin Goblins 
 #. dlc: pathfinder
 msgctxt "pathfinder.door.d12500a9-9ab1-4e80-8bb4-3379daf8b69e.name"
 msgid "CHEAT!"
-msgstr ""
+msgstr "VALSPEL!"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11334,7 +11334,7 @@ msgstr "CHOMP. Verlies drie levels, tenzij je Pantser hebt; in dat geval verlies
 #. dlc: pathfinder
 msgctxt "pathfinder.door.d30a49fe-d682-4a17-ab0a-5f6b21ad3d19.name"
 msgid "AKATA"
-msgstr ""
+msgstr "AKATA"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11352,7 +11352,7 @@ msgstr "Pas de bovenste Vloek uit de aflegstapel toe op <i>iedereen</i>. Iederee
 #. dlc: pathfinder
 msgctxt "pathfinder.door.d6aee277-dfaf-4654-8b73-4f6ffa52f0c5.name"
 msgid "DIV"
-msgstr ""
+msgstr "DIV"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11364,7 +11364,7 @@ msgstr "3 tegen Eagle Knights en Alchemists."
 #. dlc: pathfinder
 msgctxt "pathfinder.door.d6de2bfa-dc0d-4c4a-877a-4257bde5c1d6.name"
 msgid "RAPTURE POX"
-msgstr ""
+msgstr "RAPTURE-POKS"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11376,7 +11376,7 @@ msgstr "Je zult automatisch falen bij je volgende poging om te Ontsnappen, zelfs
 #. dlc: pathfinder
 msgctxt "pathfinder.door.d9de2263-d9cb-4320-a5e7-088191466050.name"
 msgid "SUMMONER"
-msgstr ""
+msgstr "OPROEPER"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11388,7 +11388,7 @@ msgstr "<b>Eidolon:</b> Tijdens elk gevecht mag je monsters uit je hand spelen a
 #. dlc: pathfinder
 msgctxt "pathfinder.door.e61a59a0-b44e-4bc7-97a1-b54aa00971a7.name"
 msgid "ALCHEMIST"
-msgstr ""
+msgstr "ALCHEMIST"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11400,7 +11400,7 @@ msgstr "<b>Potiemester:</b> \"Slechts eenmaal bruikbaar\" Items die je in een ge
 #. dlc: pathfinder
 msgctxt "pathfinder.door.e967bb33-1389-40ed-90ff-95163ea6384d.name"
 msgid "ANTHRAKITIS"
-msgstr ""
+msgstr "ANTHRAKITIS"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11496,61 +11496,61 @@ msgstr "..MET HOPEN GOBLINS"
 #. dlc: pathfinder
 msgctxt "pathfinder.door.fc476f2f-2973-4dae-8fd2-d36d7b2f122e.text"
 msgid "+10 to Monster. Play during any combat. The monster now counts as a Goblin for all purposes. If the monster is defeated, draw two extra Treasures.<br>(Yes, you may play this on a Goblin!)"
-msgstr ""
+msgstr "+10 voor het monster. Speel dit tijdens elk gevecht. Het monster telt nu als een Goblin voor alle doeleinden. Als het monster wordt verslagen, trek je twee extra Schatten.<br>(Ja, je mag dit op een Goblin spelen!)"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.fe9047a9-1548-4c66-a694-9e2a6a938440.name"
 msgid "LOSE YOUR FACTION!"
-msgstr ""
+msgstr "VERLIES JE FACTIE!"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.fe9047a9-1548-4c66-a694-9e2a6a938440.text"
 msgid "Discard any Faction(s) you have in play."
-msgstr ""
+msgstr "Gooi alle Factie(s) die je in spel hebt weg."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.feb7804f-1964-417e-8fed-b4c9169181fc.badstuff"
 msgid "You are dead."
-msgstr ""
+msgstr "Je bent dood."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.feb7804f-1964-417e-8fed-b4c9169181fc.name"
 msgid "DEATHWEB"
-msgstr ""
+msgstr "DEATHWEB"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.feb7804f-1964-417e-8fed-b4c9169181fc.text"
 msgid "Oh, what tangled webs they weave. -4 against Pathfinders. -1 to Run Away."
-msgstr ""
+msgstr "Och, wat verwarde webben weven zij. -4 tegen Padzoekers. -1 op Weglopen."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.0883a660-77ca-45a0-ad14-eeb40f4ea60f.name"
 msgid "FIDDLEBACK VENOM"
-msgstr ""
+msgstr "FIDDLEBACK VENOM"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.0883a660-77ca-45a0-ad14-eeb40f4ea60f.text"
 msgid "Use during any combat. +5 to either side. Usable once only."
-msgstr ""
+msgstr "Gebruik dit tijdens elk gevecht. +5 voor beide kanten. Slechts eenmaal bruikbaar."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.0ed02c61-d50e-4a4b-b629-4e380e779828.name"
 msgid "BLAZE A TRAIL"
-msgstr ""
+msgstr "BAAN EEN PAD"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.0ed02c61-d50e-4a4b-b629-4e380e779828.text"
 msgid "Go Up a Level"
-msgstr ""
+msgstr "Ga Een Niveau Omhoog"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11688,7 +11688,7 @@ msgstr "Als je deze kaart met de voorkant naar boven krijgt, speel hem dan onmid
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.3173c029-c93c-4970-8d23-90871da3c537.name"
 msgid "PESH"
-msgstr ""
+msgstr "PESH"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11796,7 +11796,7 @@ msgstr "ZWARTAX"
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.5329dd37-b8f6-4730-94fe-b9f5fd300d3d.name"
 msgid "HIRELING"
-msgstr ""
+msgstr "HURELING"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11808,7 +11808,7 @@ msgstr "Hiermee kun je één extra Item dragen en gebruiken, zelfs als dat ander
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.5703f7cf-febd-4d8b-871d-e9e847a32c98.name"
 msgid "TRIPELGANGERS"
-msgstr ""
+msgstr "TRIPELGANGERS"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11820,7 +11820,7 @@ msgstr "Roept twee mindere kopieën op die naast je vechten. De Tripelgangers vo
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.58d95c76-456c-4b8c-9726-ed4e6f9f65fd.name"
 msgid "RECOLLECTION PLATE"
-msgstr ""
+msgstr "HERINNERINGSPLAAT"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11832,7 +11832,7 @@ msgstr "Gebruik dit wanneer niemand in een gevecht is. Doorzoek een van de afleg
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.59a9de70-438c-4b5a-8105-872ead9b7985.name"
 msgid "LUNGTAKER POTION"
-msgstr ""
+msgstr "LUNGTAKER-DRANKJE"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11844,7 +11844,7 @@ msgstr "Gebruik dit tijdens elk gevecht. +2 voor beide kanten, en de munchkins h
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.61533291-6311-45f6-a5bc-1db7ce8c5ca5.name"
 msgid "GOBLIN SWEAT"
-msgstr ""
+msgstr "GOBLINZWET"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11856,7 +11856,7 @@ msgstr "Gebruik dit tijdens elk gevecht. Alleen +2 voor de monsters, en iedereen
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.64808cbb-22c2-4dea-be81-d72c5274c6f3.name"
 msgid "ESSENCE OF DEATH"
-msgstr ""
+msgstr "ESENCE VAN DE DOOD"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11868,7 +11868,7 @@ msgstr "Gebruik dit tijdens elk gevecht. Alleen +3 voor de monsters, en iedereen
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.651fed0b-cfa0-48d6-be25-5e06bf0310bb.name"
 msgid "STAFF OF THE SLAIN"
-msgstr ""
+msgstr "STAF VAN DE DOODES"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11880,7 +11880,7 @@ msgstr "Pathfinders krijgen overdag een extra +3, maar kunnen de Staff of the Sl
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.6539f189-da23-46d0-a8cb-5d800dadb4f1.name"
 msgid "SUN ORCHID ELIXIR"
-msgstr ""
+msgstr "ZONORCHIDEË-ELIXER"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11892,7 +11892,7 @@ msgstr "Je bent immuun voor levelverlies door Vloeken of Slechte Dingen. Je <i>m
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.65e10fa1-076b-4878-a820-00edbd20c207.name"
 msgid "CYTILLESH POTION"
-msgstr ""
+msgstr "CYTILLESH-DRANKJE"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11904,7 +11904,7 @@ msgstr "Gebruik dit tijdens elk gevecht waarbij de hoofdvijander een helper heef
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.6a356104-b6ac-4106-ab73-c328fe2f3195.name"
 msgid "ALUMINUM FOIL"
-msgstr ""
+msgstr "ALUMINIUMFOIL"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11970,7 +11970,7 @@ msgstr "(+3 Tegen Goblins)"
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.7896d8be-27f7-4301-b782-697902f9abe0.name"
 msgid "DECEMVIRATE HELM"
-msgstr ""
+msgstr "DECEMVIRATE-HELM"
 
 #. category: cards
 #. dlc: pathfinder
@@ -12066,7 +12066,7 @@ msgstr "Gebruik dit tijdens elk gevecht. +3 voor beide kanten. Kan slechts eenma
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.9574a551-f406-4a60-b7ad-bf63c58ee8aa.name"
 msgid "BLAZER"
-msgstr ""
+msgstr "BLAZER"
 
 #. category: cards
 #. dlc: pathfinder
@@ -12096,7 +12096,7 @@ msgstr "Annuleert elke Vloek. Kan op elk moment gespeeld worden. Kan slechts een
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.ad64416f-ecfe-4b43-9495-9a2ce22ee84f.name"
 msgid "BOUND BLADE"
-msgstr ""
+msgstr "GEBONDE ZWAARD"
 
 #. category: cards
 #. dlc: pathfinder
@@ -12150,7 +12150,7 @@ msgstr "Gebruik dit tijdens elk gevecht, maar alleen als je minstens één vrije
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.d2c29e2f-8643-45ec-b150-2a2916e046d4.name"
 msgid "OVINRBAANE"
-msgstr ""
+msgstr "OVINRBAANE"
 
 #. category: cards
 #. dlc: pathfinder
@@ -12360,7 +12360,7 @@ msgstr "Kies een getal om voor één dobbelsteen aan te passen."
 #. dlc: pixelsandpaperpromos
 msgctxt "pixelsandpaperpromos.treasure.f81e0f54-194a-4c7c-8c2e-e7f25aae4d00.name"
 msgid "REDI-FLOW"
-msgstr ""
+msgstr "REDI-FLOW"
 
 #. category: cards
 #. dlc: pixelsandpaperpromos
@@ -12372,7 +12372,7 @@ msgstr "Als een monster in het gevecht immuun is voor vuur-/vlamaanvallen, of al
 #. dlc: pixelsandpaperpromos
 msgctxt "pixelsandpaperpromos.treasure.6506cd56-74b7-44f9-9e72-74b792df6258.name"
 msgid "STEAM CODE"
-msgstr ""
+msgstr "STOOMCODE"
 
 #. category: cards
 #. dlc: pixelsandpaperpromos
@@ -12384,7 +12384,7 @@ msgstr "Gebruik tijdens elk gevecht. +3 aan beide kanten. Kan slechts één keer
 #. dlc: pixelsandpaperpromos
 msgctxt "pixelsandpaperpromos.treasure.1b45c036-0569-4179-b9a7-0dabbbeb8a90.name"
 msgid "BOX OF AIR"
-msgstr ""
+msgstr "DOOS VOL LUCHT"
 
 #. category: cards
 #. dlc: pixelsandpaperpromos
@@ -12468,7 +12468,7 @@ msgstr "[name] gooit [cardlist] weg nadat ze gebeten zijn door de Mecha Dire Wol
 #. dlc: pixelsandpaperpromos
 msgctxt "kin.tooltip.expansion.pixelsandpaper"
 msgid "Pixels and Paper Promo Set"
-msgstr ""
+msgstr "Pixels and Paper Promo Set"
 
 #. category: ui
 #. dlc: pixelsandpaperpromos
@@ -12546,7 +12546,7 @@ msgstr "Als je sterft, verlies je al je spullen. Je behoudt je Klassen, Rassen e
 #. dlc: base
 msgctxt "rules.monsters.1"
 msgid "Monsters"
-msgstr ""
+msgstr "Monsters"
 
 #. category: rules
 #. dlc: base
@@ -12582,7 +12582,7 @@ msgstr "Sommige kaarten (zoals Wandering Monster) laten je rivalen andere monste
 #. dlc: base
 msgctxt "rules.monsters.7"
 msgid "Undead Monsters"
-msgstr ""
+msgstr "Undead Monsters"
 
 #. category: rules
 #. dlc: base
@@ -12804,7 +12804,7 @@ msgstr "Als Vloekkaarten met de voorkant naar boven worden getrokken tijdens de 
 #. dlc: pathfinder
 msgctxt "rules.monsters.pathfinder.8"
 msgid "Goblins"
-msgstr ""
+msgstr "Goblins"
 
 #. category: rules
 #. dlc: pathfinder
@@ -13176,49 +13176,49 @@ msgstr "Verlies [num] items of kaarten uit je hand – jouw keuze."
 #. dlc: base
 msgctxt "kin.base.door.stonedgolem.avoid"
 msgid "Fight or Wave to the Stoned Golem and walk past."
-msgstr ""
+msgstr "Vecht of zwaai naar de Stoned Golem en loop langs hem heen."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.base.door.thief.theft.discard"
 msgid "Choose a card to discard for Theft."
-msgstr ""
+msgstr "Kies een kaart om weg te gooien voor Diefstal."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.base.door.thief.theft.steal"
 msgid "Choose a small Item to steal."
-msgstr ""
+msgstr "Kies een klein Voorwerp om te stelen."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.base.door.thief.backstab.discard"
 msgid "Choose a card to discard for Backstab."
-msgstr ""
+msgstr "Kies een kaart om weg te gooien voor Achtersteken."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.base.door.thief.backstab.player"
 msgid "Choose an opponent."
-msgstr ""
+msgstr "Kies een tegenstander."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.base.door.tonguedemon.loseitem"
 msgid "Choose an Item to discard because of the Tongue Demon."
-msgstr ""
+msgstr "Kies een Voorwerp om weg te gooien vanwege de Tongdemon."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.base.door.tonguedemon.loseitem.opponent"
 msgid "Waiting for player to discard a card to Tongue Demon."
-msgstr ""
+msgstr "Wacht op speler die een kaart weggooit voor de Tongdemon."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.base.door.wanderingmonster.monster"
 msgid "Choose a monster card to add to combat."
-msgstr ""
+msgstr "Kies een monsterkaart om toe te voegen aan het gevecht."
 
 #. category: messages
 #. dlc: base
@@ -13230,7 +13230,7 @@ msgstr "Kies tot [X] kaarten om weg te gooien voor +1 Sterkte."
 #. dlc: base
 msgctxt "kin.base.door.wizard.charm.monster"
 msgid "Choose a monster to charm."
-msgstr ""
+msgstr "Kies een monster om te betoveren."
 
 #. category: messages
 #. dlc: base
@@ -13464,7 +13464,7 @@ msgstr "Willekeurig"
 #. dlc: base
 msgctxt "kin.askforhelp.draft"
 msgid "Draft"
-msgstr ""
+msgstr "Draft"
 
 #. category: messages
 #. dlc: base
@@ -13638,7 +13638,7 @@ msgstr "Kies een vloek om met de Wensring op te heffen."
 #. dlc: base
 msgctxt "kin.prompts.activatecurseonplayer"
 msgid "Choose a player to curse with [card]."
-msgstr ""
+msgstr "Kies een speler om met [card] te vervloeken."
 
 #. category: messages
 #. dlc: base
@@ -14376,13 +14376,13 @@ msgstr "{0} is geen goud waard. Zeker dat je het wilt verkopen?"
 #. dlc: base
 msgctxt "kin.warning.DieFail"
 msgid "That dice selection isn't enough to escape. Are you sure you want to set it to that number?"
-msgstr ""
+msgstr "Die dobbelsteenkeuze is niet genoeg om te ontsnappen. Weet je zeker dat je die op dat aantal wilt instellen?"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.warning.AskDop"
 msgid "If someone helps, your Doppleganger will be removed. Are you sure?"
-msgstr ""
+msgstr "Als iemand helpt, wordt je Doppleganger verwijderd. Weet je het zeker?"
 
 #. category: messages
 #. dlc: base
@@ -14394,43 +14394,43 @@ msgstr "Je hebt al de kracht die je nodig hebt om het monster te verslaan. Zeker
 #. dlc: base
 msgctxt "kin.warning.FiendBuff"
 msgid "You can't raise your strength with items or bonuses against Ghoulfiends. Are you sure you want to use {1}?"
-msgstr ""
+msgstr "Je kunt je kracht niet verhogen met voorwerpen of bonussen tegen Ghoulfiends. Weet je zeker dat je {1} wilt gebruiken?"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.warning.MalignBuff"
 msgid "The card you played will have no effect because of the curse Malign Mirror. Are you sure you want to use {1}?"
-msgstr ""
+msgstr "De kaart die je hebt gespeeld heeft geen effect vanwege de vloek Malign Mirror. Weet je zeker dat je {1} wilt gebruiken?"
 
 #. category: messages
 #. dlc: base
 msgctxt "prompt.leaderboards.explanation"
 msgid "This leaderboard tracks your performance in online Munchkin games. You earn points equal to your final level when you finish a game. If you resign or time out you earn zero points. The leaderboard resets at the end of each month."
-msgstr ""
+msgstr "Dit klassement volgt je prestaties in online Munchkin-spellen. Je verdient punten gelijk aan je eindniveau wanneer je een spel voltooit. Als je opgeeft of de tijd afloopt, verdien je nul punten. Het klassement wordt aan het einde van elke maand gereset."
 
 #. category: ui
 #. dlc: base
 msgctxt "leaderboard.help.modal"
 msgid "This leaderboard tracks your performance in online Munchkin games. You earn points equal to your final level when you finish a game. If you resign or time out you earn zero points. The leaderboard resets at the end of each month."
-msgstr ""
+msgstr "Dit klassement volgt je prestaties in online Munchkin-spellen. Je verdient punten gelijk aan je eindniveau wanneer je een spel voltooit. Als je opgeeft of de tijd afloopt, verdien je nul punten. Het klassement wordt aan het einde van elke maand gereset."
 
 #. category: ui
 #. dlc: base
 msgctxt "multiplayer.timeroptions"
 msgid "Timer Options"
-msgstr ""
+msgstr "Timeropties"
 
 #. category: ui
 #. dlc: base
 msgctxt "header.waiting"
 msgid "Waiting"
-msgstr ""
+msgstr "Wachtend"
 
 #. category: messages
 #. dlc: base
 msgctxt "prompt.cursed.sandals"
 msgid "Curse Prevented by Sandals of Protection"
-msgstr ""
+msgstr "Vloek Voorkomen door Sandalen van Bescherming"
 
 #. category: messages
 #. dlc: base
@@ -14814,13 +14814,13 @@ msgstr "De tegenstander kiest of hij de Pakkrat wil bevechten."
 #. dlc: base
 msgctxt "kin.munchkin.header"
 msgid "Munchkin"
-msgstr ""
+msgstr "Munchkin"
 
 #. category: messages
 #. dlc: pathfinder
 msgctxt "kin.pathfinder.header"
 msgid "Pathfinder <sprite name=\"Pathfinder\">"
-msgstr ""
+msgstr "Pathfinder <sprite name=\"Pathfinder\">"
 
 #. category: messages
 #. dlc: base
@@ -14868,7 +14868,7 @@ msgstr "Gespeeld voor Bonus"
 #. dlc: base
 msgctxt "prompt.eidolon"
 msgid "Eidolon"
-msgstr ""
+msgstr "Eidolon"
 
 #. category: messages
 #. dlc: pathfinder
@@ -15042,7 +15042,7 @@ msgstr "Een kaart trekken."
 #. dlc: base
 msgctxt "prompt.standfast"
 msgid "Stand Fast"
-msgstr ""
+msgstr "Blijf Stevig Staan"
 
 #. category: messages
 #. dlc: base
@@ -15120,7 +15120,7 @@ msgstr "Factie weggooien?"
 #. dlc: base
 msgctxt "set.name.munchkin"
 msgid "Munchkin"
-msgstr ""
+msgstr "Munchkin"
 
 #. category: terms
 #. dlc: unnaturalaxe
@@ -15276,61 +15276,61 @@ msgstr "Tegenstander bereidt een Hex voor."
 #. dlc: base
 msgctxt "kin.tooltip.1"
 msgid "kin.tooltip.1"
-msgstr ""
+msgstr "kin.tooltip.1"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.tooltip.gender.Male"
 msgid "Male"
-msgstr ""
+msgstr "Mannelijk"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.tooltip.gender.Female"
 msgid "Female"
-msgstr ""
+msgstr "Vrouwelijk"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.tooltip.editcharacter"
 msgid "Edit Character"
-msgstr ""
+msgstr "Karakter bewerken"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.tooltip.GenderNeutral"
 msgid "<b>Gender Neutral</b><br>Cards that care about gender are removed from the game."
-msgstr ""
+msgstr "<b>Genderneutraal</b><br>Kaarten die rekening houden met geslacht worden uit het spel verwijderd."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.tooltip.FastPlay"
 msgid "<b>Fast Play</b><br>For players wishing to play a faster game.<br>At the start of each players turn they draw a face-down Door card, which they may play or not. When players Loot The Room, they draw from the treasure deck instead of the door deck."
-msgstr ""
+msgstr "<b>Snel Spelen</b><br>Voor spelers die een sneller spel willen spelen.<br>Aan het begin van elke speler's beurt trekken ze een met de voorkant naar beneden liggende Deurkaart, die ze al dan niet kunnen spelen. Wanneer spelers De Kamer Plunderen, trekken ze uit de schatstapel in plaats van de deurstapel."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.tooltip.sharedvictory"
 msgid "Shared Victory"
-msgstr ""
+msgstr "Gedeelde Overwinning"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.tooltip.playerhud.strength"
 msgid "Strength"
-msgstr ""
+msgstr "Kracht"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.tooltip.race.human"
 msgid "<b>Human:</b><br>No Special Abilities"
-msgstr ""
+msgstr "<b>Mens:</b><br>Geen speciale vaardigheden"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.tooltip.race.dwarf"
 msgid "<b>Dwarf:</b><br>You can carry any number of Big Items.<br>You can have six cards in your hand."
-msgstr ""
+msgstr "<b>Dwerg:</b><br>Jij kunt een willekeurig aantal Grote Voorwerpen dragen.<br>Jij kunt zes kaarten op je hand hebben."
 
 #. category: messages
 #. dlc: base
@@ -15408,13 +15408,13 @@ msgstr "Spelerkracht"
 #. dlc: base
 msgctxt "kin.tooltip.loottheroom"
 msgid "Draw a face down card from the Door deck."
-msgstr ""
+msgstr "Trek een kaart met de voorkant naar beneden uit de Deurstapel."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.tooltip.lookfortrouble"
 msgid "Play a monster from your hand and fight it."
-msgstr ""
+msgstr "Speel een monster van je hand en vecht ertegen."
 
 #. category: messages
 #. dlc: base
@@ -15474,7 +15474,7 @@ msgstr "<b>Achtersteken:</b><br>Jij mag een kaart afleggen om een andere speler 
 #. dlc: base
 msgctxt "kin.tooltip.ability.Theft"
 msgid "<b>Theft:</b> When neither you nor your target is in combat, you may discard a card to try to steal a small Item carried by another player. Roll a die; 4 or more succeeds. Otherwise, you get whacked and lose a level."
-msgstr ""
+msgstr "<b>Diefstal:</b> Wanneer noch jij, noch je doelwit in een gevecht zit, mag je een kaart weggooien om te proberen een klein Item van een andere speler te stelen. Rol een dobbelsteen; 4 of meer is succesvol. Anders krijg je klappen en verlies je een level."
 
 #. category: messages
 #. dlc: base
@@ -15498,19 +15498,19 @@ msgstr "<b>Bezweringsspreuk:</b><br>Jij mag je hele hand (minimaal drie kaarten)
 #. dlc: base
 msgctxt "kin.tooltip.cardsinhand"
 msgid "Cards in Hand"
-msgstr ""
+msgstr "Kaarten op Hand"
 
 #. category: terms
 #. dlc: base
 msgctxt "tooltip.actionlog"
 msgid "Action Log"
-msgstr ""
+msgstr "Actielogboek"
 
 #. category: terms
 #. dlc: base
 msgctxt "tooltip.challengeinfo"
 msgid "Challenge Rules"
-msgstr ""
+msgstr "Uitdagingregels"
 
 #. category: messages
 #. dlc: base
@@ -15672,7 +15672,7 @@ msgstr "Beïnvloed door {0}"
 #. dlc: base
 msgctxt "kin.tooltip.gender.Agender"
 msgid "Agender"
-msgstr ""
+msgstr "Agender"
 
 #. category: messages
 #. dlc: base
@@ -15870,7 +15870,7 @@ msgstr "[name] en [name2] hebben de [cardlist] verslagen."
 #. dlc: base
 msgctxt "log.lose.combat"
 msgid "[name] has lost their combat and must Run Away."
-msgstr ""
+msgstr "[name] heeft zijn gevecht verloren en moet wegrennen."
 
 #. category: messages
 #. dlc: base
@@ -17286,19 +17286,19 @@ msgstr "HET BROERS WIGHT"
 #. dlc: base
 msgctxt "ai.avatar.plutoniumdragon"
 msgid "DR. DRAGON"
-msgstr ""
+msgstr "DR. DRAGON"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.bullrog"
 msgid "FRED"
-msgstr ""
+msgstr "FRED"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.pottedplant"
 msgid "PEATY POTTER"
-msgstr ""
+msgstr "PEATY POTTER"
 
 #. category: messages
 #. dlc: base
@@ -17310,169 +17310,169 @@ msgstr "DE SCHADUW"
 #. dlc: base
 msgctxt "ai.avatar.fredflametoe"
 msgid "TERRY FLAMETOE"
-msgstr ""
+msgstr "TERRY FLAMETOE"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.largeangrychicken"
 msgid "MR. CHICKEN"
-msgstr ""
+msgstr "MR. KIPPEL"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.mrbones"
 msgid "BEN BONESLY"
-msgstr ""
+msgstr "BEN BONEKERS"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.tonguedemon"
 msgid "LANA LONGTON"
-msgstr ""
+msgstr "LANA LONGTON"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.nettroll"
 msgid "TED TROLLBOOTH"
-msgstr ""
+msgstr "TED TROLLBOOTH"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.carolcatsuit"
 msgid "CAROL CATSUIT"
-msgstr ""
+msgstr "CAROL CATSUIT"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.slimysal"
 msgid "SLIMY SAL"
-msgstr ""
+msgstr "SLIMY SAL"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.harriethippietin"
 msgid "HARRIET HIPPIETIN"
-msgstr ""
+msgstr "HARRIET HIPPIETIN"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.sallyswording"
 msgid "SALLY BUTTERKNIFE"
-msgstr ""
+msgstr "SALLY BUTTERMES"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.earlyuppiedink"
 msgid "EARL YUPPIEDINK"
-msgstr ""
+msgstr "EARL YUPPIEDINK"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.debbieaxerow"
 msgid "DEBBIE AXEROW"
-msgstr ""
+msgstr "DEBBIE AXEROW"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.courageouscarl"
 msgid "COURAGEOUS CARL"
-msgstr ""
+msgstr "DIERENMOEDIGE CARL"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.insurancesalesman"
 msgid "SAL FROM SALES"
-msgstr ""
+msgstr "SAL VAN VERKOOP"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.stonedgolem"
 msgid "ROCKY"
-msgstr ""
+msgstr "ROCKY"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.wannabeevampire"
 msgid "COUNT WANNABEE"
-msgstr ""
+msgstr "VONDE GRAF-WANNEBE"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.pierrearrlington"
 msgid "PIERRE ARRLINGTON"
-msgstr ""
+msgstr "Pierre Arlington"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.ghouliaghostly"
 msgid "GHOULIA GHOSTLY"
-msgstr ""
+msgstr "Ghoulia Ghostly"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.randyrulefinder"
 msgid "RANDY RULEFINDER"
-msgstr ""
+msgstr "RANDY REGELVINDER"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.ottoorcington"
 msgid "OTTO ORCINGTON"
-msgstr ""
+msgstr "Otto Orcington"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.mwelbybalding"
 msgid "WELBY BALDING"
-msgstr ""
+msgstr "WELBY KAALKOP"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.pandolfpocus"
 msgid "PANDOLF POCUS"
-msgstr ""
+msgstr "Pandolf Pocus"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.maulrat"
 msgid "MAULERY RATSTUFF"
-msgstr ""
+msgstr "Maulery Ratstuff"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.breehornshield"
 msgid "BRIE HORNSHIELD"
-msgstr ""
+msgstr "Brie Hornschild"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.sueshorterly"
 msgid "SUE SHORTERLY"
-msgstr ""
+msgstr "Sue Shorterly"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.morwengreenfoot"
 msgid "MORWEN GREENFOOT"
-msgstr ""
+msgstr "Morwen Greenfoot"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.brunhildebattleaxe"
 msgid "BRUNHILDE BATTLEAXE"
-msgstr ""
+msgstr "Brunhilde Battleax"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.gromhairyfoot"
 msgid "GROM HAIRYFOOT"
-msgstr ""
+msgstr "Grom Hairyfoot"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.cousinling"
 msgid "COUSIN LING"
-msgstr ""
+msgstr "Cousin Ling"
 
 #. category: messages
 #. dlc: base
@@ -17484,13 +17484,13 @@ msgstr "FLUFF, DE \"DRAGON\""
 #. dlc: base
 msgctxt "ai.avatar.ungarskullshield"
 msgid "UNGAR SKULLSHIELD"
-msgstr ""
+msgstr "Ungar Skullshield"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.kashathechopper"
 msgid "KASHA THE CHOPPER"
-msgstr ""
+msgstr "Kasha de Hakker"
 
 #. category: messages
 #. dlc: base
@@ -17502,61 +17502,61 @@ msgstr "GNOSTRIX DE MOEDIGE"
 #. dlc: base
 msgctxt "ai.avatar.bunchkin"
 msgid "BUNCHKIN"
-msgstr ""
+msgstr "Bunchkin"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.gnatalixgnomegnight"
 msgid "GNATALIX, GNOME GNIGHT"
-msgstr ""
+msgstr "Gnatalix, Gnome GnighT"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.maulbart"
 msgid "MAUL BART"
-msgstr ""
+msgstr "Maul Bart"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.billybling"
 msgid "BILLY BLING"
-msgstr ""
+msgstr "Billy Bling"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.valorievalkyrie"
 msgid "VALORIE VALKYRIE"
-msgstr ""
+msgstr "Valorie Valkyrie"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.sallypeter"
 msgid "SALLY PETER"
-msgstr ""
+msgstr "Sally Peter"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.rheaamanita"
 msgid "RHEA AMANITA"
-msgstr ""
+msgstr "Rhea Amanita"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.wizbangwondermix"
 msgid "WIZBANG WONDERMIX"
-msgstr ""
+msgstr "WIZBANG WONDERMIX"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.psychopompous"
 msgid "PSYCHO POMPOUS"
-msgstr ""
+msgstr "PSYCHO POMPOUS"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.sersandraslicey"
 msgid "SER SANDRA SLICEY"
-msgstr ""
+msgstr "SER SANDRA SLICEY"
 
 #. category: messages
 #. dlc: base
@@ -17568,19 +17568,19 @@ msgstr "GREG DE VERLOREN"
 #. dlc: base
 msgctxt "ai.avatar.achooekek"
 msgid "ACHOOEKEK"
-msgstr ""
+msgstr "ACHOOEKEK"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.serheck"
 msgid "SER HECK"
-msgstr ""
+msgstr "SER HECK"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.perryeidolon"
 msgid "PERRY EIDOLON"
-msgstr ""
+msgstr "PERRY EIDOLON"
 
 #. category: messages
 #. dlc: base
@@ -17592,19 +17592,19 @@ msgstr "SER VINDER VAN DE WEG"
 #. dlc: base
 msgctxt "ai.avatar.boblin"
 msgid "BOBLIN"
-msgstr ""
+msgstr "BOBLIN"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.vid"
 msgid "VID"
-msgstr ""
+msgstr "VID"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.challenge.trackmeet.name"
 msgid "Track Meet"
-msgstr ""
+msgstr "Sporenbijeenkomst"
 
 #. category: messages
 #. dlc: base
@@ -17622,7 +17622,7 @@ msgstr "Wanneer een speler met succes Wegloopt, krijgen ze een level (dit kan ni
 #. dlc: base
 msgctxt "kin.challenge.superduper.name"
 msgid "Super-Duper"
-msgstr ""
+msgstr "Super-Duper"
 
 #. category: messages
 #. dlc: base
@@ -17640,7 +17640,7 @@ msgstr "Iedereen begint met Super-Munchkin en twee willekeurige Klassen, en Half
 #. dlc: base
 msgctxt "kin.challenge.rulesofattraction.name"
 msgid "Rules of Attraction"
-msgstr ""
+msgstr "Wetten van Aantrekking"
 
 #. category: messages
 #. dlc: base
@@ -17658,7 +17658,7 @@ msgstr "Iedereen begint met Kniebeschermers van Verleiding. Je tegenstanders beg
 #. dlc: base
 msgctxt "kin.challenge.babyland.name"
 msgid "Baby Land"
-msgstr ""
+msgstr "Babyland"
 
 #. category: messages
 #. dlc: base
@@ -17676,7 +17676,7 @@ msgstr "Alle monsters zijn Baby's (-5 kracht, -1 schat). Monsters met een laag l
 #. dlc: base
 msgctxt "kin.challenge.veryhelpful.name"
 msgid "Very Helpful"
-msgstr ""
+msgstr "Zeer Nuttig"
 
 #. category: messages
 #. dlc: base
@@ -17694,7 +17694,7 @@ msgstr "Je begint als een Elf, maar je kunt geen 'Vraag om Hulp'-aanbiedingen we
 #. dlc: base
 msgctxt "kin.challenge.dicechucker.name"
 msgid "Dice Chucker"
-msgstr ""
+msgstr "Dobbelsteenwerper"
 
 #. category: messages
 #. dlc: base
@@ -17802,7 +17802,7 @@ msgstr "Alle monsters van niveau 1-4 die je tegenkomt als je 'De Deur Open Trapt
 #. dlc: base
 msgctxt "kin.challenge.pantslessjuggler.name"
 msgid "Pantsless Juggler"
-msgstr ""
+msgstr "Broekloze Jongleur"
 
 #. category: messages
 #. dlc: base
@@ -17856,7 +17856,7 @@ msgstr "Wanneer een speler een monster trekt tijdens het Plunderen van de Kamer,
 #. dlc: clericalerrors
 msgctxt "kin.set3.challenge.mirror.name"
 msgid "Mirror Match"
-msgstr ""
+msgstr "Spiegeltreffen"
 
 #. category: messages
 #. dlc: clericalerrors
@@ -17892,7 +17892,7 @@ msgstr "Wanneer je de Deur Open Trapt, kies je een kaarttype en trek je de volge
 #. dlc: clericalerrors
 msgctxt "kin.set3.challenge.munchkinroulette.name"
 msgid "Munchkin Roulette"
-msgstr ""
+msgstr "Munchkinroulette"
 
 #. category: messages
 #. dlc: clericalerrors
@@ -17916,55 +17916,55 @@ msgstr "Bardische Inspiratie"
 #. dlc: clericalerrors
 msgctxt "kin.set3.challenge.bardicinspiration.normal.description"
 msgid "You start as a Bard. Your Bardic Luck power triggers when you help another player win a combat."
-msgstr ""
+msgstr "Je begint als een Bard. Je Bardic Luck-kracht wordt geactiveerd wanneer je een andere speler helpt een gevecht te winnen."
 
 #. category: messages
 #. dlc: clericalerrors
 msgctxt "kin.set3.challenge.bardicinspiration.heroic.description"
 msgid "You start as a Bard. Your Bardic Luck power triggers when you help another player win a combat, but you lose an extra level whenever you suffer Bad Stuff."
-msgstr ""
+msgstr "Je begint als een Bard. Je Bardic Luck-kracht wordt geactiveerd wanneer je een andere speler helpt een gevecht te winnen, maar je verliest een extra level telkens wanneer je Slechte Dingen meemaakt."
 
 #. category: messages
 #. dlc: clericalerrors
 msgctxt "kin.set3.challenge.bardicshuffle.name"
 msgid "Bardic Shuffle"
-msgstr ""
+msgstr "Bardische Schuifeling"
 
 #. category: messages
 #. dlc: clericalerrors
 msgctxt "kin.set3.challenge.bardicshuffle.normal.description"
 msgid "You start as a Gnome Bard with no Door cards. Your Bardic Luck power triggers when you help another player win a combat. The Clerical Errors cards are shuffled into the top half of each deck."
-msgstr ""
+msgstr "Je begint als een Gnome Bard zonder Deurkaarten. Je Bardic Luck-kracht wordt geactiveerd wanneer je een andere speler helpt een gevecht te winnen. De Clerical Errors-kaarten worden aan de bovenkant van elk deck geschud."
 
 #. category: messages
 #. dlc: clericalerrors
 msgctxt "kin.set3.challenge.bardicshuffle.heroic.description"
 msgid "You start as a Gnome Bard with no Door cards. Your Bardic Luck power triggers when you help another player win a combat. The Clerical Errors cards are shuffled into the top half of each deck.  You get -1 to Run Away from Clerical Errors monsters."
-msgstr ""
+msgstr "Je begint als een Gnome Bard zonder Deurkaarten. Je Bardic Luck-kracht wordt geactiveerd wanneer je een andere speler helpt een gevecht te winnen. De Clerical Errors-kaarten worden aan de bovenkant van elk deck geschud. Je krijgt -1 op Ontsnappen aan Clerical Errors-monsters."
 
 #. category: messages
 #. dlc: clericalerrors
 msgctxt "kin.set3.challenge.balanced.name"
 msgid "Perfectly Balanced Encounter Design"
-msgstr ""
+msgstr "Perfect Gebalanceerd Ontwerp van Gevechten"
 
 #. category: messages
 #. dlc: clericalerrors
 msgctxt "kin.set3.challenge.balanced.normal.description"
 msgid "Monsters players encounter when Kicking Open the Door will always be within 8 strength of them (if able)."
-msgstr ""
+msgstr "Monsters die spelers tegenkomen bij 'De Deur Open Trappen' zullen altijd binnen 8 kracht van hen liggen (indien mogelijk)."
 
 #. category: messages
 #. dlc: clericalerrors
 msgctxt "kin.set3.challenge.balanced.heroic.description"
 msgid "Monsters your opponents encounter when Kicking Open the Door will always be within 8 strength of them (if able). Monsters you encounter will never be less than 4 strength below yours (if able)."
-msgstr ""
+msgstr "Monsters die je tegenstanders tegenkomen bij 'De Deur Open Trappen' zullen altijd binnen 8 kracht van hen liggen (indien mogelijk). Monsters die jij tegenkomt, zullen nooit minder dan 4 kracht lager zijn dan de jouwe (indien mogelijk)."
 
 #. category: messages
 #. dlc: clericalerrors
 msgctxt "kin.set3.challenge.clergy.name"
 msgid "Clergy Conundrum"
-msgstr ""
+msgstr "Klerkenraadsel"
 
 #. category: messages
 #. dlc: clericalerrors
@@ -18000,7 +18000,7 @@ msgstr "Je kunt level 10 niet bereiken tenzij je Items hebt met een totale waard
 #. dlc: pathfinder
 msgctxt "kin.path.challenge.Draft.name"
 msgid "Draft"
-msgstr ""
+msgstr "Schets"
 
 #. category: messages
 #. dlc: pathfinder
@@ -18144,7 +18144,7 @@ msgstr "Wanneer een Item met een permanente bonus maar zonder andere tekst voor 
 #. dlc: pathfinder
 msgctxt "kin.path.challenge.PVP.name"
 msgid "PVP"
-msgstr ""
+msgstr "PVP"
 
 #. category: messages
 #. dlc: pathfinder
@@ -18156,181 +18156,181 @@ msgstr "Aan het einde van je tweede beurt, en elke drie rondes daarna, moet je e
 #. dlc: pathfinder
 msgctxt "kin.path.challenge.PVP.heroic.description"
 msgid "At the end of your second turn, and every three rounds after, you must brawl the highest strength opponent. If you win, you gain a level and steal a small Item from them. Otherwise, you lose a level and they steal <i>any</i> Item from you. You can't Ask For Help or Run Away."
-msgstr ""
+msgstr "Aan het einde van je tweede beurt, en elke drie rondes daarna, moet je vechten met de tegenstander met de hoogste kracht. Als je wint, krijg je een level en steel je een klein Item van hen. Anders verlies je een level en stelen zij <i>elk</i> Item van jou. Je kunt geen Hulp Vragen of Wegrennen."
 
 #. category: messages
 #. dlc: pathfinder
 msgctxt "kin.path.challenge.DungeonOfCatchUp.name"
 msgid "Dungeon of Catch-Up"
-msgstr ""
+msgstr "Kerker van Inhalen"
 
 #. category: messages
 #. dlc: pathfinder
 msgctxt "kin.path.challenge.DungeonOfCatchUp.normal.description"
 msgid "Whenever you end your turn, if you have a lower level <i>and</i> lower strength than each opponent, you take an extra turn, but you can't unequip Items (even to trade or sell them).<br>Opponents start at Level 3."
-msgstr ""
+msgstr "Wanneer je ook maar eindigt met je beurt, als je een lager level <i>en</i> lagere kracht hebt dan elke tegenstander, krijg je een extra beurt, maar je kunt geen Items uitrusten (zelfs niet om ze te ruilen of te verkopen).<br>Tegenstanders beginnen op Level 3."
 
 #. category: messages
 #. dlc: pathfinder
 msgctxt "kin.path.challenge.DungeonOfCatchUp.heroic.description"
 msgid "Whenever you end your turn, if you have a lower level and lower strength than each opponent, you take an extra turn, but you can't unequip Items (even to trade or sell them).<br>Opponents start at Level 5 with a Sun Orchid Elixir in play."
-msgstr ""
+msgstr "Wanneer je ook maar eindigt met je beurt, als je een lager level en lagere kracht hebt dan elke tegenstander, krijg je een extra beurt, maar je kunt geen Items uitrusten (zelfs niet om ze te ruilen of te verkopen).<br>Tegenstanders beginnen op Level 5 met een Zonorchideeëlixir in spel."
 
 #. category: ui
 #. dlc: base
 msgctxt "marketing.1"
 msgid "Kill the monsters! Steal the treasure! Stab your buddy!"
-msgstr ""
+msgstr "Dood de monsters! Steel de schat! Steek je maatje neer!"
 
 #. category: ui
 #. dlc: base
 msgctxt "marketing.2"
 msgid "In partnership with Steve Jackson Games, the iconic tabletop card game Munchkin brings its murderous mischief to digital devices!"
-msgstr ""
+msgstr "In samenwerking met Steve Jackson Games brengt het iconische tabletop-kaartspel Munchkin zijn moorddadige ondeugd naar digitale apparaten!"
 
 #. category: ui
 #. dlc: base
 msgctxt "marketing.3"
 msgid "Go down to the dungeon. Kick in the door. Kill everything you find. Backstab your friends. Steal the treasure and run."
-msgstr ""
+msgstr "Ga naar de kerker. Trap de deur open. Dood alles wat je vindt. Steek je vrienden in de rug. Steel de schat en ren weg."
 
 #. category: ui
 #. dlc: base
 msgctxt "marketing.4"
 msgid "With millions of copies sold around the world, Munchkin is the mega-hit card game about dungeon adventure...with none of that stupid roleplaying stuff. You and your friends compete to kill monsters and grab magic items. Don the Horny Helmet and the Boots of Butt-Kicking. Wield the Staff of Napalm...or maybe the Chainsaw of Bloody Dismemberment. Start by slaughtering the Potted Plant and the Drooling Slime, and work your way up to the Plutonium Dragon!"
-msgstr ""
+msgstr "Met miljoenen verkochte exemplaren wereldwijd is Munchkin het megasuccesvolle kaartspel over avonturen in kerkers... zonder al dat domme rollenspelgedoe. Jij en je vrienden strijden om monsters te doden en magische voorwerpen te bemachtigen. Zet de Horny Helmet en de Boots of Butt-Kicking op. Hanteer de Staff of Napalm... of misschien wel de Chainsaw of Bloody Dismemberment. Begin met het afslachten van de Potted Plant en de Drooling Slime, en werk je weg omhoog naar de Plutonium Dragon!"
 
 #. category: ui
 #. dlc: base
 msgctxt "marketing.5"
 msgid "Shuffle Up an Adventure!"
-msgstr ""
+msgstr "Shuffle Up en op avontuur!"
 
 #. category: ui
 #. dlc: base
 msgctxt "marketing.6"
 msgid "You're a Munchkin...and Munchkins love treasure! But a stack of pesky monster and Curse cards are between you and your hard-earned loot!"
-msgstr ""
+msgstr "Jij bent een Munchkin... en Munchkins zijn dol op schatten! Maar een stapel vervelende monster- en Vloekkaarten staat tussen jou en je zwaarverdiende buit!"
 
 #. category: ui
 #. dlc: base
 msgctxt "marketing.7"
 msgid "Munchkin is played in a series of rounds using Door cards and Treasure cards to explore a dungeon."
-msgstr ""
+msgstr "Munchkin wordt gespeeld in een reeks rondes, waarbij Deurkaarten en Schatkaarten worden gebruikt om een kerker te verkennen."
 
 #. category: ui
 #. dlc: base
 msgctxt "marketing.8"
 msgid "Build a character by combining Race and Class cards, then gear up to face the lurking monsters!"
-msgstr ""
+msgstr "Creëer een personage door Ras- en Klassekaarten te combineren, en rust je vervolgens uit om de op de loer liggende monsters aan te pakken!"
 
 #. category: ui
 #. dlc: base
 msgctxt "marketing.9"
 msgid "Kill monsters and collect Treasure to level up! The first Munchkin to reach Level 10 wins!"
-msgstr ""
+msgstr "Dood monsters en verzamel Schatten om in level te stijgen! De eerste Munchkin die Level 10 bereikt, wint!"
 
 #. category: ui
 #. dlc: base
 msgctxt "marketing.10"
 msgid "But wait...there's more!"
-msgstr ""
+msgstr "Maar wacht... er is meer!"
 
 #. category: ui
 #. dlc: base
 msgctxt "marketing.11"
 msgid "Cross-platform, online multiplayer shenanigans!"
-msgstr ""
+msgstr "Cross-platform online multiplayer-geintjes!"
 
 #. category: ui
 #. dlc: base
 msgctxt "marketing.12"
 msgid "Learn the tricks of the adventuring trade in a dungeon-delving tutorial!"
-msgstr ""
+msgstr "Ler de trucjes van het avonturiersvak in een tutorial vol kerkeravonturen!"
 
 #. category: ui
 #. dlc: base
 msgctxt "marketing.13"
 msgid "Sharpen your blade in Solo Challenges with special rules!"
-msgstr ""
+msgstr "Slijp je zwaard in Solo Challenges met speciale regels!"
 
 #. category: ui
 #. dlc: base
 msgctxt "marketing.14"
 msgid "Go looking for trouble in Munchkin. Hey, we're all going to get roasted and eaten sometime."
-msgstr ""
+msgstr "Ga op zoek naar problemen in Munchkin. Hé, we worden allemaal vroeg of laat geroosterd en opgegeten."
 
 #. category: ui
 #. dlc: base
 msgctxt "marketing.15"
 msgid "Kill the monsters & grab the loot in the classic card game!"
-msgstr ""
+msgstr "Dood de monsters & pak de buit in het klassieke kaartspel!"
 
 #. category: ui
 #. dlc: clericalerrors
 msgctxt "marketing.clericalerrors.1"
 msgid "Even More Munchkin!"
-msgstr ""
+msgstr "Nog Meer Munchkin!"
 
 #. category: ui
 #. dlc: clericalerrors
 msgctxt "marketing.clericalerrors.2"
 msgid "Another 112 cards for your collection of dastardly monsters and zany loot! Become a [b]Gnome Bard[/b] and sing your way along your tiny warpath! Don your [b]Chainmail Bikini[/b] and do battle with the terrible [b]Tequila Mockingbird[/b]! Test your mettle with new challenges, and may the Clerical Errors be in your favor!"
-msgstr ""
+msgstr "Nog eens 112 kaarten voor je collectie van verraderlijke monsters en gekke buit! Word een [b]Gnome Bard[/b] en zing je weg langs je kleine oorlogspad! Trek je [b]Chainmail Bikini[/b] aan en vecht tegen de verschrikkelijke [b]Tequila Mockingbird[/b]! Test je moed met nieuwe uitdagingen, en moge de Clerical Errors in jouw voordeel zijn!"
 
 #. category: ui
 #. dlc: clericalerrors
 msgctxt "marketing.clericalerrors.3"
 msgid "New Challenges!"
-msgstr ""
+msgstr "Nieuwe Uitdagingen!"
 
 #. category: ui
 #. dlc: clericalerrors
 msgctxt "marketing.clericalerrors.4"
 msgid "Test your Munchkin-y mettle with seven new challenges to overcome!"
-msgstr ""
+msgstr "Test je Munchkin-moed met zeven nieuwe uitdagingen om te overwinnen!"
 
 #. category: ui
 #. dlc: clericalerrors
 msgctxt "marketing.clericalerrors.5"
 msgid "Bardic Shuffle - Sometimes it's better to be lucky than good!"
-msgstr ""
+msgstr "Bardic Shuffle - Soms is geluk beter dan vaardigheid!"
 
 #. category: ui
 #. dlc: clericalerrors
 msgctxt "marketing.clericalerrors.6"
 msgid "Munchkin Roulette - It's time to spin the wheel!"
-msgstr ""
+msgstr "Munchkin Roulette - Het is tijd om het wiel te draaien!"
 
 #. category: ui
 #. dlc: clericalerrors
 msgctxt "marketing.clericalerrors.7"
 msgid "Mimic Infestation - Everybody loves mimics!"
-msgstr ""
+msgstr "Mimic Infestation - Iedereen houdt van mimics!"
 
 #. category: ui
 #. dlc: clericalerrors
 msgctxt "marketing.clericalerrors.8"
 msgid "The Illusion of Choice - Hmmmm...which will it be?"
-msgstr ""
+msgstr "Dé Illusie van Keuze - Hmmm...welke wordt het?"
 
 #. category: ui
 #. dlc: clericalerrors
 msgctxt "marketing.clericalerrors.9"
 msgid "Perfectly Balanced Encounter Design - Ready for a suitably fair challenge?"
-msgstr ""
+msgstr "Perfect Gebalanceerd Ontwerp van Ontmoetingen - Klaar voor een passend eerlijke uitdaging?"
 
 #. category: ui
 #. dlc: clericalerrors
 msgctxt "marketing.clericalerrors.10"
 msgid "Clergy Conundrum - Have faith...whether you want to or not!"
-msgstr ""
+msgstr "Dilemma van de Geestelijken - Heb vertrouwen...of je dat nu wilt of niet!"
 
 #. category: ui
 #. dlc: clericalerrors
 msgctxt "marketing.clericalerrors.11"
 msgid "Loot Goblin - Get rich or die trying!"
-msgstr ""
+msgstr "Lootgoblin - Word rijk of ga dood tijdens de poging!"
 
 #. category: ui
 #. dlc: clericalerrors
@@ -18421,4 +18421,3 @@ msgstr "Uitdagingen & Prestaties"
 msgctxt "marketing.pathfinder.6"
 msgid "10 new Challenges, including the new Draft Challenge!<br>18 new Achievements!<br>12 new Avatars!"
 msgstr "10 nieuwe Uitdagingen, inclusief de nieuwe Draft Challenge!<br>18 nieuwe Prestaties!<br>12 nieuwe Avatars!"
-

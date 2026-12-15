@@ -1674,19 +1674,19 @@ msgstr "Tarih"
 #. dlc: base
 msgctxt "prompt.devices.devicename"
 msgid "Device"
-msgstr ""
+msgstr "Cihaz"
 
 #. category: messages
 #. dlc: base
 msgctxt "prompt.devices.disable.confirm"
 msgid "Are you sure you want to disable all input from {0}?"
-msgstr ""
+msgstr "{0}'dan tüm girdileri devre dışı bırakmak istediğinizden emin misiniz?"
 
 #. category: messages
 #. dlc: base
 msgctxt "prompt.devices.status"
 msgid "Enabled"
-msgstr ""
+msgstr "Etkinleştirildi"
 
 #. category: messages
 #. dlc: base
@@ -1704,7 +1704,7 @@ msgstr "Atıldı"
 #. dlc: base
 msgctxt "prompt.first.live.game"
 msgid "Welcome to your first live game. You have 3 minutes to complete a turn. If you exceed that time, your turn will be taken by an AI. If an AI takes your turn twice in a row, you will be resigned. Have fun and stay close!"
-msgstr ""
+msgstr "İlk canlı oyununuza hoş geldiniz. Bir turu tamamlamak için 3 dakikanız var. Bu süreyi aşarsanız, turunuz bir yapay zeka tarafından alınır. Eğer bir yapay zeka art arda iki kez turunuzu alırsa, oyundan çekilirsiniz. İyi eğlenceler ve yakın durun!"
 
 #. category: messages
 #. dlc: base
@@ -2016,31 +2016,31 @@ msgstr "Oyun Penceresinin Ekran Görüntüsünü Gönder"
 #. dlc: base
 msgctxt "settings.gameplay.animationspeed.0"
 msgid "0.75x"
-msgstr ""
+msgstr "0,75x"
 
 #. category: ui
 #. dlc: base
 msgctxt "settings.gameplay.animationspeed.1"
 msgid "1x"
-msgstr ""
+msgstr "1x"
 
 #. category: ui
 #. dlc: base
 msgctxt "settings.gameplay.animationspeed.2"
 msgid "2x"
-msgstr ""
+msgstr "2x"
 
 #. category: ui
 #. dlc: base
 msgctxt "settings.gameplay.animationspeed.3"
 msgid "3x"
-msgstr ""
+msgstr "3x"
 
 #. category: ui
 #. dlc: base
 msgctxt "settings.gameplay.animationspeed.4"
 msgid "4x"
-msgstr ""
+msgstr "4x"
 
 #. category: ui
 #. dlc: base
@@ -18421,4 +18421,3 @@ msgstr "Mücadeleler ve Başarılar"
 msgctxt "marketing.pathfinder.6"
 msgid "10 new Challenges, including the new Draft Challenge!<br>18 new Achievements!<br>12 new Avatars!"
 msgstr "Yeni, El Oluşturma Mücadelesi de dâhil olmak üzere 10 yeni Mücadele!<br>18 yeni Başarı!<br>12 yeni Avatar!"
-

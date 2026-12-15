@@ -306,7 +306,7 @@ msgstr "Yritä uudelleen"
 #. dlc: base
 msgctxt "button.saveandquit"
 msgid "Save and Exit"
-msgstr ""
+msgstr "Save and Exit"
 
 #. category: ui
 #. dlc: base
@@ -714,7 +714,7 @@ msgstr "Oletko varma?"
 #. dlc: base
 msgctxt "friends.category.count.label"
 msgid "({0})"
-msgstr ""
+msgstr "({0})"
 
 #. category: ui
 #. dlc: base
@@ -834,7 +834,7 @@ msgstr "Aloita peli"
 #. dlc: base
 msgctxt "gameoptions.timer.fast"
 msgid "Live"
-msgstr ""
+msgstr "Elä"
 
 #. category: ui
 #. dlc: base
@@ -1176,7 +1176,7 @@ msgstr "Olet poistettu tästä ottelusta inaktiivisuuden vuoksi."
 #. dlc: base
 msgctxt "multiplayer.matchchat"
 msgid "Match Chat"
-msgstr ""
+msgstr "Otteluchatti"
 
 #. category: ui
 #. dlc: base
@@ -1476,61 +1476,61 @@ msgstr "Odotetaan pelaajaa..."
 #. dlc: base
 msgctxt "playonline.async.description"
 msgid "<size=125%><b>Async</b></size><br>Best for those who want to play a game over multiple days. Players have 3 days to complete a turn in an Async game. If a player exceeds that time, they are removed from the game and replaced by an AI."
-msgstr ""
+msgstr "<size=125%><b>Async</b></size><br>Sopii parhaiten niille, jotka haluavat pelata peliä useiden päivien ajan. Pelaajilla on 3 päivää aikaa suorittaa vuoro Async-pelissä. Jos pelaaja ylittää tämän ajan, hänet poistetaan pelistä ja hänen tilalleen tulee tekoäly."
 
 #. category: ui
 #. dlc: base
 msgctxt "playonline.availablegames.game"
 msgid "{0}'s Game"
-msgstr ""
+msgstr "{0}:n peli"
 
 #. category: ui
 #. dlc: base
 msgctxt "playonline.confirmresign"
 msgid "Are you sure you want to resign from this match?"
-msgstr ""
+msgstr "Oletko varma, että haluat luopua tästä ottelusta?"
 
 #. category: ui
 #. dlc: base
 msgctxt "playonline.cpuplayer.label"
 msgid "AI"
-msgstr ""
+msgstr "Tekoäly"
 
 #. category: ui
 #. dlc: base
 msgctxt "playonline.error.banned"
 msgid "You have been removed from this game and banned from online activity. If you think this ban is in error please contact Support@DireWolfDigital.com for more information."
-msgstr ""
+msgstr "Olet poistettu tästä pelistä ja sinulle on asetettu kieltäytyminen verkkoaktiviteeteista. Jos uskot tämän kiellon olevan virheellinen, ota yhteyttä Support@DireWolfDigital.com-sähköpostiosoitteeseen saadaksesi lisätietoja."
 
 #. category: ui
 #. dlc: base
 msgctxt "playonline.error.cannotcreateasyncgame"
 msgid "You are already waiting in another async game lobby."
-msgstr ""
+msgstr "Odotat jo toisessa async-pelin aulassa."
 
 #. category: ui
 #. dlc: base
 msgctxt "playonline.error.cannotjoingame"
 msgid "You are already waiting on another game to start."
-msgstr ""
+msgstr "Odotat jo, että toinen peli alkaa."
 
 #. category: ui
 #. dlc: base
 msgctxt "playonline.error.gamefull"
 msgid "This game is full."
-msgstr ""
+msgstr "Tämä peli on täynnä."
 
 #. category: ui
 #. dlc: base
 msgctxt "playonline.error.waitingoncasual"
 msgid "You are already waiting on another async game to start."
-msgstr ""
+msgstr "Odotat jo, että toinen async-peli alkaa."
 
 #. category: ui
 #. dlc: base
 msgctxt "playonline.error.wrongpassword"
 msgid "Password Incorrect"
-msgstr ""
+msgstr "Valesti salasana"
 
 #. category: ui
 #. dlc: base
@@ -1614,43 +1614,43 @@ msgstr "Uusi peli"
 #. dlc: base
 msgctxt "prompt.continuesaved.desc"
 msgid "You have a saved game in progress. Would you like to continue that game or delete it and start a new one?"
-msgstr ""
+msgstr "Sinulla on tallennettu peli kesken. Haluatko jatkaa sitä vai poistaa sen ja aloittaa uuden?"
 
 #. category: messages
 #. dlc: base
 msgctxt "prompt.continuesaved.desc.tutorial"
 msgid "You have a saved tutorial game in progress. Would you like to continue that game or delete it and start a new one?"
-msgstr ""
+msgstr "Sinulla on tallennettu opaspeli kesken. Haluatko jatkaa sitä vai poistaa sen ja aloittaa uuden?"
 
 #. category: messages
 #. dlc: base
 msgctxt "prompt.continuesaved.title"
 msgid "Continue Game"
-msgstr ""
+msgstr "Jatka peliä"
 
 #. category: messages
 #. dlc: base
 msgctxt "prompt.continuesaved.title.tutorial"
 msgid "Continue Tutorial Game"
-msgstr ""
+msgstr "Jatka opaspeliä"
 
 #. category: messages
 #. dlc: base
 msgctxt "prompt.controllersupport.enable"
 msgid "Enable Controller Support?"
-msgstr ""
+msgstr "Ota ohjaimen tuki käyttöön?"
 
 #. category: messages
 #. dlc: base
 msgctxt "prompt.dailychallenge.confirmresign"
 msgid "Resigning a game counts towards one of your three allowed attempts for a top score. You will not receive a score for this game. Are you sure you want to resign?"
-msgstr ""
+msgstr "Pelistä luopuminen laskeutuu yhteen kolmesta sallitusta yrityksestä saavuttaa huippupisteet. Tästä pelistä et saa pisteitä. Oletko varma, että haluat luopua pelistä?"
 
 #. category: messages
 #. dlc: base
 msgctxt "prompt.dailychallenge.continuegame.body"
 msgid "Continue saved game or start a new attempt?"
-msgstr ""
+msgstr "Jatka tallennettua peliä vai aloita uusi yritys?"
 
 #. category: messages
 #. dlc: base
@@ -1980,7 +1980,7 @@ msgstr "Poista varoitukset käytöstä"
 #. dlc: base
 msgctxt "settings.eula"
 msgid "EULA"
-msgstr ""
+msgstr "EULA"
 
 #. category: ui
 #. dlc: base
@@ -2016,31 +2016,31 @@ msgstr "Lähetä kuvakaappaus peliikkunasta"
 #. dlc: base
 msgctxt "settings.gameplay.animationspeed.0"
 msgid "0.75x"
-msgstr ""
+msgstr "0.75-kertainen"
 
 #. category: ui
 #. dlc: base
 msgctxt "settings.gameplay.animationspeed.1"
 msgid "1x"
-msgstr ""
+msgstr "1-kertainen"
 
 #. category: ui
 #. dlc: base
 msgctxt "settings.gameplay.animationspeed.2"
 msgid "2x"
-msgstr ""
+msgstr "2-kertainen"
 
 #. category: ui
 #. dlc: base
 msgctxt "settings.gameplay.animationspeed.3"
 msgid "3x"
-msgstr ""
+msgstr "3-kertainen"
 
 #. category: ui
 #. dlc: base
 msgctxt "settings.gameplay.animationspeed.4"
 msgid "4x"
-msgstr ""
+msgstr "4-kertainen"
 
 #. category: ui
 #. dlc: base
@@ -2106,7 +2106,7 @@ msgstr "Keskinkertainen"
 #. dlc: base
 msgctxt "settings.pc.vsync"
 msgid "VSync"
-msgstr ""
+msgstr "VSync"
 
 #. category: ui
 #. dlc: base
@@ -2430,7 +2430,7 @@ msgstr "Sisällytä taistelun ohitse"
 #. dlc: base
 msgctxt "button.mustaccept"
 msgid "OK"
-msgstr ""
+msgstr "OK"
 
 #. category: ui
 #. dlc: base
@@ -2454,7 +2454,7 @@ msgstr "Säännöt"
 #. dlc: base
 msgctxt "button.scare"
 msgid "Booga Booga"
-msgstr ""
+msgstr "Booga Booga"
 
 #. category: ui
 #. dlc: base
@@ -2844,13 +2844,13 @@ msgstr "Poista ystävä"
 #. dlc: base
 msgctxt "gameoptions.endturnjumpin"
 msgid "End Turn Jump-In Allowed"
-msgstr ""
+msgstr "Päättyvä vuoro – mukaan pääsee"
 
 #. category: ui
 #. dlc: base
 msgctxt "gameoptions.joinGame"
 msgid "Join Game"
-msgstr ""
+msgstr "Liity peliin"
 
 #. category: ui
 #. dlc: base
@@ -2862,7 +2862,7 @@ msgstr "Kampanja"
 #. dlc: base
 msgctxt "kin.combat.rewards.draft.pick"
 msgid "Pick [pick]: Select a Card"
-msgstr ""
+msgstr "Pick [pick]: Valitse kortti"
 
 #. category: messages
 #. dlc: base
@@ -3372,25 +3372,25 @@ msgstr "Nainen"
 #. dlc: base
 msgctxt "sex.male"
 msgid "Male"
-msgstr ""
+msgstr "Mies"
 
 #. category: ui
 #. dlc: base
 msgctxt "shop.purchase"
 msgid "Purchase"
-msgstr ""
+msgstr "Osta"
 
 #. category: ui
 #. dlc: base
 msgctxt "solooptions.singleplayer"
 msgid "Challenges"
-msgstr ""
+msgstr "Haasteet"
 
 #. category: terms
 #. dlc: base
 msgctxt "trade.empty.partner"
 msgid "Drag their Items here.<br>If left empty, nothing will be offered from their Items."
-msgstr ""
+msgstr "Vedä heidän esineensä tänne.<br>Jos jätetään tyhjäksi, heidän esineistään ei tarjota mitään."
 
 #. category: terms
 #. dlc: base
@@ -3600,7 +3600,7 @@ msgstr "KÄMMENI"
 #. dlc: base
 msgctxt "base.door.9fa924db-5b36-4831-9f6e-de8303b001b0.name"
 msgid "ELF"
-msgstr ""
+msgstr "ELF"
 
 #. category: cards
 #. dlc: base
@@ -3624,7 +3624,7 @@ msgstr "HIRVIMIES"
 #. dlc: base
 msgctxt "base.door.e93e7b43-62bd-4ab3-be4c-506c8a6a621c.name"
 msgid "SQUIDZILLA"
-msgstr ""
+msgstr "SQUIDZILLA"
 
 #. category: cards
 #. dlc: base
@@ -3636,25 +3636,25 @@ msgstr "HEPPOGRIFFI"
 #. dlc: base
 msgctxt "base.door.afed7786-e2e9-4ca2-a0a6-d30d6df3702b.name"
 msgid "KING TUT"
-msgstr ""
+msgstr "KUNINGAS TUT"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.cd3f3f05-8317-450c-86e4-fd91e0c06bb4.name"
 msgid "WIGHT BROTHERS"
-msgstr ""
+msgstr "WIGHT-VELJET"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.af48c486-1888-4e7e-ad55-0b48d227af3c.name"
 msgid "INSURANCE SALESMAN"
-msgstr ""
+msgstr "VAKUUTUSMYYJÄ"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.65dee751-4508-4804-8faa-b17fa9c4ed79.name"
 msgid "STONED GOLEM"
-msgstr ""
+msgstr "KIVIHUMALAISET GOLEMIT"
 
 #. category: cards
 #. dlc: base
@@ -3666,19 +3666,19 @@ msgstr "PUHEUTTAMATON JA KUVATON KAUHEUS"
 #. dlc: base
 msgctxt "base.door.37b667a1-23ac-4a5f-9427-afff2dad4705.name"
 msgid "BIGFOOT"
-msgstr ""
+msgstr "JALKAVIRHE"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.4977fc4f-66df-40a6-b5ca-562bb4c8b112.name"
 msgid "TONGUE DEMON"
-msgstr ""
+msgstr "KIELIDEMONI"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.3ee0b351-54f2-4480-9aa3-380d2593e84a.name"
 msgid "WANNABE VAMPIRE"
-msgstr ""
+msgstr "VAMPIIRIA HALAAVA"
 
 #. category: cards
 #. dlc: base
@@ -3702,13 +3702,13 @@ msgstr "NET TROLLI"
 #. dlc: base
 msgctxt "base.door.3fb5c60b-98a1-4775-b7b7-7c02910732f2.name"
 msgid "AMAZON"
-msgstr ""
+msgstr "AMAZON"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.4d052f9a-2def-4ab8-b100-fde850b71507.name"
 msgid "GAZEBO"
-msgstr ""
+msgstr "GAZEBO"
 
 #. category: cards
 #. dlc: base
@@ -3732,13 +3732,13 @@ msgstr "LAKIMIEHET"
 #. dlc: base
 msgctxt "base.door.ef2c8c7e-3043-46a6-ba47-c69ab67f7f2f.name"
 msgid "PLATYCORE"
-msgstr ""
+msgstr "PLATYCORE"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.739ed395-dbbd-4108-92c3-4cbfd317e9c5.name"
 msgid "PUKACHU"
-msgstr ""
+msgstr "PUKACHU"
 
 #. category: cards
 #. dlc: base
@@ -3756,7 +3756,7 @@ msgstr "HARPIAT"
 #. dlc: base
 msgctxt "base.door.4a0ad1cf-01bf-423a-9328-e983d188032f.name"
 msgid "LEPERCHAUN"
-msgstr ""
+msgstr "LEPERCHAUN"
 
 #. category: cards
 #. dlc: base
@@ -4296,37 +4296,37 @@ msgstr "+6 soturien vastassa."
 #. dlc: base
 msgctxt "base.door.2f0b14f5-4aab-4855-b9c6-3a340349af8a.text"
 msgid "They resist magic. +5 against Wizards."
-msgstr ""
+msgstr "Ne kestävät magian. +5 taikureita vastaan."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.4a0ad1cf-01bf-423a-9328-e983d188032f.text"
 msgid "He’s gross! +5 against Elves."
-msgstr ""
+msgstr "Hän on kuvottava! +5 haltioita vastaan."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.f906cf16-5a1a-422c-b3fa-9ec583e54c4e.text"
 msgid "-2 to Run Away."
-msgstr ""
+msgstr "2 Pakoon pääsemiseen."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.63df5d66-f885-4e54-94f7-2cf4e1a8b8d0.text"
 msgid "+5 against Dwarves."
-msgstr ""
+msgstr "+5 kääpiöitä vastaan."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.b9d66767-ceee-47bb-a428-691cb557c716.text"
 msgid "-1 to Run Away."
-msgstr ""
+msgstr "1 Pakoon pääsemiseen."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.cc935bfb-40a1-42c0-9c14-d89f91662971.text"
 msgid "+1 to Run Away."
-msgstr ""
+msgstr "+1 Pakoon pääsemiseen."
 
 #. category: cards
 #. dlc: base
@@ -4338,19 +4338,19 @@ msgstr "Paahdettu kana on herkullista. Saat yhden <i>ylimääräisen</i> tason, 
 #. dlc: base
 msgctxt "base.door.93a5ec2f-ee7f-4654-a28d-fcf045fa0f97.text"
 msgid "If you can’t defeat it, you may distract it (automatic escape) by dropping any wand, pole, or staff. (Fetch, Fido!)"
-msgstr ""
+msgstr "Jos et pysty voittamaan sitä, voit häiritä sitä (automaattinen pako) pudottamalla minkä tahansa taikasauvan, kepin tai sauvan. (Hae se, Fido!)"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.25586aec-1ac3-4b4b-9c9a-bead276efac1.text"
 msgid "Cannot be Outrun!"
-msgstr ""
+msgstr "Ei voi juosta siitä eroon!"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.96f29253-b3f9-483f-8028-2e96e2aa519f.text"
 msgid "Yucky slime! +4 against Elves."
-msgstr ""
+msgstr "Törkeää limaa! +4 haltioita vastaan."
 
 #. category: cards
 #. dlc: base
@@ -4440,7 +4440,7 @@ msgstr "Pelaa tätä korttia minkä tahansa taistelun aikana. Hylkää yksi täm
 #. dlc: base
 msgctxt "base.door.47b91b62-624d-4543-a0da-50e55cf47a56.text"
 msgid "The monster in this room is on break. Play this card during any combat. The player facing the monster(s) discards them all and draws two Treasure cards immediately."
-msgstr ""
+msgstr "Tämän huoneen hirviö on tauolla. Pelaa tätä korttia minkä tahansa taistelun aikana. Hirviötä vastaan pelaava pelaaja hylkää ne kaikki ja vetää heti kaksi aarrekorttia."
 
 #. category: cards
 #. dlc: base
@@ -4494,43 +4494,43 @@ msgstr "Ostat vakuutuksen. Menetät esineitä, joiden arvo on 1 000 kultakappale
 #. dlc: base
 msgctxt "base.door.65dee751-4508-4804-8faa-b17fa9c4ed79.badstuff"
 msgid "He has the munchies. He eats you. You’re dead."
-msgstr ""
+msgstr "Hänellä on munchiesit. Hän syö sinut. Olet kuollut."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.aa5584c1-fd5d-49a5-8cc0-75f3422c8e6a.badstuff"
 msgid "Unspeakably awful death for anyone but a Wizard. A Wizard merely loses his powers – discard the Wizard card."
-msgstr ""
+msgstr "Sanoin kuvaamattoman hirvittävä kuolema kaikille muille paitsi taikurille. Taikuri menettää vain voimansa – hylkää taikurikortti."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.37b667a1-23ac-4a5f-9427-afff2dad4705.badstuff"
 msgid "Stomps you flat and eats your hat. Lose the Headgear you were wearing."
-msgstr ""
+msgstr "Tönkää sinut litteäksi ja syö hattusi. Menetät käyttämäsi pääasuksen."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.4977fc4f-66df-40a6-b5ca-562bb4c8b112.badstuff"
 msgid "A really disgusting kiss costs you two levels (three for Elves)."
-msgstr ""
+msgstr "Todella kuvottava suudelma maksaa kaksi tasoa (kolme haltioille)."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.3ee0b351-54f2-4480-9aa3-380d2593e84a.badstuff"
 msgid "Blocks the door and tells you about <i>his</i> character. Lose three levels."
-msgstr ""
+msgstr "Sulkee oven ja alkaa kertoa <i>omasta</i> hahmostaan. Menetät kolme tasoa."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.55e5c91e-a987-4900-abec-0f502175288a.badstuff"
 msgid "Roll a die. On a 2 or less, they stomp you to death. Otherwise, lose as many levels as the die shows."
-msgstr ""
+msgstr "Heitä noppaa. Jos tulos on 2 tai pienempi, he tönnäävät sinut kuoliaaksi. Muussa tapauksessa menetät niin monta tasoa kuin nopassa näkyy."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.door.db29801c-5fe4-4a6c-9e41-35752d1a36bb.badstuff"
 msgid "It can sniff you out anywhere. If you lose, you <i>cannot</i> flee; nothing will help you. Lose three levels."
-msgstr ""
+msgstr "Sekä pystyy haistamaan sinut mistä tahansa. Jos häviät, et <i>voi</i> paeta; mikään ei auta sinua. Menetät kolme tasoa."
 
 #. category: cards
 #. dlc: base
@@ -5076,43 +5076,43 @@ msgstr "SIIRTO-POTKIU"
 #. dlc: base
 msgctxt "base.treasure.d6b481cd-18fc-4de3-a5e3-95f0858bf832.name"
 msgid "TUBA OF CHARM"
-msgstr ""
+msgstr "HARMOINTITUBA"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.c337a23b-3fa8-4295-96b7-e3706cdba824.name"
 msgid "WAND OF DOWSING"
-msgstr ""
+msgstr "DOWSING-SAUVA"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.bd195b65-4e6a-4674-aa26-b6562b50a7d2.name"
 msgid "WISHING RING"
-msgstr ""
+msgstr "TOIVE-SORMUS"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.bb8ffb65-35e4-4dcf-9860-af3bd016953b.name"
 msgid "YUPPIE WATER"
-msgstr ""
+msgstr "YUPPI-VESI"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.f233b5ea-f811-4ea6-b518-cda41543639a.name"
 msgid "HIRELING"
-msgstr ""
+msgstr "PALKKAUTETTU"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.a685c4ed-40a4-4cd8-a640-02aa65d2c768.name"
 msgid "HOARD!"
-msgstr ""
+msgstr "AARRE!"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.d45aaf27-559f-488f-a477-d6858bb56fad.name"
 msgid "STEAL A LEVEL"
-msgstr ""
+msgstr "VIE TASO"
 
 #. category: cards
 #. dlc: base
@@ -5136,43 +5136,43 @@ msgstr "MENE YHTÄ TASOA YLOSPIN"
 #. dlc: base
 msgctxt "base.treasure.0e5c6c75-98ab-4bee-b3d8-98018b63a50d.text"
 msgid "Go Up a Level"
-msgstr ""
+msgstr "Nouse tasoa ylös"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.53998110-a846-46d9-8e0f-3986f5a3038d.text"
 msgid "Go Up a Level"
-msgstr ""
+msgstr "Nouse tasoa ylös"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.22f8ccc0-072b-4c86-ab72-0d12bec6fe01.text"
 msgid "Go Up a Level<br>You can use this card only if a Hireling is in play (no matter who owns them). Discard the Hireling."
-msgstr ""
+msgstr "Nouse tasoa ylös<br>Tätä korttia voit käyttää vain, jos pelissä on Palkattu (riippumatta siitä, kenellä hän on). Hylkää Palkattu."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.11a0ccea-b9ac-4a91-a00e-a6a227da377c.text"
 msgid "Go Up a Level<br>This card can be played only after combat, but it does not have to be your combat."
-msgstr ""
+msgstr "Nouse tasoa ylös<br>Tämän kortin voi pelata vasta taistelun jälkeen, mutta se ei tarvitse olla sinun taisteluasi."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.b7770f9c-5ec6-40a3-813c-45ecec1758ca.text"
 msgid "Go Up a Level"
-msgstr ""
+msgstr "Nouse tasoa ylös"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.9957a953-ba2b-4dd6-b74e-a74a0421c672.text"
 msgid "Go Up a Level<br>You can’t use this if you are currently the highest-Level player, or tied for highest."
-msgstr ""
+msgstr "Nouse tasoa ylös<br>Et voi käyttää tätä, jos olet parhaillaan korkeimman tason pelaaja tai jaat ensimmäisen sijan muiden kanssa."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.1c542973-9445-452b-8bb9-c8de9c5e431b.text"
 msgid "Gives you +2 to Run Away."
-msgstr ""
+msgstr "Antaa sinulle +2 Pakoissa."
 
 #. category: cards
 #. dlc: base
@@ -5184,13 +5184,13 @@ msgstr "Käytä missä tahansa taistelussa. +3 kummallekin puolelle. Käytettäv
 #. dlc: base
 msgctxt "base.treasure.572c199d-5ef9-4e96-be7b-1878fc121faf.text"
 msgid "Summons your exact duplicate, who fights beside you, so you double your combat strength. You may use the Doppleganger only when you are the only player in the combat. Usable once only."
-msgstr ""
+msgstr "Kutsuu esiin täsmälleen samanlaisen kaksoisolennon kuin sinä, joka taistelee rinnallasi, joten taisteluvoimasi kaksinkertaistuu. Voit käyttää Kaksoisolentoa vain silloin, kun olet ainoa pelaaja taistelussa. Käytettävissä vain kerran."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.b493204a-28ba-4ff5-b17f-22bf0e0241b1.text"
 msgid "Use during any combat. +5 to either side. Usable once only."
-msgstr ""
+msgstr "Käytä missä tahansa taistelussa. +5 molemmille puolille. Käytettävissä vain kerran."
 
 #. category: cards
 #. dlc: base
@@ -5256,67 +5256,67 @@ msgstr "Saat käyttää Lamppua vain omalla vuorollasi. Se kutsuu esiin genien, 
 #. dlc: base
 msgctxt "base.treasure.4a31ba6f-b418-4549-91a2-2ff916079b76.text"
 msgid "Use during any combat. +5 to either side. Usable once only."
-msgstr ""
+msgstr "Käytä missä tahansa taistelussa. +5 molemmille puolille. Käytettävissä vain kerran."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.38254fbc-79f9-48fc-ae10-ebe6ee0fbb4d.text"
 msgid "Use during any combat. +2 to either side. Usable once only."
-msgstr ""
+msgstr "Käytä missä tahansa taistelussa. +2 molemmille puolille. Käytettävissä vain kerran."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.0c2c5abd-aea7-418e-9e9e-a2e19fe3d2ef.text"
 msgid "Use during any combat. Turns any one monster into a parrot, which flies away, leaving its treasure behind. Usable once only."
-msgstr ""
+msgstr "Käytä missä tahansa taistelussa. Muuttaa yhden mielivaltaisen hirviön papukaijaksi, joka lentää pakoon jättäen aarteensa jälkeensä. Käytettävissä vain kerran."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.adb879cd-9d2b-408a-bac2-54a0bcad9e18.text"
 msgid "Use during any combat. +2 to either side, or instantly kills the <b>Floating Nose</b>. Usable once only."
-msgstr ""
+msgstr "Käytä missä tahansa taistelussa. +2 molemmille puolille tai tappaa välittömästi <b>Leijuva nenä</b>-hirviön. Käytettävissä vain kerran."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.89f5f35f-d81e-4a95-8cc5-a9c188522bce.text"
 msgid "Use during any combat. +2 to either side. Usable once only."
-msgstr ""
+msgstr "Käytä missä tahansa taistelussa. +2 molemmille puolille. Käytettävissä vain kerran."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.ec6ba1d5-3ecf-40a2-82b1-592fc7799d5c.text"
 msgid "Play during any combat, for distraction. +5 to either side. Usable once only."
-msgstr ""
+msgstr "Pelaa missä tahansa taistelussa herättääksesi häiriötä. +5 molemmille puolille. Käytettävissä vain kerran."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.6677b88d-6f08-49e9-adc0-5125f4549f41.text"
 msgid "Hey, it’s better than nothing!<br>You may discard this Item, even if you are only carrying it, for an automatic escape from any monster of Level 8 or below."
-msgstr ""
+msgstr "Hey, tämä on parempi kuin mikään!<br>Voit hylätä tämän esineen – vaikka olisitkin vain kantamassa sitä – ja paeta automaattisesti minkä tahansa tason 8 tai alemman hirviön edestä."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.7bc68e56-6b74-4c4e-80f1-d76e7456759b.text"
 msgid "Curse cards which you draw when Kicking Open The Door have no effect. (Curses cast by other players will still affect you.)"
-msgstr ""
+msgstr "Kiroukset, jotka vedät avatessasi oven potkaisulla, eivät vaikuta sinuun. (Muiden pelaajien asettamat kiroukset vaikuttavat sinuun yhä.)"
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.8ca5bc1d-d31a-404f-8a2c-08d684acb661.text"
 msgid "Use during any combat. +2 to either side. Usable once only."
-msgstr ""
+msgstr "Käytä missä tahansa taistelussa. +2 molemmille puolille. Käytettävissä vain kerran."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.93c7eb95-8657-4ae8-bdb7-21ab2029cbd0.text"
 msgid "Play during any combat. Any other player (your choice) fights the monster(s), may Ask For Help normally, and gets the Treasure and levels if they win. The original player then resumes their turn, and may Loot The Room whether the combat was won or lost. Usable once only."
-msgstr ""
+msgstr "Pelaa minkä tahansa taistelun aikana. Mikä tahansa muu pelaaja (valintasi mukaan) taistelee hirviötä vastaan, voi pyytää apua normaalisti ja saa aarteen sekä tasoja, jos voittaa. Alkuperäinen pelaaja jatkaa sitten vuoroaan ja voi ryöstää huoneen riippumatta siitä, voiko taistelun vai häviökö sen. Käytettävissä vain kerran."
 
 #. category: cards
 #. dlc: base
 msgctxt "base.treasure.d6b481cd-18fc-4de3-a5e3-95f0858bf832.text"
 msgid "This melodious instrument captivates your foes, giving you +3 to Run Away. If you successfully escape combat, snag a face-down Treasure on your way out."
-msgstr ""
+msgstr "Tämä melodinen soittimi vie vihollisesi huomion ja antaa sinulle +3 pakoon. Jos onnistut paetusta taistelusta, nappaa ulos mentäessäsi kasvoiltaan peitetty aarre."
 
 #. category: cards
 #. dlc: base
@@ -5358,19 +5358,19 @@ msgstr "Valitse yksi pelaaja, jolta varastat yhden tason. Sinä nouset yhdellä 
 #. dlc: base
 msgctxt "kin.item.requirements.class.cleric"
 msgid "Usable by Cleric Only"
-msgstr ""
+msgstr "Käytettävissä vain papille"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.item.requirements.class.thief"
 msgid "Usable by Thief Only"
-msgstr ""
+msgstr "Käytettävissä vain varkaalle"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.item.requirements.class.warrior"
 msgid "Usable by Warrior Only"
-msgstr ""
+msgstr "Käytettävissä vain soturille"
 
 #. category: messages
 #. dlc: base
@@ -5550,67 +5550,67 @@ msgstr "KÄYPÄ KÄSI (PIENI YSTÄVÄ)"
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.2f1e7a30-a24d-4c9a-bac5-eb53743418b1.name"
 msgid "B.O."
-msgstr ""
+msgstr "B.O."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.1141da13-8739-42ab-9312-41e2344cd19f.name"
 msgid "BIG FEET"
-msgstr ""
+msgstr "ISOT JALAT"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.c1b3c178-9b4d-4551-be76-9ba96b3b558a.name"
 msgid "CURSED THINGY"
-msgstr ""
+msgstr "KIROITETTU JUTTA"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.766d3874-0992-44ed-9c5f-499f990f43b8.name"
 msgid "FOOL’S GOLD"
-msgstr ""
+msgstr "HULLUN KULTA"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.ff4be565-5154-4f79-b106-1f4e3087ec11.name"
 msgid "GENEROSITY"
-msgstr ""
+msgstr "ANTELIUS"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.61b6dd4e-4879-453c-b83d-95dd71249c16.name"
 msgid "LOSE A BIG ITEM"
-msgstr ""
+msgstr "HÄVIÄ SUURI ESINE"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.8c4c7944-bb3f-4ba2-9ae2-f4b43a30a544.name"
 msgid "LOSE A SMALL ITEM"
-msgstr ""
+msgstr "HÄVIÄ PIENI ESINE"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.05e9b4ff-b025-4d0c-9bf6-1e5e9869226c.name"
 msgid "NECROPHOBIA"
-msgstr ""
+msgstr "NECROFOBIA"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.b23af1fe-1e2d-4b3a-b1d8-1fa60ce32b43.name"
 msgid "NEW EDITION RULES"
-msgstr ""
+msgstr "UUDEN PAINOKSEN SÄÄNNÖT"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.c647f1d8-c763-4004-9e93-db4687c5aeb3.name"
 msgid "TINY HANDS"
-msgstr ""
+msgstr "PICCUKSI KÄDET"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.7ab2bff0-9fc4-47db-9ff1-0ecab3ab728b.name"
 msgid "DEAD"
-msgstr ""
+msgstr "KUOLLENA"
 
 #. category: cards
 #. dlc: unnaturalaxe
@@ -5856,7 +5856,7 @@ msgstr "KÄPYLÄINEN\t"
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.ee093a54-b471-11ed-afa1-0242ac120002.name"
 msgid "SUPER MUNCHKIN"
-msgstr ""
+msgstr "SUPER-MUNCHKIN"
 
 #. category: cards
 #. dlc: unnaturalaxe
@@ -5976,181 +5976,181 @@ msgstr "Pelitä tätä minkä tahansa taistelun aikana. Tällä hirviöllä ei o
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.a6f163da-dcd9-4794-a595-2709f30e6d9d.text"
 msgid "Play this card at any time during your turn.\\nNow discard any or all of the cards remaining in your hand, and draw the same number, face down, from either deck(s)."
-msgstr ""
+msgstr "Pelitä tätä korttia milloin tahansa vuoronne aikana.\\nHylkää nyt kaikki tai osa käteesi jääneistä korteista ja vetäkää saman määrän kortteja kuvapuoli alaspäin kummastakin pakasta."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.d0393cf7-793f-414b-befa-4de568ffef46.text"
 msgid "You can carry and equip any number of Big items.<br>You can have six cards in your hand."
-msgstr ""
+msgstr "Voit kantaa ja varustautua millä tahansa määrällä Suuria esineitä.<br>Kädessäsi voi olla kuusi korttia."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.f3c0a8a4-a0d4-4753-9d11-980efdae1964.text"
 msgid "Play this card at any time during your turn to look at the next three Door cards in the deck and arrange them in any order that you like.\\nDon’t show them to the other players."
-msgstr ""
+msgstr "Pelitä tätä korttia milloin tahansa vuoronne aikana, jotta voisitte katsoa seuraavat kolme Ovi-korttia pakasta ja järjestää ne haluamanne järjestykseen.\\nÄlkää näyttäkö niitä muille pelaajille."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.13ecd85a-5fa9-46d1-ab51-635f73ad64f1.text"
 msgid "Play during combat. All the monsters here will give you their treasure without fighting. If you choose to fight anyway, roll the die twice <i>after</i> deciding to fight, and add that number of levels to each insulted monster.\\nNot compatible with <b>Enraged</b> or <b>Sleeping</b> -- if either one is played, then Friendly may not be played in the same combat."
-msgstr ""
+msgstr "Pelitä tätä taistelun aikana. Kaikki täällä olevat hirviöt antavat teille aarteensa taistelematta. Jos päätätte silti taistella, heittäkää noppa kahdesti <i>ennen</i> kuin päätätte taistella ja lisätäkää se määrä tasoja jokaiselle loukatulle hirviölle.\\nEi yhteensopiva <b>Hörhöytyneen</b> tai <b>Nukkuvan</b> kanssa – jos jompikumpi pelataan, Ystävällistä ei saa pelata samassa taistelussa."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.6556649d-6af9-45b0-acd1-fd4ec9f7116c.text"
 msgid "Any fire or flame Item does double damage against it."
-msgstr ""
+msgstr "Jokainen tuli- tai liekkiesine aiheuttaa sille kaksinkertaisen vahingon."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.32aff1b5-69ea-45bd-bac8-b1162bee6f13.text"
 msgid "If the Fungus becomes Humongous, it gains, not the normal +10 bonus, but +25! Do not truffle with the Humongous Fungus."
-msgstr ""
+msgstr "Jos Sieni muuttuu Jättimäiseksi, se saa normaalin +10-bonuksen sijasta peräti +25! Älkää käykö Jättimäisen Sienen kanssa truffle-taistelua."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.00fb3af3-d485-42f0-a04a-956c990f55e4.text"
 msgid "+5 against Elves or Humans."
-msgstr ""
+msgstr "+5 haltioita tai ihmisiä vastaan."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.a8d0abb8-23d8-489f-b122-664dd4465e9b.text"
 msgid "Your “friends” won’t get within 20 yards while you fight the Giant Skunk. They may not help you, backstab you, or use any cards either for or against you -- except for <b>Wandering Monsters</b> and Monster Enhancers."
-msgstr ""
+msgstr "”Ystävänne” eivät pääse lähemmäs kuin 20 jardiin, kun taistelette Jättiläis-Skunkkia vastaan. He eivät saa auttaa teitä, puukottaa selkäpuolelta tai käyttää mitään kortteja teidän hyväksenne tai teitä vastaan – lukuun ottamatta <b>Kulkuvia hirviöitä</b> ja Hirviövahvistajia."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.0286857d-ce4e-402f-8154-51143ab16963.text"
 msgid "+5 against Humans."
-msgstr ""
+msgstr "+5 ihmisiä vastaan."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.dbe53898-4246-457f-89cf-aa22283ad4a6.text"
 msgid "Attacks with multiple heads. It gets +5 if you do not have someone to help you.\\nWill not pursue anyone of Level 2 or below."
-msgstr ""
+msgstr "Hyökkää useilla päillä. Se saa +5, jos teillä ei ole ketään auttamassa.\\nEi takaa kenenkään, jonka taso on 2 tai alle."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.56d0c585-a3be-4f9c-83ab-bb48831403bd.text"
 msgid "+3 against Dwarves or Wizards. Yes, that’s +6 against Dwarf Wizards. Will not pursue anyone of Level 4 or below."
-msgstr ""
+msgstr "+3 kääpiöitä tai taikureita vastaan. Kyllä, se on +6 kääpiötaikurien vastaa. Ei takaa kenenkään, jonka taso on 4 tai alle."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.382c19e9-d735-4da0-b4bd-fc11ab56c796.text"
 msgid "+5 against Thieves."
-msgstr ""
+msgstr "+5 varkaita vastaan."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.897a0aa1-1b1c-46f5-b170-973d3052d7b9.text"
 msgid "You <i>must</i> get the aid of a character of the opposite sex, to stand with you and protect your virtue, or you cannot defeat the Lust Monster. If there is no such character, too bad; you must flee."
-msgstr ""
+msgstr "Sinun <i>on pakko</i> saada vastakkaisen sukupuolen hahmon apu: sen täytyy seistä kanssasi ja suojella hyveitäsi, muuten et voi voittaa Halumonia. Jos tällaista hahmoa ei ole, huono onni; sinun on paettava."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.6d230485-142d-430b-ba98-38b544efc504.text"
 msgid "+5 against Wizards or Thieves."
-msgstr ""
+msgstr "+5 taikureita tai varkaita vastaan."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.d5f665d8-3c04-483d-ae67-348e6ed36603.text"
 msgid "May be played only on a monster of Level 5 or below, or one that is a <b>Baby</b>.\\nAnother monster appears, of the same kind but 10 levels higher. Mommy is a <i>separate</i> monster, affected by all enhancements to its baby <i>except</i> the <b>Baby</b> card itself. Its Bad Stuff is the same.\\nIf the Mommy is defeated, draw treasure and go up levels as for the Baby, plus one extra Treasure and one extra level."
-msgstr ""
+msgstr "Voit pelata tätä vain tasolta 5 tai alemman hirviön kanssa, tai sellaisen kanssa, joka on <b>Vauva</b>.\\nIlmestyy toinen samanlainen hirviö, mutta 10 tasoa korkeampi. Äiti on <i>erillinen</i> hirviö, johon vaikuttavat kaikki vauvaa vahvistavat kortit <i>paitsi</i> itse <b>Vauva</b>-kortti. Sen huonot ominaisuudet ovat samat.\\nJos Äiti voitetaan, vedä aarteita ja nouse tasoissa kuten Vauvan tapauksessa, lisäksi yksi ylimääräinen Aarre ja yksi ylimääräinen taso."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.d2ebcfda-0ddf-4957-8a3f-583ff6b420f3.text"
 msgid "+4 against Dwarves, +2 against females, -3 against Wizards, -2 if it’s Saturday."
-msgstr ""
+msgstr "+4 kääpiöitä vastaan, +2 naisia vastaan, -3 taikureita vastaan, -2 jos on lauantai."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.2608cecf-8072-4dc0-9b12-7c8cf4aab48a.text"
 msgid "You must chastise them empty-handed. You get no benefits from weapons in this fight."
-msgstr ""
+msgstr "Sinun on kuritettava heidät tyhjin käsin. Et saa tässä taistelussa mitään etua aseista."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.d6a72a05-e576-46b3-a635-5ce0c9d2ce66.text"
 msgid "An Orc who is hit with a Curse can always choose to ignore the Curse and lose a level instead -- unless they're already at Level 1.\\nWhen an Orc fighting alone defeats a monster by more than 10, he goes up an extra level."
-msgstr ""
+msgstr "Kirosta osunut orkki voi aina valita jättää Kiron huomiotta ja menettää sen sijaan yhden tason – ellei hän ole jo tasolla 1.\\nKun yksin taisteleva orkki voittaa hirviön yli 10 tason erolla, hän nousee yhden ylimääräisen tason."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.7399b5c4-66d1-42e4-9fe4-182cd93c26a4.text"
 msgid "If the Piñata is defeated, each party member draws one Treasure face up. It doesn’t matter who participated in the combat."
-msgstr ""
+msgstr "Jos Piñata voitetaan, jokainen ryhmän jäsen vetää yhden Aarteen avoimena. Sillä ei ole merkitystä, kuka taisteluun osallistui."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.41e09e30-2b2b-4740-992a-ae46d8b9e950.text"
 msgid "Will flee from Orcs rather than attacking, leaving their treasure behind. Anyone else must fight, and is -1 to Run Away."
-msgstr ""
+msgstr "Paee orkkien edessä sen sijaan, että hyökkäisi niiden kimppuun, ja jättää aarteensa jälkeensä. Kaikkien muiden on taisteltava, ja heidän Pakene -arvonsa on -1."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.52bf26e0-274a-4731-96c5-054a3046ec99.text"
 msgid "Will not attack females or wearers of the Spiked Codpiece."
-msgstr ""
+msgstr "Ei hyökkää naaraiden tai Piikikkään Alushousuun pukeutuneiden kimppuun."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.398c80e7-adf2-48e6-adc4-e618e855810b.text"
 msgid "+5 against tender, yummy Halflings."
-msgstr ""
+msgstr "+5 hellyyttä herättäviä ja herkullisia Puolihumaleita vastaan."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.c5f292dd-687d-444b-9d20-19722347e7dd.text"
 msgid "-5 against Elves. He <i>trusts</i> elves, the fool."
-msgstr ""
+msgstr "5 haltioita vastaan. Hän <i>luottaa</i> haltioihin, tuo typerys."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.4a563b3d-b814-40f3-8741-20da7183e80e.text"
 msgid "+5 against Halflings."
-msgstr ""
+msgstr "+5 puolihumaleita vastaan."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.a4ce96e7-32e3-43bd-a6fb-06913e035593.text"
 msgid " -5 to Monster\\nPlay during any combat. If the monster is defeated, draw one <i>fewer</i> Treasure (minimum of 1). Not compatible with <b>Enraged</b> or <b>Friendly</b> – if either one is played, then Sleeping may not be played in the same combat."
-msgstr ""
+msgstr "5 hirviöiden\\npelaukseen millä tahansa taistelussa. Jos hirviö voitetaan, vedetään yksi <i>vähemmän</i> Aarretta (vähintään 1). Ei yhteensopiva <b>Hörhötyneen</b> tai <b>Ystävällisen</b> kanssa – jos jompikumpi pelataan, Nukkuvaa ei saa pelata samassa taistelussa."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.bff778f8-3093-4892-8c0d-184fbf989141.text"
 msgid " +4 against Elves (eeeeuuuuw).\\nIf it combines forces with the <b>Floating Nose</b> (or its <b>Shadow</b>), each one gets a +10 bonus."
-msgstr ""
+msgstr "+4 haltioita vastaan (eeeeuuuuw).\\nJos se yhdistää voimansa <b>Kuohuvan Nenän</b> (tai sen <b>Varjon</b>) kanssa, kumpikin saa +10-bonuksen."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.6a784535-4673-4b64-a935-7c9587ebee69.text"
 msgid "Disgustingly cute. +5 against Orcs."
-msgstr ""
+msgstr "Hirvittävän söpö. +5 orkkeja vastaan."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.736418dc-57ee-4268-b865-a922c7700eec.text"
 msgid "A creature from Hell. +5 against Clerics.\\nWill not pursue anyone of Level 2 or below."
-msgstr ""
+msgstr "Paholaisesta peräisin oleva olento. +5 pappeja vastaan.\\nEi takaa ketään, jonka taso on 2 tai alempi."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.a9b358e9-f165-4c8e-b4b3-41d7fa9dc517.text"
 msgid "Halflings can just stomp it, killing it automatically."
-msgstr ""
+msgstr "Puolihumaleet voivat vain polkea sen ja tappavat sen automaattisesti."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.b4fc6d65-458a-458e-a67e-d8d7fdb5c4b1.text"
 msgid "Anything affecting the <b>Floating Nose</b> will work on its Undead shadow, too. But the shadow won’t take bribes."
-msgstr ""
+msgstr "Kaikki <b>Kuohuvaan Nenään</b> vaikuttavat asiat toimivat myös sen kuolleena olevaan varjoon. Mutta varjo ei ota lahjuksia vastaan."
 
 #. category: cards
 #. dlc: unnaturalaxe
@@ -6402,55 +6402,55 @@ msgstr ".. TUOMION!        2\tVAUVANÖLJY\t3\tKALTROPPISUKAAS\t4\tGRILLIHARAVA\t
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.e1ce1e65-ed2d-4566-b51f-19db3d150303.name"
 msgid "BABY OIL\t"
-msgstr ""
+msgstr "VAAUVANÖLJY"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.795d04bc-a416-4411-ae8c-3f745b35dc42.name"
 msgid "BAG OF CALTROPS\t"
-msgstr ""
+msgstr "KALTROPPISUKAAS"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.7860dddd-011f-4c93-95c1-cba3a470b9d9.name"
 msgid "BARBECUE FORK\t"
-msgstr ""
+msgstr "GRILLIHARAVA"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.5ec9fc79-a625-4821-93ed-09744208c695.name"
 msgid "BLESSED MALLET OF ST. EEEEEEUUUUUUUUW\t"
-msgstr ""
+msgstr "PERHESTÄN SIUNATTU HAMMARI, ST. EEEEEEUUUUUUUUW"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.5147254b-85fc-4396-9990-420b1a5b12d3.name"
 msgid "BOOMDAGGER\t"
-msgstr ""
+msgstr "BOOMDAGGER"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.0e26eba7-1a19-4c55-84f1-ed7879d888ea.name"
 msgid "COAT OF ARMS\t"
-msgstr ""
+msgstr "VAPAAN MAAILMAN KILPI"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.f7a2703b-a96b-48ef-9ec1-ca6563aa0b05.name"
 msgid "CONTEMPLATE YOUR NAVEL\t"
-msgstr ""
+msgstr "TUTKAA OMAA NAVETTAASI"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.94c608b5-3be4-46d7-bab0-6a80d77fdbd6.name"
 msgid "CUTE SHOULDER DRAGON\t"
-msgstr ""
+msgstr "SULOS HARTIA-LOKKI"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.3170e56c-c7c7-43ab-a6db-80fe321f2b2d.name"
 msgid "DRUID FLUID\t"
-msgstr ""
+msgstr "DRUIDIN NESTEMÄ"
 
 #. category: cards
 #. dlc: unnaturalaxe
@@ -6462,55 +6462,55 @@ msgstr "FEIKKIHIEKKI\t2\tTUTTU OLIO\t3\tTAITA, PYÖRITÄ JA PILKAA\t4\tHUMORISTI
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.31a4e8f0-3d9c-45b4-b154-d51b041e995d.name"
 msgid "FAMILIAR"
-msgstr ""
+msgstr "FAMILIARI"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.702e5651-3981-4719-a5e3-4f39c79cb3e9.name"
 msgid "FOLD, SPINDLE, AND MUTILATE\t"
-msgstr ""
+msgstr "TAITA, PYÖRITÄ JA PILKAA"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.43cb0752-16ba-46bb-b667-f5acc5aca956.name"
 msgid "FUNNY-LOOKING SWORD\t"
-msgstr ""
+msgstr "HUMORISTINNÄKÖINEN MIEKKA"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.b9c3691f-b26e-4f13-9790-e294ba69d8df.name"
 msgid "GARAGE SALE\t"
-msgstr ""
+msgstr "GARAASIMYynti"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.434f415f-cd2f-4824-93c7-4869b35263c3.name"
 msgid "HELM OF PERIPHERAL VISION\t"
-msgstr ""
+msgstr "PERIFERISEN NÄKÖALAN KYPÄRÄ"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.1c0da150-de35-4424-9e9e-dfc73cb274ce.name"
 msgid "ITCHING POWDER\t"
-msgstr ""
+msgstr "KUTINAJAUHE"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.49be26be-c312-4d8d-8b5e-7b7d2e4373e0.name"
 msgid "KNIGHT LIGHT\t"
-msgstr ""
+msgstr "RITARIVALO"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.e5e5f07f-e027-4ed8-a70c-efdec2beca86.name"
 msgid "LAWN ROLLER\t"
-msgstr ""
+msgstr "NIITYN RULLA"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.d08bc004-b11e-410d-aea9-263b9dac001c.name"
 msgid "LEMMING JUICE\t"
-msgstr ""
+msgstr "LEMMINGIN MEHU"
 
 #. category: cards
 #. dlc: unnaturalaxe
@@ -6522,55 +6522,55 @@ msgstr "MAKSA PIZZASTA\t2\tPEURUUDEN JUOMA\t3\tEPÄUSKOISUUDEN JUOMA\t4\tLENTOJU
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.e5d804cc-8f9b-4a3d-851a-94df5c3d672f.name"
 msgid "POTION OF COWARDICE\t"
-msgstr ""
+msgstr "POTION OF COWARDICE"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.50a5b5dc-26ae-4e86-9252-eaa6d6894a29.name"
 msgid "POTION OF DISBELIEF\t"
-msgstr ""
+msgstr "POTION OF DISBELIEF"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.8b64008b-1a52-4018-bf86-24ec767fc81f.name"
 msgid "POTION OF FLIGHT\t"
-msgstr ""
+msgstr "POTION OF FLIGHT"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.f8532084-dc13-402a-81dc-69f86a6c27b1.name"
 msgid "PROMISE THE GM YOU’LL STOP TELLING HIM ABOUT YOUR CHARACTER"
-msgstr ""
+msgstr "LUPAA PELINJOHTAJALLE, ETTÄ LOPETAT HENKILÖKUVAASI KERTOMISEN HÄNELLE"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.921844cc-c1f2-4d96-9a64-bbece37804ee.name"
 msgid "RAINCOAT"
-msgstr ""
+msgstr "SADETAKKI"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.25a2bfdb-3bdc-4505-a2fb-7780fdc9f266.name"
 msgid "SCARY FALSE TEETH"
-msgstr ""
+msgstr "KAIVATTAVAT VÄLTTIETHAMMAT"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.665597dd-fd23-449c-afc7-7cb1fe1e6ca1.name"
 msgid "SIEGE ENGINE\t"
-msgstr ""
+msgstr "PIIRITYSKONE"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.436786b2-a528-46b8-ab69-01f2cc33aaab.name"
 msgid "SKULL HELMET\t"
-msgstr ""
+msgstr "KALLOKYPÄRÄ"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.d2f878ca-5ac6-4d35-b935-00a0b8752bc6.name"
 msgid "SLUG THROWER\t"
-msgstr ""
+msgstr "TUTTIHEITIN"
 
 #. category: cards
 #. dlc: unnaturalaxe
@@ -6582,55 +6582,55 @@ msgstr "TIKKUTETTU KALAMPIIRI\t2\tVAIHDA HAHMOPAPERIT\t3\tKAIKEN TAPAAMISEN MIEK
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.0e8d25eb-7c05-4964-bff8-9e85625f9b9e.name"
 msgid "SWITCH CHARACTER SHEETS\t"
-msgstr ""
+msgstr "VAIHDA HENKILÖKUVA-ARKKEJA"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.f622019e-50a7-42ef-b3e7-e798b10680b6.name"
 msgid "SWORD OF SLAYING EVERYTHING EXCEPT SQUID\t"
-msgstr ""
+msgstr "MIEKKAA, JOKA TAPPAA KAIKKEN PAITTA MUSTIAKKIA"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.9cf473f7-f486-49ff-8432-496c2a705e67.name"
 msgid "TINFOIL HAT\t"
-msgstr ""
+msgstr "ALUMIFOLIOLAKKI"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.7935b590-2549-4358-8be1-5f90c81c506f.name"
 msgid "TROJAN HORSE\t"
-msgstr ""
+msgstr "TROIJAN HEVOSI"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.c4653037-10a0-45c2-8c38-8b9f7a583c20.name"
 msgid "TWEEZERS OF TERROR\t"
-msgstr ""
+msgstr "KAUHAN PINSETIT"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.79f77e6c-a83e-4a33-ac29-a017b3cbf6e0.name"
 msgid "UNNATURAL AXE\t"
-msgstr ""
+msgstr "LUONNONTON KIRVEY"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.632750c1-710d-4176-8138-eec9bdc3609c.name"
 msgid "UNNECESSARY ROUGHNESS\t"
-msgstr ""
+msgstr "TURHANKARHEA RAIVOKKUUS"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.7866f934-e682-4d2f-a88d-4ac80d800fee.name"
 msgid "VERY HOLY BOOK\t"
-msgstr ""
+msgstr "ERITTÄIN PYHÄ KIRJA"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.38d9780d-31c9-4357-926b-0a4f7c7b3e67.name"
 msgid "WASH THE GM’S CAR\t"
-msgstr ""
+msgstr "PESÄ GM:N AUTOA"
 
 #. category: cards
 #. dlc: unnaturalaxe
@@ -6642,235 +6642,235 @@ msgstr "SUKKASI EIVÄT OLE SIDOTTUNA!"
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.c749c809-e7ec-4e86-9d2f-d71c4a7cb5a0.text"
 msgid "Play after you roll the die, for any reason. Turn the die so the number of your choice is on top. That's your roll.\\nUsable once only."
-msgstr ""
+msgstr "Pelaa heittämisen jälkeen, mistä tahansa syystä. Käännä noppaa niin, että valitsemasi numero on ylhäällä. Se on sinun tuloksesi.\\nKäytettävissä vain kerran."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.19507843-7edd-487a-b950-d01da9a55040.text"
 msgid "Cancels any Curse. Play at any time. Usable once only."
-msgstr ""
+msgstr "Peruuttaa minkä tahansa Kirotuksen. Pelattavissa milloin tahansa. Käytettävissä vain kerran."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.8c1c4136-b842-40a8-ba9c-e3488cf0fc95.text"
 msgid "This card must be placed with an Item that gives a combat bonus. That Item is now the (whatever) Of Doom, and worth an extra +2 in combat. This card goes with the Item if it is lost, stolen, or discarded."
-msgstr ""
+msgstr "Tämä kortti on asetettava esineen kanssa, joka antaa taisteluhyvitystä. Se esine on nyt (mikä tahansa) Tuhon Esine ja arvoltaan +2 enemmän taistelussa. Tämä kortti liittyy esineeseen, jos se menetetään, varastetaan tai hävitetään."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.e1ce1e65-ed2d-4566-b51f-19db3d150303.text"
 msgid "Slip away from any combat. This potion makes Running Away automatically successful for one or two characters, even from a monster that cannot normally be escaped. Usable once only."
-msgstr ""
+msgstr "Pääse irti mistä tahansa taistelusta. Tämä juoma tekee Pakautumisen automaattisesti onnistuneeksi yhdelle tai kahdelle hahmolle, jopa sellaisesta hirviöstä, jolta ei normaalisti pääse pakoon. Käytettävissä vain kerran."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.795d04bc-a416-4411-ae8c-3f745b35dc42.text"
 msgid "Sprinkle a few on the floor to discourage pursuit. +1 to Run Away."
-msgstr ""
+msgstr "Sirota muutama lattialle estääksesi takaa-ajon. +1 Pakautumiseen."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.5ec9fc79-a625-4821-93ed-09744208c695.text"
 msgid "The wielder of this mallet has the powers of a Cleric with respect to Undead. They may discard up to three cards in combat, getting a +3 bonus for each."
-msgstr ""
+msgstr "Tämän mailan käyttäjällä on klerikon voimat kuolleiden suhteen. Hän saa hävittää taistelussa enintään kolme korttia ja saa niistä +3 bonuksen kutakin kohti."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.5147254b-85fc-4396-9990-420b1a5b12d3.text"
 msgid "If stolen, lost to a curse, or sold to buy a level, this throwing dagger returns to the owner at the beginning of his next turn. If traded, looted, or given away, it becomes faithful to the new owner. It is only lost permanently to death or Bad Stuff.\\nThe card returns even if it moves again subsequent to being stolen."
-msgstr ""
+msgstr "Jos tämä heittopukkeri varastetaan, menetetään kirouksen vuoksi tai myydään tason ostamiseksi, se palaa omistajalle hänen seuraavan vuoronsa alussa. Jos se vaihdetaan, ryöstetään tai annetaan pois, siitä tulee uuden omistajan uskollinen. Se menetetään pysyvästi vain kuollessa tai Pahan Jutun seurauksena.\\nKortti palaa myös silloin, jos se siirtyy uudelleen varastamisen jälkeen."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.0e26eba7-1a19-4c55-84f1-ed7879d888ea.text"
 msgid "Two strong steam-powered arms give you the ability to equip an extra 2 Hands worth of stuff."
-msgstr ""
+msgstr "Kaksi vahvaa höyrykäyttöistä kättä antaa sinulle mahdollisuuden varustautua ylimääräisillä 2 käden edestä tavaroilla."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.f7a2703b-a96b-48ef-9ec1-ca6563aa0b05.text"
 msgid "Go Up a Level\\nIf you discard your entire hand (minimum of three cards), go up <i>two</i> levels rather than one!"
-msgstr ""
+msgstr "Nouse Yhtä Tasoa Korkeammalle\\nJos hävität koko kätesi (vähintään kolme korttia), nouse <i>kahdella</i> tasolla yhden sijasta!"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.94c608b5-3be4-46d7-bab0-6a80d77fdbd6.text"
 msgid " +2 bonus for Females"
-msgstr ""
+msgstr "+2 bonus naisille"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.3170e56c-c7c7-43ab-a6db-80fe321f2b2d.text"
 msgid "Play during any combat. +3 to either side. Usable once only."
-msgstr ""
+msgstr "Pelaa minkä tahansa taistelun aikana. +3 kummallekin puolelle. Käytettävissä vain kerran."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.7581863c-a4ec-4d4d-988a-9940f3490dd1.text"
 msgid "Allows the wearer to use any Dwarf-only items. Monsters also react as though the wearer was a Dwarf. Does not give any other Dwarf abilities."
-msgstr ""
+msgstr "Sallii käyttäjän käyttää kaikkia ainoastaan kääpiöille tarkoitettuja esineitä. Hirviöt reagoivat myös kuin käyttäjä olisi kääpiö. Ei anna muita kääpiökykyjä."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.702e5651-3981-4719-a5e3-4f39c79cb3e9.text"
 msgid "Go Up a Level"
-msgstr ""
+msgstr "Nouse Yhtä Tasoa Korkeammalle"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.b9c3691f-b26e-4f13-9790-e294ba69d8df.text"
 msgid "Play this card as soon as you get it, or at any later time when it’s your turn. Choose one Item and discard it. Then dig through the discards and take any <i>two</i> Items, <i>each</i> of value equal to or less than the one you discarded."
-msgstr ""
+msgstr "Pelaa tätä korttia heti saatuasi sen tai myöhemmin milloin tahansa vuorosi aikana. Valitse yksi esine ja hävitä se. Tutki sitten hävityskasaa ja ota kaksi <i>esinettä</i>, joista <i>kumpikin</i> on arvoltaan enintään sen esineen arvoinen, jonka hävitit."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.434f415f-cd2f-4824-93c7-4869b35263c3.text"
 msgid "This helmet also gives complete immunity to thiefly powers. The wearer cannot be backstabbed, nor can anything be stolen from him by a Thief."
-msgstr ""
+msgstr "Tämä kypärä antaa myös täydellisen immuniteetin varastajan voimille. Sen kantajaa ei voida puukottaa selkään, eikä Varastaja voi ryöstää häneltä mitään."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.1c0da150-de35-4424-9e9e-dfc73cb274ce.text"
 msgid "Play during any combat. The victim must discard any one item of clothing or Armor which <i>you</i> specify. (Weapons and shields are not clothing or armor.) Usable once only."
-msgstr ""
+msgstr "Pelaa tätä korttia missä tahansa taistelussa. Uhri joutuu hävittämään yhden vaate-esineen tai suojavarusteensa, jonka <i>sinä</i> määrität. (Aset ja kilvet eivät ole vaatteita tai suojavarusteita.) Käytettävissä vain kerran."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.49be26be-c312-4d8d-8b5e-7b7d2e4373e0.text"
 msgid "This item may be worn over another piece of Headgear, but if something makes you lose your Headgear, the Knight Light goes, too."
-msgstr ""
+msgstr "Tämän esineen voi käyttää toisen päähineen päällä, mutta jos jokin saa sinut menettämään päähineesi, myös Ritarin Kevytkypärä häviää."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.d08bc004-b11e-410d-aea9-263b9dac001c.text"
 msgid "Use to add zest to salads, fish, or pasta dishes. Or play during any combat to make the victim land on their head. +3 to either side. Usable once only."
-msgstr ""
+msgstr "Käytä salaattien, kalan tai pastaruoan maustamiseen. Tai pelaa tätä korttia missä tahansa taistelussa, jotta uhri putoaisi pää edellä. +3 kummallekin osapuolelle. Käytettävissä vain kerran."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.2b023d6d-d8b6-4543-acb9-5f925bfa75fd.text"
 msgid "Go Up a Level"
-msgstr ""
+msgstr "Nouse Yhtä Tasoa Korkeammalle"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.e5d804cc-8f9b-4a3d-851a-94df5c3d672f.text"
 msgid "Play during any combat to force the munchkins to Run Away, even if they were capable of beating the monsters. Usable once only."
-msgstr ""
+msgstr "Pelaa tätä korttia missä tahansa taistelussa pakottaaksesi munchkinien Pakkautumaan, vaikka ne pystyisivät voittamaan hirviöt. Käytettävissä vain kerran."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.50a5b5dc-26ae-4e86-9252-eaa6d6894a29.text"
 msgid "Play during any combat. Discard one monster; no one gets levels for this. You may only take its Treasure if you defeat any remaining monsters. Usable once only."
-msgstr ""
+msgstr "Pelaa tätä korttia missä tahansa taistelussa. Hävitä yksi hirviö; tästä ei saa tasoja. Voit ottaa sen aarteet vasta, kun olet voittanut kaikki jäljellä olevat hirviöt. Käytettävissä vain kerran."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.8b64008b-1a52-4018-bf86-24ec767fc81f.text"
 msgid "Death from above! Play during any combat. +5 to either side. Usable once only."
-msgstr ""
+msgstr "Kuolema ylhäältä! Pelaa tätä korttia missä tahansa taistelussa. +5 kummallekin osapuolelle. Käytettävissä vain kerran."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.f8532084-dc13-402a-81dc-69f86a6c27b1.text"
 msgid "Go Up a Level"
-msgstr ""
+msgstr "Nouse Yhtä Tasoa Korkeammalle"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.921844cc-c1f2-4d96-9a64-bbece37804ee.text"
 msgid "Other players cannot use potions to interfere with your combats. (If someone is aiding you in combat, they can use potions normally, either for or against you.)\\nThis item may be worn over Armor, but if you lose your Armor, the Raincoat goes, too."
-msgstr ""
+msgstr "Muut pelaajat eivät voi käyttää juomia häiritäkseen taistelujaasi. (Jos joku auttaa sinua taistelussa, hän voi käyttää juomia normaalisti, joko sinun puoleltasi tai sinua vastaan.)\\nTämän esineen voi käyttää suojavarusteiden päällä, mutta jos menetät suojavarusteesi, myös Sadeviiri häviää."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.665597dd-fd23-449c-afc7-7cb1fe1e6ca1.text"
 msgid "You may choose whether to ride in the Siege Engine at the start of combat. It does not count against the number of Big items you may have in play. If you are in the Siege Engine, you are at -1 to Run Away."
-msgstr ""
+msgstr "Saat valita, haluatko nousta Piirityskoneeseen taistelun alussa. Se ei vähennä niiden Isot-esineiden määrää, joita saat pitää pelissä. Jos olet Piirityskoneessa, pakeneminen on sinulle -1."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.436786b2-a528-46b8-ab69-01f2cc33aaab.text"
 msgid " +2 bonus for Orcs"
-msgstr ""
+msgstr "+2-bonus orkeille"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.3951992d-03f3-453e-9c8a-177530c80e39.text"
 msgid " +2 bonus for Males"
-msgstr ""
+msgstr "+2-bonus miehille"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.0e8d25eb-7c05-4964-bff8-9e85625f9b9e.text"
 msgid "Go Up a Level\\nYou can’t use this if you are currently the highest-Level player, or tied for highest."
-msgstr ""
+msgstr "Nouse yhden tason\\nEt voi käyttää tätä, jos olet parhaillaan korkeimman tason pelaaja tai tasolla muiden kanssa."
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.f622019e-50a7-42ef-b3e7-e798b10680b6.text"
 msgid "Does not give any bonus against <b>Squidzilla</b>. If you have this sword in play and you encounter <b>Squidzilla</b>, you <i>must</i> try to Run Away!"
-msgstr ""
+msgstr "Ei anna mitään bonusta <b>Squidzillaa</b> vastaan. Jos tämä miekka on pelissäsi ja kohtaat <b>Squidzillan</b>, sinun <i>on pakko</i> yrittää paeta!"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.9cf473f7-f486-49ff-8432-496c2a705e67.text"
 msgid "The wearer is completely immune to Curses cast by other players. (Curses gained by Kicking Open a Door still have full effect.)"
-msgstr ""
+msgstr "Kantaja on täysin immuuni muiden pelaajien langettamille kirouksille. (Oven potkimisesta saatavat kiroukset vaikuttavat edelleen täysimääräisesti.)"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.7935b590-2549-4358-8be1-5f90c81c506f.text"
 msgid "Play this card, along with a Monster from your hand, when someone is <i>about</i> to draw Treasure cards after combat. They don’t get any Treasure. Instead, they must fight your monster; all normal combat rules apply, including Treasure for <i>that</i> monster. (Or play this card with no monster just to deprive them of their Treasure.)"
-msgstr ""
+msgstr "Pelaa tätä korttia yhdessä kädestäsi valitsemasi hirviön kanssa silloin, kun joku on <i>juuri</i> vetämässä aarrekortteja taistelun jälkeen. Hän ei saa mitään aarteita. Sen sijaan hänen on taisteltava hirviösi vastaan; kaikki normaalit taistelusäännöt pätevät, mukaan lukien aarre <i>sille</i> hirviölle. (Tai pelaa tätä korttia ilman hirviötä vain riistääksesi häneltä aarteet.)"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.632750c1-710d-4176-8138-eec9bdc3609c.text"
 msgid "Go Up a Level"
-msgstr ""
+msgstr "Nouse yhden tason"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.38d9780d-31c9-4357-926b-0a4f7c7b3e67.text"
 msgid "Go Up a Level"
-msgstr ""
+msgstr "Nouse yhden tason"
 
 #. category: cards
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.7bc99f03-5263-4fbd-b2e0-861b4932101a.text"
 msgid "It’s the oldest trick in the book. But it still works, which is why it’s in the book.\\nPlay during any combat. +3 to either side. Usable once only."
-msgstr ""
+msgstr "Tämä on vanhin temppu kirjassa. Mutta se toimii yhä, ja siksi sitä onkin kirjassa.\\nPelaa minkä tahansa taistelun aikana. +3 kummallekin osapuolelle. Käytettävissä vain kerran."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.item.requirements.race.orc"
 msgid "Usable by Orc Only"
-msgstr ""
+msgstr "Käytettävissä vain orkeille"
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.unnaturalaxe.treasure.navel.choose"
 msgid "Discard your hand to gain two levels instead? "
-msgstr ""
+msgstr "Heitätkö kätesi pois saadaksesi kaksi tasoa sen sijaan?"
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.unnaturalaxe.treasure.navel.button.discard"
 msgid "Discard and gain two levels."
-msgstr ""
+msgstr "Heitä pois ja saa kaksi tasoa."
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.unnaturalaxe.treasure.navel.button.onelevel"
 msgid "Gain only one level."
-msgstr ""
+msgstr "Saat vain yhden tason."
 
 #. category: messages
 #. dlc: base
 msgctxt "log.curse.effect.bo"
 msgid "[name] is cursed to be unable to Ask For Help in their next combat."
-msgstr ""
+msgstr "[name] on kirottu niin, ettei hän voi pyytää apua seuraavassa taistelussaan."
 
 #. category: messages
 #. dlc: unnaturalaxe
@@ -7056,19 +7056,19 @@ msgstr "Luota nopalla ja hävitä saman määrän kortteja kädestäsi."
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.door.catgirl.discard"
 msgid "Choose cards to discard."
-msgstr ""
+msgstr "Valeitse pois heitettävät kortit."
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.door.crawlinghand.bribe"
 msgid "Befriend"
-msgstr ""
+msgstr "Tee ystäväksi"
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.unnaturalaxe.door.grassygnoll.discard"
 msgid "Choose how many potions to discard to regain levels."
-msgstr ""
+msgstr "Valeitse, kuinka monta juomaa haluat heittää pois tasojen saamiseksi takaisin."
 
 #. category: messages
 #. dlc: unnaturalaxe
@@ -7080,37 +7080,37 @@ msgstr "Odotetaan, että pelaajat valitsevat Pahojen asioiden kohdalla."
 #. dlc: base
 msgctxt "kin.hydrant.roll"
 msgid "Bad Stuff Roll"
-msgstr ""
+msgstr "Paha Juttu -heitto"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.hydrant.roll.loadedDie"
 msgid "Roll a die and lose that many levels."
-msgstr ""
+msgstr "Heitä noppaa ja menetä yhtä monta tasoa kuin tuloksesi on."
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.door.jabberwock.choose"
 msgid "Choose whether to go back to level 1 or lose all your Items."
-msgstr ""
+msgstr "Valitse, palaatko tasolle 1 vai menetätkö kaikki esineesi."
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.door.jabberwock.button.level1"
 msgid "Go back to level 1"
-msgstr ""
+msgstr "Palaa tasolle 1"
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.door.jabberwock.button.loseallitems"
 msgid "Lose all Items"
-msgstr ""
+msgstr "Menetä kaikki esineet"
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.unnaturalaxe.door.monsterthegmmadeuphimself.discard"
 msgid "Choose a card to discard."
-msgstr ""
+msgstr "Valitse kortti, joka haluat hävittää."
 
 #. category: messages
 #. dlc: unnaturalaxe
@@ -7182,7 +7182,7 @@ msgstr "Ryhmisty!"
 #. dlc: unnaturalaxe
 msgctxt "kin.unnaturalaxe.treasure.siege.button.ride.description"
 msgid "(+4 <sprite name=\"Strength\">, -1 to Run Away)"
-msgstr ""
+msgstr "(+4 <sprite name=\"Strength\">, -1 Pakoille)"
 
 #. category: messages
 #. dlc: unnaturalaxe
@@ -7212,25 +7212,25 @@ msgstr "Odotetaan, että pelaajat valitsevat Pahoja Juttuja varten."
 #. dlc: unnaturalaxe
 msgctxt "kin.unnaturalaxe.treasure.siege.choose.opponent"
 msgid "Opponent is deciding whether to ride in the Siege Engine."
-msgstr ""
+msgstr "Vastustaja päättää, ratsastaako Piirityskoneella."
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.door.themightygerm.discard.opponent"
 msgid "Waiting for players to choose for Bad Stuff."
-msgstr ""
+msgstr "Odotetaan, että pelaajat valitsevat Pahan jutun kohdalla."
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.door.catgirl.roll.opponent"
 msgid "Waiting for players to choose for Bad Stuff."
-msgstr ""
+msgstr "Odotetaan, että pelaajat valitsevat Pahan jutun kohdalla."
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.door.deckoftoomanythings.decks.opponent"
 msgid "Opponent is deciding how many cards to draw from each deck."
-msgstr ""
+msgstr "Vastustaja päättää, kuinka monta korttia vetää kummastakin pakasta."
 
 #. category: messages
 #. dlc: unnaturalaxe
@@ -7416,61 +7416,61 @@ msgstr "[name] hylkää koko kädensä, mutta vetää yhden aarteiskortin samall
 #. dlc: base
 msgctxt "log.badstuff.cockroach"
 msgid "THE GIANT COCKROACH eats [name]'s Headgear."
-msgstr ""
+msgstr "JÄTTIKOKOINEN TORAKKA syö [name]:n Päähineen."
 
 #. category: messages
 #. dlc: base
 msgctxt "log.badstuff.gnoll.potions"
 msgid "[name] discards [cardlist] to lose [X] fewer levels."
-msgstr ""
+msgstr "[name] hylkää kortit [cardlist], jotta menettäisi [X] tason vähemmän."
 
 #. category: messages
 #. dlc: base
 msgctxt "log.badstuff.moon.maidens"
 msgid "[name] draws [card] from [name2]'s hand."
-msgstr ""
+msgstr "[name] vetää kortin [card] pelaajan [name2]:n kädestä."
 
 #. category: messages
 #. dlc: base
 msgctxt "log.badstuff.catgirl"
 msgid "[name] rolls a [X], discarding that many cards from their hand."
-msgstr ""
+msgstr "[name] heittää nopalla tuloksen [X] ja hylkää sen verran kortteja kädestään."
 
 #. category: messages
 #. dlc: base
 msgctxt "log.badstuff.skunk"
 msgid "[name] cannot Ask For Help before getting rid of all clothing and Armor in their possession. The Gold Piece values of those Items is halved."
-msgstr ""
+msgstr "[name] ei voi pyytää apua ennen kuin on päässyt eroon kaikista hallussaan olevista vaatteista ja suojavarusteista. Näiden esineiden kultakappalearvo puolittuu."
 
 #. category: messages
 #. dlc: base
 msgctxt "log.badstuff.santa"
 msgid "[name] cannot get Treasure cards for any reason until defeating a monster without help."
-msgstr ""
+msgstr "[name] ei saa aarteiskortteja mistään syystä, ennen kuin on voittanut hirviön ilman apua."
 
 #. category: messages
 #. dlc: base
 msgctxt "log.badstuff.pterodactyl.hand"
 msgid "[name] chooses to discard their whole hand."
-msgstr ""
+msgstr "[name] päättää hylätä koko kätensä."
 
 #. category: messages
 #. dlc: base
 msgctxt "log.badstuff.pterodactyl.items"
 msgid "[name] chooses to discard all their Small Items."
-msgstr ""
+msgstr "[name] päättää hylätä kaikki pienet esineensä."
 
 #. category: messages
 #. dlc: base
 msgctxt "log.lust.monster.forced.flee"
 msgid "[name] does not have a helper of the opposite gender and must flee."
-msgstr ""
+msgstr "[name]:lla ei ole vastakkaisen sukupuolen avustajaa, joten hänen on pakko paeta."
 
 #. category: messages
 #. dlc: base
 msgctxt "log.badstuff.lust.monster"
 msgid "[name] gains no bonuses from Items with a Hand requirement in their next combat."
-msgstr ""
+msgstr "[name] ei saa bonuksia käsi-vaatimuksia sisältävistä esineistä seuraavassa taistelussaan."
 
 #. category: messages
 #. dlc: base
@@ -7716,61 +7716,61 @@ msgstr "Ystävällisyyden kenraalin luola"
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.challenge.generalfriendliness.normal.description"
 msgid "All monsters are Friendly! They'll give you their treasures, but if you offend them by choosing to fight, beware their two dice of bonus strength..."
-msgstr ""
+msgstr "Kaikki hirviöt ovat ystävällisiä! Ne antavat sinulle aarteensa, mutta jos loukkaat niitä valitsemalla taistelun, varo niiden kahden nopan bonusvoimaa..."
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.challenge.generalfriendliness.heroic.description"
 msgid "All monsters are Friendly! They'll give you their treasures, but if you offend them by choosing to fight, beware their two dice of bonus strength... This time, your opponents also start at level 3!"
-msgstr ""
+msgstr "Kaikki hirviöt ovat ystävällisiä! Ne antavat sinulle aarteensa, mutta jos loukkaat niitä valitsemalla taistelun, varo niiden kahden nopan bonusvoimaa... Tällä kertaa vastustajasi alkavat myös tasolta 3!"
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.challenge.thievesparadise.name"
 msgid "Thieves' Paradise"
-msgstr ""
+msgstr "Varkaiden paratiisi"
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.challenge.thievesparadise.normal.description"
 msgid "All Curses players draw from the deck go into their hand. Curses that would normally discard a card steal that card instead!"
-msgstr ""
+msgstr "Kaikki kirouspelaajat vetävät kortteja pakasta ja saavat ne käteensä. Kiroukset, jotka normaalisti poistaisivat kortin, varastavat sen sen sijaan!"
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.challenge.thievesparadise.heroic.description"
 msgid "All Curses players draw from the deck go into their hand. Curses that would normally discard a card steal that card instead! The deck is full of Curses!"
-msgstr ""
+msgstr "Kaikki kirouspelaajat vetävät kortteja pakasta ja saavat ne käteensä. Kiroukset, jotka normaalisti poistaisivat kortin, varastavat sen sen sivaan! Pakka on täynnä kirouksia!"
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.challenge.labyrinth.name"
 msgid "Labyrinth"
-msgstr ""
+msgstr "Labyrintti"
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.challenge.labyrinth.normal.description"
 msgid "The Door and Treasure decks got mixed together! Cards you draw could be anything."
-msgstr ""
+msgstr "Ovi- ja aarrepanokset sekoitettiin keskenään! Kortit, jotka vedät, voivat olla mitä tahansa."
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.challenge.labyrinth.heroic.description"
 msgid "You start the game with 4 Treasure cards but no Door cards. The Door and Treasure decks got mixed together! Cards you draw could be anything. Opponents draw 2 cards when Looting the Room."
-msgstr ""
+msgstr "Alutat peliä 4 aarekortilla mutta ilman ovikortteja. Ovi- ja aarrepanokset sekoitettiin keskenään! Kortit, jotka vedät, voivat olla mitä tahansa. Vastustajat vetävät 2 korttia huonetta ryöstäessään."
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.challenge.graveyardshift.name"
 msgid "Graveyard Shift"
-msgstr ""
+msgstr "Hautausmaan vuoro"
 
 #. category: messages
 #. dlc: unnaturalaxe
 msgctxt "kin.set2.challenge.graveyardshift.normal.description"
 msgid "All monsters level 8 and below are Undead. Each player starts the game with the Blessed Mallet of St. Eeeeeeuuuuuuuwww."
-msgstr ""
+msgstr "Kaikki hirviöt tasolta 8 alaspäin ovat kuolleita. Jokainen pelaaja aloittaa pelin Pyhitetyllä St. Eeeeeeuuuuuuuwww:n vasaralla."
 
 #. category: messages
 #. dlc: unnaturalaxe
@@ -7956,7 +7956,7 @@ msgstr "Piñatan paha tavara"
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.f230a2b1-3b96-40ae-b366-cb39149c0671.name"
 msgid "ELF"
-msgstr ""
+msgstr "ELF"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -7980,7 +7980,7 @@ msgstr "Saat kantaa ja varustaa minkä määrän Suuria esineitä tahansa.<br>Sa
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.f3d496af-bbff-4a7d-886c-4ec11fa943a2.name"
 msgid "HALFLING"
-msgstr ""
+msgstr "PUOLI-IVANEN"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8004,7 +8004,7 @@ msgstr "Orkki, johon Kiros osuu, voi aina valita sivuuttavansa Kiron ja menettä
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.efa230c9-f974-47a2-b104-61587afc3eff.name"
 msgid "GNOME"
-msgstr ""
+msgstr "GNOMI"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8016,7 +8016,7 @@ msgstr "Yksin <i>taistelussa</i> saat pelata yhden hirviön kädestäsi kertakä
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.25dedfb0-d17c-42e7-b697-fc6bdddd259c.name"
 msgid "WIZARD"
-msgstr ""
+msgstr "TAUKKUJA"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8028,7 +8028,7 @@ msgstr "<b>Lentoloih:</b> Voit heittää enintään kolme korttia kuutiosuoranhe
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.70dc0a31-7157-4e98-bc86-6a86635ef4ad.name"
 msgid "CLERIC"
-msgstr ""
+msgstr "PIEHTORI"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8040,7 +8040,7 @@ msgstr "<b>Elvytys:</b> Kun sinun vuorossasi olisi vetää kortteja avoimina, vo
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.c1a8fb40-3b07-45f6-8a52-101271bb4e15.name"
 msgid "WARRIOR"
-msgstr ""
+msgstr "SOTURI"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8052,7 +8052,7 @@ msgstr "<b>Berserkki:</b> Voit taistelussa heittää enintään kolme korttia; j
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.db053002-4348-4434-892a-3918c8c1ce3c.name"
 msgid "THIEF"
-msgstr ""
+msgstr "VARKAS"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8064,7 +8064,7 @@ msgstr "<b>Takaisinpuukotus:</b> Voit heittää yhden kortin ja puukottaa toista
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.6e83fed8-343c-41ff-a90c-8b8ade2d44c4.name"
 msgid "BARD"
-msgstr ""
+msgstr "BARDI"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8076,7 +8076,7 @@ msgstr "<b>Hurmaaminen:</b> Oman vuorosi aikana taistelussa voit heittää yhden
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.50897944-144e-4ddb-8954-23f94efab510.name"
 msgid "SUPER MUNCHKIN"
-msgstr ""
+msgstr "SUPER-MUNCHKIN"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8136,7 +8136,7 @@ msgstr "Pään kolhaisu saa sinut unohtamaan Luokkasi ja Rotusi.\\nMuistat ne va
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.41a48c9f-e45a-46bd-bcf8-6370005947bc.name"
 msgid "DWARVEN ALE"
-msgstr ""
+msgstr "TIETTYJEN ALE"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8232,7 +8232,7 @@ msgstr "Tikkuhenkilöllä ei ole sukupuolta, eikä sinullakaan enää ole. Et ol
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.95ca4289-7e5c-4cf3-a612-64ac0a7f909d.name"
 msgid "GOLDFISH"
-msgstr ""
+msgstr "KULTAKALAA"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8274,7 +8274,7 @@ msgstr "TÄYDELLISESTI TAVALLINEN PUPU"
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.a659bfb4-0ef1-4230-8a3e-6f6815dfda25.text"
 msgid "Well, probably.\\n<i>After</i> you have decided who, if anyone, will help in the combat, roll a die. On a 6, it’s That Rabbit From That Movie, and it’s really Level 15, and it’s too late for the helper to leave . . ."
-msgstr ""
+msgstr "Noh, luultavasti.\\n<i>Kun</i> olet päättänyt, kuka mahdollisesti auttaa taistelussa, heitä noppaa. Jos saat 6:n, se on Se Pupu Sieltä Elokuvasta – ja se on todella tason 15 olento, eikä apurilla ole enää aikaa lähteä . . ."
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8340,7 +8340,7 @@ msgstr "Hän kaivaa inisiaalinsa sinuun. Menetät Suojavarustuksesi."
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.e96ddad6-842e-4d30-ac77-a6df081a8c34.name"
 msgid "GOTHYANKI"
-msgstr ""
+msgstr "GOTHYANKI"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8376,7 +8376,7 @@ msgstr "Sokeripiikki! Sinun on tarjottava apu <i>jokaisessa taistelussa</i> ja k
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.ea1c9394-bde4-496b-ad66-1ded5e3aeacb.name"
 msgid "LORD YAHOO"
-msgstr ""
+msgstr "HERRA YAHOO"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8646,7 +8646,7 @@ msgstr "Puke pois haarniskaasi ja kumartu. Olet ollut paha . . . Menetät haarni
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.690a7a45-94d5-4828-83ad-9ef49165d0dc.name"
 msgid "MEDUSA"
-msgstr ""
+msgstr "MEDUSA"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8664,7 +8664,7 @@ msgstr "Sinusta tulee kiveä. Olet kuollut . . . ja myös tavarasi muuttuvat kiv
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.c92e9412-881e-4814-9e5f-f67b3ffc5f5a.name"
 msgid "KALI"
-msgstr ""
+msgstr "KALI"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -8736,61 +8736,61 @@ msgstr "..HELVETISTÄ"
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.38bd0451-071e-447a-b2a0-8a3311a97cb4.text"
 msgid "+5 to Monster\\n\\nAn extra +5 against Clerics!\\nPlay during any combat. If the monster is defeated, draw one extra Treasure."
-msgstr ""
+msgstr "+5 hirviölle\\n\\nLisäksi +5 papeita vastaan!\\nVoit pelata tämän missä tahansa taistelussa. Jos hirviö kukistetaan, vedät yhden ylimääräisen aarteen."
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.faf54c76-58fa-42c3-a5ee-106fc349bc27.name"
 msgid "BIG HONKING SWORD OF CHARACTER WHOOPING"
-msgstr ""
+msgstr "ISO HONKIVA MIEKKA, JOLLAIN KUIN HENKILÖLLÄ, JOKA TÄHDESSÄ ON WHOOPING"
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.faf54c76-58fa-42c3-a5ee-106fc349bc27.text"
 msgid "+10 to Monster\\nPlay during any combat. If the monster is defeated, draw two extra Treasures.\\nNo, you cannot take this if you defeat the monster. Good try."
-msgstr ""
+msgstr "+10 hirviölle\\nPelaa missä tahansa taistelussa. Jos hirviö kukistetaan, vedät kaksi ylimääräistä aarretta.\\nEi, et voi ottaa tätä, vaikka voitatkin hirviön. Hyvä yritys."
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.3e45ed16-a806-4a87-8409-a13a8e600de7.name"
 msgid "UNDEAD"
-msgstr ""
+msgstr "EI KUOLEVAINEN"
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.3e45ed16-a806-4a87-8409-a13a8e600de7.text"
 msgid "+5 to Monster\\n\\nPlay during any combat, on any monster except one that is already Undead. The monster now counts as Undead for all purposes.\\nIf the monster is defeated, draw two extra Treasures."
-msgstr ""
+msgstr "+5 hirviölle\\n\\nPelaa missä tahansa taistelussa minkä tahansa hirviötä vastaan paitsi sellaista, joka on jo Ei Kuolevainen. Hirviö lasketaan nyt Ei Kuolevaiseksi kaikissa yhteyksissä.\\nJos hirviö kukistetaan, vedät kaksi ylimääräistä aarretta."
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.2f7d1ee9-72b0-4c48-b68f-afc0911949e4.name"
 msgid "EXPLODING KNEECAPS"
-msgstr ""
+msgstr "RAJATTAEN RÄJÄHTÄVÄT POLVENKALVOT"
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.2f7d1ee9-72b0-4c48-b68f-afc0911949e4.text"
 msgid "Lose a level. If you are wearing any Item <i>specifically</i> on the knees (such as the <b>Kneepads of Allure</b>), lose the Item and <i>two</i> levels."
-msgstr ""
+msgstr "Hävität yhden tason. Jos sinulla on jokin esine <i>nimenomaan</i> polvissa (kuten <b>Kaiken viehättävyyden polvisuojat</b>), hävität esineen ja <i>kaksi</i> tasoa."
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.b0d8e314-bcce-410b-9607-e631ef9ebebf.name"
 msgid "CHEAT!"
-msgstr ""
+msgstr "HUIJAUSTA!"
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.b0d8e314-bcce-410b-9607-e631ef9ebebf.text"
 msgid "Play this card with an Item card you have in play, or when you play an Item card from your hand. This Item is legal for you to use even if it otherwise would not be. Discard this card when you lose (sell, etc.) the attached Item."
-msgstr ""
+msgstr "Pelaa tätä korttia jonkin pelissäsi olevan esinekortin kanssa tai kun pelaat esinekorttia kädestäsi. Tätä esinettä saat käyttää laillisesti silloinkin, jos muuten se ei olisi sallittu. Hylkää tämä kortti, kun menetät (myyt jne.) siihen liitetyn esineen."
 
 #. category: cards
 #. dlc: clericalerrors
 msgctxt "clericalerrors.door.c2782d8b-4e3c-42e0-bfac-83ace43205fc.name"
 msgid "MONSTERS ARE BUSY"
-msgstr ""
+msgstr "HIRVIÖT OVAT TYÖSSÄ"
 
 #. category: cards
 #. dlc: clericalerrors
@@ -9336,61 +9336,61 @@ msgstr "Tavallaista minkä tahansa kirouksen. Pelaa milloin tahansa. Käytettäv
 #. dlc: base
 msgctxt "log.curse.dying.curse"
 msgid "[name] is cursed to suffer the Bad Stuff of the [card]!"
-msgstr ""
+msgstr "[name] on kirottu kärsimään [card]:n huonoista vaikutuksista!"
 
 #. category: messages
 #. dlc: base
 msgctxt "log.curse.exploding.knees.no.item"
 msgid "[name]'s kneecaps explode, causing them to lose 1 level!"
-msgstr ""
+msgstr "[name]:n polvenkalvot räjähtävät, joten hän menettää 1 tason!"
 
 #. category: messages
 #. dlc: base
 msgctxt "log.curse.exploding.knees.with.item"
 msgid "[name]'s kneecaps explode, causing them to lose 2 levels and their [cardlist]!"
-msgstr ""
+msgstr "[name]:n polvenkalvot räjähtävät, joten hän menettää 2 tasoa ja [cardlist]:nsä!"
 
 #. category: messages
 #. dlc: clericalerrors
 msgctxt "log.curse.clerical.error"
 msgid "[name] is cursed to fight an Undead [card]!"
-msgstr ""
+msgstr "[name] on kirottu taistelemaan Ei Kuolevaisen [card]:n kanssa!"
 
 #. category: messages
 #. dlc: base
 msgctxt "log.curse.dwarven.ale"
 msgid "[name] can't hold their ale, and is cursed with -4 strength in their next combat unless they become a Dwarf!"
-msgstr ""
+msgstr "[name] ei pysty pitämään oluttaan hallussaan ja saa -4 vahvuutta seuraavassa taistelussa, ellei hänestä tule kääpiötä!"
 
 #. category: messages
 #. dlc: base
 msgctxt "log.curse.dwarven.ale.plus"
 msgid "[name] is made of stern stuff and gains +4 strength in their next combat unless they stop being a Dwarf!"
-msgstr ""
+msgstr "[name] on tehty kovasta aineesta ja saa +4 vahvuutta seuraavassa taistelussa, elleivät he lopeta kääpiöksi olemista!"
 
 #. category: messages
 #. dlc: base
 msgctxt "log.curse.hungry.backpack.placed"
 msgid "[name] is cursed with a Hungry Backpack!"
-msgstr ""
+msgstr "[name]:n kiroukseksi tulee Nälkäinen Reppu!"
 
 #. category: messages
 #. dlc: base
 msgctxt "log.curse.hungry.backpack.eat"
 msgid "[name]'s Hungry Backpack eats their [cardlist], causing them to be discarded!"
-msgstr ""
+msgstr "[name]:n Nälkäinen Reppu syö hänen [cardlist]-korttinsa, jolloin ne hävitetään pelistä!"
 
 #. category: messages
 #. dlc: base
 msgctxt "log.curse.hungry.backpack.six.roll"
 msgid "[name]'s Hungry Backpack swallows itself and disappears!"
-msgstr ""
+msgstr "[name]:n Nälkäinen Reppu nielaisee itsensä ja katoaa!"
 
 #. category: messages
 #. dlc: base
 msgctxt "log.curse.amnesia.placed"
 msgid "[name] is cursed with amnesia, and has no Class or Race until they defeat a monster!"
-msgstr ""
+msgstr "[name] on kiroukseksi saanut muistimenetyksen eikä ole luokkaa tai rotua ennen kuin hän voittaa hirviön!"
 
 #. category: messages
 #. dlc: base
@@ -9786,7 +9786,7 @@ msgstr "[name] paljastaa [cardlist]:n Bad Assin Paskoille."
 #. dlc: clericalerrors
 msgctxt "kin.ce.door.sugarrush.compelled"
 msgid "[name] compels you to help them in combat due to your Sugar Rush. They're offering the following reward:"
-msgstr ""
+msgstr "[name] pakottaa sinut auttamaan häntä taistelussa Sokerihumalan vuoksi. Hän tarjoaa seuraavan palkinnon:"
 
 #. category: ui
 #. dlc: clericalerrors
@@ -10050,37 +10050,37 @@ msgstr "Heitä pois kohde, joka on arvokkain kultakappaleiden mukaan."
 #. dlc: base
 msgctxt "log.badstuff.addundead"
 msgid "[card] is made Undead by Sandpoint Devil's Bad Stuff!"
-msgstr ""
+msgstr "[card]:sta tulee Ei Kuolevaista Sandpoint Devil's Bad Stuffin vaikutuksesta!"
 
 #. category: messages
 #. dlc: base
 msgctxt "log.badstuff.addundead.resolve"
 msgid "[card] is granted +10 in combat by Sandpoint Devil's Bad Stuff!"
-msgstr ""
+msgstr "[card] saa +10 taisteluvoimaa Sandpoint Devil's Bad Stuffin ansiosta!"
 
 #. category: messages
 #. dlc: base
 msgctxt "log.badstuff.copperchef"
 msgid "[name] reveals their hand and discards [cardlist]."
-msgstr ""
+msgstr "[name] paljastaa kätensä ja hävittää [cardlist]-korttinsa."
 
 #. category: messages
 #. dlc: base
 msgctxt "log.badstuff.div"
 msgid "Div's Bad Stuff applies [card] to <i>all</i> players!"
-msgstr ""
+msgstr "Divin Bad Stuff asettaa [card]:n <i>kaikkien</i> pelaajien käyttöön!"
 
 #. category: messages
 #. dlc: base
 msgctxt "log.badstuff.runegiant"
 msgid "[name] loses [cardlist] to Rune Giant's Bad Stuff."
-msgstr ""
+msgstr "[name] menettää [cardlist]:n Rune Giantin Bad Stuffille."
 
 #. category: messages
 #. dlc: base
 msgctxt "log.badstuff.tengu"
 msgid "[name] discards [card]."
-msgstr ""
+msgstr "[name] hävittää [card]:n."
 
 #. category: messages
 #. dlc: base
@@ -10092,13 +10092,13 @@ msgstr "[name] heittää pois Blazerin muiden suojavarusteidensa sijasta."
 #. dlc: base
 msgctxt "log.changing.allegiances"
 msgid "[name] becomes [card] with Changing Allegiances."
-msgstr ""
+msgstr "[name] muuttuu kortiksi [card] Changing Allegiancesin vaikutuksesta."
 
 #. category: messages
 #. dlc: base
 msgctxt "log.charmbracelet.charm"
 msgid "[name] discards [cardlist] to Charm [card]."
-msgstr ""
+msgstr "[name] hävittää [cardlist]:n saadakseen Charm-kortin [card]."
 
 #. category: messages
 #. dlc: base
@@ -10122,7 +10122,7 @@ msgstr "[name] saa 3 tasoa yhdistelmästä Clear the Dungeon ja Slay the Dragon!
 #. dlc: base
 msgctxt "log.curse.effect.changefaction"
 msgid "[name] is cursed to become a [card]."
-msgstr ""
+msgstr "[name] kirotaan muuttumaan kortiksi [card]."
 
 #. category: messages
 #. dlc: base
@@ -10134,19 +10134,19 @@ msgstr "[name] käyttää Curse! Goblin Rashia antaakseen hirviöille +3 taistel
 #. dlc: base
 msgctxt "log.curse.effect.loseclasses"
 msgid "[name] is cursed to discard their Class(es): [card list]."
-msgstr ""
+msgstr "[name] kirotaan hävittämään luokkansa: [card list]."
 
 #. category: messages
 #. dlc: base
 msgctxt "log.curse.effect.losefaction"
 msgid "[name] is cursed to discard their [card] Faction."
-msgstr ""
+msgstr "[name] kirotaan hävittämään [card]-fraktionsa."
 
 #. category: messages
 #. dlc: base
 msgctxt "log.curse.effect.losefactions"
 msgid "[name] is cursed to discard their Faction(s): [cardlist]."
-msgstr ""
+msgstr "[name] kirotaan hävittämään fraktionsa: [cardlist]."
 
 #. category: messages
 #. dlc: pathfinder
@@ -10164,7 +10164,7 @@ msgstr "[name] kirotaan epäonnistumaan seuraavassa Run Away-heitossaan."
 #. dlc: base
 msgctxt "log.remove.helper.from.combat"
 msgid "[name] uses [card] to force [name2] to leave the combat!"
-msgstr ""
+msgstr "[name] käyttää korttia [card] pakottaakseen [name2]:n poistumaan taistelusta!"
 
 #. category: messages
 #. dlc: base
@@ -10188,7 +10188,7 @@ msgstr "[name] saa ylimääräisen vuoron Dungeon of Catch-Upista."
 #. dlc: base
 msgctxt "log.standfast"
 msgid "[name] Stands Fast, gaining +[X] in combat but -[X2] to Run Away."
-msgstr ""
+msgstr "[name] pysyy tiukasti paikallaen, saaden +[X] taistelussa mutta -[X2], kun yrittää paeta."
 
 #. category: messages
 #. dlc: base
@@ -10422,7 +10422,7 @@ msgstr "Olet kuollut."
 #. dlc: pathfinder
 msgctxt "pathfinder.door.0e92cebd-768b-4da8-bb56-f1962c5b6e0b.name"
 msgid "SINSPAWN"
-msgstr ""
+msgstr "SINSPAWN"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10440,7 +10440,7 @@ msgstr "Menetät kalleimman kultakappaleen arvoisen esineen. (Tasatilanteissa va
 #. dlc: pathfinder
 msgctxt "pathfinder.door.10f180f5-ecd5-4889-9600-e63b11b8864d.name"
 msgid "TENGU"
-msgstr ""
+msgstr "TENGU"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10458,7 +10458,7 @@ msgstr "Menetät tason, ellet ole suojavarusteissa."
 #. dlc: pathfinder
 msgctxt "pathfinder.door.12c4d3ad-5fa4-4ee1-9a5c-6ede99b9ec5a.name"
 msgid "GOBLIN SNAKE"
-msgstr ""
+msgstr "GOBLIN SNAKE"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10476,7 +10476,7 @@ msgstr "Olet kuollut."
 #. dlc: pathfinder
 msgctxt "pathfinder.door.16c44dcc-f151-40ee-842c-8a6293fe109b.name"
 msgid "GEB"
-msgstr ""
+msgstr "GEB"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10518,7 +10518,7 @@ msgstr "Hylkää kaikki kädesi aarre-kortit."
 #. dlc: pathfinder
 msgctxt "pathfinder.door.257e4e22-182e-482a-a617-1bc2e0666516.name"
 msgid "LINNORM"
-msgstr ""
+msgstr "LINNORM"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10536,7 +10536,7 @@ msgstr "Eeeuw, sammakon kieli. Menetät yhden tason."
 #. dlc: pathfinder
 msgctxt "pathfinder.door.35502536-8c3c-42c9-a38c-de604065a938.name"
 msgid "MOBOGO"
-msgstr ""
+msgstr "MOBOGO"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10602,7 +10602,7 @@ msgstr "Nornit antavat -3, jos tasojesi on 3:n monikerta, ja muuten +3. (Avustaj
 #. dlc: pathfinder
 msgctxt "pathfinder.door.38dc06b6-f142-4a37-9c08-1808bf6f812e.name"
 msgid "GOBBLIN'"
-msgstr ""
+msgstr "GOBLIN'"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10788,7 +10788,7 @@ msgstr "Hävitä pääasuusi."
 #. dlc: pathfinder
 msgctxt "pathfinder.door.5a365253-10b2-4116-9517-37286127edcc.name"
 msgid "BOGGARD"
-msgstr ""
+msgstr "BOGGARD"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10806,7 +10806,7 @@ msgstr "Hävitä yksi esine."
 #. dlc: pathfinder
 msgctxt "pathfinder.door.5c888f09-5616-4fd2-9fcc-1240c6c16e53.name"
 msgid "GOBLIN"
-msgstr ""
+msgstr "GOBLIN"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10818,7 +10818,7 @@ msgstr "Ei minkäänlaisia erityisvoimia tai -kykyjä – paitsi se, että olet 
 #. dlc: pathfinder
 msgctxt "pathfinder.door.5fbf7eff-5ac1-40cc-95bd-c163106deadf.name"
 msgid "CHELISH"
-msgstr ""
+msgstr "CHELISH"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10854,7 +10854,7 @@ msgstr "Kunnes tapat onnistuneesti hirviön tai kuolet, kaikki hirviöt ovat +5 
 #. dlc: pathfinder
 msgctxt "pathfinder.door.6593073c-6888-4378-bdbd-204ff1b64719.name"
 msgid "LAMASHTU"
-msgstr ""
+msgstr "LAMASHTU"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10920,7 +10920,7 @@ msgstr "Menetät yhden suuren esineen. Jos sinulla ei ole suurta esinettä, mene
 #. dlc: pathfinder
 msgctxt "pathfinder.door.79d8314b-3272-409f-ae28-89ce88073c10.name"
 msgid "CHARAU-KA"
-msgstr ""
+msgstr "CHARAU-KA"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10968,7 +10968,7 @@ msgstr "Tiikeri syö sinut. Olet kuollut."
 #. dlc: pathfinder
 msgctxt "pathfinder.door.83b4b3f4-4aab-4b52-aebc-875d24c78882.name"
 msgid "HOBBES GOBLIN"
-msgstr ""
+msgstr "HOBBES GOBLIN"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10986,7 +10986,7 @@ msgstr "seuraava hirviö, jonka kohtaat, katsotaan Kuolleeksi Eläväksi. Jos se
 #. dlc: pathfinder
 msgctxt "pathfinder.door.84a27ef8-d08a-4986-846d-7f7dc98c54ad.name"
 msgid "SANDPOINT DEVIL"
-msgstr ""
+msgstr "SANDPOINT DEVIL"
 
 #. category: cards
 #. dlc: pathfinder
@@ -10998,7 +10998,7 @@ msgstr "+4 nekromantteja ja Matkalaisia vastaan. Kyllä, tämä tarkoittaa +8 mo
 #. dlc: pathfinder
 msgctxt "pathfinder.door.88ea276c-951a-4ba9-80fd-720a79c370eb.name"
 msgid "GREENSCALE"
-msgstr ""
+msgstr "GREENSCALE"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11016,61 +11016,61 @@ msgstr "Hän ryöstää ruokakaappisi! Näytä kätesi ja hylkää kaikki ”vai
 #. dlc: pathfinder
 msgctxt "pathfinder.door.8aa02fe3-06b4-4c64-a8a9-3388f4e3e02f.name"
 msgid "COPPER CHEF"
-msgstr ""
+msgstr "COPPER CHEF"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.8aa02fe3-06b4-4c64-a8a9-3388f4e3e02f.text"
 msgid "+4 against Alchemists, but -3 against Necromancers."
-msgstr ""
+msgstr "+4 Alkemisteja vastaan, mutta -3 Nekromanteja vastaan."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.8c436d2f-7f54-4874-b95b-af4de4b8066b.name"
 msgid "BOOT SOUP"
-msgstr ""
+msgstr "BOOT SOUP"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.8c436d2f-7f54-4874-b95b-af4de4b8066b.text"
 msgid "LOSE YOUR FOOTGEAR"
-msgstr ""
+msgstr "MENETÄ JALKAVARUSTEESI"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.91598d6f-c8dc-4a57-855e-be441af3e765.name"
 msgid "UNDEAD"
-msgstr ""
+msgstr "EI KUOLEVA"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.91598d6f-c8dc-4a57-855e-be441af3e765.text"
 msgid " +5 to Monster<br>Play during any combat, on any monster except one that is already Undead. The monster now counts as Undead for all purposes.  If the monster is defeated, draw two extra Treasures."
-msgstr ""
+msgstr "+5 hirviölle<br>Pelaa minkä tahansa taistelun aikana mille tahansa hirviölle paitsi sellaiselle, joka on jo Kuolematon. Hirviö lasketaan nyt Kuolematon kaikissa tilanteissa. Jos hirviö kukistuu, vedä kaksi ylimääräistä Aarretta."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.99bfa3fc-70bd-4cab-ab92-0727b658bdd2.name"
 msgid "PLAGUE-STRICKEN"
-msgstr ""
+msgstr "TAUDIN RUNNEMA"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.99bfa3fc-70bd-4cab-ab92-0727b658bdd2.text"
 msgid "-5 to Monster. Play during any combat. If the monster is defeated, draw one <i>fewer</i> Treasure (minimum of 1)."
-msgstr ""
+msgstr "5 hirviölle. Pelaa minkä tahansa taistelun aikana. Jos hirviö kukistuu, vedä yksi <i>vähemmän</i> Aarretta (vähintään 1)."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.9c462337-3d54-4786-8bca-d3c997c280ad.badstuff"
 msgid "They attack from above. Lose your Headgear; if you have no Headgear, lose a level."
-msgstr ""
+msgstr "Ne hyökkäävät ylhäältä. Menetä Pääasu; jos sinulla ei ole Pääasua, menetä taso."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.9c462337-3d54-4786-8bca-d3c997c280ad.name"
 msgid "STRIX"
-msgstr ""
+msgstr "STRIX"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11226,7 +11226,7 @@ msgstr "Hän haluaa pelata noutopeliä, haluatpa sen vai et. Menetä esine, joka
 #. dlc: pathfinder
 msgctxt "pathfinder.door.c2428384-d07c-405a-9a4c-ec1854fbb485.name"
 msgid "PUGWAMPI"
-msgstr ""
+msgstr "PUGWAMPI"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11316,121 +11316,121 @@ msgstr "MENETÄ SUOJAUS<br>Tämä kortti voidaan pelata missä tahansa taistelus
 #. dlc: pathfinder
 msgctxt "pathfinder.door.d12500a9-9ab1-4e80-8bb4-3379daf8b69e.name"
 msgid "CHEAT!"
-msgstr ""
+msgstr "HUIJAUSTA!"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.d12500a9-9ab1-4e80-8bb4-3379daf8b69e.text"
 msgid "Play this card with an Item card you have in play, or when you play an Item card from your hand. This Item is legal for you to use even if it otherwise would not be. Discard this card when you lose (sell, etc.) the attached Item."
-msgstr ""
+msgstr "Pelaa tätä korttia jonkin pelissäsi olevan Esinekortin kanssa tai kun pelaat Esinekorttia kädestäsi. Tätä esinettä saat käyttää laillisesti, vaikka muuten se ei olisi sitä. Hylkää tämä kortti, kun menetät (myyt jne.) siihen kiinnitetyn Esineen."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.d30a49fe-d682-4a17-ab0a-5f6b21ad3d19.badstuff"
 msgid "CHOMP. Lose three levels unless you have Armor, in which case lose only one."
-msgstr ""
+msgstr "NYTS. Menetä kolme tasoa, ellet ole suojattu; jos olet, menetä vain yksi."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.d30a49fe-d682-4a17-ab0a-5f6b21ad3d19.name"
 msgid "AKATA"
-msgstr ""
+msgstr "AKATA"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.d30a49fe-d682-4a17-ab0a-5f6b21ad3d19.text"
 msgid "-3 against Summoners, but +3 against Hellknights."
-msgstr ""
+msgstr "3 kutsujia vastaan, mutta +3 helvettilaivastojen vastaa."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.d6aee277-dfaf-4654-8b73-4f6ffa52f0c5.badstuff"
 msgid "Apply the top Curse in the discards to <i>everyone</i>. Anyone who has a <b>Wishing Ring</b> may cancel the Curse for himself only."
-msgstr ""
+msgstr "Sovella hävityskasassa olevaa ylimpää Kirottua korttia <i>kaikille</i>. Jokainen, kenellä on <b>Toivekehä</b>, voi peruuttaa Kirotun vain itselleen."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.d6aee277-dfaf-4654-8b73-4f6ffa52f0c5.name"
 msgid "DIV"
-msgstr ""
+msgstr "JAKO"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.d6aee277-dfaf-4654-8b73-4f6ffa52f0c5.text"
 msgid "-3 against Eagle Knights and Alchemists."
-msgstr ""
+msgstr "3 kotkalaisritareita ja alkemistejä vastaan."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.d6de2bfa-dc0d-4c4a-877a-4257bde5c1d6.name"
 msgid "RAPTURE POX"
-msgstr ""
+msgstr "RÄJÄHDYSRUTTO"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.d6de2bfa-dc0d-4c4a-877a-4257bde5c1d6.text"
 msgid "You will automatically fail your next attempt to Run Away, even if you would otherwise succeed automatically."
-msgstr ""
+msgstr "Seuraavassa Yrityksessä Päästä Pakoon epäonnistut automaattisesti, vaikka muuten onnistuisitkin automaattisesti."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.d9de2263-d9cb-4320-a5e7-088191466050.name"
 msgid "SUMMONER"
-msgstr ""
+msgstr "KUTSUJA"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.d9de2263-d9cb-4320-a5e7-088191466050.text"
 msgid "<b>Eidolon:</b> During any combat, you may play monsters from your hand as one-shot combat bonuses equal to twice the number of Treasures printed on the card.<br><b>Summoning:</b> Once per turn, before Kicking Open The Door, you may discard one card from your hand to take the top monster from the Door discards into your hand."
-msgstr ""
+msgstr "<b>Eidoloni:</b> Missä tahansa taistelussa voit pelata hirviöitä kädestäsi kertakäyttöisinä taistelukorotuksina, joiden arvo on kaksi kertaa kortissa olevien Aarteiden määrä.<br><b>Kutsuminen:</b> Kerran vuorossa, ennen kuin Avaat Oven Potkumalla, voit hylätä yhden kortin kädestäsi ja ottaa Oven hävityskasan ylimmän hirviön käteesi."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.e61a59a0-b44e-4bc7-97a1-b54aa00971a7.name"
 msgid "ALCHEMIST"
-msgstr ""
+msgstr "ALKEMISTI"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.e61a59a0-b44e-4bc7-97a1-b54aa00971a7.text"
 msgid "<b>Potion Master:</b> \"Usable once only\" Items you play in any combat have double the combat bonus.<br><b>Lead Into Gold:</b> When you sell Items for a level, you receive a minimum of 300 Gold Pieces for each, before any other modifiers are applied."
-msgstr ""
+msgstr "<b>Uutteiden mestari:</b> \"Kerran käytettävissä\" -esineillä, joita pelaat taistelussa, on kaksinkertainen taistelukorotus.<br><b>Kultaa lyijystä:</b> Kun myyt esineitä tasoa vastaan, saat vähintään 300 kultakolikkoa jokaisesta ennen muiden muuntimien soveltamista."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.e967bb33-1389-40ed-90ff-95163ea6384d.name"
 msgid "ANTHRAKITIS"
-msgstr ""
+msgstr "ANTHRAKITIS"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.e967bb33-1389-40ed-90ff-95163ea6384d.text"
 msgid "LOSE A LEVEL"
-msgstr ""
+msgstr "HÄVIÄ TASO"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.edf234ec-b65c-4e89-8c73-0c1d6174b9c7.name"
 msgid "SCARLET LEPROSY"
-msgstr ""
+msgstr "TULIPUNAINEN RIKKOUTUMINEN"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.edf234ec-b65c-4e89-8c73-0c1d6174b9c7.text"
 msgid "LOSE SOME CARDS<br>Let the lowest-Level player(s) (other than you) take a card from your hand. Then let the highest-Level player(s) (other than you) do the same."
-msgstr ""
+msgstr "HÄVIÄ JOITAKIN KORTTEJA<br>Antaa alimman tason pelaajille (muille kuin sinulle) ottaa kortti kädestäsi. Sitten antaa korkeimman tason pelaajille (muille kuin sinulle) tehdä samaa."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.eee83b0c-bfb5-426c-8b6e-340f0d1390ea.badstuff"
 msgid "Mite bite! Lose your Footgear."
-msgstr ""
+msgstr "Syöpä! Häviä jalkavarusteitasi."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.eee83b0c-bfb5-426c-8b6e-340f0d1390ea.name"
 msgid "MITE"
-msgstr ""
+msgstr "SYÖPÄ"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11496,61 +11496,61 @@ msgstr "..GOBLINIEDELLÄ"
 #. dlc: pathfinder
 msgctxt "pathfinder.door.fc476f2f-2973-4dae-8fd2-d36d7b2f122e.text"
 msgid "+10 to Monster. Play during any combat. The monster now counts as a Goblin for all purposes. If the monster is defeated, draw two extra Treasures.<br>(Yes, you may play this on a Goblin!)"
-msgstr ""
+msgstr "+10 hirviölle. Pelaa minkä tahansa taistelun aikana. Hirviö lasketaan nyt gobliniksi kaikissa tarkoituksissa. Jos hirviö kukistuu, vedä kaksi ylimääräistä aarretta.<br>(Kyllä, voit pelata tämän goblinille!)"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.fe9047a9-1548-4c66-a694-9e2a6a938440.name"
 msgid "LOSE YOUR FACTION!"
-msgstr ""
+msgstr "HÄVIÄ FAKTIOSI!"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.fe9047a9-1548-4c66-a694-9e2a6a938440.text"
 msgid "Discard any Faction(s) you have in play."
-msgstr ""
+msgstr "Heitä pois kaikki käytössäsi olevat faktiot."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.feb7804f-1964-417e-8fed-b4c9169181fc.badstuff"
 msgid "You are dead."
-msgstr ""
+msgstr "Olet kuollut."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.feb7804f-1964-417e-8fed-b4c9169181fc.name"
 msgid "DEATHWEB"
-msgstr ""
+msgstr "DEATHWEB"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.door.feb7804f-1964-417e-8fed-b4c9169181fc.text"
 msgid "Oh, what tangled webs they weave. -4 against Pathfinders. -1 to Run Away."
-msgstr ""
+msgstr "Voi, miten mutkikkaita verkkoja he kutovatkaan. -4 Pathfindereita vastaan. -1 Pakoille."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.0883a660-77ca-45a0-ad14-eeb40f4ea60f.name"
 msgid "FIDDLEBACK VENOM"
-msgstr ""
+msgstr "FIDDLEBACK VENOM"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.0883a660-77ca-45a0-ad14-eeb40f4ea60f.text"
 msgid "Use during any combat. +5 to either side. Usable once only."
-msgstr ""
+msgstr "Käytä missä tahansa taistelussa. +5 kummallekin puolelle. Käytettävissä vain kerran."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.0ed02c61-d50e-4a4b-b629-4e380e779828.name"
 msgid "BLAZE A TRAIL"
-msgstr ""
+msgstr "BLAZE A TRAIL"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.0ed02c61-d50e-4a4b-b629-4e380e779828.text"
 msgid "Go Up a Level"
-msgstr ""
+msgstr "Nouse tasoa ylös"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11682,49 +11682,49 @@ msgstr "HIETTYT AARRE!"
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.2d5d02e1-9ff7-46d2-8835-9c85dc10da8d.text"
 msgid "If you receive this card face-up, play it immediately. Otherwise, you may play it at any time on your turn except during combat.<br>Draw three face-down Treasures. Discard this card <i>after</i> you have drawn."
-msgstr ""
+msgstr "Jos saat tämän kortin kuvapuoli ylöspäin, pelaa se välittömästi. Muuten voit pelata sen milloin tahansa vuorollasi paitsi taistelun aikana.<br>Arvo kolme kuvapuoli alaspäin olevaa Aarretta. Hylkää tämä kortti <i>sen jälkeen</i>, kun olet arvannut ne."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.3173c029-c93c-4970-8d23-90871da3c537.name"
 msgid "PESH"
-msgstr ""
+msgstr "PESH"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.3173c029-c93c-4970-8d23-90871da3c537.text"
 msgid "Use during any combat. +4 to either side. Usable once only."
-msgstr ""
+msgstr "Käytä missä tahansa taistelussa. +4 kummallekin puolelle. Käytettävissä vain kerran."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.33a0b200-946b-46f9-b4f1-9fa8d458d200.name"
 msgid "MANTIS BLADE"
-msgstr ""
+msgstr "MANTIS BLADE"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.33a0b200-946b-46f9-b4f1-9fa8d458d200.text"
 msgid "You may discard a card to backstab another player (-2 in combat). You may do this only once per victim per combat, but if two players are fighting a monster together, you may backstab each of them."
-msgstr ""
+msgstr "Saat hylätä kortin puukottaaksesi toista pelaajaa (-2 taistelussa). Voit tehdä tämän vain kerran uhria kohden taistelua kohti, mutta jos kaksi pelaajaa taistelee hirviötä vastaan yhdessä, voit puukottaa heitä molempia."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.35a3b34b-dd1c-4c90-b3d2-8bcee4554374.name"
 msgid "FROSTSPORE POTION"
-msgstr ""
+msgstr "PAKKA-SPOORI-JUOMA"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.35a3b34b-dd1c-4c90-b3d2-8bcee4554374.text"
 msgid "Use during any combat. +4 to either side. Fire/flame Items do not count in this fight! Usable once only."
-msgstr ""
+msgstr "Käytä missä tahansa taistelussa. +4 kummallekin puolelle. Tuli-/liekki-esineet eivät lasketa tähän taisteluun! Käytettävissä vain kerran."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.35d629e0-85ef-4cbb-ac54-530bbdef9644.name"
 msgid "CROWN OF FANGS"
-msgstr ""
+msgstr "HAMPAIDEN KRUUNU"
 
 #. category: cards
 #. dlc: pathfinder
@@ -12084,7 +12084,7 @@ msgstr "RUOKA"
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.a48700eb-f411-4ba5-8d99-7803810d741f.name"
 msgid "WISHING RING"
-msgstr ""
+msgstr "TOIVE-SORMUS"
 
 #. category: cards
 #. dlc: pathfinder
@@ -12096,67 +12096,67 @@ msgstr "Takaa pois minkä tahansa kirouksen. Pelattavissa milloin tahansa. Käyt
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.ad64416f-ecfe-4b43-9495-9a2ce22ee84f.name"
 msgid "BOUND BLADE"
-msgstr ""
+msgstr "SIDOTTU TERÄ"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.ae430b21-02ab-43b6-867d-71ac1d0b06e1.name"
 msgid "PUMPS"
-msgstr ""
+msgstr "PUMPUT"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.b8aa8911-825e-4609-bc55-6d615f2a9cb4.name"
 msgid "ANTI-CURSE PURSE"
-msgstr ""
+msgstr "VASTA-KIRKOUSPUNISETTI"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.b8aa8911-825e-4609-bc55-6d615f2a9cb4.text"
 msgid "Your “usable once only” Items are immune to Curses."
-msgstr ""
+msgstr "Sinun ”vain kerran käytettävät” esineesi ovat immuuneja kirouksille."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.b90791bc-cdf2-4941-8ba1-4edf44620b9c.name"
 msgid "HELLSCOURGE"
-msgstr ""
+msgstr "HELLANPISTO"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.b90791bc-cdf2-4941-8ba1-4edf44620b9c.text"
 msgid "This is a fire/flame attack."
-msgstr ""
+msgstr "Tämä on tuli-/liekkihyökkäys."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.b9ba1048-f502-407b-8d85-dd38bbd1950b.name"
 msgid "TORC OF TCHOTCHKES"
-msgstr ""
+msgstr "TCHOTCHKESIN KAAKKI"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.c3e5cd4d-6380-416c-aeb0-6af6d854a7ff.name"
 msgid "LIQUID BLADE"
-msgstr ""
+msgstr "NESTEMÄINEN TERÄ"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.c3e5cd4d-6380-416c-aeb0-6af6d854a7ff.text"
 msgid "Use during any combat, but only if you have at least one free Hand. +4 to the munchkin side. Usable once only."
-msgstr ""
+msgstr "Käytä minkä tahansa taistelun aikana, mutta vain jos sinulla on vähintään yksi vapaa käsi. +4 munchkin-puolelle. Käytettävissä vain kerran."
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.d2c29e2f-8643-45ec-b150-2a2916e046d4.name"
 msgid "OVINRBAANE"
-msgstr ""
+msgstr "OVINRBAANE"
 
 #. category: cards
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.d922a402-3ee1-424a-8355-ece82a79b267.name"
 msgid "LILY POLLEN"
-msgstr ""
+msgstr "LIILIANTUHKKA"
 
 #. category: cards
 #. dlc: pathfinder
@@ -12360,7 +12360,7 @@ msgstr "Voit valita luvun muokattavaksi yhdellä nopalla."
 #. dlc: pixelsandpaperpromos
 msgctxt "pixelsandpaperpromos.treasure.f81e0f54-194a-4c7c-8c2e-e7f25aae4d00.name"
 msgid "REDI-FLOW"
-msgstr ""
+msgstr "REDI-FLOW"
 
 #. category: cards
 #. dlc: pixelsandpaperpromos
@@ -12372,7 +12372,7 @@ msgstr "Jos taistelussa oleva hirviö on immuuni tuli-/liekkihyökkäyksille tai
 #. dlc: pixelsandpaperpromos
 msgctxt "pixelsandpaperpromos.treasure.6506cd56-74b7-44f9-9e72-74b792df6258.name"
 msgid "STEAM CODE"
-msgstr ""
+msgstr "HÖYRYKODA"
 
 #. category: cards
 #. dlc: pixelsandpaperpromos
@@ -12468,7 +12468,7 @@ msgstr "[name] hylkää kortit [cardlist] saatuaan Mecha Dire Wolfin pureman!"
 #. dlc: pixelsandpaperpromos
 msgctxt "kin.tooltip.expansion.pixelsandpaper"
 msgid "Pixels and Paper Promo Set"
-msgstr ""
+msgstr "Pixels and Paper -promoasetus"
 
 #. category: ui
 #. dlc: pixelsandpaperpromos
@@ -12516,7 +12516,7 @@ msgstr "Hahmon tilastot"
 #. dlc: base
 msgctxt "rules.characterstats.2"
 msgid "Each character is basically a collection of weapons, armor, and magic items, with three stats: Level, Race, and Class.<br><br>Level: This is a measure of how generally buff and studly you are. When the rules or cards refer to your Level, capitalized, they mean this number. You gain a level when you kill a monster, or when a card says that you do. You can also sell Items to buy levels (see Items).Your Level can never go below 1. However, your combat strength can be negative, if you get hit by a Curse or suffer some other kind of penalty.<br><br>Class: In the base set, characters may be Warriors, Wizards, Thieves, or Clerics. If you have no Class card in front of you, you have no class. Yeah, I know, we did that one already. Each Class has special abilities, shown on the cards. You gain the abilities of a Class the moment you play its card in front of you, and lose them as soon as you discard that card. Some Class abilities are powered by discards. You may discard any card, in play or in your hand, to power a special ability, unless the ability specifies otherwise. See the Class cards for when abilities can be used. You can discard a Class card at any time during your turn, or whenever you have a jump-in window, even during combat: “I don’t wanna be a wizard anymore.” When you discard a Class card, you become classless until you play another Class card. You may not belong to more than one Class at once unless you play the Super Munchkin card.<br><br>Race: In the base set, characters may be Humans, Elves, Dwarves, or Halflings. If you have no Race card in front of you, you are human. Humans have no special abilities. The rules for Classes, above, also apply to Races. You may not belong to more than one Race at once unless you play the Half-Breed card."
-msgstr ""
+msgstr "Jokainen hahmo on pohjimmiltaan kokoelma aseita, haarniskoja ja taikaesineitä, joilla on kolme tilastoa: taso, rotu ja luokka.<br><br>Taso: Tämä mittaa sitä, kuinka yleisesti ottaen vahva ja komea olet. Kun säännöt tai kortit viittaavat tasosi nimekkeellä, ne tarkoittavat tätä lukua. Saat yhden tason tappoessasi hirviön tai kun jokin kortti sanoo sinun saavan sen. Voit myös myydä esineitä ostaaaksesi tasoja (katso Esineet). Tasosi ei voi koskaan laskea alle 1:n. Taisteluvoimasi voi kuitenkin olla negatiivinen, jos saat kirouksen tai joudut muuhun rangaistukseen.<br><br>Luokka: Perusasetuksessa hahmot voivat olla sotureita, taikureita, varkaita tai papeita. Jos eteenne ei ole luokkakorttia, teillä ei ole luokkaa. Joo, tiedän, tämänkin olemme jo käsitelleet. Jokaisella luokalla on erityiskyvyt, jotka näkyvät korteissa. Saat luokan kyvyt heti kun pelaat sen kortin eteenne, ja menetät ne heti kun heität kortin pois. Jotkut luokkakyvyt aktivoituvat poistettujen korttien avulla. Voit poistaa minkä tahansa kortin, olipa se pelissä tai kädessäsi, aktivoidaksesi erityiskyvyn, elleivät kyvyn ohjeet sano muuta. Katso luokkakortteja siitä, milloin kykyjä voidaan käyttää. Voit poistaa luokkakortin milloin tahansa vuoronne aikana tai aina kun saat mahdollisuuden väliinpuuttumiseen, jopa taistelun aikana: ”En halua enää olla taikuri.” Kun heität luokkakortin pois, olet ilman luokkaa siihen asti, kunnes pelaat uuden luokkakortin. Et voi kuulua useampaan kuin yhteen luokkaan kerralla, elleivät pelaa Super Munchkin -korttia.<br><br>Rotu: Perusasetuksessa hahmot voivat olla ihmisiä, haltioita, kääpiöitä tai puolikkaita. Jos eteenne ei ole rotukorttia, olet ihminen. Ihmisillä ei ole erityiskykyjä. Edellä mainitut luokkien säännöt koskevat myös rojua. Et voi kuulua useampaan kuin yhteen rojuun kerralla, elleivät pelaa Half-Breed -korttia."
 
 #. category: rules
 #. dlc: base
@@ -12534,103 +12534,103 @@ msgstr "Näitä kortteja voi pelata aina, kun luokan tai rodun pelaaminen on sal
 #. dlc: base
 msgctxt "rules.death.1"
 msgid "Death"
-msgstr ""
+msgstr "Kuolema"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.death.2"
 msgid "If you die, you lose all your stuff. You keep your Classes, Races, and Level (and any Curses that were affecting you when you died) – your new character will look just like your old one. If you have Half-Breed or Super Munchkin, keep those as well. Once you have died, you don’t have to Run Away from any remaining monsters.<br><br>Looting The Body: The rest of your cards are presented to other players for looting. Starting with the player with the highest Level, everyone else chooses one card. Once everyone gets one card, discard the rest. If your corpse runs out of cards, tough. Looted cards go into players’ hands. Dead characters cannot receive cards for any reason, not even Charity, and cannot level up or win the game.<br><br>When the next player begins their turn, your newly revived character appears and can help others in combat with your Level and Class or Race abilities . . . but you have no cards, unless you receive Charity or gifts from other players. On your next turn, you draw four face-down cards from each deck and play any legal cards you want to, just as when you started the game. Then your turn continues as normal."
-msgstr ""
+msgstr "Jos kuulet, menetät kaikki tavarasi. Säilyt kuitenkin luokkasi, rodusi ja tasosi (sekä kaikki kiroukset, jotka vaikuttivat sinuun kuollessasi) – uusi hahmosi näyttää aivan samalta kuin vanha. Jos sinulla on Half-Breed tai Super Munchkin, säilyt nekin. Kun olet kerran kuollut, sinun ei tarvitse Pakoilla enää yhdestäkään jäljellä olevasta hirviöstä.<br><br>Ruumiin ryöstäminen: Loput korttisi esitetään muiden pelaajien ryöstettäväksi. Aloita korkeimman tason pelaajasta, ja jokainen muu valitsee yhden kortin. Kun kaikki ovat saaneet yhden kortin, hylkää loput. Jos ruumiistasi loppuvat kortit, niin siitä vain. Ryystetyt kortit menevät pelaajien käsiin. Kuolleet hahmot eivät voi saada kortteja mistään syystä, ei edes Armollisuudella, eivätkä ne voi nousta tasolta tai voittaa peliä.<br><br>Kun seuraava pelaaja aloittaa vuoronsa, uudelleen herätetty hahmosi ilmestyy ja voi auttaa muita taistelussa tasonsi sekä luokkasi tai rodusi kykyjen avulla . . . mutta sinulla ei ole kortteja, ellet saa Armollisuutta tai lahjoja muilta pelaajilta. Seuraavalla vuorollasi nostat neljä nurin asetettua korttia jokaisesta pakasta ja voit pelata kaikki lailliset kortit haluessasi, aivan kuten peliä aloittaessasi. Sen jälkeen vuorosi jatkuu normaalisti."
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.monsters.1"
 msgid "Monsters"
-msgstr ""
+msgstr "Hirviöt"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.monsters.2"
 msgid "If drawn face-up, during the Kick Open The Door phase, monsters immediately attack the person who drew them.<br><br>If you get a monster card any other way, it goes into your hand and may be played during your own turn to Look For Trouble, or played to join another player’s fight with the Wandering Monster card. (See Fighting Multiple Monsters)<br><br>Each monster card is a single monster, even if the name on the card is plural."
-msgstr ""
+msgstr "Jos vedät kortin kuvapuoli ylöspäin Potkaise Ovi Auki -vaiheessa, hirviö hyökkää välittömästi sitä vetäneen ihmisen kimppuun.<br><br>Jos saat hirviökortin millään muulla tavalla, se menee käteesi, ja voit pelata sen omalla vuorollasi Etsimässä Vaikeuksia tai liittää sen toisen pelaajan taisteluun Vaeltava Hirviö -kortin kanssa. (Katso Taistelu useiden hirviöiden kanssa)<br><br>Jokainen hirviökortti edustaa yhtä hirviötä, vaikka kortissa oleva nimi olisi monikossa."
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.monsters.3"
 msgid "Monster Enhancers"
-msgstr ""
+msgstr "Hirviövahvistimet"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.monsters.4"
 msgid "Certain cards, called monster enhancers, raise or lower the combat strength of individual monsters. They also affect the number of Treasures the monsters are worth. Monster enhancers may be played by any player during any combat.<br><br><br>All enhancers on a single monster add together. If there are multiple monsters in a combat, the person who plays each enhancer must choose which monster it applies to.<br><br><br>Exception: Anything that enhances a monster also enhances its Mate . . . if Ancient, Enraged, and Mate are played on a single monster, in any order, you are facing an Ancient Enraged monster and its Ancient Enraged Mate. Good luck . . ."
-msgstr ""
+msgstr "Tiettyjä kortteja, joita kutsutaan hirviövahvistajiksi, nostaa tai laskee yksittäisten hirviöiden taisteluvoimaa. Ne vaikuttavat myös siihen, kuinka monta aarretta hirviöt ovat arvoltaan. Hirviövahvistajia voi pelata kuka tahansa pelaaja millä tahansa taistelulla.<br><br><br>Kaikki yhden hirviön vahvistajat lasketaan yhteen. Jos taistelussa on useita hirviöitä, jokaisen vahvistajan pelanneen pelaajan on valittava, mille hirviölle se kohdistuu.<br><br><br>Poikkeus: Kaikki, mikä vahvistaa hirviötä, vahvistaa myös sen paria . . . Jos Ancient-, Enraged- ja Mate-kortit pelataan samalle hirviölle missä tahansa järjestyksessä, vastassasi on Ancient Enraged -hirviö ja sen Ancient Enraged -pari. Onnea matkaksi . . ."
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.monsters.5"
 msgid "Fighting Multiple Monsters"
-msgstr ""
+msgstr "Taistelu useiden hirviöiden kanssa"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.monsters.6"
 msgid "Some cards (such as Wandering Monster) allow your rivals to send other monsters to join the fight. You must defeat their combined combat strengths. Any special abilities, such as forcing you to fight with your Level only, apply to the entire fight. If you have the right cards, you can eliminate one monster from the combat and fight the other(s) normally, but you cannot choose to fight one and Run Away from the other(s). If you eliminate one monster, but then run from the other(s), you don’t get any levels or Treasure!"
-msgstr ""
+msgstr "Jotkut kortit (kuten Wandering Monster) antavat kilpailijoillesi mahdollisuuden lähettää muita hirviöitä mukaan taisteluun. Sinun on voitettava niiden yhdistetty taisteluvoima. Kaikki erityiskyvyt, kuten pakko taistella pelkästään oman tasonsi voimin, koskevat koko taistelua. Jos sinulla on oikeat kortit, voit poistaa yhden hirviön taistelusta ja taistella muuta tai muita normaalisti, mutta et voi valita taistelevasi yhtä vastaan ja juoksevan pakoon muista. Jos poistat yhden hirviön mutta juokset sitten pakoon muista, et saa mitään tasoja tai aarteita!"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.monsters.7"
 msgid "Undead Monsters"
-msgstr ""
+msgstr "Elämättömät hirviöt"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.monsters.8"
 msgid "Some monsters are tagged Undead. You may play any Undead monster from your hand into combat to help any other Undead, without using a Wandering Monster card. If you have a card that can be used to make a monster Undead, you may play it with a non-Undead monster to use this rule."
-msgstr ""
+msgstr "Jotkut hirviöt on merkitty Elämättömiksi. Voit pelata minkä tahansa Elämätön-hirviökortin kädestäsi taisteluun auttamaan mitä tahansa muuta Elämätöntä hirviötä käyttämättä Wandering Monster -korttia. Jos sinulla on kortti, jolla hirviöstä voidaan tehdä Elämätön, voit pelata sitä ei-Elämättömän hirviön kanssa tämän säännön hyödyntämiseksi."
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.overview.1"
 msgid "Overview"
-msgstr ""
+msgstr "Yleiskatsaus"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.overview.2"
 msgid "Character Creation"
-msgstr ""
+msgstr "Hahmonluonti"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.overview.3"
 msgid "Everyone starts as a Level 1 Human with no Class. (Heh, heh.) Munchkin characters may be either male or female.<br><br>At the start of the game, one player is randomly chosen to be the start player. Before the start player's turn, each player has an opportunity to play Race, Class, and Item cards from their hand. In the Pathfinder set, the term Faction is used in place of Race. "
-msgstr ""
+msgstr "Jokainen alkaa tason 1 ihmisenä ilman luokkaa. (Heh, heh.) Munchkin-hahmot voivat olla joko miehiä tai naisia.<br><br>Pelin alussa yksi pelaaja valitaan satunnaisesti aloittavaksi pelaajaksi. Ennen aloittavan pelaajan vuoroa jokaisella pelaajalla on tilaisuus pelata kädestään Rotu-, Luokka- ja Esinekortteja. Pathfinder-setissä Rotun sijasta käytetään termiä Fraktio."
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.overview.4"
 msgid "Goal of the Game"
-msgstr ""
+msgstr "Pelin tavoite"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.overview.5"
 msgid "The first player to reach Level 10 wins . . . but you must reach Level 10 by killing a monster, unless a card specifically allows you to win another way."
-msgstr ""
+msgstr "Ensimmäinen pelaaja, joka saavuttaa tason 10, voittaa . . . mutta sinun on saavutettava taso 10 tappamalla hirviö, elleivät jokin kortti nimenomaisesti salli muuta tapaa voittaa."
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.overview.6"
 msgid "Turn Phases"
-msgstr ""
+msgstr "Vuoron vaiheet"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.overview.7"
 msgid "Your turn begins as soon as the previous player’s turn ends. When your cards are arranged the way you want, go to phase 1.<br><br>(1) Kick Open The Door<br><br>Draw one card from the Door deck and turn it face up. If it’s a monster, you must fight it. If the card is a Curse it applies to you immediately and is discarded (unless it has a persistent effect or you keep the card as a reminder of an upcoming effect). If you draw any other card, you may either put it in your hand or play it immediately."
-msgstr ""
+msgstr "Vuorosi alkaa heti, kun edellisen pelaajan vuoro päättyy. Kun korttisi ovat haluamallasi tavalla järjestettyinä, siirry vaiheeseen 1.<br><br>(1) Potkaise ovi auki<br><br>Ota yksi kortti Ovi-pakasta ja käännä se kuvapuoli ylöspäin. Jos se on hirviö, sinun on taisteltava sitä vastaan. Jos kortti on Kirosana, se vaikuttaa heti sinuun ja hävitetään (ellei sillä ole jatkuvaa vaikutusta tai ellei säilytä korttia muistutuksena tulevastä vaikutuksesta). Jos otat jonkin muun kortin, voit joko lisätä sen kätees tai pelata sitä välittömästi."
 
 #. category: rules
 #. dlc: base
@@ -12642,55 +12642,55 @@ msgstr "(2) Etsi ongelmia / Ryöstä huone<br><br>Jos taistelit hirviötä vaihe
 #. dlc: base
 msgctxt "rules.overview.9"
 msgid "(3) Charity<br><br>If you have more than five cards in your hand, you must play enough cards to get you to five or below – for instance, you can play Curses, sell Items from your hand, or play Items to the table. If you cannot reduce your hand to five cards, or do not want to, you must give the excess cards to the player with the lowest Level. If players are tied for lowest,  the cards are divided as evenly as possible, but it’s up to you who gets the bigger set of leftovers. If YOU are the lowest or tied for lowest, just discard the excess. As soon as you are finished with Charity, the next player’s turn begins."
-msgstr ""
+msgstr "(3) Armollisuus<br><br>Jos sinulla on enemmän kuin viisi korttia kädessäsi, sinun on pelattava tarpeeksi kortteja saadaksesi määräksi viisi tai vähemmän – voit esimerkiksi pelata Kirosanoja, myydä kädestäsi Esineitä tai pelata Esineitä pöytään. Jos et pysty pienentämään kätesi kokoa viiteen korttiin tai et halua tehdä sitä, sinun on annettava ylimääräiset kortit pelaajalle, jonka taso on alhaisin. Jos useilla pelaajilla on sama alin taso, kortit jaetaan mahdollisimman tasaisesti, mutta sinä päätät, kuka saa suuremman jäännösmäärän. Jos SINÄ olet alimmalla tasolla tai jakamatessa tilanteessa, hävitä ylimääräiset kortit vain. Heti kun olet päättänyt Armollisuuden, seuraavan pelaajan vuoro alkaa."
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.overview.10"
 msgid "When You May Take Actions"
-msgstr ""
+msgstr "Milloin voit tehdä toimia"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.overview.11"
 msgid "You may perform these actions at any time during your turn or whenever you have a jump-in window:<br><br>•Discard a Class or Race.<br>•Play a Go Up a Level or Hireling.<br>•Play a Curse."
-msgstr ""
+msgstr "Voit tehdä nämä toimet milloin tahansa oman vuorosi aikana tai aina, kun sinulla on mahdollisuus liittyä mukaan:<br><br>•Hävitä Luokka- tai Rotukortti.<br>•Pelaa Kortti ylemmälle tasolle tai Palkkasoturi.<br>•Pelaa Kirosana."
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.overview.12"
 msgid "You may perform these actions at any time during your turn or whenever you have a jump-in window, as long as you are not in combat:<br><br>•Trade an Item with another player (the other player may not be in combat, either).<br>•Change which Items you have equipped.<br>•Play a card that you have just received (some cards may be played even during combat; see above)."
-msgstr ""
+msgstr "Voit tehdä nämä toimet milloin tahansa oman vuorosi aikana tai aina, kun sinulla on mahdollisuus liittyä mukaan – kunhan et ole taistelussa:<br><br>•Vaihtaa Esineen toisen pelaajan kanssa (myöskään toinen pelaaja ei saa olla taistelussa).<br>•Muuttaa sitä, mitä Esineitä olet varustanut.<br>•Pelata korttia, jonka olet juuri saanut (jotkin kortit voidaan pelata jopa taistelun aikana; katso edellä)."
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.overview.13"
 msgid "You may perform these actions on your own turn:<br><br>•Play a new Class or Race card (at any time).<br>•Sell Items for levels (except when you are in combat).     <br>•Play an Item (most Items cannot be played during combat, but some one-shot Items can if they say so)"
-msgstr ""
+msgstr "Voit tehdä nämä toimet omalla vuorollasi:<br><br>•Pelata uutta Luokka- tai Rotukorttia (milloin tahansa).<br>•Myy Esineitä tasojen saamiseksi (paitsi taistelun aikana).<br>•Pelata Esinettä (useimpia Esineitä ei voi pelata taistelun aikana, mutta joitakin kertakäyttöisiä Esineitä voidaan pelata, jos niissä sanotaan niin)."
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.treasures.1"
 msgid "Treasures"
-msgstr ""
+msgstr "Aarteet"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.treasures.2"
 msgid "Treasure cards include permanent and “one-shot” cards. Any Treasure card may be played as soon as you get it, or at any time on your own turn except during combat (unless the rules below or the card itself says otherwise)."
-msgstr ""
+msgstr "Aartekortteihin kuuluvat pysyvät ja ”kertakäyttöiset” kortit. Minkä tahansa Aartekortin voit pelata heti saatuaan tai milloin tahansa omalla vuorollasi – paitsi taistelun aikana (elleivät alla olevat säännöt tai itse kortti sano muuta)."
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.treasures.3"
 msgid "Items"
-msgstr ""
+msgstr "Eesineet"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.treasures.4"
 msgid "Most Treasures are Items. Items have a Gold Piece value. All Items you have in play are considered “carried.” Items that are actually giving you a bonus are “equipped.” You may not alter the status of your Items during a combat or while running away.<br><br>Anyone can carry any Item (except for extra Big items; see below), but you may equip only one Headgear, one suit of Armor, one pair of Footgear, and two “1 Hand” Items (or one “2 Hands” Item) . . . unless you have a card that lets you ignore these limits, such as Hireling or Cheat!, or unless one of the cards says otherwise. If you are carrying two Headgear cards, for instance, you can equip only one of them at a time.<br><br>Likewise, some Items have restrictions: for instance, the Mace of Sharpness can only be wielded by a Cleric. Its bonus only counts for someone who is, at the moment, a Cleric.<br><br>You may sell Items for a level, trade Items with other players, or give an Item to another player who wants it (see below). You may discard Items to power certain Class and Race abilities. And a Curse or a monster’s Bad Stuff may force you to get rid of something!<br><br>Big Items: You may carry any number of small items, but only one Big one. (Any item not marked Big is considered small.) You may not discard one Big item to play another; you must sell the first Item, trade it, lose it to a Curse or Bad Stuff, or discard it to power a Class or Race ability.<br><br>If something lets you have more than one Big item (for instance, the Dwarf race) and you lose that ability, you must either correct the problem immediately or get rid of all but one Big item. If it’s your turn and you’re not in combat, you can sell the excess Big items (as long as you have at least 1,000 Gold Pieces of Items to sell). Otherwise, you must give them to the lowest-Level player(s) who can carry them! If any Big items are still left over, discard them.<br><br>Trading: You may trade Items (but no other cards) with other players. You may only trade Items in play – not from your hand. You may trade at any time except when you or your trading partner are in combat – in fact, the best time to trade is when it’s not your turn. Any Item you receive in a trade must remain in play. You may also give Items away without a trade, to bribe other players not to offer help in combat this turn. <br><br>Selling Items for Levels: At any point during your turn except during combat or Running Away, you may discard Items worth a total of at least 1,000 Gold Pieces and immediately go up one level. If you discard (for instance) 1,100 Gold Pieces worth, you don’t get change. But if you can manage 2,000 worth, you can go up two levels at once, and so on. You may sell Items from your hand as well as those you are carrying. You may not sell Items to go to Level 10."
-msgstr ""
+msgstr "Useimmat aarteet ovat Esineitä. Esineillä on Kultakappale-arvo. Kaikkia pelissä olevia Esineitäsi pidetään ”kantamuksina”. Esineistä, jotka todella antavat sinulle bonusta, sanotaan ”varustetuiksi”. Et voi muuttaa Esineidesi tilaa taistelun aikana tai pakoon juostessasi.<br><br>Kuka tahansa voi kantaa mitä tahansa Esinettä (paitsi ylimääräisiä suuria esineitä; katso alhaalta), mutta voit varustaa vain yhden Pääkappaleen, yhden Suojavarusteiden sarjan, yhden Jalkakappaleparin ja kaksi ”1 käsi” -Esinettä (tai yhden ”2 kättä” -Esinettä) … ellet sitten omista korttia, joka antaa sinun sivuuttaa nämä rajat, kuten Palkkasoturi tai Huijaus!, ellei jokin kortti sano muuta. Jos esimerkiksi kantaat kahta Pääkappalekorttia, voit varustaa kerralla vain yhden niistä.<br><br>Samoin joillakin Esineillä on rajoituksia: esimerkiksi Terävyyden keihästä voi käyttää vain Pappi. Sen bonus lasketaan vain henkilölle, joka juuri sillä hetkellä on Pappi.<br><br>Voit myydä Esineitä tasojen saamiseksi, vaihtaa Esineitä muiden pelaajien kanssa tai antaa Esineen toiselle pelaajalle, joka haluaa sen (katso alhaalta). Voit hävittää Esineitä tiettyjen Luokka- ja Rotukyvyyksien aktivoimiseksi. Ja Kirosana tai hirviön Paha Juttu voi pakottaa sinut eroon jostakin!<br><br>Suurta esineitä: Voit kantaa kuinka monta pientä esinettä tahansa, mutta vain yhden suuren. (Kaikki esineet, joissa ei lue ”suuri”, ovat pieniä.) Et voi hävittää yhtä suurta esinettä toisen pelaamiseksi; sinun on myytävä ensimmäinen Esine, vaihdettava se, menetettävä se Kirosanan tai Pahan Jutun vuoksi tai hävitettävä se Luokka- tai Rotukyvyyn aktivoimiseksi.<br><br>Jos jokin antaa sinulle useamman kuin yhden suuren esineen (esimerkiksi Kääpiö-rodussa) ja menetät tämän kyvyn, sinun on joko korjattava ongelma välittömästi tai saatava eroon kaikista suurista esineistä paitsi yhdestä. Jos se on vuorosi etkä ole taistelussa, voit myydä ylimääräiset suuret esineet (kunhan sinulla on vähintään 1 000 Kultakappaleen arvosta Esineitä myytävänä). Muuten sinun on annettava ne alimmalla tasolla oleville pelaajille, jotka voivat kantaa niitä! Jos jokin suuri esine jää yhä yli, hävitä se.<br><br>Vaihtaminen: Voit vaihtaa Esineitä (mutta ei muita kortteja) muiden pelaajien kanssa. Voit vaihtaa vain pelissä olevia Esineitä – et kädestäsi. Voit vaihtaa milloin tahansa, paitsi silloin kun sinä tai vaihtokumppanisi olette taistelussa – itse asiassa paras aika vaihtaa on silloin, kun se ei ole vuorosi. Kaikkien vaihdossa saamasi Esineiden on pysyttävä pelissä. Voit myös antaa Esineitä ilman vaihtoa esimerkiksi lahjoittaaksesi muita pelaajia auttamasta taistelussa tällä vuorolla.<br><br>Esineiden myyminen tasojen saamiseksi: Milloin tahansa oman vuorosi aikana, paitsi taistelun tai pakoon juoksun aikana, voit hävittää vähintään 1 000 Kultakappaleen arvosta Esineitä ja nousta välittömästi yhden tason. Jos hävität esimerkiksi 1 100 Kultakappaleen arvoisen määrän, et saa vaihtorahaa. Mutta jos saat kasaan 2 000:n arvoisen määrän, voit nousta kahdella tasolla kerralla, ja niin edelleen. Voit myydä sekä kädestäsi että kantamuksistasi olevia Esineitä. Et voi myydä Esineitä päästäksesi tasolle 10."
 
 #. category: rules
 #. dlc: base
@@ -12702,13 +12702,13 @@ msgstr "”Kertakäyttöiset” aarteet"
 #. dlc: base
 msgctxt "rules.treasures.6"
 msgid "A Treasure card that says “Usable once only” is referred to as a “one-shot” Treasure. Most of these are used during combat to strengthen the munchkins or the monsters, and may be played from your hand or from your carry area. One-shot items are discarded after use. One-shot Items with a Gold Piece value may be sold for levels, just like other Items."
-msgstr ""
+msgstr "Aartekorttia, jossa lukee ”Käytettävä vain kerran”, kutsutaan ”kertakäyttöiseksi” aarteeksi. Useimmat niistä käytetään taistelun aikana vahvistamaan munchkineja tai hirviöitä, ja ne voidaan pelata kädestäsi tai kantamuksistasi. Kertakäyttöiset esineet hävitetään käytön jälkeen. Kultakappale-arvoisia kertakäyttöisiä Esineitä voidaan myydä tasojen saamiseksi aivan kuten muitakin Esineitä."
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.treasures.7"
 msgid "Other Treasures"
-msgstr ""
+msgstr "Muut aarteet"
 
 #. category: rules
 #. dlc: base
@@ -12720,37 +12720,37 @@ msgstr "Jotkin kortit ovat esineiden parantajia. Ne on pelattava jo pelissä ole
 #. dlc: base
 msgctxt "rules.treasures.9"
 msgid "Item Enhancers"
-msgstr ""
+msgstr "Esinetehostajat"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.treasures.10"
 msgid "Some cards are Item Enhancers. These must be played on an Item you already have in play; they cannot be played by themselves. They add to the combat bonus of the Item or give the Item new abilities. You cannot move an Item Enhancer to a new Item once you have played it."
-msgstr ""
+msgstr "Jotkin kortit ovat Esinetehostajia. Nämä on pelattava Esineelle, joka on jo pelissä; niitä ei voi pelata yksinään. Ne lisäävät Esineen taistelukyvyn bonusta tai antavat sille uusia kykyjä. Et voi siirtää Esinetehostajaa uudelle Esineelle sen jälkeen, kun olet pelannut sen"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.variants.1"
 msgid "Variants"
-msgstr ""
+msgstr "Variantit"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.variants.2"
 msgid "The following variant rules can be toggled on and off when creating a game."
-msgstr ""
+msgstr "Seuraavia varianttisääntöjä voi ottaa käyttöön tai poistaa käytöstä peliä luotaessa."
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.variants.3"
 msgid "Faster Play Rules"
-msgstr ""
+msgstr "Nopeamman pelin säännöt"
 
 #. category: rules
 #. dlc: base
 msgctxt "rules.variants.4"
 msgid "For a faster game, you can add a “phase 0” called Listen At The Door. At the start of your turn before doing anything else, draw a face-down Door card, which you may play or not. Then arrange cards and Kick Open The Door normally. If you Loot The Room, draw a face-down Treasure, not a Door."
-msgstr ""
+msgstr "Pikemmän pelin voit lisätä ”vaihe 0”:n nimeltään Kuuntele ovelta. Vuorosi alussa, ennen kuin teet mitään muuta, vedä nurinpäin oleva Ovi-kortti, jonka voit pelata tai jättää pelaamatta. Sitten järjestät kortit ja Potkaisi Oven Auki normaalisti. Jos Ryöstät Huoneen, vedät nurinpäin olevan Aarrekortin, et Ovikorttia."
 
 #. category: rules
 #. dlc: base
@@ -12798,7 +12798,7 @@ msgstr "Kirot"
 #. dlc: base
 msgctxt "rules.curses.2"
 msgid "If drawn face-up during the Kick Open The Door phase, Curse cards apply to the person who drew them. If acquired some other way, such as by Looting The Room, Curse cards go into your hand and may be played on any player at any time during your turn or whenever you have a jump-in window.<br><br>Usually, a Curse affects its victim immediately (if it can) and is then discarded. However, some Curses give a penalty later in the game or have a continuing effect. These Curses stay in play until you get rid of the Curse or the penalty takes effect. <br><br>Note: If someone plays a “your next combat” Curse on you while you are in combat, it counts in that combat! The same is true for a “your next turn” Curse played during your turn. "
-msgstr ""
+msgstr "Jos Korttikuva vetää ne ylöspäin Potkaisi Oven Auki -vaiheessa, Kirot koskevat niitä vetänyttä henkilöä. Jos ne saadaan jollain muulla tavalla, esimerkiksi Ryöstämällä Huoneen, Kirot menevät kätees ja voit pelata ne minkä tahansa pelaajan päälle milloin tahansa vuorosi aikana tai aina kun sinulla on väliinputousmahdollisuus.<br><br>Yleensä Kirva vaikuttaa uhriinsa välittömästi (jos se pystyy siihen) ja hävitetään sitten. Jotkin Kirot aiheuttavat kuitenkin rangaistusta myöhemmin pelissä tai vaikuttavat jatkuvasti. Nämä Kirot pysyvät pelissä, kunnes pääset niistä eroon tai rangaistus astuu voimaan. <br><br>Huomaa: Jos joku pelaa sinulle ”seuraava taistelusi” -Kirran samalla kun olet taistelussa, se lasketaan osaksi sitä taistelua! Sama pätee ”seuraavan vuorosi” -Kirraan, joka pelataan vuorosi aikana."
 
 #. category: rules
 #. dlc: pathfinder
@@ -12810,7 +12810,7 @@ msgstr "Kobolit"
 #. dlc: pathfinder
 msgctxt "rules.monsters.pathfinder.9"
 msgid "Likewise, some monsters in Pathfinder are tagged Goblin. You may play any Goblin from your hand into combat to help any other Goblin, without using a Wandering Monster card. If you have a card that can be used to turn a monster into a Goblin, you may play it with a non-Goblin monster to use this rule. One monster, the Hemogoblin, is both Undead and a Goblin! Yes, that means it gets to use both rules . . . hope you haven’t made too many enemies!"
-msgstr ""
+msgstr "Samoin joissakin Pathfinderin hirviöissä on Goblin-tunniste. Voit pelata minkä tahansa Goblin-kortin kädestäsi taisteluun auttamaan mitä tahansa muuta Goblinia käyttämättä Vaeltava Hirviö -korttia. Jos sinulla on kortti, jolla hirviöstä voidaan tehdä Goblin, voit käyttää sitä ei-Goblin-hirviön kanssa hyödyntääksesi tätä sääntöä. Yksi hirviö, Hemogoblin, on sekä Undead että Goblin! Kyllä, se tarkoittaa, että se saa käyttää molempia sääntöjä . . . toivottavasti et ole tehnyt itsellesi liikaa vihollisia!"
 
 #. category: messages
 #. dlc: base
@@ -13176,49 +13176,49 @@ msgstr "Menetät [num] esinettä tai korttia kädestäsi – sinun valintasi."
 #. dlc: base
 msgctxt "kin.base.door.stonedgolem.avoid"
 msgid "Fight or Wave to the Stoned Golem and walk past."
-msgstr ""
+msgstr "Taistele tai vihkaise Kivistä Golemia ja kävele ohi."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.base.door.thief.theft.discard"
 msgid "Choose a card to discard for Theft."
-msgstr ""
+msgstr "Valitse hävitettävä kortti Varkauden vuoksi."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.base.door.thief.theft.steal"
 msgid "Choose a small Item to steal."
-msgstr ""
+msgstr "Valitse varastettava pieni Esine."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.base.door.thief.backstab.discard"
 msgid "Choose a card to discard for Backstab."
-msgstr ""
+msgstr "Valitse hävitettävä kortti Selkäänpuukotuksen vuoksi."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.base.door.thief.backstab.player"
 msgid "Choose an opponent."
-msgstr ""
+msgstr "Valitse vastustaja."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.base.door.tonguedemon.loseitem"
 msgid "Choose an Item to discard because of the Tongue Demon."
-msgstr ""
+msgstr "Valitse hävitettävä Esine Kielen demonin vuoksi."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.base.door.tonguedemon.loseitem.opponent"
 msgid "Waiting for player to discard a card to Tongue Demon."
-msgstr ""
+msgstr "Odotetaan, että pelaaja hävittää kortin Kielen demonille."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.base.door.wanderingmonster.monster"
 msgid "Choose a monster card to add to combat."
-msgstr ""
+msgstr "Valitse hirviökortti taisteluun lisäämiseksi."
 
 #. category: messages
 #. dlc: base
@@ -13560,37 +13560,37 @@ msgstr "Luokka"
 #. dlc: base
 msgctxt "kin.pile.carried"
 msgid "Carry"
-msgstr ""
+msgstr "Kannattele"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.pile.equipped"
 msgid "Equip"
-msgstr ""
+msgstr "Varsista"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.pile.useonparticipant"
 msgid "Use on Munchkin"
-msgstr ""
+msgstr "Käytä Munchkinilla"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.pile.useonmonster"
 msgid "Use on Monster"
-msgstr ""
+msgstr "Käytä hirviöllä"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.pile.enhancemonster"
 msgid "Enhance Monster"
-msgstr ""
+msgstr "Paranna hirviötä"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.runaway.activateability.preroll"
 msgid "Activate any run away abilities before the die is cast?"
-msgstr ""
+msgstr "Aktivoitko kaikki pakoon liittyvät kyvyt ennen kuopan heittämistä?"
 
 #. category: messages
 #. dlc: base
@@ -13638,7 +13638,7 @@ msgstr "Valitse kirous, joka haluat peruuttaa Toivekehällä."
 #. dlc: base
 msgctxt "kin.prompts.activatecurseonplayer"
 msgid "Choose a player to curse with [card]."
-msgstr ""
+msgstr "Valitse pelaaja, jonka haluat kirota kortilla [card]."
 
 #. category: messages
 #. dlc: base
@@ -14376,13 +14376,13 @@ msgstr "{0} ei ole minkään arvoinen kultana. Oletko varma, että haluat myydä
 #. dlc: base
 msgctxt "kin.warning.DieFail"
 msgid "That dice selection isn't enough to escape. Are you sure you want to set it to that number?"
-msgstr ""
+msgstr "Tuo kuutioiden valinta ei riitä pakoon. Oletko varma, että haluat asettaa sen tuolle luvulle?"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.warning.AskDop"
 msgid "If someone helps, your Doppleganger will be removed. Are you sure?"
-msgstr ""
+msgstr "Jos joku auttaa, Dopplegangerisi poistetaan pelistä. Oletko varma?"
 
 #. category: messages
 #. dlc: base
@@ -14394,43 +14394,43 @@ msgstr "Sulla on jo tarvittava voima hirviön kukistamiseen. Oletko varma, että
 #. dlc: base
 msgctxt "kin.warning.FiendBuff"
 msgid "You can't raise your strength with items or bonuses against Ghoulfiends. Are you sure you want to use {1}?"
-msgstr ""
+msgstr "Et voi lisätä voimaasi esineillä tai bonuksilla Ghoulfiendejä vastaan. Oletko varma, että haluat käyttää {1}?"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.warning.MalignBuff"
 msgid "The card you played will have no effect because of the curse Malign Mirror. Are you sure you want to use {1}?"
-msgstr ""
+msgstr "Kortilla, jonka pelasit, ei ole vaikutusta kirouksen Malign Mirrorin vuoksi. Oletko varma, että haluat käyttää {1}?"
 
 #. category: messages
 #. dlc: base
 msgctxt "prompt.leaderboards.explanation"
 msgid "This leaderboard tracks your performance in online Munchkin games. You earn points equal to your final level when you finish a game. If you resign or time out you earn zero points. The leaderboard resets at the end of each month."
-msgstr ""
+msgstr "Tämä tulostaulukko seuraa suoritustasi verkossa pelatuissa Munchkin-peleissä. Saat pisteitä, jotka vastaavat lopullista tasoasi, kun pelaat pelin loppuun asti. Jos luovut tai aika loppuu, saat nolla pistettä. Tulostaulukko alkaa uudelleen jokaisen kuukauden lopussa."
 
 #. category: ui
 #. dlc: base
 msgctxt "leaderboard.help.modal"
 msgid "This leaderboard tracks your performance in online Munchkin games. You earn points equal to your final level when you finish a game. If you resign or time out you earn zero points. The leaderboard resets at the end of each month."
-msgstr ""
+msgstr "Tämä tulostaulukko seuraa suoritustasi verkossa pelatuissa Munchkin-peleissä. Saat pisteitä, jotka vastaavat lopullista tasoasi, kun pelaat pelin loppuun asti. Jos luovut tai aika loppuu, saat nolla pistettä. Tulostaulukko alkaa uudelleen jokaisen kuukauden lopussa."
 
 #. category: ui
 #. dlc: base
 msgctxt "multiplayer.timeroptions"
 msgid "Timer Options"
-msgstr ""
+msgstr "Ajanmittausasetukset"
 
 #. category: ui
 #. dlc: base
 msgctxt "header.waiting"
 msgid "Waiting"
-msgstr ""
+msgstr "Odotetaan"
 
 #. category: messages
 #. dlc: base
 msgctxt "prompt.cursed.sandals"
 msgid "Curse Prevented by Sandals of Protection"
-msgstr ""
+msgstr "Kirous estetty Sandals of Protectionin avulla"
 
 #. category: messages
 #. dlc: base
@@ -14706,7 +14706,7 @@ msgstr "Vastustaja valitsee sukupuolen, joksi haluaa muuttua."
 #. dlc: base
 msgctxt "prompt.set3.gnomeability"
 msgid "Gnome Illusion"
-msgstr ""
+msgstr "Gnomin illuusio"
 
 #. category: messages
 #. dlc: base
@@ -14814,19 +14814,19 @@ msgstr "Vastustaja valitsee, taisteleeanko Pakkarotista."
 #. dlc: base
 msgctxt "kin.munchkin.header"
 msgid "Munchkin"
-msgstr ""
+msgstr "Munchkin"
 
 #. category: messages
 #. dlc: pathfinder
 msgctxt "kin.pathfinder.header"
 msgid "Pathfinder <sprite name=\"Pathfinder\">"
-msgstr ""
+msgstr "Matkalainen <sprite name=\"Pathfinder\">"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.pile.faction"
 msgid "Faction"
-msgstr ""
+msgstr "Fraktio"
 
 #. category: messages
 #. dlc: base
@@ -14868,7 +14868,7 @@ msgstr "Pelataan bonuksen vuoksi"
 #. dlc: base
 msgctxt "prompt.eidolon"
 msgid "Eidolon"
-msgstr ""
+msgstr "Eidoloni"
 
 #. category: messages
 #. dlc: pathfinder
@@ -15120,7 +15120,7 @@ msgstr "Hylkäätkö fraktion?"
 #. dlc: base
 msgctxt "set.name.munchkin"
 msgid "Munchkin"
-msgstr ""
+msgstr "Munchkin"
 
 #. category: terms
 #. dlc: unnaturalaxe
@@ -15276,61 +15276,61 @@ msgstr "Vastustaja valmistaa kuutiota."
 #. dlc: base
 msgctxt "kin.tooltip.1"
 msgid "kin.tooltip.1"
-msgstr ""
+msgstr "kin.tooltip.1"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.tooltip.gender.Male"
 msgid "Male"
-msgstr ""
+msgstr "Uros"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.tooltip.gender.Female"
 msgid "Female"
-msgstr ""
+msgstr "Nainen"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.tooltip.editcharacter"
 msgid "Edit Character"
-msgstr ""
+msgstr "Muokkaa hahmoa"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.tooltip.GenderNeutral"
 msgid "<b>Gender Neutral</b><br>Cards that care about gender are removed from the game."
-msgstr ""
+msgstr "<b>Sukupuolineutraali</b><br>Kortit, jotka ottavat huomioon sukupuolen, poistetaan pelistä."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.tooltip.FastPlay"
 msgid "<b>Fast Play</b><br>For players wishing to play a faster game.<br>At the start of each players turn they draw a face-down Door card, which they may play or not. When players Loot The Room, they draw from the treasure deck instead of the door deck."
-msgstr ""
+msgstr "<b>Nopea pelaaminen</b><br>Pelaajille, jotka haluavat pelata nopeammin.<br>Jokaisen pelaajan vuoron alussa hän vetää nurin olevan Ovi-kortin, jonka hän voi pelata tai jättää pelaamatta. Kun pelaajat ryöstävät huoneen, he vetävät aarrepakasta ovi-pakan sijasta."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.tooltip.sharedvictory"
 msgid "Shared Victory"
-msgstr ""
+msgstr "Yhteinen voitto"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.tooltip.playerhud.strength"
 msgid "Strength"
-msgstr ""
+msgstr "Vahvuus"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.tooltip.race.human"
 msgid "<b>Human:</b><br>No Special Abilities"
-msgstr ""
+msgstr "<b>İnsäni:</b><br>Ei erityiskykyjä"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.tooltip.race.dwarf"
 msgid "<b>Dwarf:</b><br>You can carry any number of Big Items.<br>You can have six cards in your hand."
-msgstr ""
+msgstr "<b>Kääpiö:</b><br>Voit kantaa kuinka monta Suurta esinettä tahansa.<br>Saat pitää kuusi korttia kädessäsi."
 
 #. category: messages
 #. dlc: base
@@ -15408,43 +15408,43 @@ msgstr "Pelaajan voima"
 #. dlc: base
 msgctxt "kin.tooltip.loottheroom"
 msgid "Draw a face down card from the Door deck."
-msgstr ""
+msgstr "Vetää nurin olevan kortin Ovi-pakasta."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.tooltip.lookfortrouble"
 msgid "Play a monster from your hand and fight it."
-msgstr ""
+msgstr "Pelaa hirviötä kädestäsi ja taistele sitä vastaan."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.tooltip.aimood.neutral"
 msgid "Neutral"
-msgstr ""
+msgstr "Neutraali"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.tooltip.aimood.hostile"
 msgid "Hostile!"
-msgstr ""
+msgstr "Vihamielinen!"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.tooltip.aimood.veryhostile"
 msgid "Very Hostile!!"
-msgstr ""
+msgstr "Erittäin vihamielinen!!"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.tooltip.aimood.friendly"
 msgid "Friendly"
-msgstr ""
+msgstr "Ystävällinen"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.tooltip.aimood.veryfriendly"
 msgid "Very Friendly"
-msgstr ""
+msgstr "Erittäin ystävällinen"
 
 #. category: messages
 #. dlc: base
@@ -15474,7 +15474,7 @@ msgstr "<b>Takaisinpuukotus:</b><br>Voit hylätä yhden kortin puukottaaksesi to
 #. dlc: base
 msgctxt "kin.tooltip.ability.Theft"
 msgid "<b>Theft:</b> When neither you nor your target is in combat, you may discard a card to try to steal a small Item carried by another player. Roll a die; 4 or more succeeds. Otherwise, you get whacked and lose a level."
-msgstr ""
+msgstr "<b>Varkaus:</b> Kun et sinä etkä kohde ole taistelussa, voit hylätä yhden kortin ja yrittää varastaa toisen pelaajan kantaman pienen esineen. Heitä noppa; 4 tai enemmän onnistuu. Muuten saat iskyn ja menetät tason."
 
 #. category: messages
 #. dlc: base
@@ -15498,19 +15498,19 @@ msgstr "<b>Hurmaus-loitsu:</b><br>Voit hylätä koko kätesi (vähintään kolme
 #. dlc: base
 msgctxt "kin.tooltip.cardsinhand"
 msgid "Cards in Hand"
-msgstr ""
+msgstr "Kädessä olevat kortit"
 
 #. category: terms
 #. dlc: base
 msgctxt "tooltip.actionlog"
 msgid "Action Log"
-msgstr ""
+msgstr "Tekoilogi"
 
 #. category: terms
 #. dlc: base
 msgctxt "tooltip.challengeinfo"
 msgid "Challenge Rules"
-msgstr ""
+msgstr "Haasteiden säännöt"
 
 #. category: messages
 #. dlc: base
@@ -15672,7 +15672,7 @@ msgstr "Vaikutetaan kohteella {0}"
 #. dlc: base
 msgctxt "kin.tooltip.gender.Agender"
 msgid "Agender"
-msgstr ""
+msgstr "Sukupuolineutraali"
 
 #. category: messages
 #. dlc: base
@@ -15720,43 +15720,43 @@ msgstr "<b>Elvytys:</b> Yksi kertaa taistelussa voit hylätä kolme korttia lis�
 #. dlc: base
 msgctxt "kin.tooltip.ability.StandFast"
 msgid "<b>Stand Fast:</b> In combat, you may discard up to three cards from your hand. Each one gives you a +2 combat bonus but a -1 to Run Away."
-msgstr ""
+msgstr "<b>Pysy lujana:</b> Taistelussa voit hylätä enintään kolme korttia kädestäsi. Jokainen niistä antaa sinulle +2 taistelukorotuksen mutta -1 Pakoissa."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.tooltip.ability.Charm.Bracelet"
 msgid "Discard three cards to remove a monster from combat."
-msgstr ""
+msgstr "Hylää kolme korttia poistaaksesi hirviön taistelusta."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.tooltip.ability.GainExtraTurn"
 msgid "Discard Scepter of Ages to take a turn immediately after this player."
-msgstr ""
+msgstr "Hylää Scepter of Ages -kortti ja ota vuorosi heti tämän pelaajan jälkeen."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.tooltip.ability.TrapMonster"
 msgid "On your turn, if the Lens is empty, you may trap a Monster from your hand in it. The Lens gives you a permanent combat bonus equal to half the monster's Level (round up)."
-msgstr ""
+msgstr "Vuorollasi, jos Linssi on tyhjä, voit vangita siihen hirviön kädestäsi. Linssi antaa sinulle pysyvän taistelukorotuksen, joka vastaa puolta hirviön tasosta (ylöspäin pyöristettynä)."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.tooltip.ability.UnleashMonster"
 msgid "Add the trapped monster to the combat."
-msgstr ""
+msgstr "Lisää vangittu hirviö taisteluun."
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.tooltip.pathfinder.icon"
 msgid "<b>Pathfinder Core Set</b><br>Can not be combined with non-Pathfinder expansions"
-msgstr ""
+msgstr "<b>Pathfinder-ydinpaketti</b><br>Ei voi yhdistää muihin kuin Pathfinder-laajennuksiin"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.tooltip.pathfinder.leadintogold"
 msgid "Lead Into Gold: Items will be sold for a minimum of 300 Gold Pieces."
-msgstr ""
+msgstr "Alku Kultaan: Esineet myydään vähintään 300 kultakappaleen hintaan."
 
 #. category: messages
 #. dlc: base
@@ -15786,7 +15786,7 @@ msgstr "<b>Kuolleena elävä</b> - Pelaajat voivat ottaa kuolleena elävän hirv
 #. dlc: base
 msgctxt "kin.tooltip.dlc.avatar.locked"
 msgid "{0} required to use this avatar."
-msgstr ""
+msgstr "{0} tarvitaan tämän avatarin käyttämiseen."
 
 #. category: messages
 #. dlc: base
@@ -15870,7 +15870,7 @@ msgstr "[name] ja [name2] ovat voittaneet kortit [cardlist]."
 #. dlc: base
 msgctxt "log.lose.combat"
 msgid "[name] has lost their combat and must Run Away."
-msgstr ""
+msgstr "[name] on menettänyt taistelukykynsä ja joutuu Pakoon."
 
 #. category: messages
 #. dlc: base
@@ -16854,7 +16854,7 @@ msgstr "Joudut luopumaan siitä Limaisesta Panssarista. Positiivisena puolina sa
 #. dlc: base
 msgctxt "t1.trouble"
 msgid "If you don't encounter a monster, you get the choice to either Look For Trouble by playing a monster from your hand or Loot The Room to draw another Door card."
-msgstr ""
+msgstr "Jos et kohtaakaan hirviötä, voit joko Etsi Vaikeuksia pelaamalla hirviön kädestäsi tai Ryösti Huone piirtääksesi toisen Ovi-kortin."
 
 #. category: tutorial
 #. dlc: base
@@ -17118,7 +17118,7 @@ msgstr "Mutta ensin saamme ryöstää ruumiin ja ottaa yhden hänen korteistaan.
 #. dlc: base
 msgctxt "t2.turn1.enemy.7"
 msgid "Well, now that you've looted your first corpse, I think it's safe to say you're a true Munchkin expert! From here on out, I'll be trying to beat you to level 10, not teach you. If you have any questions, check the rulebook in the settings menu."
-msgstr ""
+msgstr "No niin, kun olet nyt ryöstänyt ensimmäisen ruumiisi, voin varmaan sanoa, että olet todellinen Munchkin-asiantuntija! Tästä lähtien yritän voittaa sinut ennen tasoa 10 – en opeta sinua. Jos sinulla on kysymyksiä, tarkista sääntökirja asetukset-valikosta."
 
 #. category: tutorial
 #. dlc: base
@@ -17292,13 +17292,13 @@ msgstr "DOKTORI Lohikäärme"
 #. dlc: base
 msgctxt "ai.avatar.bullrog"
 msgid "FRED"
-msgstr ""
+msgstr "FRED"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.pottedplant"
 msgid "PEATY POTTER"
-msgstr ""
+msgstr "PEATY POTTER"
 
 #. category: messages
 #. dlc: base
@@ -17310,7 +17310,7 @@ msgstr "varjo"
 #. dlc: base
 msgctxt "ai.avatar.fredflametoe"
 msgid "TERRY FLAMETOE"
-msgstr ""
+msgstr "TERRY FLAMETOE"
 
 #. category: messages
 #. dlc: base
@@ -17328,13 +17328,13 @@ msgstr "BEN LUULI"
 #. dlc: base
 msgctxt "ai.avatar.tonguedemon"
 msgid "LANA LONGTON"
-msgstr ""
+msgstr "LANA LONGTON"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.nettroll"
 msgid "TED TROLLBOOTH"
-msgstr ""
+msgstr "TED TROLLBOOTH"
 
 #. category: messages
 #. dlc: base
@@ -17352,7 +17352,7 @@ msgstr "SLEIMIKAS SAL"
 #. dlc: base
 msgctxt "ai.avatar.harriethippietin"
 msgid "HARRIET HIPPIETIN"
-msgstr ""
+msgstr "HARRIET HIPPIETIN"
 
 #. category: messages
 #. dlc: base
@@ -17364,13 +17364,13 @@ msgstr "SALLY VOIVEITS"
 #. dlc: base
 msgctxt "ai.avatar.earlyuppiedink"
 msgid "EARL YUPPIEDINK"
-msgstr ""
+msgstr "EARL YUPPIEDINK"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.debbieaxerow"
 msgid "DEBBIE AXEROW"
-msgstr ""
+msgstr "DEBBIE AXEROW"
 
 #. category: messages
 #. dlc: base
@@ -17388,7 +17388,7 @@ msgstr "SAL MYYNNISTÄ"
 #. dlc: base
 msgctxt "ai.avatar.stonedgolem"
 msgid "ROCKY"
-msgstr ""
+msgstr "ROCKY"
 
 #. category: messages
 #. dlc: base
@@ -17400,37 +17400,37 @@ msgstr "LAHKOA-HAAGI"
 #. dlc: base
 msgctxt "ai.avatar.pierrearrlington"
 msgid "PIERRE ARRLINGTON"
-msgstr ""
+msgstr "PIERRE ARRLINGTON"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.ghouliaghostly"
 msgid "GHOULIA GHOSTLY"
-msgstr ""
+msgstr "GHOULIA GHOSTLY"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.randyrulefinder"
 msgid "RANDY RULEFINDER"
-msgstr ""
+msgstr "RANDY SÄÄNTÖETSIJÄ"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.ottoorcington"
 msgid "OTTO ORCINGTON"
-msgstr ""
+msgstr "OTTO ORCINGTONI"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.mwelbybalding"
 msgid "WELBY BALDING"
-msgstr ""
+msgstr "WELBY KALJUUNEN"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.pandolfpocus"
 msgid "PANDOLF POCUS"
-msgstr ""
+msgstr "PANDOLF POCUS"
 
 #. category: messages
 #. dlc: base
@@ -17556,55 +17556,55 @@ msgstr "Psycho Pomposus"
 #. dlc: base
 msgctxt "ai.avatar.sersandraslicey"
 msgid "SER SANDRA SLICEY"
-msgstr ""
+msgstr "SERI SANDRA SIIVU"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.gregthelost"
 msgid "GREG THE LOST"
-msgstr ""
+msgstr "GREG MENETTYNÄ"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.achooekek"
 msgid "ACHOOEKEK"
-msgstr ""
+msgstr "ACHOOEKEK"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.serheck"
 msgid "SER HECK"
-msgstr ""
+msgstr "SERI HECK"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.perryeidolon"
 msgid "PERRY EIDOLON"
-msgstr ""
+msgstr "PERRY EIDOLON"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.serfinderofway"
 msgid "SER FINDER OF WAY"
-msgstr ""
+msgstr "SERI TIEENETSIJÄ"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.boblin"
 msgid "BOBLIN"
-msgstr ""
+msgstr "BOBLIN"
 
 #. category: messages
 #. dlc: base
 msgctxt "ai.avatar.vid"
 msgid "VID"
-msgstr ""
+msgstr "VID"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.challenge.trackmeet.name"
 msgid "Track Meet"
-msgstr ""
+msgstr "Rata-ajo"
 
 #. category: messages
 #. dlc: base
@@ -17622,7 +17622,7 @@ msgstr "Kun pelaaja onnistuu Pakautumaan, hän saa yhden tason lisää (ei voi o
 #. dlc: base
 msgctxt "kin.challenge.superduper.name"
 msgid "Super-Duper"
-msgstr ""
+msgstr "Super-Duper"
 
 #. category: messages
 #. dlc: base
@@ -17916,55 +17916,55 @@ msgstr "Bardillinen innoitus"
 #. dlc: clericalerrors
 msgctxt "kin.set3.challenge.bardicinspiration.normal.description"
 msgid "You start as a Bard. Your Bardic Luck power triggers when you help another player win a combat."
-msgstr ""
+msgstr "Aloitat Bardina. Sinun Bardic Luck -voimasi aktivoituu, kun autat toista pelaajaa voittamaan taistelun."
 
 #. category: messages
 #. dlc: clericalerrors
 msgctxt "kin.set3.challenge.bardicinspiration.heroic.description"
 msgid "You start as a Bard. Your Bardic Luck power triggers when you help another player win a combat, but you lose an extra level whenever you suffer Bad Stuff."
-msgstr ""
+msgstr "Aloitat Bardina. Sinun Bardic Luck -voimasi aktivoituu, kun autat toista pelaajaa voittamaan taistelun, mutta menetät ylimääräisen tason aina kun koet Huonoa Juttua."
 
 #. category: messages
 #. dlc: clericalerrors
 msgctxt "kin.set3.challenge.bardicshuffle.name"
 msgid "Bardic Shuffle"
-msgstr ""
+msgstr "Bardic Shuffle"
 
 #. category: messages
 #. dlc: clericalerrors
 msgctxt "kin.set3.challenge.bardicshuffle.normal.description"
 msgid "You start as a Gnome Bard with no Door cards. Your Bardic Luck power triggers when you help another player win a combat. The Clerical Errors cards are shuffled into the top half of each deck."
-msgstr ""
+msgstr "Aloitat Gnome-Bardina ilman Ovi-kortteja. Sinun Bardic Luck -voimasi aktivoituu, kun autat toista pelaajaa voittamaan taistelun. Clerical Errors -kortit sekoitetaan jokaisen pakan yläosaan."
 
 #. category: messages
 #. dlc: clericalerrors
 msgctxt "kin.set3.challenge.bardicshuffle.heroic.description"
 msgid "You start as a Gnome Bard with no Door cards. Your Bardic Luck power triggers when you help another player win a combat. The Clerical Errors cards are shuffled into the top half of each deck.  You get -1 to Run Away from Clerical Errors monsters."
-msgstr ""
+msgstr "Aloitat Gnome-Bardina ilman Ovi-kortteja. Sinun Bardic Luck -voimasi aktivoituu, kun autat toista pelaajaa voittamaan taistelun. Clerical Errors -kortit sekoitetaan jokaisen pakan yläosaan. Saat -1 pakoillessasi Clerical Errors-hirviöitä vastaan."
 
 #. category: messages
 #. dlc: clericalerrors
 msgctxt "kin.set3.challenge.balanced.name"
 msgid "Perfectly Balanced Encounter Design"
-msgstr ""
+msgstr "Täydellisen Tasapainotettu Kohtaamisdesigni"
 
 #. category: messages
 #. dlc: clericalerrors
 msgctxt "kin.set3.challenge.balanced.normal.description"
 msgid "Monsters players encounter when Kicking Open the Door will always be within 8 strength of them (if able)."
-msgstr ""
+msgstr "Hirviöt, joita pelaajat kohtaavat potkiessaan oven auki, ovat aina heidän voimansa rajoissa enintään 8 (jos mahdollista)."
 
 #. category: messages
 #. dlc: clericalerrors
 msgctxt "kin.set3.challenge.balanced.heroic.description"
 msgid "Monsters your opponents encounter when Kicking Open the Door will always be within 8 strength of them (if able). Monsters you encounter will never be less than 4 strength below yours (if able)."
-msgstr ""
+msgstr "Hirviöt, joita vastustajasi kohtaavat potkiessaan oven auki, ovat aina heidän voimansa rajoissa enintään 8 (jos mahdollista). Hirviöt, jotka sinä kohtaat, eivät koskaan ole vähemmän kuin 4 voimapistettä heikommat kuin sinä (jos mahdollista)."
 
 #. category: messages
 #. dlc: clericalerrors
 msgctxt "kin.set3.challenge.clergy.name"
 msgid "Clergy Conundrum"
-msgstr ""
+msgstr "Kirkonpulma"
 
 #. category: messages
 #. dlc: clericalerrors
@@ -17982,7 +17982,7 @@ msgstr "Laskut jatkuvasti pappina ja saat kaikki papin kyvyt (muiden luokkiesi l
 #. dlc: clericalerrors
 msgctxt "kin.set3.challenge.lootgoblin.name"
 msgid "Loot Goblin"
-msgstr ""
+msgstr "Loot-goblini"
 
 #. category: messages
 #. dlc: clericalerrors
@@ -18000,7 +18000,7 @@ msgstr "Et pääse tasolle 10, ellei pelissä ole yhteensä 5 000 kultakolikoa a
 #. dlc: pathfinder
 msgctxt "kin.path.challenge.Draft.name"
 msgid "Draft"
-msgstr ""
+msgstr "Valinta"
 
 #. category: messages
 #. dlc: pathfinder
@@ -18018,7 +18018,7 @@ msgstr "Pelaajat valitsevat itselleen räätälöidyt aloituskädet. Luokka- tai
 #. dlc: pathfinder
 msgctxt "kin.path.challenge.TripleTrouble.name"
 msgid "Triple Trouble"
-msgstr ""
+msgstr "Triple Trouble"
 
 #. category: messages
 #. dlc: pathfinder
@@ -18036,7 +18036,7 @@ msgstr "Aloitat pelin, kun kaksi Tripelgangeria on jo pelissä.<br>Et voi pyytä
 #. dlc: pathfinder
 msgctxt "kin.path.challenge.SeatingDerangement.name"
 msgid "Seating Derangement"
-msgstr ""
+msgstr "Istumajärjestyksen sekasorto"
 
 #. category: messages
 #. dlc: pathfinder
@@ -18090,7 +18090,7 @@ msgstr "Tulet uudeksi fraktioiksi jokaisen vuorosi alussa.<br>Vastustajasi alkav
 #. dlc: pathfinder
 msgctxt "kin.path.challenge.PotionMaster.name"
 msgid "Potion Master"
-msgstr ""
+msgstr "Imuainemestari"
 
 #. category: messages
 #. dlc: pathfinder
@@ -18144,7 +18144,7 @@ msgstr "Kun pysyvällä bonuksella mutta ilman muuta tekstiä oleva esine pelata
 #. dlc: pathfinder
 msgctxt "kin.path.challenge.PVP.name"
 msgid "PVP"
-msgstr ""
+msgstr "PVP"
 
 #. category: messages
 #. dlc: pathfinder
@@ -18168,7 +18168,7 @@ msgstr "Taisteluhaaste"
 #. dlc: pathfinder
 msgctxt "kin.path.challenge.DungeonOfCatchUp.normal.description"
 msgid "Whenever you end your turn, if you have a lower level <i>and</i> lower strength than each opponent, you take an extra turn, but you can't unequip Items (even to trade or sell them).<br>Opponents start at Level 3."
-msgstr ""
+msgstr "Aina kun päästät vuorosi päätökseen, jos sinulla on matalampi taso <i>ja</i> pienempi voima kuin jokaisella vastustajalla, saat ylimääräisen vuoron, mutta et voi riisua esineitä (edes vaihtaa tai myydä niitä).<br>Vastustajat alkavat tasolta 3."
 
 #. category: messages
 #. dlc: pathfinder
@@ -18276,7 +18276,7 @@ msgstr "Vielä enemmän Munchkiniä!"
 #. dlc: clericalerrors
 msgctxt "marketing.clericalerrors.2"
 msgid "Another 112 cards for your collection of dastardly monsters and zany loot! Become a [b]Gnome Bard[/b] and sing your way along your tiny warpath! Don your [b]Chainmail Bikini[/b] and do battle with the terrible [b]Tequila Mockingbird[/b]! Test your mettle with new challenges, and may the Clerical Errors be in your favor!"
-msgstr ""
+msgstr "Vielä 112 korttia kolektiiooni täynnä lurjuksia hirviöitä ja hullua saalista! Ryhdy [b]Kääpiölaulajaksi[/b] ja laula itsesi pienen sotapolusi varrelle! Pue yllesi [b]Ketjusarvikini[/b] ja taistele hirvittävää [b]Tequila Mockingbirdiä[/b] vastaan! Koettele kykysi uusien haasteiden parissa – ja olkoot Papilliset Virheet sinun puolellasi!"
 
 #. category: ui
 #. dlc: clericalerrors
@@ -18300,97 +18300,97 @@ msgstr "Laulajan Sekoitus – Joskus on parempi olla onnekas kuin hyvä!"
 #. dlc: clericalerrors
 msgctxt "marketing.clericalerrors.6"
 msgid "Munchkin Roulette - It's time to spin the wheel!"
-msgstr ""
+msgstr "Munchkin-ruletti – Nyt on aika pyöräyttää pyörää!"
 
 #. category: ui
 #. dlc: clericalerrors
 msgctxt "marketing.clericalerrors.7"
 msgid "Mimic Infestation - Everybody loves mimics!"
-msgstr ""
+msgstr "Mimic-infestointi – Kaikki rakastavat mimejä!"
 
 #. category: ui
 #. dlc: clericalerrors
 msgctxt "marketing.clericalerrors.8"
 msgid "The Illusion of Choice - Hmmmm...which will it be?"
-msgstr ""
+msgstr "Valevalinnan illuusio – Hmmmm... mikä niistä sitten?"
 
 #. category: ui
 #. dlc: clericalerrors
 msgctxt "marketing.clericalerrors.9"
 msgid "Perfectly Balanced Encounter Design - Ready for a suitably fair challenge?"
-msgstr ""
+msgstr "Täydellisen tasapainotettu kohtaamisdesign – Valmiiko sopivan reilu haaste?"
 
 #. category: ui
 #. dlc: clericalerrors
 msgctxt "marketing.clericalerrors.10"
 msgid "Clergy Conundrum - Have faith...whether you want to or not!"
-msgstr ""
+msgstr "Kirkkoherran pulma – Usko... halusitpa tai et!"
 
 #. category: ui
 #. dlc: clericalerrors
 msgctxt "marketing.clericalerrors.11"
 msgid "Loot Goblin - Get rich or die trying!"
-msgstr ""
+msgstr "Loot-goblin – Rikastu tai kuole yrittäessäsi!"
 
 #. category: ui
 #. dlc: clericalerrors
 msgctxt "marketing.clericalerrors.12"
 msgid "112 new Munchkin cards to expand your dungeon-delving mischief!"
-msgstr ""
+msgstr "112 uutta Munchkin-korttia laajentamaan luolasto-etsintöjesi häiriköintiä!"
 
 #. category: ui
 #. dlc: pixelsandpaperpromos
 msgctxt "marketing.pixelspaper.1"
 msgid "For the [i]Munchkin[/i] who has everything! [i]Pixels & Paper Promos[/i] introduces five exciting new cards that you can use to destroy your enemies and irritate your friends!"
-msgstr ""
+msgstr "Sille [i]Munchkin[/i], jolla on jo kaikki! [i]Pixels & Paper Promos[/i] esittelee viisi jännittävää uutta korttia, joilla voit tuhota vihollisesi ja ärsyttää ystäväsi!"
 
 #. category: ui
 #. dlc: pixelsandpaperpromos
 msgctxt "marketing.pixelspaper.2"
 msgid "Includes:"
-msgstr ""
+msgstr "Sisältää:"
 
 #. category: ui
 #. dlc: pixelsandpaperpromos
 msgctxt "marketing.pixelspaper.3"
 msgid "Redi-Flow: Get ready for the hurt-gun fight."
-msgstr ""
+msgstr "Redi-Flow: Valmistaudu tuskalliseen ase-taisteluun."
 
 #. category: ui
 #. dlc: pixelsandpaperpromos
 msgctxt "marketing.pixelspaper.4"
 msgid "Box of Air: It's not empty...it's FULL of air!"
-msgstr ""
+msgstr "Ilmarasia: Se ei ole tyhjä... se on TÄYNNÄ ilmaa!"
 
 #. category: ui
 #. dlc: pixelsandpaperpromos
 msgctxt "marketing.pixelspaper.5"
 msgid "Mecha Dire Wolf: C'mon...it's not that scary!"
-msgstr ""
+msgstr "Mecha Dire Wolf: No niin... eihän se olekaan niin pelottava!"
 
 #. category: ui
 #. dlc: pixelsandpaperpromos
 msgctxt "marketing.pixelspaper.6"
 msgid "Exclusive: There can be only one. (Your mom always said you were special!)"
-msgstr ""
+msgstr "Eksklusiivinen: Vain yksi voi olla olemassa. (Äitisi sanoi aina, että olit erityinen!)"
 
 #. category: ui
 #. dlc: pixelsandpaperpromos
 msgctxt "marketing.pixelspaper.7"
 msgid "Steam Code: Just open up the valve..."
-msgstr ""
+msgstr "Höyrykoodi: Avaa vain venttiili..."
 
 #. category: ui
 #. dlc: pixelsandpaperpromos
 msgctxt "marketing.pixelspaper.8"
 msgid "Kick open the door with five new cards for Munchkin Digital!"
-msgstr ""
+msgstr "Potkaisi ovi auki viidellä uudella kortilla Munchkin Digitaliin!"
 
 #. category: ui
 #. dlc: pathfinder
 msgctxt "marketing.pathfinder.1"
 msgid "Bring your Munchkin Digital adventures to the world of Pathfinder!"
-msgstr ""
+msgstr "Tuo Munchkin Digital -seikkailusi Pathfinderin maailmaan!"
 
 #. category: ui
 #. dlc: pathfinder
@@ -18421,4 +18421,3 @@ msgstr "Haasteet & Saavutukset"
 msgctxt "marketing.pathfinder.6"
 msgid "10 new Challenges, including the new Draft Challenge!<br>18 new Achievements!<br>12 new Avatars!"
 msgstr "10 uutta haastetta, mukaan lukien uusi luonnoshaaste!<br>18 uutta saavutusta!<br>12 uutta avataria!"
-
