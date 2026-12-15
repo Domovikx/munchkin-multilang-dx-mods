@@ -27,6 +27,10 @@ jobs:
       - name: Legal gate (GO in EULA-RISK.md required)
         run: node tools/release/legal.mts --file EULA-RISK.md --require-go
       - run: npm ci
+      - name: Build shared packages
+        run: |
+          npm run build -w @munchkin-multilang/core
+          npm run build -w @munchkin-multilang/ui
       - name: Fetch latest release manifest
         env:
           GH_TOKEN: ${{ github.token }}
