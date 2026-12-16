@@ -35,6 +35,7 @@ internal static class ExtraLocales
     {
         new("zh-CN", "简体中文", TextLocalization.Locale.zh_CN),
         new("ru", "Русский", TextLocalization.Locale.ru_RU),
+        new("pt-BR", "Português (Brasil)", TextLocalization.Locale.pt_BR),
         new("ja", "日本語", TextLocalization.Locale.ja_JP),
         new("pl", "Polski", TextLocalization.Locale.pl_PL),
         new("ko", "한국어", TextLocalization.Locale.ko_KR),
@@ -43,6 +44,14 @@ internal static class ExtraLocales
         new("it", "Italiano", TextLocalization.Locale.it_IT),
         new("cs", "Čeština", TextLocalization.Locale.cs_CZ),
         new("pt", "Português", TextLocalization.Locale.pt_PT),
+        new("sv", "Svenska", TextLocalization.Locale.sv_SE),
+        new("nl", "Nederlands", TextLocalization.Locale.nl_NL),
+        new("da", "Dansk", TextLocalization.Locale.da_DK),
+        new("fi", "Suomi", TextLocalization.Locale.fi_FI),
+        // Catalan has no TextLocalization.Locale enum value; like Belarusian
+        // it uses the English base locale and our table overrides every key.
+        new("ca", "Català", null),
+        new("he", "עברית", TextLocalization.Locale.he_IL),
         new("be", "Беларуская", null),
     };
 
@@ -57,6 +66,7 @@ internal static class ExtraLocales
         ["zh-CN"] = "NotoSerifSC.ui.ttf",
         ["zh-TW"] = "NotoSerifTC.ui.ttf",
         ["ko"] = "NotoSerifKR.ui.ttf",
+        ["he"] = "NotoSerifHebrew.ttf",
     };
 
     // List row geometry (canvas units) measured from the game's item template.

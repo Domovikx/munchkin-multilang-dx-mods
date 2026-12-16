@@ -14,7 +14,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import * as fontkit from "fontkit";
-import { TARGET_LANGUAGES } from "../../packages/core/src/languages.mts";
+import { LANGUAGE_REGISTRY } from "../../packages/core/src/languages.mts";
 
 const ROOT = process.cwd();
 const FONT_DIR = path.join(ROOT, "runtime", "MunchkinMultilang", "fonts");
@@ -33,6 +33,7 @@ const CJK_FONTS: Record<string, string[]> = {
   "zh-TW": ["NotoSerifTC.cjk.ttf", "NotoSerifSC.cjk.ttf"],
   ja: ["NotoSerifJP.cjk.ttf"],
   ko: ["NotoSerifKR.cjk.ttf"],
+  he: ["NotoSerifHebrew.ttf"],
 };
 
 function openFont(file: string): fontkit.Font {
@@ -54,12 +55,12 @@ if (!fs.existsSync(DIST_DIR)) {
   process.exit(2);
 }
 
-// Official game UI languages also come from our tables while selected.
-const OFFICIAL = ["de", "fr", "es", "tr"];
-const targets = new Set<string>([
-  ...(TARGET_LANGUAGES as readonly string[]),
-  ...OFFICIAL,
-]);
+// All 22 registry translations are shipped and playable in game.
+const targets = new Set<string>(
+  LANGUAGE_REGISTRY.filter((entry) => entry.code !== "en").map(
+    (entry) => entry.code,
+  ),
+);
 const files = fs
   .readdirSync(DIST_DIR)
   .filter((name) => name.endsWith(".txt"))

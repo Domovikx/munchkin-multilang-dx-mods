@@ -53,7 +53,7 @@ public sealed class Plugin : BasePlugin
             "General",
             "AddExtraLocales",
             true,
-            "Append the project languages (zh-CN, ru, ja, pl, ko, zh-TW, uk, it, cs, pt, be) to the game's own language dropdown.");
+            "Append the project languages (zh-CN, ru, pt-BR, ja, pl, ko, zh-TW, uk, it, cs, pt, sv, nl, da, fi, ca, he, be) to the game's own language dropdown.");
         var customFont = Config.Bind(
             "Fonts",
             "CustomFont",
@@ -132,6 +132,8 @@ public sealed class Plugin : BasePlugin
         ["zh_tw"] = new[] { "NotoSerifTC.cjk.ttf", "NotoSerifSC.cjk.ttf" },
         ["ko_kr"] = new[] { "NotoSerifKR.cjk.ttf" },
         ["ko"] = new[] { "NotoSerifKR.cjk.ttf" },
+        ["he_il"] = new[] { "NotoSerifHebrew.ttf" },
+        ["he"] = new[] { "NotoSerifHebrew.ttf" },
     };
 
     /// <summary>Font files (under fonts/), in fallback order, covering this game locale.</summary>

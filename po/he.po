@@ -696,7 +696,7 @@ msgstr ""
 #. dlc: base
 msgctxt "friend.invite"
 msgid "Share with {0}?"
-msgstr "לשתף עם {0}؟"
+msgstr "לשתף עם {0}?"
 
 #. category: ui
 #. dlc: base
@@ -924,7 +924,7 @@ msgstr "{0} דקות"
 #. dlc: base
 msgctxt "loc.timeout"
 msgid "Connection timed out during initialization. You may experience errors."
-msgstr "זמן החיבור פג תוקפו במהלך ההתחלה. ייתכן שתประสบו בשגיאות."
+msgstr "זמן החיבור פג תוקפו במהלך ההתחלה. ייתכן שתתקלו בשגיאות."
 
 #. category: ui
 #. dlc: base
@@ -2286,7 +2286,7 @@ msgstr "מדריכים מתקדמים"
 #. dlc: base
 msgctxt "uiscale.checkboxlabel.large"
 msgid "<size=120%>Large</size><br>For small devices with landscape or widescreen formats where legibility may be an issue"
-msgstr "<size=120%>גדול</size><br>لمכשירים קטנים במצב אופקי או רחב, שבהם קריאות הטקסט עלולה להיות בעייתית"
+msgstr "<size=120%>גדול</size><br>למסכים קטנים במצב אופקי או רחב, שבהם קריאות הטקסט עלולה להיות בעייתית"
 
 #. category: ui
 #. dlc: base
@@ -4002,7 +4002,7 @@ msgstr "השליכו כל גזע(ים) שיש לכם בשימוש והפכו ל�
 #. dlc: base
 msgctxt "base.door.e0be0f5f-0724-4d82-b577-c55ff5b74839.text"
 msgid "You are cursed! In your next fight (only), you may not get any bonuses from Items other than Armor. A Wishing Ring, used before the next fight, will lift the curse."
-msgstr "אתם מלוענים! בקרב הבא שלכם (ובו בלבד), אינכם יכולים לקבל בונוסים מעיטים מלבד חליפה מגן. טבעת משאלות, אם השתמשו בה לפני הקרב הבא, תסיר את הלעنة."
+msgstr "אתם מקוללים! בקרב הבא שלכם (ובו בלבד), אינכם יכולים לקבל בונוסים מפריטים מלבד שריון. טבעת משאלות, אם השתמשו בה לפני הקרב הבא, תסיר את הקללה."
 
 #. category: cards
 #. dlc: base
@@ -4602,7 +4602,7 @@ msgstr "הוא לוקח ממך שני פריטים – אותם בוחרים ה�
 #. dlc: base
 msgctxt "base.door.f906cf16-5a1a-422c-b3fa-9ec583e54c4e.badstuff"
 msgid "They steal your treasure. Roll a die and lose that many items or cards in your hand – your choice."
-msgstr "הם גונבים את האוצר שלך. ה掷 קובייה ואבד מספר זה של פריטים או כרטיסים מהיד שלך – לבחירתך."
+msgstr "הם גונבים את האוצר שלך. הטילו קובייה ואבד מספר זה של פריטים או כרטיסים מהיד שלך – לבחירתך."
 
 #. category: cards
 #. dlc: base
@@ -4776,7 +4776,7 @@ msgstr "מגן קטן של חיתוך מרהיב"
 #. dlc: base
 msgctxt "base.treasure.0ec11cb6-b54b-4149-907f-c5c593de9f83.name"
 msgid "CHAINSAW OF BLOODY DISMEMBERMENT"
-msgstr "מסור שרשרת של כריתה דמوية"
+msgstr "מסור שרשרת של ביתור עקוב מדם"
 
 #. category: cards
 #. dlc: base
@@ -5310,7 +5310,7 @@ msgstr "שימוש בכל קרב. +2 לשני הצדדים. ניתן להשתמ�
 #. dlc: base
 msgctxt "base.treasure.93c7eb95-8657-4ae8-bdb7-21ab2029cbd0.text"
 msgid "Play during any combat. Any other player (your choice) fights the monster(s), may Ask For Help normally, and gets the Treasure and levels if they win. The original player then resumes their turn, and may Loot The Room whether the combat was won or lost. Usable once only."
-msgstr "שימוש בכל קרב. כל שחקן אחר (לבחירתך) יילחם במפלצת/מפלצות, רשאי לבקש עזרה כרגיל, ויקבל את האוצר והרמות אם ינצח. לאחר מכן השחקן המקורי ימשיך בתורו, ויוכל ללूט את החדר בין שהקרב נצח או הובס. ניתן להשתמש פעם אחת בלבד."
+msgstr "שימוש בכל קרב. כל שחקן אחר (לבחירתך) יילחם במפלצת/מפלצות, רשאי לבקש עזרה כרגיל, ויקבל את האוצר והרמות אם ינצח. לאחר מכן השחקן המקורי ימשיך בתורו, ויוכל לבזוז את החדר בין שהקרב נצח או הובס. ניתן להשתמש פעם אחת בלבד."
 
 #. category: cards
 #. dlc: base
@@ -5994,7 +5994,7 @@ msgstr "שחק בכרטיס הזה בכל עת במהלך תורך כדי לבח
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.13ecd85a-5fa9-46d1-ab51-635f73ad64f1.text"
 msgid "Play during combat. All the monsters here will give you their treasure without fighting. If you choose to fight anyway, roll the die twice <i>after</i> deciding to fight, and add that number of levels to each insulted monster.\\nNot compatible with <b>Enraged</b> or <b>Sleeping</b> -- if either one is played, then Friendly may not be played in the same combat."
-msgstr "שחק במהלך קרב. כל המפלצות כאן ייתנו לך את האוצר שלהן בלי להילחם. אם בכל זאת תבחר להילחם, ה掷 את הקובייה פעמיים <i>אחרי</i> שהחלטת להילחם, והוסף מספר זה של רמות לכל מפלצת שנעלבה.\\nלא תואם עם <b>זועם</b> או <b>רדום</b> -- אם אחד מהם נשחק, אי אפשר לשחק את ידידותי באותו קרב."
+msgstr "שחק במהלך קרב. כל המפלצות כאן ייתנו לך את האוצר שלהן בלי להילחם. אם בכל זאת תבחר להילחם, הטילו את הקובייה פעמיים <i>אחרי</i> שהחלטת להילחם, והוסף מספר זה של רמות לכל מפלצת שנעלבה.\\nלא תואם עם <b>זועם</b> או <b>רדום</b> -- אם אחד מהם נשחק, אי אפשר לשחק את ידידותי באותו קרב."
 
 #. category: cards
 #. dlc: unnaturalaxe
@@ -6144,7 +6144,7 @@ msgstr "יצור מהגיהינום. +5 נגד כמרים.\\nלא ירדף אח�
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.a9b358e9-f165-4c8e-b4b3-41d7fa9dc517.text"
 msgid "Halflings can just stomp it, killing it automatically."
-msgstr "האלפים הקטנים יכולים פשוט לדאγκ עליו ולהרוג אותו באופן אוטומטי."
+msgstr "האלפים הקטנים יכולים פשוט לדרוך עליו ולהרוג אותו באופן אוטומטי."
 
 #. category: cards
 #. dlc: unnaturalaxe
@@ -6186,7 +6186,7 @@ msgstr "<b>השתוללות:</b> אפשר להשליך עד שלושה קלפי�
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.door.b0d6012c-e420-4133-9ddd-4a090e1982f6.text"
 msgid "Pursues verrrry slowly. You are at +2 to Run Away."
-msgstr "מطاردת אט-אט מאוד. יש לכם +2 לבריחה."
+msgstr "רודפת לאט־לאט מאוד. יש לכם +2 לבריחה."
 
 #. category: cards
 #. dlc: unnaturalaxe
@@ -6576,7 +6576,7 @@ msgstr "מטיל חלזונות"
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.3951992d-03f3-453e-9c8a-177530c80e39.name"
 msgid "SPIKED CODPIECE\t"
-msgstr "חתיכת קודפיס מושקפת\t2\tהחלפו דפי דמויות\t3\tחרב להרג הכול חוץ מכרکובים\t4\tכובע פחם אלומיניום\t5\tסוס טרויאני\t6\tמלקחיי אימה\t7\tגרזן לא טבעי\t8\tחוסר גסות מיותרת\t9\tספר קדוש מאוד\t10\tשטפו את המכונית של ה-GM\t"
+msgstr "קודפיס מחודד"
 
 #. category: cards
 #. dlc: unnaturalaxe
@@ -6594,7 +6594,7 @@ msgstr "חרב להרג הכול מלבד צדפות"
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.9cf473f7-f486-49ff-8432-496c2a705e67.name"
 msgid "TINFOIL HAT\t"
-msgstr "כובע פחית אλουמיניום"
+msgstr "כובע אלומיניום"
 
 #. category: cards
 #. dlc: unnaturalaxe
@@ -6732,7 +6732,7 @@ msgstr "כובע ראש זה גם מעניק חסינות מלאה לכוחות 
 #. dlc: unnaturalaxe
 msgctxt "unnaturalaxe.treasure.1c0da150-de35-4424-9e9e-dfc73cb274ce.text"
 msgid "Play during any combat. The victim must discard any one item of clothing or Armor which <i>you</i> specify. (Weapons and shields are not clothing or armor.) Usable once only."
-msgstr "ניתן לשחק במהלך כל קרב. הקורבן חייב להשליך פריט לבוש או שריון כלשהו שתحدد <i>אתה</i>. (נשקים ומגינים אינם בגדים או שריון.) ניתן לשימוש פעם אחת בלבד."
+msgstr "ניתן לשחק במהלך כל קרב. הקורבן חייב להשליך פריט לבוש או שריון כלשהו שתבחר <i>אתה</i>. (נשקים ומגינים אינם בגדים או שריון.) ניתן לשימוש פעם אחת בלבד."
 
 #. category: cards
 #. dlc: unnaturalaxe
@@ -7542,7 +7542,7 @@ msgstr "[name] משתמש במשקה הפחד כדי להכריח את המאנ�
 #. dlc: base
 msgctxt "log.tinfoil.hat"
 msgid "[name] ignores [card] played by [name2] with their Tinfoil Hat."
-msgstr "[name] מתעלם מ-[card] ששיחק [name2] באמצעות כובע האλουמיניום שלהם."
+msgstr "[name] מתעלם מ-[card] ששיחק [name2] באמצעות כובע האלומיניום שלהם."
 
 #. category: messages
 #. dlc: base
@@ -9648,13 +9648,13 @@ msgstr "בחר קללה לבטול באמצעות הטבעת האחרת."
 #. dlc: clericalerrors
 msgctxt "kin.set3.play.monster.are.busy"
 msgid "Swap GUAL cards for Treasures"
-msgstr "חליף כרטיסי GUAL مقابل אוצרות"
+msgstr "החלף כרטיסי GUAL תמורת אוצרות"
 
 #. category: messages
 #. dlc: clericalerrors
 msgctxt "kin.set3.play.monster.are.busy.opponent"
 msgid "Opponent is choosing whether to swap GUAL cards for Treasures"
-msgstr "היריב בוחר אם להחליף כרטיסי GUAL مقابل אוצרות"
+msgstr "היריב בוחר אם להחליף כרטיסי GUAL תמורת אוצרות"
 
 #. category: messages
 #. dlc: clericalerrors
@@ -9726,7 +9726,7 @@ msgstr "בחר אוצר למשוך"
 #. dlc: base
 msgctxt "log.bobble.head.cute"
 msgid "[name] is an Elf and cannot fight Bobble Head."
-msgstr "[name] הוא אלף ואינו יכול להילחם בבובל הед."
+msgstr "[name] הוא אלף ואינו יכול להילחם בבובל הד."
 
 #. category: messages
 #. dlc: base
@@ -9792,7 +9792,7 @@ msgstr "[name] מאלץ אתכם לעזור להם בקרב בגלל התקפי 
 #. dlc: clericalerrors
 msgctxt "store.product.clericalerrors.description"
 msgid "Another 112 cards for your collection of dastardly monsters and zany loot! Become a Gnome Bard and sing your way along your tiny warpath! Don your Chainmail Bikini and do battle with the terrible Tequila Mockingbird! Test your mettle with new challenges, and may the Clerical Errors be in your favor!"
-msgstr "עוד 112 קלפים לאוסף המפלצות הנבליות והשלל המטורף שלך! הפוך לבארד גנום ושר על פני נתיב המלחמה הקטן שלך! לביש את ביקיני השריון שלך ולהילחם בטקילה מוקינגברד הנוראה! בחן את העוצמה שלך באתגרים חדשים, ושלא יעדרו שגיאות כתיב לטובتك!"
+msgstr "עוד 112 קלפים לאוסף המפלצות הנבליות והשלל המטורף שלך! הפוך לבארד גנום ושר על פני נתיב המלחמה הקטן שלך! לביש את ביקיני השריון שלך ולהילחם בטקילה מוקינגברד הנוראה! בחן את העוצמה שלך באתגרים חדשים, ושלא יעדרו שגיאות כתיב לטובתך!"
 
 #. category: ui
 #. dlc: clericalerrors
@@ -10704,7 +10704,7 @@ msgstr "4 נגד נקרומנרים ומזמנים. לא ירדוף אחר דמ�
 #. dlc: pathfinder
 msgctxt "pathfinder.door.4c866c25-b5f5-4d08-8035-eb0ecedd80ab.name"
 msgid "LOSE YOUR CLASS!"
-msgstr "אַבְדֵּה אֶת הַמַּעْمָדִים!"
+msgstr "אַבְדֵּה אֶת הַמַּעֲמָדִים!"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11046,7 +11046,7 @@ msgstr "אי־מת"
 #. dlc: pathfinder
 msgctxt "pathfinder.door.91598d6f-c8dc-4a57-855e-be441af3e765.text"
 msgid " +5 to Monster<br>Play during any combat, on any monster except one that is already Undead. The monster now counts as Undead for all purposes.  If the monster is defeated, draw two extra Treasures."
-msgstr "+5 למוンスター<br>שיחקו במהלך כל קרב, על כל מונסטר חוץ מאחד שכבר הוא אי־מת. המונסטר נחשב מעכשיו לאי־מת לכל דבר. אם המונסטר מובס, מושכים שני אוצרות נוספים."
+msgstr "+5 למפלצת<br>שיחקו במהלך כל קרב, על כל מונסטר חוץ מאחד שכבר הוא אי־מת. המונסטר נחשב מעכשיו לאי־מת לכל דבר. אם המונסטר מובס, מושכים שני אוצרות נוספים."
 
 #. category: cards
 #. dlc: pathfinder
@@ -11058,7 +11058,7 @@ msgstr "נגוע במגפה"
 #. dlc: pathfinder
 msgctxt "pathfinder.door.99bfa3fc-70bd-4cab-ab92-0727b658bdd2.text"
 msgid "-5 to Monster. Play during any combat. If the monster is defeated, draw one <i>fewer</i> Treasure (minimum of 1)."
-msgstr "5 למוンスター. שיחקו במהלך כל קרב. אם המונסטר מובס, מושכים <i>אוצר אחד פחות</i> (לפחות 1)."
+msgstr "5 למפלצת. שיחקו במהלך כל קרב. אם המונסטר מובס, מושכים <i>אוצר אחד פחות</i> (לפחות 1)."
 
 #. category: cards
 #. dlc: pathfinder
@@ -11112,7 +11112,7 @@ msgstr "אביר הגיהינום"
 #. dlc: pathfinder
 msgctxt "pathfinder.door.a0b7d42f-55ef-49c3-b04e-1ad64c6639f1.text"
 msgid "+5 Bonus<br><b>Hellknight Armor:</b> You are wearing Hellknight armor (which counts as both Armor and Headgear), worth +5 in combat. This armor may not be taken away from you as long as you are a Hellknight. You may not wear other Armor or Headgear, even if the other card says you can, without a <b>Cheat!</b>        "
-msgstr "+5 בונוס<br><b>שריון אביר הגיהינום:</b> אתה לובש שריון של אביר גיהינום (שמחسوب גם כשריון וגם כציוד ראש), בשווי +5 בקרב. אי אפשר לשלול ממך את השריון הזה כל עוד אתה אביר גיהינום. אינך רשאי ללבוש שריון או ציוד ראש אחר, גם אם הקלע האחר מאפשר זאת, בלי <b>רמאות!</b>"
+msgstr "+5 בונוס<br><b>שריון אביר הגיהינום:</b> אתה לובש שריון של אביר גיהינום (שנחשב גם כשריון וגם כציוד ראש), בשווי +5 בקרב. אי אפשר לשלול ממך את השריון הזה כל עוד אתה אביר גיהינום. אינך רשאי ללבוש שריון או ציוד ראש אחר, גם אם הקלף האחר מאפשר זאת, בלי <b>רמאות!</b>"
 
 #. category: cards
 #. dlc: pathfinder
@@ -11928,7 +11928,7 @@ msgstr "קובייה טעונה מחדש"
 #. dlc: pathfinder
 msgctxt "pathfinder.treasure.6d991875-fae8-40b6-a86f-cb3383d3816f.text"
 msgid "Play after any other player rolls the die, for any reason. Turn the die so the number of your choice is on top. That’s his roll.<br>A Reloaded Die can override a Loaded Die or another Reloaded Die. A Loaded Die can override a Reloaded Die. The last card played is the one that counts.<br>Usable once only."
-msgstr "משחקים אחרי כל שחקן אחר שה掷 את הקובייה, מכל סיבה שהיא. סובבו את הקובייה כך שהמספר שבחירתכם יהיה למעלה. זהו ההטלת שלו.<br>קובייה טעונה מחדש יכולה לבטל קובייה טעונה או קובייה אחרת טעונה מחדש. קובייה טעונה יכולה לבטל קובייה טעונה מחדש. הקarta האחרונה ששיחקו היא זו שנחשבת.<br>ניתן להשתמש פעם אחת בלבד."
+msgstr "משחקים אחרי כל שחקן אחר שהטיל את הקובייה, מכל סיבה שהיא. סובבו את הקובייה כך שהמספר שבחירתכם יהיה למעלה. זהו ההטלת שלו.<br>קובייה טעונה מחדש יכולה לבטל קובייה טעונה או קובייה אחרת טעונה מחדש. קובייה טעונה יכולה לבטל קובייה טעונה מחדש. הקלף האחרונה ששיחקו היא זו שנחשבת.<br>ניתן להשתמש פעם אחת בלבד."
 
 #. category: cards
 #. dlc: pathfinder
@@ -12492,7 +12492,7 @@ msgstr "בקשת עזרה"
 #. dlc: base
 msgctxt "rules.askingforhelp.2"
 msgid "If you cannot win a combat on your own, you may ask any other player to help you. If they refuse, you may ask another player, and so on, until they all turn you down or someone helps. Only one player can help you, adding their combat strength to yours. Anyone can play cards to affect your combat, however!<br><br>You’ll probably have to bribe someone to help. You may offer your helper any Item(s) you are currently carrying, or any number of the Treasure cards the monster has. If you offer part of the monster’s Treasure, you must agree whether they pick first, or you pick first, or whatever.<br><br>The special abilities or vulnerabilities of the monster also apply to your helper, and vice versa. For instance, if a Warrior helps you, you will win if your combined total ties that of the monster, and your helper can Berserk and discard cards to add to their combat strength (but only once per combat, not once per monster). If you are facing the Wannabe Vampire and a Cleric helps you, you can make them chase it away automatically. But if you are facing the Drooling Slime and an Elf helps you, the monster’s combat strength is increased by 4 (unless you, too, are an Elf and the monster’s combat strength has already been increased).<br><br>If someone successfully helps you kill the monster, discard it, draw Treasures (see Rewards, below), and follow any special instructions on the monster card. You level up for each slain monster. Your helper does not go up any levels . . . unless the helper is an Elf, in which case they gain one level for each monster slain. Treasure cards are then distributed according to the agreement you reached.<br><br>A few cards or abilities allow you to compel another player to help you in combat. These abilities do not work if you are fighting for the win – and if you force someone to help and then the fight becomes one for the win, your helper gets to back out without penalty. However, if you voluntarily help someone, you don’t get to back out just because they’re about to win the game – so pay attention!"
-msgstr "אם אינך מסוגל לנצח בקרב לבדך, אתה רשאי לבקש מכל שחקן אחר לעזור לך. אם הוא סובר, תוכל לבקש משחקן אחר, וכן הלאה, עד שכולם יסרבו או שמישהו יעזור. רק שחקן אחד יכול לעזור לך, ולהוסיף את כוח הקרב שלו לכוח שלך. עם זאת, כל אחד רשאי לשחק כרטיסים שישפיעו על הקרב שלך!<br><br>כנראה שתצטרך לשחד מישהו כדי שיעזור לך. תוכל להציע לעוזר שלך כל פריט (או פריטים) שנשארים אצלך כרגע, או מספר כלשהו מכרטיסי האוצר של המפלצת. אם אתה מציע חלק מאוצרה של המפלצת, עליכם להסכים מי יבחר ראשון – הוא או אתה, וכדומה.<br><br>היכולות המיוחדות והחולשות של המפלצת חלות גם על העוזר שלך, ולהפך. לדוגמה, אם לוחם עוזר לך, תנצח אם הסכום המשולב שלכם יהיה שווה לסכום של המפלצת; העוזר שלך יכול להיכנס למצב טירוף ולשליך כרטיסים כדי להגדיל את כוח הקרב שלו (אך רק פעם אחת בכל קרב, לא פעם בכל מפלצת). אם אתה מתמודד עם ערפד המעמיד פנים וכוהן עוזר לך, תוכל לגרום לו לברוח ממנו אוטומטית. אך אם אתה מתמודד עם החליזון הרוטי ואלף עוזר לך, כוח הקרב של המפלצת יגדל ב-4 (אלא אם גם אתה אלף וכוח הקרב של המפלצת כבר גדל).<br><br>אם מישהו מצליח לעזור לך להרוג את המפלצת, תשליך אותה, תמשוך אוצרות (ראו פרסים, למטה), ותפעל לפי כל הוראה מיוחדة שעל כרטיס המפלצת. תעלה ברמה עבור כל מפלצת שהרגת. העוזר שלך לא יעלה ברמה... אלא אם הוא אלף; במקרה כזה הוא יקבל רמה אחת עבור כל מפלצת שהרגתם. לאחר מכן יחולקו כרטיסי האוצר בהתאם להסכם שערכתם.<br><br>כמה כרטיסים או יכולות מאפשרים לך לכפות על שחקן אחר לעזור לך בקרב. יכולות אלה אינן פועלות אם אתה נלחם כדי לזכות – ואם תכפה על מישהו לעזור ולאחר מכן הקרב יהפוך למאבק על הניצחון, העוזר שלך יוכל לסגת ללא עונש. עם זאת, אם בחרת מרצונך לעזור למישהו, אינך רשאי לסגת רק מפני שהוא עומד לזכות במשחק – אז שים לב!"
+msgstr "אם אינך מסוגל לנצח בקרב לבדך, אתה רשאי לבקש מכל שחקן אחר לעזור לך. אם הוא סובר, תוכל לבקש משחקן אחר, וכן הלאה, עד שכולם יסרבו או שמישהו יעזור. רק שחקן אחד יכול לעזור לך, ולהוסיף את כוח הקרב שלו לכוח שלך. עם זאת, כל אחד רשאי לשחק כרטיסים שישפיעו על הקרב שלך!<br><br>כנראה שתצטרך לשחד מישהו כדי שיעזור לך. תוכל להציע לעוזר שלך כל פריט (או פריטים) שנשארים אצלך כרגע, או מספר כלשהו מכרטיסי האוצר של המפלצת. אם אתה מציע חלק מאוצרה של המפלצת, עליכם להסכים מי יבחר ראשון – הוא או אתה, וכדומה.<br><br>היכולות המיוחדות והחולשות של המפלצת חלות גם על העוזר שלך, ולהפך. לדוגמה, אם לוחם עוזר לך, תנצח אם הסכום המשולב שלכם יהיה שווה לסכום של המפלצת; העוזר שלך יכול להיכנס למצב טירוף ולשליך כרטיסים כדי להגדיל את כוח הקרב שלו (אך רק פעם אחת בכל קרב, לא פעם בכל מפלצת). אם אתה מתמודד עם ערפד המעמיד פנים וכוהן עוזר לך, תוכל לגרום לו לברוח ממנו אוטומטית. אך אם אתה מתמודד עם החליזון הרוטי ואלף עוזר לך, כוח הקרב של המפלצת יגדל ב-4 (אלא אם גם אתה אלף וכוח הקרב של המפלצת כבר גדל).<br><br>אם מישהו מצליח לעזור לך להרוג את המפלצת, תשליך אותה, תמשוך אוצרות (ראו פרסים, למטה), ותפעל לפי כל הוראה מיוחדת שעל כרטיס המפלצת. תעלה ברמה עבור כל מפלצת שהרגת. העוזר שלך לא יעלה ברמה... אלא אם הוא אלף; במקרה כזה הוא יקבל רמה אחת עבור כל מפלצת שהרגתם. לאחר מכן יחולקו כרטיסי האוצר בהתאם להסכם שערכתם.<br><br>כמה כרטיסים או יכולות מאפשרים לך לכפות על שחקן אחר לעזור לך בקרב. יכולות אלה אינן פועלות אם אתה נלחם כדי לזכות – ואם תכפה על מישהו לעזור ולאחר מכן הקרב יהפוך למאבק על הניצחון, העוזר שלך יוכל לסגת ללא עונש. עם זאת, אם בחרת מרצונך לעזור למישהו, אינך רשאי לסגת רק מפני שהוא עומד לזכות במשחק – אז שים לב!"
 
 #. category: rules
 #. dlc: base
@@ -12690,7 +12690,7 @@ msgstr "פריטים"
 #. dlc: base
 msgctxt "rules.treasures.4"
 msgid "Most Treasures are Items. Items have a Gold Piece value. All Items you have in play are considered “carried.” Items that are actually giving you a bonus are “equipped.” You may not alter the status of your Items during a combat or while running away.<br><br>Anyone can carry any Item (except for extra Big items; see below), but you may equip only one Headgear, one suit of Armor, one pair of Footgear, and two “1 Hand” Items (or one “2 Hands” Item) . . . unless you have a card that lets you ignore these limits, such as Hireling or Cheat!, or unless one of the cards says otherwise. If you are carrying two Headgear cards, for instance, you can equip only one of them at a time.<br><br>Likewise, some Items have restrictions: for instance, the Mace of Sharpness can only be wielded by a Cleric. Its bonus only counts for someone who is, at the moment, a Cleric.<br><br>You may sell Items for a level, trade Items with other players, or give an Item to another player who wants it (see below). You may discard Items to power certain Class and Race abilities. And a Curse or a monster’s Bad Stuff may force you to get rid of something!<br><br>Big Items: You may carry any number of small items, but only one Big one. (Any item not marked Big is considered small.) You may not discard one Big item to play another; you must sell the first Item, trade it, lose it to a Curse or Bad Stuff, or discard it to power a Class or Race ability.<br><br>If something lets you have more than one Big item (for instance, the Dwarf race) and you lose that ability, you must either correct the problem immediately or get rid of all but one Big item. If it’s your turn and you’re not in combat, you can sell the excess Big items (as long as you have at least 1,000 Gold Pieces of Items to sell). Otherwise, you must give them to the lowest-Level player(s) who can carry them! If any Big items are still left over, discard them.<br><br>Trading: You may trade Items (but no other cards) with other players. You may only trade Items in play – not from your hand. You may trade at any time except when you or your trading partner are in combat – in fact, the best time to trade is when it’s not your turn. Any Item you receive in a trade must remain in play. You may also give Items away without a trade, to bribe other players not to offer help in combat this turn. <br><br>Selling Items for Levels: At any point during your turn except during combat or Running Away, you may discard Items worth a total of at least 1,000 Gold Pieces and immediately go up one level. If you discard (for instance) 1,100 Gold Pieces worth, you don’t get change. But if you can manage 2,000 worth, you can go up two levels at once, and so on. You may sell Items from your hand as well as those you are carrying. You may not sell Items to go to Level 10."
-msgstr "רוב האוצרות הם פריטים. לפריטים יש ערך מטבעות זהב. כל הפריטים שבידכם נחשבים ל\"נשארים\". פריטים שמעניקים לכם בונוס בפועל נחשבים ל\"מאולתרים\". אינכם רשאים לשנות את מצב הפריטים שלכם במהלך קרב או בעת בריחה.<br><br>כל אחד יכול לשאת כל פריט (חוץ מפריטים גדולים נוספים; ראו בהמשך), אך אפשר לאולתר רק כובע ראש אחד, חליפת שריון אחת, זוג נעליים אחד ושני פריטי \"1 יד\" (או פריט אחד של \"2 ידיים\") . . . אלא אם יש לכם כרטיס המאפשר להתעלם מהגבלות האלה, כמו שכיר או רמאות!, או אם אחד הכרטיסים אומר אחרת. לדוגמה, אם אתם נושאים שני כרטיסי כובעי ראש, תוכלו לאולתר רק אחד מהם בכל פעם.<br><br>באופן דומה, לפריטים מסוימים יש הגבלות: למשל, את המטה של החדות יכול להחזיק רק כומר. הבונוס שלו חל רק על מי שביקש הוא כומר.<br><br>אפשר למכור פריטים כדי להשיג רמה, לסחור בפריטים עם שחקנים אחרים או לתת פריט לשחקן אחר שמעוניין בו (ראו בהמשך). אפשר גם לזרוק פריטים כדי להפעיל יכולות של מעמדים וגזעים. וכן, קללה או \"דברים רעים\" של מפלצת עלולים לכפות עליכם להיפטר ממשהו!<br><br>פריטים גדולים: אפשר לשאת כל מספר פריטים קטנים, אך רק פריט גדול אחד. (כל פריט שאינו מצויין כגדול נחשב לקטן.) אינכם רשאים לזרוק פריט גדול אחד כדי לשחק אחר; עליכם למכור את הפריט הראשון, לסחור בו, להפסיד אותו לקללה או לדברים רעים, או לזרוק אותו כדי להפעיל יכולת של מעמד או גזע.<br><br>אם משהו מאפשר לכם להחזיק יותר מפריט גדול אחד (למשל, הגזע הצמתי) ואיבדתם את היכולת הזאת, עליכם לתקן את הבעיה מיד או להיפטר מכל הפריטים הגדולים חוץ מאחד. אם זה התור שלכם ואתם לא בקרב, תוכלו למכור את הפריטים הגדולים העודפים (בشرط שיש לכם לפחות 1,000 מטבעות זהב בפריטים שברצונכם למכור). אחרת, עליכם לתת אותם לשחקן או לשחקנים בעלי הרמה הנמוכה ביותר שיכולים לשאתם! אם נשארו פריטים גדולים, זרקו אותם.<br><br>מסחר: אפשר לסחור בפריטים (אך לא בכרטיסים אחרים) עם שחקנים אחרים. אפשר לסחור רק בפריטים הנמצאים במשחק – לא מן היד. אפשר לסחור בכל עת חוץ מבעת קרב שלכם או של השותף למסחר – ולמעשה, הזמן הטוב ביותר לסחור הוא כשזה אינו התור שלכם. כל פריט שקיבלתם במסחר חייב להישאר במשחק. אפשר גם לתת פריטים ללא מסחר, כדי לשחד שחקנים אחרים שלא לעזור בקרב בתור הזה. <br><br>מכירת פריטים עבור רמות: בכל שלב בתור שלכם, חוץ מבעת קרב או בריחה, אפשר לזרוק פריטים בשווי כולל של לפחות 1,000 מטבעות זהב ולהעלות מיד רמה אחת. אם זרקתם (למשל) פריטים בשווי 1,100 מטבעות זהב, לא תקבלו עודף. אך אם הצלחתם להגיע לשווי של 2,000, תוכלו לעלות שתי רמות בבת אחת, וכן הלאה. אפשר למכור גם פריטים מן היד וגם אלה שאתם נושאים. אינכם רשאים למכור פריטים כדי להגיע לרמה 10."
+msgstr "רוב האוצרות הם פריטים. לפריטים יש ערך מטבעות זהב. כל הפריטים שבידכם נחשבים ל\"נשארים\". פריטים שמעניקים לכם בונוס בפועל נחשבים ל\"מאולתרים\". אינכם רשאים לשנות את מצב הפריטים שלכם במהלך קרב או בעת בריחה.<br><br>כל אחד יכול לשאת כל פריט (חוץ מפריטים גדולים נוספים; ראו בהמשך), אך אפשר לאולתר רק כובע ראש אחד, חליפת שריון אחת, זוג נעליים אחד ושני פריטי \"1 יד\" (או פריט אחד של \"2 ידיים\") . . . אלא אם יש לכם כרטיס המאפשר להתעלם מהגבלות האלה, כמו שכיר או רמאות!, או אם אחד הכרטיסים אומר אחרת. לדוגמה, אם אתם נושאים שני כרטיסי כובעי ראש, תוכלו לאולתר רק אחד מהם בכל פעם.<br><br>באופן דומה, לפריטים מסוימים יש הגבלות: למשל, את המטה של החדות יכול להחזיק רק כומר. הבונוס שלו חל רק על מי שביקש הוא כומר.<br><br>אפשר למכור פריטים כדי להשיג רמה, לסחור בפריטים עם שחקנים אחרים או לתת פריט לשחקן אחר שמעוניין בו (ראו בהמשך). אפשר גם לזרוק פריטים כדי להפעיל יכולות של מעמדים וגזעים. וכן, קללה או \"דברים רעים\" של מפלצת עלולים לכפות עליכם להיפטר ממשהו!<br><br>פריטים גדולים: אפשר לשאת כל מספר פריטים קטנים, אך רק פריט גדול אחד. (כל פריט שאינו מצויין כגדול נחשב לקטן.) אינכם רשאים לזרוק פריט גדול אחד כדי לשחק אחר; עליכם למכור את הפריט הראשון, לסחור בו, להפסיד אותו לקללה או לדברים רעים, או לזרוק אותו כדי להפעיל יכולת של מעמד או גזע.<br><br>אם משהו מאפשר לכם להחזיק יותר מפריט גדול אחד (למשל, הגזע הצמתי) ואיבדתם את היכולת הזאת, עליכם לתקן את הבעיה מיד או להיפטר מכל הפריטים הגדולים חוץ מאחד. אם זה התור שלכם ואתם לא בקרב, תוכלו למכור את הפריטים הגדולים העודפים (בתנאי שיש לכם לפחות 1,000 מטבעות זהב בפריטים שברצונכם למכור). אחרת, עליכם לתת אותם לשחקן או לשחקנים בעלי הרמה הנמוכה ביותר שיכולים לשאתם! אם נשארו פריטים גדולים, זרקו אותם.<br><br>מסחר: אפשר לסחור בפריטים (אך לא בכרטיסים אחרים) עם שחקנים אחרים. אפשר לסחור רק בפריטים הנמצאים במשחק – לא מן היד. אפשר לסחור בכל עת חוץ מבעת קרב שלכם או של השותף למסחר – ולמעשה, הזמן הטוב ביותר לסחור הוא כשזה אינו התור שלכם. כל פריט שקיבלתם במסחר חייב להישאר במשחק. אפשר גם לתת פריטים ללא מסחר, כדי לשחד שחקנים אחרים שלא לעזור בקרב בתור הזה. <br><br>מכירת פריטים עבור רמות: בכל שלב בתור שלכם, חוץ מבעת קרב או בריחה, אפשר לזרוק פריטים בשווי כולל של לפחות 1,000 מטבעות זהב ולהעלות מיד רמה אחת. אם זרקתם (למשל) פריטים בשווי 1,100 מטבעות זהב, לא תקבלו עודף. אך אם הצלחתם להגיע לשווי של 2,000, תוכלו לעלות שתי רמות בבת אחת, וכן הלאה. אפשר למכור גם פריטים מן היד וגם אלה שאתם נושאים. אינכם רשאים למכור פריטים כדי להגיע לרמה 10."
 
 #. category: rules
 #. dlc: base
@@ -12774,7 +12774,7 @@ msgstr "סקירת קרב"
 #. dlc: base
 msgctxt "rules.combatoverview.2"
 msgid "To fight a monster, compare its combat strength to yours. Combat strength is the total of Level plus all modifiers – positive or negative – given by Items and other cards. If the monster’s combat strength is equal to yours, or greater, you lose the combat and must Run Away. If your combat strength totals more than the monster’s – note that monsters win ties! – you kill it and go up a level (two levels for some big monsters). You’ll also get the number of Treasures shown on its card.<br><br>Sometimes a card will let you get rid of the monster without killing it. This is still “winning,” but you don’t get a level. Unless the ability says otherwise, you don’t get the Treasures, either. If the last monster is removed from a combat, it ends instantly.<br><br>You and the other players may play one-shot Treasures or use Class or Race abilities to help or harm you in your combat. Some Door cards may also be played into a combat, such as monster enhancers.<br><br>If you kill a monster (or monsters!), discard the monster(s) and any other cards played, and claim your rewards."
-msgstr "כדי להילחם במפלצת, השוו את כוח הקרב שלה לכוח הקרב שלכם. כוח הקרב הוא סך הכול הרמה פלוס כל המודифיקטורים – חיוביים או שליליים – שמקבלים מעיטים ומכרטיסים אחרים. אם כוח הקרב של המפלצת שווה לכוח הקרב שלכם, או גבוה ממנו, אתם מפסידים בקרב ומוכרחים לברוח. אם סך כוח הקרב שלכם גדול מזה של המפלצת – שימו לב שמפלצות זוכות בשוויון! – אתם הורגים אותה ועולים רמה (שתי רמות עבור חלק מהמפלצות הגדולות). כמו כן, תקבלו את מספר האוצרים המוצגים בכרטיס שלה.<br><br>לעיתים כרטיס יאפשר לכם להיפטר מן המפלצת בלי להרוג אותה. זה עדיין נחשב ל„ניצחון”, אך לא תקבלו רמה. אלא אם הכישור אומר אחרת, גם לא תקבלו את האוצרים. אם המפלצת האחרונה מוסרת מקרב, הקרב מסתיים מיד.<br><br>אתם ושאר השחקנים יכולים לשחק אוצרים חד־פעמיים או להשתמש בכישורי מעמד או גזע כדי לעזור לכם או לפגוע לכם בקרב. אפשר גם לשחק כמה כרטיסי דלת בתוך קרב, למשל כרטיסים המחזקים מפלצות.<br><br>אם אתם הורגים מפלצת (או כמה מפלצות!), השליכו את המפלצת/המפלצות ואת כל שאר הכרטיסים ששוחקו, ותבואו על הפרס שלכם."
+msgstr "כדי להילחם במפלצת, השוו את כוח הקרב שלה לכוח הקרב שלכם. כוח הקרב הוא סך הכול הרמה פלוס כל המודיפיקטורים – חיוביים או שליליים – שמקבלים מעיטים ומכרטיסים אחרים. אם כוח הקרב של המפלצת שווה לכוח הקרב שלכם, או גבוה ממנו, אתם מפסידים בקרב ומוכרחים לברוח. אם סך כוח הקרב שלכם גדול מזה של המפלצת – שימו לב שמפלצות זוכות בשוויון! – אתם הורגים אותה ועולים רמה (שתי רמות עבור חלק מהמפלצות הגדולות). כמו כן, תקבלו את מספר האוצרים המוצגים בכרטיס שלה.<br><br>לעיתים כרטיס יאפשר לכם להיפטר מן המפלצת בלי להרוג אותה. זה עדיין נחשב ל„ניצחון”, אך לא תקבלו רמה. אלא אם הכישור אומר אחרת, גם לא תקבלו את האוצרים. אם המפלצת האחרונה מוסרת מקרב, הקרב מסתיים מיד.<br><br>אתם ושאר השחקנים יכולים לשחק אוצרים חד־פעמיים או להשתמש בכישורי מעמד או גזע כדי לעזור לכם או לפגוע לכם בקרב. אפשר גם לשחק כמה כרטיסי דלת בתוך קרב, למשל כרטיסים המחזקים מפלצות.<br><br>אם אתם הורגים מפלצת (או כמה מפלצות!), השליכו את המפלצת/המפלצות ואת כל שאר הכרטיסים ששוחקו, ותבואו על הפרס שלכם."
 
 #. category: rules
 #. dlc: base
@@ -12852,7 +12852,7 @@ msgstr "האם תרצו לבצע פעולה?"
 #. dlc: base
 msgctxt "kin.jumpin.door"
 msgid "Take an action before [name] Kicks Open The Door?"
-msgstr "בצעו פעולה לפני ש־[name] יפתח את הדלת בעיקلة?"
+msgstr "בצעו פעולה לפני ש־[name] יפתח את הדלת בעיטה?"
 
 #. category: messages
 #. dlc: base
@@ -14694,7 +14694,7 @@ msgstr "השלך קלף כדי להשתמש בהכנעה"
 #. dlc: clericalerrors
 msgctxt "kin.set3.bobblehead.badstuff.decks.opponent"
 msgid "Opponent is choosing a card type to draw from Bobble Head's Bad Stuff."
-msgstr "היריב בוחר סוג קלף למשוך ממנו מ״דברים רעים של בובל הед״."
+msgstr "היריב בוחר סוג קלף למשוך ממנו מ״דברים רעים של בובל הד״."
 
 #. category: messages
 #. dlc: clericalerrors
@@ -15468,7 +15468,7 @@ msgstr "<b>התהפכות:</b><br>אתה יכול לפסול עד שלושה ק�
 #. dlc: base
 msgctxt "kin.tooltip.ability.Backstabbing"
 msgid "<b>Backstabbing:</b><br>You may discard a card to backstab another player (-2 in combat). You may do this only once per victim per combat, but if two players are fighting a monster together, you may backstab each of them."
-msgstr "<b>פגיעה בגב:</b><br>אתה יכול לפסול קלף כדי להפגע בשחקן אחר (-2 בקרב). אפשר לעשות זאת פעם אחת בלבד לכל קורбан בכל קרב, אך אם שני שחקנים נאבקים יחד מול מפלצת, אתה יכול לפגוע באחורי כל אחד מהם."
+msgstr "<b>פגיעה בגב:</b><br>אתה יכול לפסול קלף כדי להפגע בשחקן אחר (-2 בקרב). אפשר לעשות זאת פעם אחת בלבד לכל קורבן בכל קרב, אך אם שני שחקנים נאבקים יחד מול מפלצת, אתה יכול לפגוע באחורי כל אחד מהם."
 
 #. category: messages
 #. dlc: base
@@ -15678,7 +15678,7 @@ msgstr "לא מגדר"
 #. dlc: base
 msgctxt "kin.tooltip.ability.Gnome"
 msgid "<b>Gnome:</b><br>In combat <i>alone</i>, you may play one monster from your hand as a one-shot Illusion, adding its Level to yours."
-msgstr "<b>גנום:</b><br>בקרב <i>לבד</i>, אתה יכול לשחק מפלצת אחת מהיד שלך כאיлюזיה חד-פעמית, ולהוסיף את הרמה שלה לרמתך."
+msgstr "<b>גנום:</b><br>בקרב <i>לבד</i>, אתה יכול לשחק מפלצת אחת מהיד שלך כאישלזיה חד-פעמית, ולהוסיף את הרמה שלה לרמתך."
 
 #. category: messages
 #. dlc: pathfinder
@@ -16140,13 +16140,13 @@ msgstr "[name] מוציא קלף [deck] מהיד של [name2]."
 #. dlc: base
 msgctxt "log.badstuff.platycore.discard"
 msgid "[name] chose to discard their hand to Platycore's Bad Stuff."
-msgstr "[name] בחר להשליך את היד שלו לרעיונים הגרועים של פלטיکور."
+msgstr "[name] בחר להשליך את היד שלו לרעיונים הגרועים של פלטיקור."
 
 #. category: messages
 #. dlc: base
 msgctxt "log.badstuff.platycore.lose2"
 msgid "[name] chose to lose 2 levels to Platycore's Bad Stuff."
-msgstr "[name] בחר לאבד 2 רמות בשל הרעיונים הגרועים של פלטיکور."
+msgstr "[name] בחר לאבד 2 רמות בשל הרעיונים הגרועים של פלטיקור."
 
 #. category: messages
 #. dlc: base
@@ -17040,7 +17040,7 @@ msgstr "אוי וואו, נראה שמשכת ערמה של פריטים חסרי
 #. dlc: base
 msgctxt "t2.turn1.2"
 msgid "During your turn, when you are not in combat, you can sell 1000 gold worth of items to gain a level. Head to your inventory screen and sell your Stepladder and Shield."
-msgstr "במהלך המהלך שלך, כשאתה לא בקרב, אתה יכול למכור פריטים בשווי 1000 זהב כדי לעלות ברמה. היכנס למסך האינвנטר שלך ומכור את סולם העזרה והמגן שלך."
+msgstr "במהלך המהלך שלך, כשאתה לא בקרב, אתה יכול למכור פריטים בשווי 1000 זהב כדי לעלות ברמה. היכנס למסך המלאי שלך ומכור את סולם העזרה והמגן שלך."
 
 #. category: tutorial
 #. dlc: base
@@ -17514,7 +17514,7 @@ msgstr "גנאטליקס, גנום הגנום הלילי"
 #. dlc: base
 msgctxt "ai.avatar.maulbart"
 msgid "MAUL BART"
-msgstr "מאול בارت"
+msgstr "מאול בארט"
 
 #. category: messages
 #. dlc: base
@@ -17898,13 +17898,13 @@ msgstr "רוולט מונצ'קין"
 #. dlc: clericalerrors
 msgctxt "kin.set3.challenge.munchkinroulette.normal.description"
 msgid "At the start of their turn, the player with the lowest strength plays The Dungeon Casino without discarding items."
-msgstr "בתחילת תורו, השחקן בעל הכוח הנמוך ביותר ישחק בказינו המבצר מבלי להשליך פריטים."
+msgstr "בתחילת תורו, השחקן בעל הכוח הנמוך ביותר ישחק בקזינו המבצר מבלי להשליך פריטים."
 
 #. category: messages
 #. dlc: clericalerrors
 msgctxt "kin.set3.challenge.munchkinroulette.heroic.description"
 msgid "At the start of their turn, the player with the lowest strength plays The Dungeon Casino without discarding items. You suffer any negative effects alongside them!"
-msgstr "בתחילת תורו, השחקן בעל הכוח הנמוך ביותר ישחק בказינו המבצר מבלי להשליך פריטים. גם אתם תסבלו מכל ההשפעות השליליות יחד איתו!"
+msgstr "בתחילת תורו, השחקן בעל הכוח הנמוך ביותר ישחק בקזינו המבצר מבלי להשליך פריטים. גם אתם תסבלו מכל ההשפעות השליליות יחד איתו!"
 
 #. category: messages
 #. dlc: clericalerrors
@@ -18114,13 +18114,13 @@ msgstr "GM כועס"
 #. dlc: pathfinder
 msgctxt "kin.path.challenge.AngryGM.normal.description"
 msgid "Whenever a player Kicks Open the Door and encounters a monster whose level is at least 5 lower than their strength, roll a die. Add a new monster of that level (rounded up) to the combat."
-msgstr "בכל פעם ששחקן פותח את הדלת בכוח ונתקל במפלצת שהרמה שלה נמוכה בלפחות 5 מן הכוח שלו, יש לה掷 קובייה. הוסף למאבק מפלצת חדשה ברמה הזאת (עגול מעלה)."
+msgstr "בכל פעם ששחקן פותח את הדלת בכוח ונתקל במפלצת שהרמה שלה נמוכה בלפחות 5 מן הכוח שלו, יש להטיל קובייה. הוסף למאבק מפלצת חדשה ברמה הזאת (עגול מעלה)."
 
 #. category: messages
 #. dlc: pathfinder
 msgctxt "kin.path.challenge.AngryGM.heroic.description"
 msgid "Whenever a player Kicks Open the Door and encounters a monster whose level is at least 5 lower than their strength, roll a die twice. Add a new monster of level equal to the total (rounded up) to the combat."
-msgstr "בכל פעם ששחקן פותח את הדלת בכוח ונתקל במפלצת שהרמה שלה נמוכה בלפחות 5 מן הכוח שלו, יש לה掷 שתי קוביות. הוסף למאבק מפלצת חדשה ברמה השווה לסכום (עגול מעלה)."
+msgstr "בכל פעם ששחקן פותח את הדלת בכוח ונתקל במפלצת שהרמה שלה נמוכה בלפחות 5 מן הכוח שלו, יש להטיל שתי קוביות. הוסף למאבק מפלצת חדשה ברמה השווה לסכום (עגול מעלה)."
 
 #. category: messages
 #. dlc: pathfinder
@@ -18132,13 +18132,13 @@ msgstr "הגדרת קסם גבוהה"
 #. dlc: pathfinder
 msgctxt "kin.path.challenge.HighMagicSetting.normal.description"
 msgid "When an Item with a permanent bonus but no other text is played for the first time, roll a die and add half the result (rounded up) to the Item's bonus. The bonus remains for the rest of the game.<br>Your opponents each start with an extra textless Item in hand."
-msgstr "כשפריט עם בונוס קבוע אך ללא טקסט נוסף מושחק בפעם הראשונה, יש לה掷 קובייה ולהוסיף חצי מהתוצאה (עגול מעלה) לבונוס של הפריט. הבונוס יישאר כך לשאר המשחק.<br>כל אחד מיריביך מתחיל עם פריט נוסף ללא טקסט ביד."
+msgstr "כשפריט עם בונוס קבוע אך ללא טקסט נוסף מושחק בפעם הראשונה, יש להטיל קובייה ולהוסיף חצי מהתוצאה (עגול מעלה) לבונוס של הפריט. הבונוס יישאר כך לשאר המשחק.<br>כל אחד מיריביך מתחיל עם פריט נוסף ללא טקסט ביד."
 
 #. category: messages
 #. dlc: pathfinder
 msgctxt "kin.path.challenge.HighMagicSetting.heroic.description"
 msgid "When an Item with a permanent bonus but no other text is played for the first time, roll a die and add half the result (rounded up) to the Item's bonus. The bonus remains for the rest of the game.<br>Your opponents each start with two extra textless Items in hand."
-msgstr "כשפריט עם בונוס קבוע אך ללא טקסט נוסף מושחק בפעם הראשונה, יש לה掷 קובייה ולהוסיף חצי מהתוצאה (עגול מעלה) לבונוס של הפריט. הבונוס יישאר כך לשאר המשחק.<br>כל אחד מיריביך מתחיל עם שני פריטים נוספים ללא טקסט ביד."
+msgstr "כשפריט עם בונוס קבוע אך ללא טקסט נוסף מושחק בפעם הראשונה, יש להטיל קובייה ולהוסיף חצי מהתוצאה (עגול מעלה) לבונוס של הפריט. הבונוס יישאר כך לשאר המשחק.<br>כל אחד מיריביך מתחיל עם שני פריטים נוספים ללא טקסט ביד."
 
 #. category: messages
 #. dlc: pathfinder
@@ -18312,7 +18312,7 @@ msgstr "מגפת המימיקים - כולם אוהבים מימיקים!"
 #. dlc: clericalerrors
 msgctxt "marketing.clericalerrors.8"
 msgid "The Illusion of Choice - Hmmmm...which will it be?"
-msgstr "אשליית הבחירה - הммм...מה תבחרו?"
+msgstr "אשליית הבחירה - המממ...מה תבחרו?"
 
 #. category: ui
 #. dlc: clericalerrors

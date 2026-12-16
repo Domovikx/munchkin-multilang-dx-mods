@@ -29,6 +29,12 @@ internal static class LocaleCatalog
         ["ko"] = "KR",
         ["uk"] = "UA",
         ["pt"] = "PT",
+        ["nl"] = "NL",
+        ["sv"] = "SE",
+        ["da"] = "DK",
+        ["fi"] = "FI",
+        ["he"] = "IL",
+        ["ca"] = "ES",
         ["zh"] = "CN",
     };
 

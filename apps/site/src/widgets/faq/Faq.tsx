@@ -61,7 +61,7 @@ const ENTRIES: readonly FaqEntry[] = [
   {
     question: "Which languages are included?",
     answer:
-      "16 languages are available in the game: English plus 15 complete translations — Russian, Belarusian, Polish, Italian, Czech, Japanese, Simplified Chinese, Traditional Chinese, Ukrainian, Korean, Portuguese, German, French, Spanish and Turkish. Seven more languages — Portuguese (Brazil), Dutch, Swedish, Danish, Finnish, Hebrew and Catalan — are also fully translated, but the game does not support them yet, so they cannot be selected in-game.",
+      "23 languages are available in the game: English plus 22 complete translations — Russian, Belarusian, Polish, Italian, Czech, Japanese, Simplified Chinese, Traditional Chinese, Ukrainian, Korean, Portuguese, Portuguese (Brazil), German, French, Spanish, Turkish, Dutch, Swedish, Danish, Finnish, Hebrew and Catalan.",
   },
   {
     question: "Can I help translate?",

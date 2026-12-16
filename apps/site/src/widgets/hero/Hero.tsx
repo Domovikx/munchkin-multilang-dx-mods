@@ -13,9 +13,7 @@ export const ROOT = "Hero";
 export function Hero() {
   const { t } = useSiteI18n();
   const release = SITE_DATA.release;
-  const inGameCount = SITE_DATA.languages.filter(
-    (language) => language.stage !== "candidate",
-  ).length;
+  const inGameCount = SITE_DATA.languages.length;
   const translationCount = SITE_DATA.languages.filter(
     (language) => language.code !== "en",
   ).length;
@@ -34,7 +32,7 @@ export function Hero() {
             </h1>
             <p data-testid={`${ROOT}--lead`} {...stylex.props(styles.lead)}>
               {t(
-                "Free, unofficial fan translation for Munchkin Digital: 15 complete translations for menus, cards, rules, jokes and DLC. No game files are changed.",
+                "Free, unofficial fan translation for Munchkin Digital: 22 complete translations for menus, cards, rules, jokes and DLC. No game files are changed.",
               )}
             </p>
             <div {...stylex.props(styles.badges)}>

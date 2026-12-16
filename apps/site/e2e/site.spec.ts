@@ -262,50 +262,39 @@ test.describe("landing shell", () => {
     });
   });
 
-  test("language groups split in-game locales from ready translations in demand order", async ({
+  test("all 23 languages are listed as available in game in demand order", async ({
     page,
   }) => {
     await page.goto("/");
-    const readCodes = async (scope: string) =>
-      page
-        .locator(`[data-testid="${scope}"] [data-testid^="Languages--card-"]`)
-        .evaluateAll((nodes) =>
-          nodes.map((node) =>
-            (node.getAttribute("data-testid") ?? "").replace(
-              "Languages--card-",
-              "",
-            ),
+    const codes = await page
+      .locator(
+        '[data-testid="Languages--grid"] [data-testid^="Languages--card-"]',
+      )
+      .evaluateAll((nodes) =>
+        nodes.map((node) =>
+          (node.getAttribute("data-testid") ?? "").replace(
+            "Languages--card-",
+            "",
           ),
-        );
-    const inGame = SITE_DATA.languages.filter(
-      (entry) => entry.stage !== "candidate",
-    );
-    const ready = SITE_DATA.languages.filter(
-      (entry) => entry.stage === "candidate",
-    );
-    expect(await readCodes("Languages--grid")).toEqual(
-      inGame.map((entry) => entry.code),
-    );
-    expect(await readCodes("Languages--ready")).toEqual(
-      ready.map((entry) => entry.code),
-    );
-    expect(inGame).toHaveLength(16);
-    expect(ready).toHaveLength(7);
-    expect(inGame.slice(0, 5).map((entry) => entry.code)).toEqual([
+        ),
+      );
+    expect(codes).toEqual(SITE_DATA.languages.map((entry) => entry.code));
+    expect(codes).toHaveLength(23);
+    expect(codes.slice(0, 6)).toEqual([
       "en",
       "zh-CN",
       "ru",
       "es",
+      "pt-BR",
       "de",
     ]);
-    expect(ready[0]?.code).toBe("pt-BR");
+    expect(codes).toContain("he");
+    expect(codes).toContain("ca");
 
     const languagesText = await page.getByTestId("Languages").innerText();
-    expect(languagesText).toContain("Available in game (16)");
-    expect(languagesText).toContain("Translation ready, not in game yet (7)");
+    expect(languagesText).toContain("Available in game (23)");
     expect(languagesText).toContain("In game");
     expect(languagesText).toContain("Original");
-    expect(languagesText).toContain("Not in game yet");
     for (const stale of [
       "Text coverage",
       "Base game",
@@ -313,6 +302,7 @@ test.describe("landing shell", () => {
       "Candidate",
       "No game table",
       "Coverage comes from",
+      "Not in game yet",
     ]) {
       expect(languagesText).not.toContain(stale);
     }
@@ -412,7 +402,7 @@ test.describe("landing shell", () => {
     await page.goto("/");
     const stacked = await page.getByTestId("Hero").evaluate((root) => {
       const spans = [...root.querySelectorAll("span")];
-      const value = spans.find((node) => node.textContent?.trim() === "16");
+      const value = spans.find((node) => node.textContent?.trim() === "23");
       const label = spans.find(
         (node) => node.textContent === "Languages in game",
       );
@@ -428,6 +418,7 @@ test.describe("landing shell", () => {
     const stats = await page.getByTestId("Hero").innerText();
     expect(stats).toContain("22");
     expect(stats).toContain("Complete translations");
+    expect(stats).not.toContain("Not in game yet");
 
     await page.evaluate(() => {
       document.documentElement.style.scrollBehavior = "auto";

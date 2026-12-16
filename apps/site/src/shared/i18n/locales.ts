@@ -3638,6 +3638,118 @@ export const SITE_MESSAGES = dict({
     he: "בחר צילום מסך",
     ca: "Trieu una pantalla",
   },
+  "Free, unofficial fan translation for Munchkin Digital: 22 complete translations for menus, cards, rules, jokes and DLC. No game files are changed.":
+    {
+      ru: "Бесплатный неофициальный фанатский перевод Munchkin Digital: 22 полных перевода меню, карт, правил, шуток и DLC. Файлы игры не изменяются.",
+      be: "Бясплатны неафіцыйны фанатскі пераклад Munchkin Digital: 22 поўныя версіі меню, карт, правілаў, жартоў і DLC. Ніводны файл гульні не змяняецца.",
+      pl: "Darmowe, nieoficjalne tłumaczenie fanowskie dla Munchkin Digital: 22 pełne tłumaczenia menu, kart, zasad, żartów i DLC. Żadne pliki gry nie są modyfikowane.",
+      it: "Traduzione fan gratuita e non ufficiale per Munchkin Digital: 22 traduzioni complete di menu, carte, regole, battute e DLC. Nessun file del gioco viene modificato.",
+      cs: "Zdarma neoficiální fanouškovský překlad pro Munchkin Digital: 22 úplných překladů nabídek, karet, pravidel, vtipů a DLC. Žádné herní soubory nejsou změněny.",
+      ja: "Munchkin Digitalの無料非公式ファン翻訳：メニュー、カード、ルール、ジョーク、DLCの22言語分の完全な翻訳が含まれています。ゲームファイルは一切変更されません。",
+      "zh-CN":
+        "免费的非官方粉丝翻译版 Munchkin Digital：包含菜单、卡牌、规则、笑话和 DLC 的 22 种完整语言。游戏文件完全未作修改。",
+      de: "Freie, inoffizielle Fan-Übersetzung für Munchkin Digital: 22 vollständige Übersetzungen für Menüs, Karten, Regeln, Witze und DLC. Keine Spieldateien werden verändert.",
+      fr: "Traduction fan gratuite et non officielle pour Munchkin Digital : 22 traductions complètes des menus, cartes, règles, blagues et DLC. Aucun fichier du jeu n’est modifié.",
+      es: "Traducción fan gratuita y no oficial para Munchkin Digital: 22 traducciones completas de menús, cartas, reglas, chistes y DLC. No se modifican los archivos del juego.",
+      tr: "Munchkin Digital için ücretsiz, resmi olmayan hayran çevirisi: Menüler, kartlar, kurallar, şakalar ve DLC'ler için 22 tamamlanmış çeviri. Oyun dosyalarının hiçbiri değiştirilmedi.",
+      ko: "Munchkin Digital을 위한 무료 비공식 팬 번역: 메뉴, 카드, 규칙, 농담 및 DLC에 대한 22개의 완전한 번역이 포함되어 있습니다. 게임 파일은 변경되지 않습니다.",
+      pt: "Tradução gratuita e não oficial feita por fãs para o Munchkin Digital: 22 traduções completas de menus, cartas, regras, piadas e DLC. Nenhum ficheiro do jogo é alterado.",
+      uk: "Безкоштовний неофіційний фанатський переклад для Munchkin Digital: 22 повні версії меню, карт, правил, жартів і DLC. Жоден файл гри не змінюється.",
+      "zh-TW":
+        "《Munchkin Digital》免費非官方粉絲翻譯：提供 22 種完整語言的選單、卡牌、規則、笑話與 DLC 翻譯。遊戲檔案完全未作修改。",
+      "pt-BR":
+        "Tradução gratuita e não oficial feita por fãs para o Munchkin Digital: 22 traduções completas para menus, cartas, regras, piadas e DLCs. Nenhum arquivo do jogo é alterado.",
+      nl: "Gratis, onofficiële fanvertaling voor Munchkin Digital: 22 volledige vertalingen voor menu's, kaarten, regels, grappen en DLC. Geen spelbestanden worden gewijzigd.",
+      sv: "Gratis, inofficiell fanöversättning för Munchkin Digital: 22 kompletta översättningar av menyer, kort, regler, skämt och DLC. Inga spelfiler ändras.",
+      da: "Fri, uofficiel fanoversættelse til Munchkin Digital: 22 komplette oversættelser af menuer, kort, regler, jokes og DLC. Ingen spilfiler ændres.",
+      fi: "Ilmainen, epävirallinen fanikäännös pelille Munchkin Digital: 22 täydellistä käännöstä valikoille, korteille, säännöille, vitseille ja DLC:lle. Pelitiedostoja ei muuteta lainkaan.",
+      he: "תרגום מעריצים חינמי ולא רשמי ל-Munchkin Digital: 22 תרגומים מלאים לתפריטים, קלפים, חוקים, בדיחות ו-DLC. אף קובץ של המשחק אינו משתנה.",
+      ca: "Traducció fanàtica gratuïta i no oficial per a Munchkin Digital: 22 traduccions completes de menús, cartes, regles, acudits i DLC. No es modifica cap fitxer del joc.",
+    },
+  "All 22 translations plus the English original are already in the game. Every translation is finished — menus, cards, rules, DLC.":
+    {
+      ru: "Все 22 перевода и английский оригинал уже доступны в игре. Все переводы завершены — меню, карты, правила и DLC.",
+      be: "Усе 22 пераклады разам з арыгіналам на англійскай ужо ёсць у гульні. Усе пераклады завершаны — меню, карты, правілы і DLC.",
+      pl: "Wszystkie 22 tłumaczenia wraz z oryginalną wersją angielską są już w grze. Każde tłumaczenie jest gotowe — menu, karty, zasady, DLC.",
+      it: "Tutte le 22 traduzioni, insieme all'originale in inglese, sono già presenti nel gioco. Ogni traduzione è completata: menu, carte, regole e DLC.",
+      cs: "Všechny 22 překladů spolu s anglickým originálem jsou již součástí hry. Každý překlad je dokončen — nabídky, karty, pravidla i DLC.",
+      ja: "全22言語の翻訳と英語のオリジナルがすでにゲーム内に実装されています。メニュー、カード、ルール、DLCのすべての翻訳が完了しています。",
+      "zh-CN":
+        "全部 22 种语言以及英文原版均已内置于游戏中。所有翻译内容均已完善——包括菜单、卡牌、规则和 DLC。",
+      de: "Alle 22 Übersetzungen sowie das englische Original sind bereits im Spiel enthalten. Jede Übersetzung ist fertiggestellt – Menüs, Karten, Regeln, DLC.",
+      fr: "Toutes les 22 traductions, ainsi que la version originale en anglais, sont déjà intégrées au jeu. Chaque traduction est terminée — menus, cartes, règles, DLC.",
+      es: "Todas las 22 traducciones, junto con la versión original en inglés, ya están incluidas en el juego. Todas las traducciones están terminadas: menús, cartas, reglas y DLC.",
+      tr: "Tüm 22 çeviri ile İngilizce orijinali zaten oyunun içinde mevcut. Her çeviri tamamlandı — menüler, kartlar, kurallar, DLC'ler.",
+      ko: "22개 언어의 모든 번역과 영어 원본이 이미 게임에 포함되어 있습니다. 메뉴, 카드, 규칙, DLC 등 모든 번역이 완료되었습니다.",
+      pt: "Todas as 22 traduções, juntamente com a versão original em inglês, já estão no jogo. Todas as traduções estão concluídas — menus, cartas, regras e DLC.",
+      uk: "Усі 22 переклади разом із англійською оригінальною версією вже є в грі. Кожен переклад завершено — меню, карти, правила та DLC.",
+      "zh-TW":
+        "全部 22 種語言的翻譯以及原始英文版本都已內建於遊戲中。所有選單、卡牌、規則與 DLC 的翻譯均已完成。",
+      "pt-BR":
+        "Todas as 22 traduções, além da versão original em inglês, já estão no jogo. Todas as traduções estão finalizadas — menus, cartas, regras e DLCs.",
+      nl: "Alle 22 vertalingen plus het Engelse origineel zitten al in het spel. Elke vertaling is voltooid — menu's, kaarten, regels, DLC.",
+      sv: "Alla 22 översättningar plus den engelska originalet finns redan i spelet. Varje översättning är färdig – menyer, kort, regler, DLC.",
+      da: "Alle 22 oversættelser plus den engelske original er allerede med i spillet. Alle oversættelser er færdige — menuer, kort, regler og DLC.",
+      fi: "Kaikki 22 käännöstä sekä englanninkielinen alkuperäinen versio ovat jo pelissä. Kaikki käännökset ovat valmiita — valikot, kortit, säännöt ja DLC.",
+      he: "כל 22 התרגומים, יחד עם הגרסה המקורית באנגלית, כבר נמצאים במשחק. כל התרגום הושלם — תפריטים, קלפים, חוקים ו-DLC.",
+      ca: "Totes les 22 traduccions, juntament amb l’original en anglès, ja estan incorporades al joc. Totes les traduccions estan acabades: menús, cartes, regles i DLC.",
+    },
+  "23 languages are available in the game: English plus 22 complete translations — Russian, Belarusian, Polish, Italian, Czech, Japanese, Simplified Chinese, Traditional Chinese, Ukrainian, Korean, Portuguese, Portuguese (Brazil), German, French, Spanish, Turkish, Dutch, Swedish, Danish, Finnish, Hebrew and Catalan.":
+    {
+      ru: "В игре доступны 23 языка: английский и 22 полных перевода — русский, белорусский, польский, итальянский, чешский, японский, упрощённый китайский, традиционный китайский, украинский, корейский, португальский, португальский (Бразилия), немецкий, французский, испанский, турецкий, нидерландский, шведский, датский, финский, иврит и каталанский.",
+      be: "У гульні даступныя 23 мовы: англійская плюс 22 поўныя пераклады — руская, беларуская, польская, італьянская, чэшская, японская, спрасцэненая кітайская, традыцыйная кітайская, украінская, карэйская, партугальская, партугальская (бразільская), нямецкая, французская, іспанская, турэцкая, нідэрландская, шведская, данская, фінская, іўрыт і каталанская.",
+      pl: "W grze dostępne są 23 języki: angielski oraz 22 pełne tłumaczenia — rosyjski, białoruski, polski, włoski, czeski, japoński, uproszczony chiński, tradycyjny chiński, ukraiński, koreański, portugalski, portugalski (brazylijski), niemiecki, francuski, hiszpański, turecki, holenderski, szwedzki, duński, fiński, hebrajski i kataloński.",
+      it: "Nel gioco sono disponibili 23 lingue: l'inglese più 22 traduzioni complete — russo, bielorusso, polacco, italiano, ceco, giapponese, cinese semplificato, cinese tradizionale, ucraino, coreano, portoghese, portoghese (brasiliano), tedesco, francese, spagnolo, turco, olandese, svedese, danese, finlandese, ebraico e catalano.",
+      cs: "V hře je k dispozici 23 jazyků: angličtina a dalších 22 úplných překladů — ruština, běloruština, polština, italština, čeština, japonština, zjednodušená čínština, tradiční čínština, ukrajinština, korejština, portugalština, brazilská portugalština, němčina, francouzština, španělština, turečtina, nizozemština, švédština, dánština, finština, hebrejština a katalánština.",
+      ja: "ゲーム内では23言語が利用可能です：英語に加え、ロシア語、ベラルーシ語、ポーランド語、イタリア語、チェコ語、日本語、簡体字中国語、繁体字中国語、ウクライナ語、韓国語、ポルトガル語、ブラジル・ポルトガル語、ドイツ語、フランス語、スペイン語、トルコ語、オランダ語、スウェーデン語、デンマーク語、フィンランド語、ヘブライ語、カタルーニャ語の22言語分の完全な翻訳が含まれています。",
+      "zh-CN":
+        "游戏支持 23 种语言：除英语外，还有 22 种完整翻译——俄语、白俄罗斯语、波兰语、意大利语、捷克语、日语、简体中文、繁体中文、乌克兰语、韩语、葡萄牙语、巴西葡萄牙语、德语、法语、西班牙语、土耳其语、荷兰语、瑞典语、丹麦语、芬兰语、希伯来语和加泰罗尼亚语。",
+      de: "23 Sprachen stehen im Spiel zur Verfügung: Englisch plus 22 vollständige Übersetzungen – Russisch, Belarussisch, Polnisch, Italienisch, Tschechisch, Japanisch, Vereinfachtes Chinesisch, Traditionelles Chinesisch, Ukrainisch, Koreanisch, Portugiesisch, Portugiesisch (Brasilien), Deutsch, Französisch, Spanisch, Türkisch, Niederländisch, Schwedisch, Dänisch, Finnisch, Hebräisch und Katalanisch.",
+      fr: "23 langues sont disponibles dans le jeu : l’anglais plus 22 traductions complètes — russe, biélorusse, polonais, italien, tchèque, japonais, chinois simplifié, chinois traditionnel, ukrainien, coréen, portugais, portugais (Brésil), allemand, français, espagnol, turc, néerlandais, suédois, danois, finnois, hébreu et catalan.",
+      es: "El juego ofrece 23 idiomas: inglés más 22 traducciones completas — ruso, bielorruso, polaco, italiano, checo, japonés, chino simplificado, chino tradicional, ucraniano, coreano, portugués, portugués (Brasil), alemán, francés, español, turco, neerlandés, sueco, danés, finés, hebreo y catalán.",
+      tr: "Oyunda 23 dil mevcut: İngilizce ve ek olarak 22 tamamlanmış çeviri — Rusça, Beyaz Rusya Çincesi, Lehçe, İtalyanca, Çekçe, Japonca, Basitleştirilmiş Çince, Geleneksel Çince, Ukraynaca, Korece, Portekizce, Brezilya Portekizcesi, Almanca, Fransızca, İspanyolca, Türkçe, Felemenkçe, İsveççe, Danimarkaca, Fince, İbranicе ve Katalanca.",
+      ko: "게임에서는 총 23개 언어를 사용할 수 있습니다: 영어와 함께 러시아어, 벨라루스어, 폴란드어, 이탈리아어, 체코어, 일본어, 간체 중국어, 번체 중국어, 우크라이나어, 한국어, 포르투갈어, 브라질 포르투갈어, 독일어, 프랑스어, 스페인어, 터키어, 네덜란드어, 스웨덴어, 덴마크어, 핀란드어, 히브리어 및 카탈루냐어가 포함됩니다.",
+      pt: "São disponíveis 23 idiomas no jogo: inglês mais 22 traduções completas — russo, bielorrusso, polaco, italiano, checo, japonês, chinês simplificado, chinês tradicional, ucraniano, coreano, português, português (Brasil), alemão, francês, espanhol, turco, neerlandês, sueco, dinamarquês, finlandês, hebraico e catalão.",
+      uk: "У грі доступні 23 мови: англійська та ще 22 повні переклади — російська, білоруська, польська, італійська, чеська, японська, спрощена китайська, традиційна китайська, українська, корейська, португальська, португальська (Бразилія), німецька, французька, іспанська, турецька, нідерландська, шведська, данська, фінська, іврит та каталанська.",
+      "zh-TW":
+        "遊戲支援 23 種語言：除英語外，還有 22 種完整翻譯——俄語、白俄羅斯語、波蘭語、意大利語、捷克語、日語、簡體中文、繁體中文、烏克蘭語、韓語、葡萄牙語、巴西葡萄牙語、德語、法語、西班牙語、土耳其語、荷蘭語、瑞典語、丹麥語、芬蘭語、希伯來語與加泰羅尼亞語。",
+      "pt-BR":
+        "Há 23 idiomas disponíveis no jogo: inglês mais 22 traduções completas — russo, bielorrusso, polonês, italiano, tcheco, japonês, chinês simplificado, chinês tradicional, ucraniano, coreano, português, português (Brasil), alemão, francês, espanhol, turco, holandês, sueco, dinamarquês, finlandês, hebraico e catalão.",
+      nl: "Er zijn 23 talen beschikbaar in het spel: Engels plus 22 volledige vertalingen — Russisch, Wit-Russisch, Pools, Italiaans, Tsjechisch, Japans, Vereenvoudigd Chinees, Traditioneel Chinees, Oekraïens, Koreaans, Portugees, Portugees (Brazilië), Duits, Frans, Spaans, Turks, Nederlands, Zweeds, Deens, Fins, Hebreeuws en Catalaans.",
+      sv: "23 språk finns tillgängliga i spelet: engelska plus 22 kompletta översättningar – ryska, belarusiska, polska, italienska, tjeckiska, japanska, förenklad kinesiska, traditionell kinesiska, ukrainska, koreanska, portugisiska, portugisiska (Brasilien), tyska, franska, spanska, turkiska, nederländska, svenska, danska, finska, hebreiska och katalanska.",
+      da: "23 sprog er tilgængelige i spillet: Engelsk plus 22 komplette oversættelser — russisk, hviderussisk, polsk, italiensk, tjekkisk, japansk, forenklet kinesisk, traditionel kinesisk, ukrainsk, koreansk, portugisisk, portugisisk (Brasilien), tysk, fransk, spansk, tyrkisk, nederlandsk, svensk, dansk, finsk, hebraisk og catalansk.",
+      fi: "Pelissä on saatavilla 23 kieltä: englanti sekä 22 täydellistä käännöstä — venäjä, valkovenäjä, puola, italia, tšekki, japani, yksinkertaistettu kiina, perinteinen kiina, ukrainan kieli, korea, portugali, brasilianportugali, saksa, ranska, espanja, turkki, hollanti, ruotsi, tanska, suomi, heprea ja katalaani.",
+      he: "23 שפות זמינות במשחק: אנגלית ועוד 22 תרגומים מלאים — רוסית, בלרוסית, פולנית, איטלקית, צ'כית, יפנית, סינית מפושטת, סינית מסורתית, אוקראינית, קוריאנית, פורטוגזית, פורטוגזית (ברזיל), גרמנית, צרפתית, ספרדית, טורקית, הולנדית, שוודית, דנית, פינית, עברית וקטלאנית.",
+      ca: "El joc ofereix 23 idiomes: l’anglès més 22 traduccions completes — rus, bielorús, polonès, italià, txec, japonès, xinès simplificat, xinès tradicional, ucraïnès, coreà, portuguès, portuguès (Brasil), alemany, francès, espanyol, turc, neerlandès, suec, danès, finès, hebreu i català.",
+    },
+  "Free fan translation for Munchkin Digital: all 23 languages in game, 22 complete translations, no game files changed. Portable manager, releases and FAQ.":
+    {
+      ru: "Бесплатный фанатский перевод Munchkin Digital: все 23 языка в игре, 22 полных перевода, файлы игры не изменяются. Портативный менеджер, релизы и ответы на вопросы.",
+      be: "Бясплатны фанатскі пераклад для Munchkin Digital: усе 23 мовы ў гульні, 22 поўныя пераклады, ніводнае гульнявое файл не зменена. Партатыўны менеджар, рэлізы і FAQ.",
+      pl: "Bezpłatne tłumaczenie społecznościowe dla Munchkin Digital: wszystkie 23 języki dostępne w grze, 22 pełne tłumaczenia, bez modyfikacji plików gry. Portowalny menedżer, wydania i FAQ.",
+      it: "Traduzione amatoriale gratuita per Munchkin Digital: tutte le 23 lingue del gioco, 22 traduzioni complete, nessun file di gioco modificato. Gestore portatile, versioni e FAQ.",
+      cs: "Bezplatný fanouškovský překlad pro Munchkin Digital: všech 23 jazyků ve hře, 22 úplných překladů, žádné herní soubory nebyly změněny. Přenosný správce, vydání a FAQ.",
+      ja: "Munchkin Digitalの無料ファン翻訳：ゲーム内の全23言語に対応、22言語の完全な翻訳を収録。ゲームファイルは一切変更していません。ポータブルマネージャー、リリース情報、FAQもご用意しています。",
+      "zh-CN":
+        "Munchkin Digital 免费粉丝翻译：游戏内全部 23 种语言，已完成 22 种语言的完整翻译，未修改任何游戏文件。提供便携管理工具、发布版本和常见问题解答。",
+      de: "Kostenlose Fan-Übersetzung für Munchkin Digital: alle 23 Sprachen im Spiel, 22 vollständige Übersetzungen, keine Spieldateien wurden verändert. Portable-Manager, Releases und FAQ.",
+      fr: "Traduction fan gratuite pour Munchkin Digital : les 23 langues du jeu, 22 traductions complètes, sans modification des fichiers du jeu. Gestionnaire portable, versions et FAQ.",
+      es: "Traducción gratuita por fans para Munchkin Digital: los 23 idiomas del juego, 22 traducciones completas y sin modificar ningún archivo del juego. Gestor portátil, lanzamientos y preguntas frecuentes.",
+      tr: "Munchkin Digital için ücretsiz hayran çevirisi: oyundaki tüm 23 dil, 22 tamamlanmış çeviri ve değiştirilmemiş oyun dosyaları. Taşınabilir yönetici, sürümler ve SSS.",
+      ko: "Munchkin Digital을 위한 무료 팬 번역: 게임 내 23개 언어 모두 지원, 22개 언어의 완전한 번역 완료, 게임 파일은 수정되지 않았습니다. 휴대용 관리자, 릴리스 및 FAQ도 포함되어 있습니다.",
+      pt: "Tradução fã gratuita para Munchkin Digital: todas as 23 línguas do jogo, 22 traduções completas e nenhum ficheiro do jogo alterado. Gestor portátil, lançamentos e FAQ.",
+      uk: "Безкоштовний фанатський переклад для Munchkin Digital: усі 23 мови в грі, 22 повні переклади, жодних змін у файлах гри. Портативний менеджер, випуски та FAQ.",
+      "zh-TW":
+        "Munchkin Digital 免費粉絲翻譯：遊戲內全部 23 種語言，22 個完整翻譯版本，未修改任何遊戲檔案。另附便攜式管理工具、發布版本與常見問題解答。",
+      "pt-BR":
+        "Tradução gratuita feita por fãs para Munchkin Digital: todos os 23 idiomas do jogo, com 22 traduções completas e sem alterações nos arquivos do jogo. Gerenciador portátil, lançamentos e FAQ.",
+      nl: "Gratis fannvertaling voor Munchkin Digital: alle 23 talen uit het spel, 22 volledige vertalingen, geen spelbestanden gewijzigd. Draagbare manager, releases en FAQ.",
+      sv: "Gratis fänöversättning för Munchkin Digital: alla 23 språk i spelet, 22 kompletta översättningar, inga spelfiler har ändrats. Portabel hanterare, releaser och FAQ.",
+      da: "Gratis fankonvertering til Munchkin Digital: alle 23 sprog i spillet, 22 komplette konverteringer, ingen spilfiler ændret. Portabel manager, udgivelser og FAQ.",
+      fi: "Ilmainen fanikäännös pelille Munchkin Digital: kaikki 23 pelin kieltä mukana, 22 täydellistä käännöstä, eikä pelitiedostoja ole muutettu. Kannettava hallintaohjelma, julkaisut ja FAQ.",
+      he: "תרגום מעריצים חינמי עבור Munchkin Digital: כל 23 השפות במשחק, 22 תרגומים מלאים, ללא שינוי בקבצי המשחק. מנהל נייד, גרסאות ו-FAQ.",
+      ca: "Traducció gratuïta per part dels fans de Munchkin Digital: les 23 llengües del joc, 22 traduccions completes i sense modificar cap fitxer del joc. Gestor portàtil, versions i FAQ.",
+    },
 });
 
 export type SiteMessageKey = keyof typeof SITE_MESSAGES;

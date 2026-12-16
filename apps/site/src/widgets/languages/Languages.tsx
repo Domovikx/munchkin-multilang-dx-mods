@@ -60,12 +60,7 @@ function LanguageCard({
 
 export function Languages() {
   const { t } = useSiteI18n();
-  const inGame = SITE_DATA.languages.filter(
-    (language) => language.stage !== "candidate",
-  );
-  const ready = SITE_DATA.languages.filter(
-    (language) => language.stage === "candidate",
-  );
+  const languages = SITE_DATA.languages;
 
   return (
     <section
@@ -77,16 +72,16 @@ export function Languages() {
         <SectionHeading
           title={t("Languages")}
           lead={t(
-            "15 complete translations plus the English original are already in the game. Every translation is finished — menus, cards, rules, DLC.",
+            "All 22 translations plus the English original are already in the game. Every translation is finished — menus, cards, rules, DLC.",
           )}
         />
         <div data-testid={`${ROOT}--groups`} {...stylex.props(styles.groups)}>
           <div>
             <h3 {...stylex.props(styles.groupTitle)}>
-              {t("Available in game ({count})", { count: inGame.length })}
+              {t("Available in game ({count})", { count: languages.length })}
             </h3>
             <div data-testid={`${ROOT}--grid`} {...stylex.props(styles.grid)}>
-              {inGame.map((language) => (
+              {languages.map((language) => (
                 <LanguageCard
                   key={language.code}
                   language={language}
@@ -95,25 +90,6 @@ export function Languages() {
               ))}
             </div>
           </div>
-          {ready.length > 0 ? (
-            <div data-testid={`${ROOT}--ready`}>
-              <h3 {...stylex.props(styles.groupTitle)}>
-                {t("Translation ready, not in game yet ({count})", {
-                  count: ready.length,
-                })}
-              </h3>
-              <p {...stylex.props(styles.groupLead)}>
-                {t(
-                  "The text is fully translated, but the game does not support these languages yet, so they cannot be selected in the game menu.",
-                )}
-              </p>
-              <div {...stylex.props(styles.grid)}>
-                {ready.map((language) => (
-                  <LanguageCard key={language.code} language={language} ready />
-                ))}
-              </div>
-            </div>
-          ) : null}
         </div>
       </Container>
     </section>

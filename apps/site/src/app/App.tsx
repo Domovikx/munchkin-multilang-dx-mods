@@ -43,7 +43,7 @@ export function App() {
       "Munchkin Multilang — unofficial multilingual fan translation for Munchkin Digital",
     );
     const description = t(
-      "Free fan translation for Munchkin Digital: 15 complete translations in game, 22 in total, no game files changed. Portable manager, releases and FAQ.",
+      "Free fan translation for Munchkin Digital: all 23 languages in game, 22 complete translations, no game files changed. Portable manager, releases and FAQ.",
     );
     document.title = title;
     setMeta("name", "description", description);

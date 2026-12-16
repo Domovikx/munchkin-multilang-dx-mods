@@ -191,6 +191,14 @@ internal static class Program
         Equal("tr_TR", LocaleCatalog.LocaleFromFileStem("tr"), "locale: tr");
         Equal("zh_CN", LocaleCatalog.LocaleFromFileStem("zh-CN"), "locale: zh-CN");
         Equal("zh_TW", LocaleCatalog.LocaleFromFileStem("zh-TW"), "locale: zh-TW");
+        Equal("pt_BR", LocaleCatalog.LocaleFromFileStem("pt-BR"), "locale: pt-BR");
+        Equal("nl_NL", LocaleCatalog.LocaleFromFileStem("nl"), "locale: nl");
+        Equal("sv_SE", LocaleCatalog.LocaleFromFileStem("sv"), "locale: sv");
+        Equal("da_DK", LocaleCatalog.LocaleFromFileStem("da"), "locale: da");
+        Equal("fi_FI", LocaleCatalog.LocaleFromFileStem("fi"), "locale: fi");
+        Equal("he_IL", LocaleCatalog.LocaleFromFileStem("he"), "locale: he");
+        Equal("ca_ES", LocaleCatalog.LocaleFromFileStem("ca"), "locale: ca");
+        Equal("pt_PT", LocaleCatalog.LocaleFromFileStem("pt"), "locale: pt");
         Check(LocaleCatalog.LocaleFromFileStem("readme") is null, "locale: readme is not a locale");
         Check(LocaleCatalog.LocaleFromFileStem("backup-2026") is null, "locale: backup name is not a locale");
         Check(LocaleCatalog.IsBaseLocale("en"), "locale: en is base");

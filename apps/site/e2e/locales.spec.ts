@@ -24,14 +24,14 @@ const BASE_URL =
 
 const HERO_TITLE = "Play Munchkin in your language";
 const HERO_LEAD =
-  "Free, unofficial fan translation for Munchkin Digital: 15 complete translations for menus, cards, rules, jokes and DLC. No game files are changed.";
+  "Free, unofficial fan translation for Munchkin Digital: 22 complete translations for menus, cards, rules, jokes and DLC. No game files are changed.";
 const CTA = "Download the manager";
 const FAQ_Q = "Is this official?";
 const ALT = "Main menu in Russian";
 const META_TITLE =
   "Munchkin Multilang — unofficial multilingual fan translation for Munchkin Digital";
 const META_DESC =
-  "Free fan translation for Munchkin Digital: 15 complete translations in game, 22 in total, no game files changed. Portable manager, releases and FAQ.";
+  "Free fan translation for Munchkin Digital: all 23 languages in game, 22 complete translations, no game files changed. Portable manager, releases and FAQ.";
 
 test.use({ locale: "en-US" });
 

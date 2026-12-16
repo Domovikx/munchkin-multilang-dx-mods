@@ -679,7 +679,9 @@ const REGISTRY_UNSORTED: readonly LanguageRegistryEntry[] = [
     label: entry.label,
     flag: `assets/flags/${entry.code}.svg`,
     script: SCRIPT_BY_CODE[entry.code] ?? "latin",
-    stage: "candidate",
+    // The runtime now registers all 7 extra locales in the in-game dropdown
+    // (TextLocalization.Locale enum or English-base overlay for ca/be).
+    stage: "released",
     priority: 0,
     steamShare: CANDIDATE_STEAM_SHARE[entry.code] ?? null,
     gameTable: false,
