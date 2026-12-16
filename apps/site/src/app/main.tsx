@@ -10,6 +10,9 @@ setupI18n();
 const container = document.getElementById("root");
 if (!container) throw new Error("Root element #root not found");
 
+// Drop the static boot skeleton from index.html once React is ready to paint.
+container.replaceChildren();
+
 createRoot(container).render(
   <StrictMode>
     <App />

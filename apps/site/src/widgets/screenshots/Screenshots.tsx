@@ -20,6 +20,7 @@ export function Screenshots() {
   const { t } = useSiteI18n();
   const [active, setActive] = useState(0);
   const [open, setOpen] = useState(false);
+  const [loaded, setLoaded] = useState<Readonly<Record<string, boolean>>>({});
   const stageRef = useRef<HTMLDivElement>(null);
   const dialogRef = useRef<HTMLDialogElement>(null);
   const closeRef = useRef<HTMLButtonElement>(null);
@@ -32,6 +33,16 @@ export function Screenshots() {
 
   const captionOf = (shot: SiteScreenshot): string =>
     t(SCREENSHOT_ALT_KEYS[shot.id] ?? "Main menu in Russian");
+
+  const markLoaded = (id: string): void => {
+    setLoaded((previous) =>
+      previous[id] ? previous : { ...previous, [id]: true },
+    );
+  };
+
+  const markIfComplete = (id: string, img: HTMLImageElement | null): void => {
+    if (img?.complete && img.naturalWidth > 0) markLoaded(id);
+  };
 
   const motion = (): ScrollBehavior =>
     typeof window !== "undefined" &&
@@ -149,6 +160,7 @@ export function Screenshots() {
   const activeShot = SHOTS[active] ?? SHOTS[0];
   if (!activeShot) return null;
   const activeCaption = captionOf(activeShot);
+  const activeLoaded = Boolean(loaded[activeShot.id]);
 
   return (
     <section
@@ -179,6 +191,7 @@ export function Screenshots() {
               <ul {...stylex.props(styles.track)}>
                 {SHOTS.map((shot, index) => {
                   const caption = captionOf(shot);
+                  const isLoaded = Boolean(loaded[shot.id]);
                   return (
                     <li
                       key={shot.id}
@@ -190,17 +203,28 @@ export function Screenshots() {
                         type="button"
                         tabIndex={index === active ? 0 : -1}
                         aria-label={caption}
+                        aria-busy={!isLoaded}
                         onClick={(event) => openAt(index, event.currentTarget)}
                         data-testid={`${ROOT}--open-${shot.id}`}
-                        {...stylex.props(styles.shotBtn)}
+                        data-loaded={isLoaded}
+                        {...stylex.props(
+                          styles.shotBtn,
+                          !isLoaded && styles.mediaPending,
+                        )}
                       >
                         <img
+                          ref={(img) => markIfComplete(shot.id, img)}
                           src={joinBaseUrl(import.meta.env.BASE_URL, shot.file)}
                           width={shot.width}
                           height={shot.height}
                           decoding="async"
                           alt={caption}
-                          {...stylex.props(styles.img)}
+                          onLoad={() => markLoaded(shot.id)}
+                          onError={() => markLoaded(shot.id)}
+                          {...stylex.props(
+                            styles.img,
+                            !isLoaded && styles.imgPending,
+                          )}
                         />
                       </button>
                       <p aria-hidden="true" {...stylex.props(styles.caption)}>
@@ -264,6 +288,7 @@ export function Screenshots() {
           >
             {SHOTS.map((shot, index) => {
               const caption = captionOf(shot);
+              const isLoaded = Boolean(loaded[shot.id]);
               return (
                 <li key={shot.id} {...stylex.props(styles.thumbItem)}>
                   <button
@@ -271,22 +296,31 @@ export function Screenshots() {
                     tabIndex={index === active ? 0 : -1}
                     aria-current={index === active ? "true" : undefined}
                     aria-label={caption}
+                    aria-busy={!isLoaded}
                     onClick={() => goTo(index)}
                     data-testid={`${ROOT}--thumb-${shot.id}`}
+                    data-loaded={isLoaded}
                     {...stylex.props(
                       styles.thumbBtn,
+                      !isLoaded && styles.mediaPending,
                       index === active && styles.thumbActive,
                       focusRing.ring,
                       reducedMotion.safe,
                     )}
                   >
                     <img
+                      ref={(img) => markIfComplete(shot.id, img)}
                       src={joinBaseUrl(import.meta.env.BASE_URL, shot.file)}
                       width={shot.width}
                       height={shot.height}
                       decoding="async"
                       alt=""
-                      {...stylex.props(styles.thumbImg)}
+                      onLoad={() => markLoaded(shot.id)}
+                      onError={() => markLoaded(shot.id)}
+                      {...stylex.props(
+                        styles.thumbImg,
+                        !isLoaded && styles.imgPending,
+                      )}
                     />
                   </button>
                 </li>
@@ -317,8 +351,15 @@ export function Screenshots() {
             height={activeShot.height}
             decoding="async"
             alt={activeCaption}
+            data-loaded={activeLoaded}
             data-testid={`${ROOT}--lightbox-image`}
-            {...stylex.props(styles.lbImg)}
+            onLoad={() => markLoaded(activeShot.id)}
+            onError={() => markLoaded(activeShot.id)}
+            {...stylex.props(
+              styles.lbImg,
+              !activeLoaded && styles.mediaPending,
+              !activeLoaded && styles.imgPending,
+            )}
           />
           <button
             ref={closeRef}

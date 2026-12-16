@@ -1,5 +1,5 @@
 import * as stylex from "@stylexjs/stylex";
-import { radii } from "@munchkin-multilang/ui/tokens.stylex";
+import { colors, radii } from "@munchkin-multilang/ui/tokens.stylex";
 
 export const styles = stylex.create({
   flag: {
@@ -10,5 +10,6 @@ export const styles = stylex.create({
     borderWidth: "1px",
     borderStyle: "solid",
     borderColor: "rgba(243, 232, 210, 0.28)",
+    backgroundColor: colors.bgRaised,
   },
 });

@@ -349,6 +349,53 @@ test.describe("landing shell", () => {
     }
   });
 
+  test("shows boot and image skeletons while assets are loading", async ({
+    page,
+  }) => {
+    let releaseJs: () => void = () => undefined;
+    const jsGate = new Promise<void>((resolve) => {
+      releaseJs = resolve;
+    });
+    await page.route("**/assets/index-*.js", async (route) => {
+      await jsGate;
+      await route.continue();
+    });
+    const bootNavigation = page.goto("/", { waitUntil: "domcontentloaded" });
+    await expect(page.locator("#boot-skeleton")).toBeVisible();
+    releaseJs();
+    await bootNavigation;
+    await expect(page.getByTestId("Hero--title")).toBeVisible();
+    await expect(page.locator("#boot-skeleton")).toHaveCount(0);
+
+    let releaseImages: () => void = () => undefined;
+    const imageGate = new Promise<void>((resolve) => {
+      releaseImages = resolve;
+    });
+    await page.route("**/*.jpg", async (route) => {
+      await imageGate;
+      await route.continue();
+    });
+    const imageNavigation = page.goto("/", { waitUntil: "domcontentloaded" });
+    await imageNavigation;
+    const heroMedia = page.getByTestId("Hero--media");
+    await expect(heroMedia).toHaveAttribute("data-loaded", "false");
+    const firstSlide = page
+      .locator('[data-testid^="Screenshots--open-"]')
+      .first();
+    await expect(firstSlide).toHaveAttribute("data-loaded", "false");
+    const pendingOpacity = await page
+      .locator('[data-testid="Hero--media"] img')
+      .evaluate((node) => getComputedStyle(node).opacity);
+    expect(pendingOpacity).toBe("0");
+    releaseImages();
+    await expect(heroMedia).toHaveAttribute("data-loaded", "true");
+    await expect(firstSlide).toHaveAttribute("data-loaded", "true");
+    await expect(page.locator('[data-testid="Hero--media"] img')).toHaveCSS(
+      "opacity",
+      "1",
+    );
+  });
+
   test("CJK locales enlarge the app and relax leading for readability", async ({
     page,
   }) => {

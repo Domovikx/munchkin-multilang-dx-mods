@@ -1,3 +1,4 @@
+import { useState } from "react";
 import * as stylex from "@stylexjs/stylex";
 import { joinBaseUrl } from "@munchkin-multilang/ui/assets";
 import { SITE_DATA } from "../../shared/config/site";
@@ -12,6 +13,7 @@ export const ROOT = "Hero";
 
 export function Hero() {
   const { t } = useSiteI18n();
+  const [heroLoaded, setHeroLoaded] = useState(false);
   const release = SITE_DATA.release;
   const inGameCount = SITE_DATA.languages.length;
   const translationCount = SITE_DATA.languages.filter(
@@ -63,16 +65,26 @@ export function Hero() {
           {heroShot ? (
             <figure
               data-testid={`${ROOT}--media`}
-              {...stylex.props(styles.media)}
+              data-loaded={heroLoaded}
+              aria-busy={!heroLoaded}
+              {...stylex.props(
+                styles.media,
+                !heroLoaded && styles.mediaPending,
+              )}
             >
               <img
-                {...stylex.props(styles.mediaImg)}
+                {...stylex.props(
+                  styles.mediaImg,
+                  !heroLoaded && styles.mediaImgPending,
+                )}
                 src={joinBaseUrl(import.meta.env.BASE_URL, heroShot.file)}
                 width={heroShot.width}
                 height={heroShot.height}
                 alt={t(heroAltKey)}
                 decoding="async"
                 fetchPriority="high"
+                onLoad={() => setHeroLoaded(true)}
+                onError={() => setHeroLoaded(true)}
               />
             </figure>
           ) : null}

@@ -73,10 +73,27 @@ export const styles = stylex.create({
     boxShadow: shadows.raised,
     overflow: "hidden",
   },
+  mediaPending: {
+    aspectRatio: "16 / 9",
+    backgroundColor: colors.bgElevated,
+    backgroundImage:
+      "linear-gradient(100deg, rgba(243, 232, 210, 0.04) 20%, rgba(243, 232, 210, 0.12) 40%, rgba(243, 232, 210, 0.04) 60%)",
+    backgroundSize: "220% 100%",
+    animationName: "mlx-shimmer",
+    animationDuration: "1.6s",
+    animationTimingFunction: "linear",
+    animationIterationCount: "infinite",
+  },
   mediaImg: {
     display: "block",
     width: "100%",
     height: "auto",
+    transitionProperty: "opacity",
+    transitionDuration: "180ms",
+    transitionTimingFunction: "ease-out",
+  },
+  mediaImgPending: {
+    opacity: 0,
   },
   stats: {
     display: "grid",

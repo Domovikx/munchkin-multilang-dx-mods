@@ -59,6 +59,18 @@ export const styles = stylex.create({
     cursor: "zoom-in",
     lineHeight: 0,
   },
+  mediaPending: {
+    backgroundImage:
+      "linear-gradient(100deg, rgba(243, 232, 210, 0.04) 20%, rgba(243, 232, 210, 0.12) 40%, rgba(243, 232, 210, 0.04) 60%)",
+    backgroundSize: "220% 100%",
+    animationName: "mlx-shimmer",
+    animationDuration: "1.6s",
+    animationTimingFunction: "linear",
+    animationIterationCount: "infinite",
+  },
+  imgPending: {
+    opacity: 0,
+  },
   img: {
     display: "block",
     width: "100%",
@@ -66,6 +78,9 @@ export const styles = stylex.create({
     aspectRatio: "16 / 9",
     objectFit: "contain",
     backgroundColor: colors.bgSunken,
+    transitionProperty: "opacity",
+    transitionDuration: "180ms",
+    transitionTimingFunction: "ease-out",
   },
   caption: {
     margin: 0,
@@ -175,6 +190,9 @@ export const styles = stylex.create({
     aspectRatio: "16 / 9",
     objectFit: "cover",
     backgroundColor: colors.bgSunken,
+    transitionProperty: "opacity",
+    transitionDuration: "180ms",
+    transitionTimingFunction: "ease-out",
   },
   dialog: {
     width: "min(1200px, 94vw)",
@@ -197,8 +215,12 @@ export const styles = stylex.create({
     width: "100%",
     height: "auto",
     maxHeight: "78vh",
+    aspectRatio: "16 / 9",
     objectFit: "contain",
     backgroundColor: colors.bgSunken,
+    transitionProperty: "opacity",
+    transitionDuration: "180ms",
+    transitionTimingFunction: "ease-out",
   },
   lbClose: {
     position: "absolute",

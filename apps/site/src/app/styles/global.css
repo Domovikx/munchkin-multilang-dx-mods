@@ -119,3 +119,13 @@ html:lang(ko) h2,
 html:lang(ko) h3 {
   line-height: 1.4 !important;
 }
+
+/* Skeleton shimmer for images while they load. */
+@keyframes mlx-shimmer {
+  from {
+    background-position: 200% 0;
+  }
+  to {
+    background-position: -200% 0;
+  }
+}

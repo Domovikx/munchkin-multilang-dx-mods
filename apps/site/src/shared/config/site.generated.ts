@@ -45,7 +45,7 @@ export const SITE_DATA: SiteData = {
       url: "https://github.com/Domovikx/munchkin-multilang-dx-mods/releases/download/v2026.12.16-0534/main.7z",
       size: 26705338,
       sha256:
-        "7bebef322f3e7fabf2549679f84979cd08d41859688c5ce9e157ea9adf1ba08b",
+        "54c2641c9edc510b7a33321edd4a3f73192fa3fb0c9ba6168120679eb12a55d4",
     },
     manifestUrl:
       "https://github.com/Domovikx/munchkin-multilang-dx-mods/releases/download/v2026.12.16-0534/manifest.json",
