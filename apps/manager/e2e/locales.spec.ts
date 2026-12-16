@@ -45,6 +45,40 @@ test.describe("23-language UI guard", () => {
     }
   });
 
+  test("CJK locales enlarge the app and relax leading for readability", async ({
+    page,
+  }) => {
+    await openApp(page);
+    await waitForGameLoaded(page);
+    for (const [code, zoom, leading] of [
+      ["zh-CN", 1.08, 1.75],
+      ["zh-TW", 1.08, 1.75],
+      ["ja", 1.07, 1.7],
+      ["ko", 1.04, 1.65],
+    ] as const) {
+      await selectUiLocale(page, code);
+      const metrics = await page.evaluate(() => {
+        const root = document.getElementById("root");
+        const paragraph = document.querySelector("#root p");
+        const rootStyle = root ? getComputedStyle(root) : null;
+        const paragraphStyle = paragraph ? getComputedStyle(paragraph) : null;
+        return {
+          zoom:
+            rootStyle?.zoom && rootStyle.zoom !== "normal"
+              ? Number(rootStyle.zoom)
+              : 1,
+          ratio:
+            paragraphStyle && paragraphStyle.lineHeight !== "normal"
+              ? Number.parseFloat(paragraphStyle.lineHeight) /
+                Number.parseFloat(paragraphStyle.fontSize)
+              : 1,
+        };
+      });
+      expect(metrics.zoom, `${code} zoom`).toBeCloseTo(zoom, 2);
+      expect(metrics.ratio, `${code} leading`).toBeCloseTo(leading, 1);
+    }
+  });
+
   test("selected language survives a reload", async ({ page }) => {
     await openApp(page);
     await waitForGameLoaded(page);

@@ -71,3 +71,51 @@ img {
     scroll-behavior: auto !important;
   }
 }
+
+/*
+ * CJK typography: ideographs are denser than Latin/Cyrillic at the same
+ * font-size. Patterns and measurements adapted from TSSR docs/cjk-typography.md
+ * (W3C CLReq/JLReq define layout, not screen px; WCAG 1.4.4 requires resize).
+ *   zh +8% -> 16 px body becomes 17.3 px, densest glyphs;
+ *   ja +7% -> 17.1 px, kanji + lighter kana;
+ *   ko +4% -> 16.6 px, Hangul has more open strokes.
+ * Line-height also follows density; headings get 1.4 to breathe.
+ * Component sizes are px, so :root font-size would not help: zoom the app root.
+ */
+html:lang(zh) #root {
+  zoom: 1.08;
+}
+html:lang(ja) #root {
+  zoom: 1.07;
+}
+html:lang(ko) #root {
+  zoom: 1.04;
+}
+
+html:lang(zh) p,
+html:lang(zh) li,
+html:lang(zh) figcaption {
+  line-height: 1.75 !important;
+}
+html:lang(ja) p,
+html:lang(ja) li,
+html:lang(ja) figcaption {
+  line-height: 1.7 !important;
+}
+html:lang(ko) p,
+html:lang(ko) li,
+html:lang(ko) figcaption {
+  line-height: 1.65 !important;
+}
+
+html:lang(zh) h1,
+html:lang(zh) h2,
+html:lang(zh) h3,
+html:lang(ja) h1,
+html:lang(ja) h2,
+html:lang(ja) h3,
+html:lang(ko) h1,
+html:lang(ko) h2,
+html:lang(ko) h3 {
+  line-height: 1.4 !important;
+}

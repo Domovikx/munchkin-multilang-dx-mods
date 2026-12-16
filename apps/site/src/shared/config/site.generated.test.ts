@@ -47,7 +47,7 @@ describe("generated site data", () => {
 
   it("keeps screenshots local and sized", () => {
     expect(SITE_DATA.screenshots.length).toBeGreaterThanOrEqual(3);
-    expect(SITE_DATA.screenshots.length).toBeLessThanOrEqual(6);
+    expect(SITE_DATA.screenshots.length).toBeLessThanOrEqual(12);
     for (const shot of SITE_DATA.screenshots) {
       expect(shot.file).toMatch(/^docs\/[a-z0-9-]+\.jpg$/);
       expect(shot.width).toBeGreaterThan(0);

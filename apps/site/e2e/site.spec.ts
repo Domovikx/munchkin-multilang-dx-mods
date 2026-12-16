@@ -262,30 +262,60 @@ test.describe("landing shell", () => {
     });
   });
 
-  test("language grid follows Steam demand order from the shared registry", async ({
+  test("language groups split in-game locales from ready translations in demand order", async ({
     page,
   }) => {
     await page.goto("/");
-    const codes = await page
-      .locator('[data-testid^="Languages--card-"]')
-      .evaluateAll((nodes) =>
-        nodes.map((node) =>
-          (node.getAttribute("data-testid") ?? "").replace(
-            "Languages--card-",
-            "",
+    const readCodes = async (scope: string) =>
+      page
+        .locator(`[data-testid="${scope}"] [data-testid^="Languages--card-"]`)
+        .evaluateAll((nodes) =>
+          nodes.map((node) =>
+            (node.getAttribute("data-testid") ?? "").replace(
+              "Languages--card-",
+              "",
+            ),
           ),
-        ),
-      );
-    expect(codes).toEqual(SITE_DATA.languages.map((entry) => entry.code));
-    expect(codes.slice(0, 6)).toEqual([
+        );
+    const inGame = SITE_DATA.languages.filter(
+      (entry) => entry.stage !== "candidate",
+    );
+    const ready = SITE_DATA.languages.filter(
+      (entry) => entry.stage === "candidate",
+    );
+    expect(await readCodes("Languages--grid")).toEqual(
+      inGame.map((entry) => entry.code),
+    );
+    expect(await readCodes("Languages--ready")).toEqual(
+      ready.map((entry) => entry.code),
+    );
+    expect(inGame).toHaveLength(16);
+    expect(ready).toHaveLength(7);
+    expect(inGame.slice(0, 5).map((entry) => entry.code)).toEqual([
       "en",
       "zh-CN",
       "ru",
       "es",
-      "pt-BR",
       "de",
     ]);
-    expect(codes.at(-1)).toBe("be");
+    expect(ready[0]?.code).toBe("pt-BR");
+
+    const languagesText = await page.getByTestId("Languages").innerText();
+    expect(languagesText).toContain("Available in game (16)");
+    expect(languagesText).toContain("Translation ready, not in game yet (7)");
+    expect(languagesText).toContain("In game");
+    expect(languagesText).toContain("Original");
+    expect(languagesText).toContain("Not in game yet");
+    for (const stale of [
+      "Text coverage",
+      "Base game",
+      "Planned",
+      "Candidate",
+      "No game table",
+      "Coverage comes from",
+    ]) {
+      expect(languagesText).not.toContain(stale);
+    }
   });
 
   test("language matrix 360/768/1440 (ru, be, ja, zh-CN, ko, he, de, fr) without overflow", async ({
@@ -329,6 +359,52 @@ test.describe("landing shell", () => {
     }
   });
 
+  test("CJK locales enlarge the app and relax leading for readability", async ({
+    page,
+  }) => {
+    await page.goto("/");
+    const expectations = [
+      ["zh-CN", 1.08, 1.75],
+      ["zh-TW", 1.08, 1.75],
+      ["ja", 1.07, 1.7],
+      ["ko", 1.04, 1.65],
+      ["ru", null, null],
+    ] as const;
+    for (const [locale, zoom, leading] of expectations) {
+      await page.evaluate((code) => {
+        localStorage.setItem("munchkin-multilang.site.locale", code);
+      }, locale);
+      await page.reload();
+      await expect(page.getByTestId("Hero--title")).toBeVisible();
+      const metrics = await page.evaluate(() => {
+        const root = document.getElementById("root");
+        const paragraph = document.querySelector("#top p");
+        const rootStyle = root ? getComputedStyle(root) : null;
+        const paragraphStyle = paragraph ? getComputedStyle(paragraph) : null;
+        return {
+          zoom:
+            rootStyle?.zoom && rootStyle.zoom !== "normal"
+              ? Number(rootStyle.zoom)
+              : 1,
+          ratio:
+            paragraphStyle && paragraphStyle.lineHeight !== "normal"
+              ? Number.parseFloat(paragraphStyle.lineHeight) /
+                Number.parseFloat(paragraphStyle.fontSize)
+              : 1,
+        };
+      });
+      if (zoom === null) {
+        expect(metrics.zoom).toBeCloseTo(1, 2);
+      } else {
+        expect(metrics.zoom, `${locale} zoom`).toBeCloseTo(zoom, 2);
+        expect(metrics.ratio, `${locale} body leading`).toBeCloseTo(
+          leading ?? 1,
+          1,
+        );
+      }
+    }
+  });
+
   test("hero stats stack value above label and anchors clear the sticky header", async ({
     page,
   }) => {
@@ -336,9 +412,9 @@ test.describe("landing shell", () => {
     await page.goto("/");
     const stacked = await page.getByTestId("Hero").evaluate((root) => {
       const spans = [...root.querySelectorAll("span")];
-      const value = spans.find((node) => node.textContent?.trim() === "23");
+      const value = spans.find((node) => node.textContent?.trim() === "16");
       const label = spans.find(
-        (node) => node.textContent === "Interface languages",
+        (node) => node.textContent === "Languages in game",
       );
       if (!value || !label) return { ok: false, reason: "stats missing" };
       const valueRect = value.getBoundingClientRect();
@@ -349,19 +425,27 @@ test.describe("landing shell", () => {
       };
     });
     expect(stacked.ok, JSON.stringify(stacked)).toBe(true);
+    const stats = await page.getByTestId("Hero").innerText();
+    expect(stats).toContain("22");
+    expect(stats).toContain("Complete translations");
 
     await page.evaluate(() => {
       document.documentElement.style.scrollBehavior = "auto";
     });
-    await page.getByTestId("Hero--download").click();
+    await page.getByTestId("Hero--languages").click();
     await page.waitForFunction(() => {
       const header = document
         .querySelector('[data-testid="Header"]')
         ?.getBoundingClientRect();
       const heading = document
-        .querySelector("#download h2")
+        .querySelector("#languages h2")
         ?.getBoundingClientRect();
-      return Boolean(header && heading && heading.top >= header.bottom + 4);
+      return Boolean(
+        header &&
+        heading &&
+        heading.top >= header.bottom + 4 &&
+        heading.top < window.innerHeight,
+      );
     });
   });
 

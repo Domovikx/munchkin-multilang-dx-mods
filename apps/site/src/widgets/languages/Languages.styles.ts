@@ -15,6 +15,29 @@ export const styles = stylex.create({
     borderBottomStyle: "solid",
     borderBottomColor: colors.border,
   },
+  groups: {
+    display: "flex",
+    flexDirection: "column",
+    gap: spacing.xxl,
+  },
+  groupTitle: {
+    margin: 0,
+    marginBottom: spacing.md,
+    fontFamily: "var(--site-font-ui, sans-serif)",
+    fontSize: fontSizes.lg,
+    fontWeight: fontWeights.semibold,
+    lineHeight: lineHeights.snug,
+    color: colors.text,
+  },
+  groupLead: {
+    margin: 0,
+    marginBottom: spacing.md,
+    maxWidth: "70ch",
+    fontFamily: "var(--site-font-body, serif)",
+    fontSize: fontSizes.md,
+    lineHeight: lineHeights.relaxed,
+    color: colors.textMuted,
+  },
   grid: {
     display: "grid",
     gridTemplateColumns: "repeat(auto-fill, minmax(220px, 1fr))",
@@ -23,7 +46,8 @@ export const styles = stylex.create({
   card: {
     display: "flex",
     flexDirection: "column",
-    gap: spacing.sm,
+    justifyContent: "space-between",
+    gap: spacing.md,
     padding: spacing.lg,
     borderRadius: radii.lg,
     borderWidth: 1,
@@ -35,6 +59,12 @@ export const styles = stylex.create({
     ":hover": {
       borderColor: colors.borderStrong,
       backgroundColor: colors.bgRaised,
+    },
+  },
+  cardReady: {
+    backgroundColor: "transparent",
+    ":hover": {
+      backgroundColor: colors.bgElevated,
     },
   },
   head: {
@@ -58,38 +88,23 @@ export const styles = stylex.create({
     color: colors.text,
     overflowWrap: "anywhere",
   },
-  coverageRow: {
+  label: {
+    margin: 0,
+    fontFamily: "var(--site-font-ui, sans-serif)",
+    fontSize: fontSizes.sm,
+    lineHeight: lineHeights.normal,
+    color: colors.textSubtle,
+  },
+  footer: {
     display: "flex",
     alignItems: "center",
+    justifyContent: "space-between",
+    flexWrap: "wrap",
     gap: spacing.sm,
+  },
+  coverageRow: {
     fontFamily: "var(--site-font-ui, sans-serif)",
     fontSize: fontSizes.sm,
     color: colors.textMuted,
-  },
-  bar: {
-    height: "6px",
-    borderRadius: radii.pill,
-    backgroundColor: colors.bgSunken,
-    overflow: "hidden",
-    borderWidth: "1px",
-    borderStyle: "solid",
-    borderColor: colors.border,
-  },
-  barFill: {
-    height: "100%",
-    borderRadius: radii.pill,
-    backgroundColor: colors.accent,
-  },
-  chips: {
-    display: "flex",
-    flexWrap: "wrap",
-    gap: spacing.xs,
-  },
-  note: {
-    margin: 0,
-    marginTop: spacing.xl,
-    fontFamily: "var(--site-font-ui, sans-serif)",
-    fontSize: fontSizes.sm,
-    color: colors.textSubtle,
   },
 });

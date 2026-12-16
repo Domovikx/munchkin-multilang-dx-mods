@@ -76,46 +76,64 @@ export const DEFAULT_OUT = path.join(
 );
 
 /**
- * Real E2E frames copied into `apps/site/public/screenshots` and downscaled to
- * 1280px wide (2064x864 originals). No mockups, no game assets beyond the
- * captured screenshots.
+ * Real E2E frames copied into `apps/site/public/docs` and cropped to the 16:9
+ * game area (black side bars of the 1920x804 capture removed) at 1280x720.
+ * No mockups, no game assets beyond the captured screenshots.
  */
 export const SITE_SCREENSHOTS: readonly SiteScreenshot[] = [
   {
     id: "main-menu-ru",
     file: "docs/01-main-menu-ru.jpg",
     width: 1280,
-    height: 536,
+    height: 720,
   },
   {
-    id: "local-lobby-ru",
-    file: "docs/02-local-lobby-ru.jpg",
+    id: "language-dropdown-ru",
+    file: "docs/02-language-dropdown-ru.jpg",
     width: 1280,
-    height: 536,
+    height: 720,
+  },
+  {
+    id: "local-play-ru",
+    file: "docs/03-local-play-ru.jpg",
+    width: 1280,
+    height: 720,
   },
   {
     id: "match-hand-ru",
-    file: "docs/03-match-hand-ru.jpg",
+    file: "docs/04-match-hand-ru.jpg",
     width: 1280,
-    height: 536,
+    height: 720,
   },
   {
     id: "card-detail-ru",
-    file: "docs/04-card-detail-ru.jpg",
+    file: "docs/05-card-detail-ru.jpg",
     width: 1280,
-    height: 536,
+    height: 720,
+  },
+  {
+    id: "local-lobby-pl",
+    file: "docs/06-local-lobby-pl.jpg",
+    width: 1280,
+    height: 720,
+  },
+  {
+    id: "main-menu-ja",
+    file: "docs/07-main-menu-ja.jpg",
+    width: 1280,
+    height: 720,
   },
   {
     id: "main-menu-zh-cn",
-    file: "docs/05-main-menu-zh-cn.jpg",
+    file: "docs/08-main-menu-zh-cn.jpg",
     width: 1280,
-    height: 536,
+    height: 720,
   },
   {
-    id: "language-dropdown",
-    file: "docs/06-language-dropdown.jpg",
+    id: "combat-zh-cn",
+    file: "docs/09-combat-zh-cn.jpg",
     width: 1280,
-    height: 536,
+    height: 720,
   },
 ];
 

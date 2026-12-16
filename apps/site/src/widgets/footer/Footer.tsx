@@ -93,7 +93,7 @@ export function Footer() {
                     reducedMotion.safe,
                   )}
                 >
-                  {t("Issues")}
+                  {t("Issues & feedback")}
                   <Icon name="external" size={15} />
                 </a>
               </li>
@@ -241,7 +241,7 @@ export function Footer() {
                     reducedMotion.safe,
                   )}
                 >
-                  {t("Takedown contact")}
+                  {t("Rights holders")}
                 </a>
               </li>
             </ul>

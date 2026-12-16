@@ -4,6 +4,9 @@ export type IconName =
   | "arrow-up"
   | "check"
   | "chevron-down"
+  | "chevron-left"
+  | "chevron-right"
+  | "close"
   | "code"
   | "database"
   | "download"
@@ -58,6 +61,17 @@ function paths(name: IconName) {
       return <path d="m4 12 5 5 11-11" />;
     case "chevron-down":
       return <path d="m6 9 6 6 6-6" />;
+    case "chevron-left":
+      return <path d="m15 6-6 6 6 6" />;
+    case "chevron-right":
+      return <path d="m9 6 6 6-6 6" />;
+    case "close":
+      return (
+        <>
+          <path d="m6 6 12 12" />
+          <path d="m18 6-12 12" />
+        </>
+      );
     case "code":
       return (
         <>

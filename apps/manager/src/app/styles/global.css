@@ -79,3 +79,47 @@ input {
     scroll-behavior: auto !important;
   }
 }
+
+/*
+ * CJK typography: same measured pattern as the landing (TSSR
+ * docs/cjk-typography.md): zh +8%, ja +7%, ko +4% zoom on the app root,
+ * line-height by glyph density, headings 1.4. Manager locales set
+ * documentElement.lang (zh-CN/zh-TW match :lang(zh)).
+ */
+html:lang(zh) #root {
+  zoom: 1.08;
+}
+html:lang(ja) #root {
+  zoom: 1.07;
+}
+html:lang(ko) #root {
+  zoom: 1.04;
+}
+
+html:lang(zh) p,
+html:lang(zh) li,
+html:lang(zh) figcaption {
+  line-height: 1.75 !important;
+}
+html:lang(ja) p,
+html:lang(ja) li,
+html:lang(ja) figcaption {
+  line-height: 1.7 !important;
+}
+html:lang(ko) p,
+html:lang(ko) li,
+html:lang(ko) figcaption {
+  line-height: 1.65 !important;
+}
+
+html:lang(zh) h1,
+html:lang(zh) h2,
+html:lang(zh) h3,
+html:lang(ja) h1,
+html:lang(ja) h2,
+html:lang(ja) h3,
+html:lang(ko) h1,
+html:lang(ko) h2,
+html:lang(ko) h3 {
+  line-height: 1.4 !important;
+}

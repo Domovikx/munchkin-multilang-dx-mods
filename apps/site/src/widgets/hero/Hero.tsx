@@ -13,9 +13,11 @@ export const ROOT = "Hero";
 export function Hero() {
   const { t } = useSiteI18n();
   const release = SITE_DATA.release;
-  const languageCount = SITE_DATA.languages.length;
-  const gameLocaleCount = SITE_DATA.languages.filter(
+  const inGameCount = SITE_DATA.languages.filter(
     (language) => language.stage !== "candidate",
+  ).length;
+  const translationCount = SITE_DATA.languages.filter(
+    (language) => language.code !== "en",
   ).length;
   const heroShot = SITE_DATA.screenshots[0];
   const heroAltKey = heroShot
@@ -32,7 +34,7 @@ export function Hero() {
             </h1>
             <p data-testid={`${ROOT}--lead`} {...stylex.props(styles.lead)}>
               {t(
-                "A free, unofficial fan translation for Munchkin Digital. Cards, rules, jokes and DLC text — in the language you actually think in.",
+                "Free, unofficial fan translation for Munchkin Digital: 15 complete translations for menus, cards, rules, jokes and DLC. No game files are changed.",
               )}
             </p>
             <div {...stylex.props(styles.badges)}>
@@ -47,16 +49,15 @@ export function Hero() {
                 icon="download"
                 data-testid={`${ROOT}--download`}
               >
-                {t("Download manager")}
+                {t("Download the manager")}
               </LinkButton>
               <LinkButton
-                href={SITE_DATA.links.releases}
-                external
+                href="#languages"
                 variant="secondary"
-                icon="code"
-                data-testid={`${ROOT}--releases`}
+                icon="globe"
+                data-testid={`${ROOT}--languages`}
               >
-                {t("GitHub Releases")}
+                {t("See languages")}
               </LinkButton>
             </div>
           </div>
@@ -82,17 +83,19 @@ export function Hero() {
         <div {...stylex.props(styles.stats)}>
           <div {...stylex.props(styles.stat)}>
             <span dir="ltr" {...stylex.props(styles.statValue)}>
-              {languageCount}
+              {inGameCount}
             </span>
             <span {...stylex.props(styles.statLabel)}>
-              {t("Interface languages")}
+              {t("Languages in game")}
             </span>
           </div>
           <div {...stylex.props(styles.stat)}>
             <span dir="ltr" {...stylex.props(styles.statValue)}>
-              {gameLocaleCount}
+              {translationCount}
             </span>
-            <span {...stylex.props(styles.statLabel)}>{t("Game locales")}</span>
+            <span {...stylex.props(styles.statLabel)}>
+              {t("Complete translations")}
+            </span>
           </div>
           <div {...stylex.props(styles.stat)}>
             <span dir="ltr" {...stylex.props(styles.statValue)}>

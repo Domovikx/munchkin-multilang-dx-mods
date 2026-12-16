@@ -24,17 +24,17 @@ const STEPS: readonly Step[] = [
   {
     icon: "download",
     title: "Install",
-    body: "Pick a language and install the runtime with the manager.",
+    body: "Run the manager, pick your language and install the translation.",
   },
   {
     icon: "gamepad",
     title: "Play",
-    body: "Launch Munchkin Digital from Steam. The hook appears before the main menu.",
+    body: "Launch Munchkin Digital from Steam: the installed languages appear in the game settings. The first launch with the mod may take a minute or two longer.",
   },
   {
     icon: "refresh",
     title: "Update",
-    body: "When a new release lands, update from the manager — no full reinstall.",
+    body: "When a new version is out, update the translation in the manager — no need to reinstall the game or start from scratch.",
   },
 ];
 
@@ -42,22 +42,22 @@ const ADVANTAGES: readonly Advantage[] = [
   {
     icon: "shield",
     title: "Game files stay untouched",
-    body: "Nothing is patched, repacked or replaced inside Munchkin_Data.",
+    body: "Nothing in the game's data folder is patched, repacked or replaced. The mod only adds its own files next to the game.",
   },
   {
     icon: "refresh",
     title: "Survives game updates",
-    body: "A new game patch means a new mod update, not a file-replacement ritual after every patch.",
+    body: "The translation usually keeps working after game updates. If an update breaks it, install a fresh mod release from the manager — your language choice is kept.",
   },
   {
     icon: "type",
-    title: "OFL fonts only",
-    body: "Alegreya, Yeseva One, PT Sans and Noto Serif CJK cover Latin, Cyrillic, CJK and Hebrew. No game fonts are redistributed.",
+    title: "Open-license fonts",
+    body: "Cyrillic, Latin, CJK and Hebrew text displays correctly thanks to our own open-license fonts. No game fonts are redistributed.",
   },
   {
     icon: "database",
-    title: "Open, reviewable data",
-    body: "Translations live in plain key=value tables built from reviewed PO files.",
+    title: "Open translation",
+    body: "Every line of every translation is stored as plain text on GitHub, so anyone can check it or suggest a fix.",
   },
 ];
 
@@ -73,7 +73,7 @@ export function HowItWorks() {
         <SectionHeading
           title={t("How it works")}
           lead={t(
-            "A runtime hook loads our tables next to the game. Munchkin_Data stays untouched, so Steam Verify Integrity does not wipe the translation.",
+            "The mod runs alongside the game and loads the translation from its own files. No game files are changed or replaced.",
           )}
         />
         <ol data-testid={`${ROOT}--steps`} {...stylex.props(styles.steps)}>

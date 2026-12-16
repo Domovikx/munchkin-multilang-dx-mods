@@ -22,7 +22,7 @@ export function Download() {
         <SectionHeading
           title={t("Download")}
           lead={t(
-            "Get the manager for Windows or the main archive for a manual install. Files come from GitHub Releases.",
+            "Download the portable manager for Windows, or the archive for a manual install. All files are on GitHub Releases.",
           )}
         />
 
@@ -87,7 +87,7 @@ export function Download() {
                     icon="download"
                     data-testid={`${ROOT}--manager-link`}
                   >
-                    {t("Download manager")}
+                    {t("Download the manager")}
                   </LinkButton>
                   <LinkButton
                     href={release.pageUrl}
@@ -107,7 +107,7 @@ export function Download() {
                 <div {...stylex.props(styles.cardHead)}>
                   <div {...stylex.props(styles.cardTitleWrap)}>
                     <h3 {...stylex.props(styles.cardTitle)}>
-                      {t("Main archive")}
+                      {t("Manual install archive")}
                     </h3>
                     <p {...stylex.props(styles.cardSubtitle)}>
                       {t("Version {version}", { version: release.tag })}
@@ -183,7 +183,7 @@ export function Download() {
             <Badge tone="accent">{t("Coming soon")}</Badge>
             <p {...stylex.props(styles.comingText)}>
               {t(
-                "The first public release is being prepared. Until the legal review is complete, the project lives in the repository and on GitHub.",
+                "The first public release is coming soon. In the meantime, follow the repository and GitHub Releases.",
               )}
             </p>
             <div {...stylex.props(styles.comingActions)}>
@@ -203,7 +203,7 @@ export function Download() {
         <div {...stylex.props(styles.footnote)}>
           <p {...stylex.props(styles.footnoteText)}>
             {t(
-              "Files are hosted on GitHub Releases only. This page never stores game data.",
+              "All downloads come from GitHub Releases. This page has no trackers and collects no data.",
             )}
           </p>
           {release ? null : (

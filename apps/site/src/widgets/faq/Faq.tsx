@@ -41,32 +41,32 @@ const ENTRIES: readonly FaqEntry[] = [
   {
     question: "What are the requirements?",
     answer:
-      "Windows 10 or 11 and the Steam version of Munchkin Digital. The manager is portable and does not need admin rights unless the game folder is protected.",
+      "Windows 10 or 11 and the Steam version of Munchkin Digital. The manager is a portable .exe: it needs no admin rights unless the game folder is protected, and it installs everything else the mod needs.",
   },
   {
     question: "Where does it install?",
     answer:
-      "BepInEx, dotnet and the plugin folder sit next to the game. Nothing inside Munchkin_Data is modified.",
+      "The manager adds the mod's own files to the game folder: BepInEx, dotnet, the plugin and two loader files (winhttp.dll and doorstop_config.ini). Files of the game itself, including Munchkin_Data, are not modified. If Steam's file verification removes the loader files, reinstall the mod from the manager.",
   },
   {
     question: "What happens after a game update?",
     answer:
-      "The runtime keeps working while BepInEx is compatible. If a patch breaks it, install the updated mod from a new release; your language choice is kept.",
+      "The translation usually keeps working after game updates. If an update breaks it, install a fresh mod release from the manager — your language choice is kept.",
   },
   {
     question: "Does multiplayer still work?",
     answer:
-      "The mod changes displayed text only. It does not touch gameplay, matchmaking or account data. Use it at your own risk and follow the game's EULA.",
+      "The mod changes displayed text only. It does not affect gameplay, matchmaking or account data. Use it at your own risk and follow the game's terms of service.",
   },
   {
     question: "Which languages are included?",
     answer:
-      "Every language from the shared registry appears in the interface. Coverage differs: Russian is complete, some official locales are nearly complete, and candidate languages are planned.",
+      "16 languages are available in the game: English plus 15 complete translations — Russian, Belarusian, Polish, Italian, Czech, Japanese, Simplified Chinese, Traditional Chinese, Ukrainian, Korean, Portuguese, German, French, Spanish and Turkish. Seven more languages — Portuguese (Brazil), Dutch, Swedish, Danish, Finnish, Hebrew and Catalan — are also fully translated, but the game does not support them yet, so they cannot be selected in-game.",
   },
   {
     question: "Can I help translate?",
     answer:
-      "Yes. The PO files and the toolchain are open; open an issue or a pull request with your language.",
+      "Yes. All 22 translations are complete, so the most useful help now is proofreading: report awkward wording or mistakes in GitHub Issues, or send a pull request with fixes.",
   },
   {
     question: "Where are the source and licenses?",

@@ -18,6 +18,11 @@ const BRAND_IDENTICAL = new Set([
   "Portable .exe",
 ]);
 
+/** Legitimate cognates that match the English key in specific locales. */
+const ALLOWED_IDENTICAL: Readonly<Record<string, readonly LocaleCode[]>> = {
+  Original: ["de", "fr", "es", "pt", "pt-BR", "sv", "da", "ca"],
+};
+
 const keys = Object.keys(SITE_MESSAGES) as (keyof typeof SITE_MESSAGES)[];
 
 describe("site catalog", () => {
@@ -60,6 +65,7 @@ describe("site catalog", () => {
       if (BRAND_IDENTICAL.has(key)) continue;
       for (const locale of TRANSLATION_LOCALES) {
         if (SITE_MESSAGES[key][locale] === key) {
+          if ((ALLOWED_IDENTICAL[key] ?? []).includes(locale)) continue;
           duplicates.push(`${key} [${locale}]`);
         }
       }
