@@ -4,7 +4,7 @@ members = ["crates/mlx-l10n", "crates/mlx-cli", "crates/mlx-manager"]
 exclude = ["apps/manager/src-tauri"]
 
 [workspace.package]
-version = "2026.12.16-t0454"
+version = "2026.12.16-t0534"
 edition = "2024"
 license = "MIT"
 rust-version = "1.85"
