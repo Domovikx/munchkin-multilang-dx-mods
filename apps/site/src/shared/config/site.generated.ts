@@ -27,30 +27,30 @@ export const SITE_DATA: SiteData = {
   contactEmail: "domovikx@gmail.com",
   legalGo: true,
   release: {
-    tag: "v2026.12.16-0454",
-    version: "2026.12.16-t0454",
-    date: "2026-12-16T04:54:00Z",
+    tag: "v2026.12.16-0534",
+    version: "2026.12.16-t0534",
+    date: "2026-12-16T05:34:00Z",
     pageUrl:
-      "https://github.com/Domovikx/munchkin-multilang-dx-mods/releases/tag/v2026.12.16-0454",
+      "https://github.com/Domovikx/munchkin-multilang-dx-mods/releases/tag/v2026.12.16-0534",
     notes:
-      "Munchkin Multilang v2026.12.16-0454: free unofficial fan translation (see manifest.json for languages and hashes).",
+      "Munchkin Multilang v2026.12.16-0534: free unofficial fan translation (see manifest.json for languages and hashes).",
     manager: {
-      asset: "MunchkinMultilang-Manager-v2026.12.16-0454.exe",
-      version: "2026.12.16-t0454",
-      url: "https://github.com/Domovikx/munchkin-multilang-dx-mods/releases/download/v2026.12.16-0454/MunchkinMultilang-Manager-v2026.12.16-0454.exe",
-      size: 6476800,
+      asset: "MunchkinMultilang-Manager-v2026.12.16-0534.exe",
+      version: "2026.12.16-t0534",
+      url: "https://github.com/Domovikx/munchkin-multilang-dx-mods/releases/download/v2026.12.16-0534/MunchkinMultilang-Manager-v2026.12.16-0534.exe",
+      size: 6476288,
     },
     archive: {
       name: "main.7z",
-      url: "https://github.com/Domovikx/munchkin-multilang-dx-mods/releases/download/v2026.12.16-0454/main.7z",
-      size: 26607600,
+      url: "https://github.com/Domovikx/munchkin-multilang-dx-mods/releases/download/v2026.12.16-0534/main.7z",
+      size: 26705338,
       sha256:
-        "44f35df800b63060a398a8452642fc18bb36c8bba8da976a7a3c055723f57cb8",
+        "7bebef322f3e7fabf2549679f84979cd08d41859688c5ce9e157ea9adf1ba08b",
     },
     manifestUrl:
-      "https://github.com/Domovikx/munchkin-multilang-dx-mods/releases/download/v2026.12.16-0454/manifest.json",
+      "https://github.com/Domovikx/munchkin-multilang-dx-mods/releases/download/v2026.12.16-0534/manifest.json",
     checksumsUrl:
-      "https://github.com/Domovikx/munchkin-multilang-dx-mods/releases/download/v2026.12.16-0454/SHA256SUMS.txt",
+      "https://github.com/Domovikx/munchkin-multilang-dx-mods/releases/download/v2026.12.16-0534/SHA256SUMS.txt",
     languages: [
       {
         code: "zh-CN",
@@ -197,7 +197,7 @@ export const SITE_DATA: SiteData = {
         lines: 3065,
         translated: 3065,
         sha256:
-          "95b39c46ed6763c714980ef87e38469c21ab47b236d91da17138ad6f6f748320",
+          "0a2672160fa4f3d51836f3280fa4e408483822b372c409ef842005a3641c3cd5",
       },
       {
         code: "be",
