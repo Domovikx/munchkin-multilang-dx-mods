@@ -328,6 +328,9 @@ pub fn install_with_options(
     let plan = plan_payload(payload_dir, language, options.manifest.as_ref())?;
     warnings.extend(plan.warnings.iter().cloned());
 
+    if !options.dry_run {
+        cleanup_plugin_workdirs(game_dir);
+    }
     let old_manifest = match read_install_manifest(game_dir) {
         Ok(manifest) => manifest,
         Err(error) => {
@@ -563,12 +566,15 @@ pub fn install_with_options(
         );
     }
 
-    // 2. Plugin folder: staging -> atomic swap. Unchanged files are hardlinked
-    // (or copied if the filesystem does not allow hardlinks).
-    let plugins_dir = game_dir.join("BepInEx").join("plugins");
+    // 2. Plugin folder: staging -> atomic swap. Staging and rollback backups
+    // live in BepInEx/, NEVER in BepInEx/plugins/: BepInEx scans plugin folders
+    // recursively and would load a leftover backup DLL (without languages,
+    // flags and fonts) when the old DLL was locked by a running game.
+    let bepinex_dir = game_dir.join("BepInEx");
+    let plugins_dir = bepinex_dir.join("plugins");
     fs::create_dir_all(&plugins_dir)
         .map_err(|error| ManagerError::io("create", &plugins_dir, &error))?;
-    let staging = plugins_dir.join(format!(".{PLUGIN_DIR_NAME}.staging-{}", std::process::id()));
+    let staging = bepinex_dir.join(format!(".{PLUGIN_DIR_NAME}.staging-{}", std::process::id()));
     if staging.exists() {
         fs::remove_dir_all(&staging)
             .map_err(|error| ManagerError::io("clean", &staging, &error))?;
@@ -861,6 +867,9 @@ pub fn uninstall_with_options(
     let bepinex = game_dir.join("BepInEx");
     let plugins = bepinex.join("plugins");
     let plugin = plugins.join(PLUGIN_DIR_NAME);
+    if !dry_run {
+        cleanup_plugin_workdirs(game_dir);
+    }
     let mut report = UninstallReport {
         dry_run,
         game_dir: game_dir.display().to_string(),
@@ -1298,7 +1307,11 @@ fn replace_dir_atomic(staging: &Path, dest: &Path) -> Result<()> {
         .ok_or_else(|| ManagerError::new(ErrorCode::Io, "destination has no name"))?
         .to_string_lossy()
         .to_string();
-    let backup = parent.join(format!(".{name}.backup-{}", std::process::id()));
+    // Keep the rollback copy outside plugins/ (next to staging in BepInEx/)
+    // so a locked old DLL that cannot be deleted is never discovered by
+    // BepInEx as a second plugin.
+    let backup_root = staging.parent().unwrap_or(parent);
+    let backup = backup_root.join(format!(".{name}.backup-{}", std::process::id()));
     if backup.exists() {
         fs::remove_dir_all(&backup).map_err(|error| ManagerError::io("clean", &backup, &error))?;
     }
@@ -1377,6 +1390,33 @@ fn runtime_mentions_plugin(game_dir: &Path) -> bool {
             .map(|text| text.contains(PLUGIN_DIR_NAME))
             .unwrap_or(false),
         _ => false,
+    }
+}
+
+/// Best-effort cleanup of stale staging/backup folders from earlier versions
+/// or from an update performed while the game was still running. Old versions
+/// kept backups inside `BepInEx/plugins/`, where BepInEx could load them; those
+/// legacy folders must be removed so only `plugins/MunchkinMultilang` remains.
+fn cleanup_plugin_workdirs(game_dir: &Path) {
+    let bepinex = game_dir.join("BepInEx");
+    let plugins = bepinex.join("plugins");
+    let prefix = format!(".{PLUGIN_DIR_NAME}.");
+    for dir in [&plugins, &bepinex] {
+        let Ok(entries) = fs::read_dir(dir) else {
+            continue;
+        };
+        for entry in entries.flatten() {
+            let name = entry.file_name().to_string_lossy().to_string();
+            if !name.starts_with(&prefix) {
+                continue;
+            }
+            let path = entry.path();
+            if path.is_dir() {
+                let _ = fs::remove_dir_all(&path);
+            } else {
+                let _ = fs::remove_file(&path);
+            }
+        }
     }
 }
 
@@ -2089,6 +2129,68 @@ mod tests {
                 .any(|event| event.phase == "install" && event.total > 0)
         );
         assert!(verify_mod(&game).unwrap().ok);
+    }
+
+    #[test]
+    fn update_cleans_stale_workdirs_and_keeps_backups_out_of_plugins() {
+        let dir = TempDir::new("stale-workdirs");
+        let game = make_game(&dir);
+        let payload = make_payload(&dir, "ru");
+        let bepinex = game.join("BepInEx");
+        let plugins = bepinex.join("plugins");
+        // Legacy backup folder left inside plugins by an older manager when
+        // the game was running (BepInEx would load this old DLL first).
+        let legacy_plugin_backup = plugins.join(".MunchkinMultilang.backup-12345");
+        fs::create_dir_all(&legacy_plugin_backup).unwrap();
+        fs::write(legacy_plugin_backup.join(PLUGIN_DLL), b"OLD-PLUGIN-DLL").unwrap();
+        let stale_staging = bepinex.join(".MunchkinMultilang.staging-12345");
+        fs::create_dir_all(&stale_staging).unwrap();
+        fs::write(stale_staging.join("leftover"), b"x").unwrap();
+
+        install_from_payload(&game, &payload, "ru", false).unwrap();
+
+        assert!(!legacy_plugin_backup.exists());
+        assert!(!stale_staging.exists());
+        let hidden_in_plugins: Vec<String> = fs::read_dir(&plugins)
+            .unwrap()
+            .flatten()
+            .map(|entry| entry.file_name().to_string_lossy().to_string())
+            .filter(|name| name.starts_with(".MunchkinMultilang."))
+            .collect();
+        assert!(
+            hidden_in_plugins.is_empty(),
+            "no workdirs inside plugins: {hidden_in_plugins:?}"
+        );
+        assert_eq!(
+            fs::read(plugins.join(PLUGIN_DIR_NAME).join(PLUGIN_DLL)).unwrap(),
+            b"PLUGIN-DLL"
+        );
+    }
+
+    #[test]
+    fn replace_dir_atomic_keeps_backup_next_to_staging_outside_plugins() {
+        let dir = TempDir::new("replace-dir");
+        let bepinex = dir.child("BepInEx");
+        let plugins = bepinex.join("plugins");
+        let dest = plugins.join(PLUGIN_DIR_NAME);
+        let staging = bepinex.join(".MunchkinMultilang.staging-test");
+        fs::create_dir_all(&dest).unwrap();
+        fs::write(dest.join("old.txt"), b"old").unwrap();
+        fs::create_dir_all(&staging).unwrap();
+        fs::write(staging.join("new.txt"), b"new").unwrap();
+
+        replace_dir_atomic(&staging, &dest).unwrap();
+
+        assert!(!staging.exists());
+        assert_eq!(fs::read(dest.join("new.txt")).unwrap(), b"new");
+        assert!(!dest.join("old.txt").exists());
+        let hidden_in_plugins: Vec<String> = fs::read_dir(&plugins)
+            .unwrap()
+            .flatten()
+            .map(|entry| entry.file_name().to_string_lossy().to_string())
+            .filter(|name| name.starts_with('.'))
+            .collect();
+        assert!(hidden_in_plugins.is_empty(), "{hidden_in_plugins:?}");
     }
 
     #[test]
