@@ -185,12 +185,22 @@ internal static class ExtraLocales
             }
             var baseCount = _baseCount;
 
-            // Stock languages share the same flag treatment as ours.
+            // Stock languages share the same flag treatment as ours. The
+            // stock Turkish option is labelled with the demonym "Türk"; show
+            // the language name ("Türkçe") like every other option. Text-only
+            // rewrite: selection index and option order stay untouched, and an
+            // already-correct label is left alone on repeated Start postfixes.
             for (var i = 0; i < baseCount && i < options.Count; i++)
             {
+                var code = StockFlagCode(options[i].text, i);
+                if (code == "tr")
+                {
+                    var display = StockDisplayLabel(options[i].text, i);
+                    if (!string.Equals(options[i].text, display, StringComparison.Ordinal))
+                        options[i].text = display;
+                }
                 if (options[i].image is not null)
                     continue;
-                var code = StockFlagCode(options[i].text, i);
                 if (code is not null)
                     options[i].image = LoadSprite(code);
             }
@@ -318,6 +328,21 @@ internal static class ExtraLocales
         }
 
         executor.Execute(new RunChangeLocale(locale));
+    }
+
+    // Pure label rewrite for the stock dropdown options: only the Turkish
+    // option ("Türk" / any other "Türk…" spelling) becomes "Türkçe". Already
+    // normalized labels and non-Turkish options are returned unchanged, so
+    // repeated postfix runs are idempotent.
+    private static string StockDisplayLabel(string? label, int index)
+    {
+        var text = (label ?? string.Empty).Trim();
+        if (string.Equals(text, "Türk", StringComparison.OrdinalIgnoreCase)
+            || (StockFlagCode(text, index) == "tr"
+                && text.StartsWith("Türk", StringComparison.OrdinalIgnoreCase)
+                && !text.StartsWith("Türkçe", StringComparison.Ordinal)))
+            return "Türkçe";
+        return label ?? string.Empty;
     }
 
     private static string? StockFlagCode(string? label, int index)
