@@ -27,4 +27,8 @@ export interface ManagerBackend {
   selectFolder(): Promise<string | null>;
   getSystemLocale(): Promise<string>;
   onProgress(handler: (event: ProgressEvent) => void): () => void;
+  /** Take the initial pending `munchkin-multilang://` URL once, if any. */
+  takeDeepLink(): Promise<string | null>;
+  /** Subscribe to deep links arriving while the app is running. */
+  onDeepLink(handler: (url: string) => void): () => void;
 }

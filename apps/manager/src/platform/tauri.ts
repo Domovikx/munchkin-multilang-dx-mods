@@ -93,5 +93,34 @@ export function createTauriBackend(): ManagerBackend {
         for (const unlisten of unlisteners) unlisten();
       };
     },
+    async takeDeepLink() {
+      try {
+        const url = await invoke<string | null>("take_deep_link");
+        return url || null;
+      } catch {
+        return null;
+      }
+    },
+    onDeepLink(handler) {
+      let disposed = false;
+      const unlisteners: Array<() => void> = [];
+      // The event payload is only a wake-up signal; the URL is taken from the
+      // Rust queue so nothing is lost or handled twice.
+      void listen("deep-link", () => {
+        if (disposed) return;
+        void invoke<string | null>("take_deep_link")
+          .then((url) => {
+            if (!disposed && url) handler(url);
+          })
+          .catch(() => {});
+      }).then((unlisten) => {
+        if (disposed) unlisten();
+        else unlisteners.push(unlisten);
+      });
+      return () => {
+        disposed = true;
+        for (const unlisten of unlisteners) unlisten();
+      };
+    },
   };
 }

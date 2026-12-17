@@ -1,6 +1,8 @@
 //! Thin Tauri layer over the pure `mlx-manager` core: commands, progress
 //! events and shell-opening helpers. No business logic lives here.
 
+pub mod deep_link;
+
 use mlx_manager::cache::default_cache_root;
 use mlx_manager::download::HttpDownloader;
 use mlx_manager::error::{ErrorCode, ManagerError};
@@ -363,6 +365,11 @@ fn cached_status(language: Option<String>) -> StatusInfo {
     status_for_game(game.as_deref(), language.as_deref())
 }
 
+#[tauri::command]
+fn take_deep_link(state: tauri::State<'_, deep_link::DeepLinkState>) -> Option<String> {
+    state.take()
+}
+
 // ---------------------------------------------------------------------------
 // CLI dispatch helper (used by main.rs)
 // ---------------------------------------------------------------------------
@@ -380,7 +387,33 @@ pub fn cli_args(args: &[String]) -> Option<Vec<String>> {
 
 #[cfg_attr(mobile, tauri::mobile_entry_point)]
 pub fn run() {
+    let args: Vec<String> = std::env::args().collect();
+    let startup_deep_link = deep_link::extract_deep_link_arg(&args);
+    if let Some(url) = startup_deep_link.as_deref() {
+        if deep_link::forward_to_running_instance(url) {
+            std::process::exit(0);
+        }
+    }
+
+    let pending = deep_link::DeepLinkState::new();
+    if let Some(url) = startup_deep_link {
+        pending.push(url);
+    }
+    // Bind before the Tauri setup runs so a second launch during startup
+    // still gets forwarded instead of opening another window; the listener
+    // thread starts in setup once the app handle is available.
+    let listener = deep_link::bind_listener();
+    let listener_state = pending.clone();
+
     tauri::Builder::default()
+        .manage(pending)
+        .setup(move |app| {
+            deep_link::register_protocol();
+            if let Some(listener) = listener {
+                deep_link::spawn_listener(listener, app.handle().clone(), listener_state);
+            }
+            Ok(())
+        })
         .invoke_handler(tauri::generate_handler![
             detect_game,
             get_status,
@@ -397,6 +430,7 @@ pub fn run() {
             open_folder,
             select_folder,
             read_manifest_file,
+            take_deep_link,
         ])
         .run(tauri::generate_context!())
         .expect("error while running Munchkin Multilang manager");

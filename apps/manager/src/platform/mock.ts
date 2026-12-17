@@ -198,6 +198,12 @@ export function createMockBackend(options: MockOptions = {}): ManagerBackend {
 
   const calls: MockCall[] = [];
   const handlers = new Set<(event: ProgressEvent) => void>();
+  const deepLinkHandlers = new Set<(url: string) => void>();
+  // Pending deep-link URLs (queue). Seeded with `?mockDeepLink=<encoded url>`
+  // (repeatable) before boot and drained once by `takeDeepLink()`.
+  const deepLinkQueue: string[] = [...params.getAll("mockDeepLink")].filter(
+    Boolean,
+  );
 
   const recordCall = (name: string, args?: unknown) => {
     calls.push(args === undefined ? { name } : { name, args });
@@ -212,6 +218,7 @@ export function createMockBackend(options: MockOptions = {}): ManagerBackend {
         scenario: MockScenario;
         calls: MockCall[];
         snapshot: () => MockSnapshot;
+        deepLink: (url: string) => void;
       };
     };
     target.__managerMock = {
@@ -224,6 +231,16 @@ export function createMockBackend(options: MockOptions = {}): ManagerBackend {
         installedLanguages: [...installedLanguages],
         runtimePresent,
       }),
+      // Inject a deep link as if the OS delivered it while the app is running.
+      deepLink: (url: string) => {
+        deepLinkQueue.push(url);
+        if (deepLinkHandlers.size > 0) {
+          const next = deepLinkQueue.shift();
+          if (next !== undefined) {
+            for (const handler of deepLinkHandlers) handler(next);
+          }
+        }
+      },
     };
   }
 
@@ -578,6 +595,15 @@ export function createMockBackend(options: MockOptions = {}): ManagerBackend {
       handlers.add(handler);
       return () => {
         handlers.delete(handler);
+      };
+    },
+    async takeDeepLink() {
+      return deepLinkQueue.shift() ?? null;
+    },
+    onDeepLink(handler) {
+      deepLinkHandlers.add(handler);
+      return () => {
+        deepLinkHandlers.delete(handler);
       };
     },
   };

@@ -129,3 +129,18 @@ export interface ApiError {
   readonly details?: readonly string[];
   readonly path?: string | null;
 }
+
+/** Actions accepted from the `munchkin-multilang://` custom URL scheme. */
+export type DeepLinkAction = "install" | "uninstall";
+
+export interface DeepLinkInstallRequest {
+  readonly action: "install";
+  /** Canonical registry language code, or null when absent/unknown. */
+  readonly lang: string | null;
+}
+
+export interface DeepLinkUninstallRequest {
+  readonly action: "uninstall";
+}
+
+export type DeepLinkRequest = DeepLinkInstallRequest | DeepLinkUninstallRequest;

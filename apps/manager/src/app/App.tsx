@@ -11,9 +11,11 @@ import {
   type ErrorAction,
   type OperationKind,
 } from "../core/flow";
+import { parseDeepLink, resolveDeepLinkLanguage } from "../core/deep-link";
 import { appReducer, initialState, primaryActionKind } from "../core/state";
 import { parseApiError } from "../shared/api/errors";
 import type { LogEntryDraft } from "../shared/api/log";
+import type { DeepLinkRequest } from "../shared/api/types";
 import {
   I18nProvider,
   readStoredLocale,
@@ -79,6 +81,9 @@ function ManagerApp({ backend }: AppProps) {
   const stateRef = useRef(state);
   stateRef.current = state;
   const bootedRef = useRef(false);
+  const deepLinkTakenRef = useRef(false);
+  const [pendingDeepLink, setPendingDeepLink] =
+    useState<DeepLinkRequest | null>(null);
 
   useEffect(() => {
     const unsubscribe = backend.onProgress((event) => {
@@ -86,6 +91,30 @@ function ManagerApp({ backend }: AppProps) {
     });
     return unsubscribe;
   }, [backend]);
+
+  const handleDeepLinkUrl = useCallback((url: string) => {
+    const request = parseDeepLink(url);
+    if (!request) {
+      console.warn("Ignoring invalid deep link", url);
+      return;
+    }
+    // While an earlier link is pending the newest valid one wins.
+    setPendingDeepLink(request);
+  }, []);
+
+  useEffect(() => {
+    const unsubscribe = backend.onDeepLink(handleDeepLinkUrl);
+    if (!deepLinkTakenRef.current) {
+      deepLinkTakenRef.current = true;
+      void backend
+        .takeDeepLink()
+        .then((url) => {
+          if (url) handleDeepLinkUrl(url);
+        })
+        .catch(() => {});
+    }
+    return unsubscribe;
+  }, [backend, handleDeepLinkUrl]);
 
   const refreshStatus = useCallback(async () => {
     if (!stateRef.current.game?.detected) return;
@@ -213,10 +242,17 @@ function ManagerApp({ backend }: AppProps) {
   }, [backend]);
 
   const runInstall = useCallback(
-    async (kind: "install" | "update", force = false) => {
+    async (
+      kind: "install" | "update",
+      force = false,
+      languageOverride?: string,
+    ) => {
       const current = stateRef.current;
-      const language = current.selectedLanguage;
+      const language = languageOverride ?? current.selectedLanguage;
       if (!current.game?.detected || !language) return;
+      if (language !== current.selectedLanguage) {
+        dispatch({ type: "languageSelected", language });
+      }
       dispatch({ type: "operationStarted", kind });
       const request = {
         language,
@@ -247,6 +283,27 @@ function ManagerApp({ backend }: AppProps) {
     },
     [backend, refreshAfterChange],
   );
+
+  // Apply deep links only once boot/detect/status have settled and the game
+  // state is known. Waiting keeps the request pending while an operation runs;
+  // the newest valid link replaces an earlier pending one.
+  useEffect(() => {
+    if (!pendingDeepLink) return;
+    if (state.busy !== null || state.game === null) return;
+    setPendingDeepLink(null);
+    if (!state.game.detected) return;
+    if (pendingDeepLink.action === "uninstall") {
+      dispatch({ type: "dialogChanged", dialog: "confirm-uninstall" });
+      return;
+    }
+    const language = resolveDeepLinkLanguage(
+      pendingDeepLink,
+      state.update?.manifest ?? null,
+      state.selectedLanguage,
+    );
+    const kind = primaryActionKind(state);
+    void runInstall(kind, false, language ?? undefined);
+  }, [pendingDeepLink, state, runInstall]);
 
   const runVerify = useCallback(async () => {
     if (!stateRef.current.game?.detected) return;

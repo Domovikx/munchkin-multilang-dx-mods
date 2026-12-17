@@ -26,6 +26,9 @@ codegen-units = 1
 strip = true
 panic = "abort"
 
+[target.'cfg(windows)'.dependencies]
+winreg = "0.56"
+
 [dependencies]
 tauri = { version = "2", features = [] }
 serde = { version = "1", features = ["derive"] }
