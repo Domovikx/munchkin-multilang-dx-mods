@@ -1980,7 +1980,7 @@ msgstr "השבית אזהרות"
 #. dlc: base
 msgctxt "settings.eula"
 msgid "EULA"
-msgstr "הסכם רישוי המשתמש הסופי (EULA)"
+msgstr "הסכם הרישוי (EULA)"
 
 #. category: ui
 #. dlc: base

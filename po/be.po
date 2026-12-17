@@ -1980,7 +1980,7 @@ msgstr "Адключыць папярэджанні"
 #. dlc: base
 msgctxt "settings.eula"
 msgid "EULA"
-msgstr "Спагадзенне карыстальніка з канчатковымі ўмовамі ліцэнзіі (EULA)"
+msgstr "Ліцэнзійнае пагадненне"
 
 #. category: ui
 #. dlc: base
