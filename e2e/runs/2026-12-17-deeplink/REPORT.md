@@ -40,7 +40,7 @@
 ## Ручная проверка (pending владелец)
 
 GUI/exe не запускались на рабочем столе владельца. После установки нового
-релиза нужно один раз запустить `MunchkinMultilang-Manager-v2026.12.17-0504.exe`,
+релиза нужно один раз запустить `MunchkinMultilang-Manager-v2026.12.17-0515.exe`,
 убедиться, что в `HKCU\Software\Classes\munchkin-multilang\shell\open\command`
 прописан путь к exe, и проверить открытие `munchkin-multilang://install?lang=ru`
 и `munchkin-multilang://uninstall`. Регистрация HKCU проверена отдельным
