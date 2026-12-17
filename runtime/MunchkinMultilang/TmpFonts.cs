@@ -23,7 +23,10 @@ internal static class TmpFonts
 {
     private const int PointSize = 48;
     private const int Padding = 5;
-    private const int AtlasSize = 2048;
+    // 2048 fits only ~263 glyphs at 48 pt with SDF padding; the 22 tables need
+    // 291 non-CJK glyphs (Polish/Turkish/Ukrainian letters were dropped after
+    // the 263rd and rendered as tofu, e.g. "Українська"). 4096 holds them all.
+    private const int AtlasSize = 4096;
     private const int ExtraAtlasSize = 512;
     private const int GlobalAtlasSize = 4096;
 

@@ -211,6 +211,23 @@ internal static class ExtraLocales
                 Plugin.TryCustomFont("dropdown");
                 font = TmpFonts.UiFont;
             }
+            if (font is not null && !string.IsNullOrWhiteSpace(Plugin.CustomFont))
+            {
+                // Our UI atlas is built from the translation tables; include
+                // the dropdown labels too so every script's label glyphs
+                // (e.g. Ukrainian "ї", Turkish "ı/ş/ğ") are in the lookup.
+                var labels = new System.Text.StringBuilder();
+                foreach (var option in options)
+                    labels.Append(option.text);
+                foreach (var language in Languages)
+                    labels.Append(language.Label);
+                var fontFile = Path.Combine(
+                    Plugin.PluginDirectory,
+                    "fonts",
+                    Plugin.CustomFont.Trim());
+                TmpFonts.Ensure(fontFile, labels.ToString());
+                font = TmpFonts.UiFont;
+            }
             if (font is not null)
             {
                 if (dropdown.itemText is not null)
