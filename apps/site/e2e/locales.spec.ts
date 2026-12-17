@@ -5,6 +5,7 @@ import {
   type LocaleCode,
 } from "@munchkin-multilang/ui/locales";
 import { SITE_MESSAGES } from "../src/shared/i18n/locales";
+import { managerDeepLink } from "../src/shared/lib/manager-link";
 
 type SiteKey = keyof typeof SITE_MESSAGES;
 
@@ -26,6 +27,10 @@ const HERO_TITLE = "Play Munchkin in your language";
 const HERO_LEAD =
   "Free, unofficial fan translation for Munchkin Digital: 22 complete translations for menus, cards, rules, jokes and DLC. No game files are changed.";
 const CTA = "Download the manager";
+const INSTALL_CTA = "Install via manager";
+const REMOVE_CTA = "Remove mod via manager";
+const MANAGER_HINT =
+  "If the manager is not installed yet, download and run it once — after that this button opens it directly.";
 const FAQ_Q = "Is this official?";
 const ALT = "Main menu in Russian";
 const META_TITLE =
@@ -60,6 +65,12 @@ test.describe("23 UI locales", () => {
       const expectedLead =
         code === "en" ? HERO_LEAD : SITE_MESSAGES[HERO_LEAD][code];
       const expectedCta = code === "en" ? CTA : SITE_MESSAGES[CTA][code];
+      const expectedInstallCta =
+        code === "en" ? INSTALL_CTA : SITE_MESSAGES[INSTALL_CTA][code];
+      const expectedRemoveCta =
+        code === "en" ? REMOVE_CTA : SITE_MESSAGES[REMOVE_CTA][code];
+      const expectedHint =
+        code === "en" ? MANAGER_HINT : SITE_MESSAGES[MANAGER_HINT][code];
       const expectedFaq = code === "en" ? FAQ_Q : SITE_MESSAGES[FAQ_Q][code];
       const expectedAlt = code === "en" ? ALT : SITE_MESSAGES[ALT][code];
       const expectedMetaTitle =
@@ -75,6 +86,31 @@ test.describe("23 UI locales", () => {
       await expect(page.getByTestId("Hero--lead")).toHaveText(expectedLead);
       await expect(page.getByTestId("Hero--download")).toContainText(
         expectedCta,
+      );
+      await expect(page.getByTestId("Hero--manager-install")).toHaveAttribute(
+        "href",
+        managerDeepLink("install", code),
+      );
+      await expect(page.getByTestId("Hero--manager-install")).toContainText(
+        expectedInstallCta,
+      );
+      await expect(
+        page.getByTestId("Download--manager-install"),
+      ).toHaveAttribute("href", managerDeepLink("install", code));
+      await expect(page.getByTestId("Download--manager-install")).toContainText(
+        expectedInstallCta,
+      );
+      await expect(
+        page.getByTestId("Download--manager-uninstall"),
+      ).toHaveAttribute("href", managerDeepLink("uninstall", code));
+      await expect(
+        page.getByTestId("Download--manager-uninstall"),
+      ).toContainText(expectedRemoveCta);
+      await expect(page.getByTestId("Hero--manager-hint")).toHaveText(
+        expectedHint,
+      );
+      await expect(page.getByTestId("Download--manager-hint")).toHaveText(
+        expectedHint,
       );
       await expect(page.getByTestId("Faq--trigger-0")).toContainText(
         expectedFaq,
@@ -92,6 +128,9 @@ test.describe("23 UI locales", () => {
         expect(expectedTitle).not.toBe(HERO_TITLE);
         expect(expectedLead).not.toBe(HERO_LEAD);
         expect(expectedCta).not.toBe(CTA);
+        expect(expectedInstallCta).not.toBe(INSTALL_CTA);
+        expect(expectedRemoveCta).not.toBe(REMOVE_CTA);
+        expect(expectedHint).not.toBe(MANAGER_HINT);
         expect(expectedFaq).not.toBe(FAQ_Q);
         expect(expectedAlt).not.toBe(ALT);
         await expect(page.locator("body")).not.toContainText(HERO_LEAD);

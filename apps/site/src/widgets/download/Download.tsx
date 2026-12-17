@@ -1,6 +1,7 @@
 import * as stylex from "@stylexjs/stylex";
 import { useSiteI18n } from "../../shared/i18n/i18n";
 import { formatDate, formatFileSize } from "../../shared/lib/format";
+import { managerDeepLink } from "../../shared/lib/manager-link";
 import { Badge } from "../../shared/ui/Badge";
 import { Container } from "../../shared/ui/Container";
 import { Icon } from "../../shared/ui/icons";
@@ -82,8 +83,16 @@ export function Download() {
                 </ul>
                 <div {...stylex.props(styles.cardActions)}>
                   <LinkButton
+                    href={managerDeepLink("install", locale)}
+                    icon="download"
+                    data-testid={`${ROOT}--manager-install`}
+                  >
+                    {t("Install via manager")}
+                  </LinkButton>
+                  <LinkButton
                     href={release.manager.url}
                     external
+                    variant="secondary"
                     icon="download"
                     data-testid={`${ROOT}--manager-link`}
                   >
@@ -97,6 +106,23 @@ export function Download() {
                   >
                     {t("All releases")}
                   </LinkButton>
+                </div>
+                <div {...stylex.props(styles.managerFoot)}>
+                  <p
+                    data-testid={`${ROOT}--manager-hint`}
+                    {...stylex.props(styles.managerHint)}
+                  >
+                    {t(
+                      "If the manager is not installed yet, download and run it once — after that this button opens it directly.",
+                    )}
+                  </p>
+                  <a
+                    href={managerDeepLink("uninstall")}
+                    data-testid={`${ROOT}--manager-uninstall`}
+                    {...stylex.props(styles.inlineLink, focusRing.ring)}
+                  >
+                    {t("Remove mod via manager")}
+                  </a>
                 </div>
               </article>
 

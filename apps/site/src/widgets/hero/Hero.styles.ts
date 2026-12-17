@@ -58,10 +58,23 @@ export const styles = stylex.create({
     flexWrap: "wrap",
     gap: spacing.sm,
   },
+  actionsWrap: {
+    display: "flex",
+    flexDirection: "column",
+    gap: spacing.sm,
+  },
   actions: {
     display: "flex",
     flexWrap: "wrap",
     gap: spacing.md,
+  },
+  managerHint: {
+    margin: 0,
+    maxWidth: "58ch",
+    fontFamily: "var(--site-font-ui, sans-serif)",
+    fontSize: fontSizes.sm,
+    lineHeight: lineHeights.normal,
+    color: colors.textSubtle,
   },
   media: {
     margin: 0,

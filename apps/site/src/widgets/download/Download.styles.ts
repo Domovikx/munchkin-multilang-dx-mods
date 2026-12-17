@@ -131,6 +131,19 @@ export const styles = stylex.create({
     marginTop: "auto",
     paddingTop: spacing.sm,
   },
+  managerFoot: {
+    display: "flex",
+    flexDirection: "column",
+    alignItems: "flex-start",
+    gap: spacing.xs,
+  },
+  managerHint: {
+    margin: 0,
+    fontFamily: "var(--site-font-ui, sans-serif)",
+    fontSize: fontSizes.sm,
+    lineHeight: lineHeights.normal,
+    color: colors.textSubtle,
+  },
   fileCard: {
     display: "flex",
     flexDirection: "column",

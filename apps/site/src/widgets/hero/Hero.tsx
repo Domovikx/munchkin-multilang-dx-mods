@@ -4,6 +4,7 @@ import { joinBaseUrl } from "@munchkin-multilang/ui/assets";
 import { SITE_DATA } from "../../shared/config/site";
 import { SCREENSHOT_ALT_KEYS } from "../../shared/config/screenshot-alts";
 import { useSiteI18n } from "../../shared/i18n/i18n";
+import { managerDeepLink } from "../../shared/lib/manager-link";
 import { Badge } from "../../shared/ui/Badge";
 import { Container } from "../../shared/ui/Container";
 import { LinkButton } from "../../shared/ui/LinkButton";
@@ -12,7 +13,7 @@ import { styles } from "./Hero.styles";
 export const ROOT = "Hero";
 
 export function Hero() {
-  const { t } = useSiteI18n();
+  const { t, locale } = useSiteI18n();
   const [heroLoaded, setHeroLoaded] = useState(false);
   const release = SITE_DATA.release;
   const inGameCount = SITE_DATA.languages.length;
@@ -42,23 +43,37 @@ export function Hero() {
               <Badge tone="accent">{t("Unofficial fan work")}</Badge>
               <Badge tone="teal">{t("No game files changed")}</Badge>
             </div>
-            <div {...stylex.props(styles.actions)}>
-              <LinkButton
-                href={release ? release.manager.url : "#download"}
-                external={Boolean(release)}
-                icon="download"
-                data-testid={`${ROOT}--download`}
-              >
-                {t("Download the manager")}
-              </LinkButton>
-              <LinkButton
-                href="#languages"
-                variant="secondary"
-                icon="globe"
-                data-testid={`${ROOT}--languages`}
-              >
-                {t("See languages")}
-              </LinkButton>
+            <div {...stylex.props(styles.actionsWrap)}>
+              <div {...stylex.props(styles.actions)}>
+                {release ? (
+                  <LinkButton
+                    href={managerDeepLink("install", locale)}
+                    icon="download"
+                    data-testid={`${ROOT}--manager-install`}
+                  >
+                    {t("Install via manager")}
+                  </LinkButton>
+                ) : null}
+                <LinkButton
+                  href={release ? release.manager.url : "#download"}
+                  external={Boolean(release)}
+                  variant={release ? "secondary" : "primary"}
+                  icon="download"
+                  data-testid={`${ROOT}--download`}
+                >
+                  {t("Download the manager")}
+                </LinkButton>
+              </div>
+              {release ? (
+                <p
+                  data-testid={`${ROOT}--manager-hint`}
+                  {...stylex.props(styles.managerHint)}
+                >
+                  {t(
+                    "If the manager is not installed yet, download and run it once — after that this button opens it directly.",
+                  )}
+                </p>
+              ) : null}
             </div>
           </div>
 

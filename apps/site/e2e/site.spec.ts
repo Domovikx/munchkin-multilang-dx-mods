@@ -142,6 +142,8 @@ test.describe("landing shell", () => {
       "href",
       "#download",
     );
+    await expect(page.getByTestId("Hero--manager-install")).toHaveCount(0);
+    await expect(page.getByTestId("Hero--manager-hint")).toHaveCount(0);
     await expect(page.getByTestId("Download--watch-releases")).toHaveAttribute(
       "href",
       SITE_DATA.links.releases,
@@ -179,6 +181,17 @@ test.describe("landing shell", () => {
       "href",
       release.manager.url,
     );
+    await expect(page.getByTestId("Hero--manager-install")).toHaveAttribute(
+      "href",
+      "munchkin-multilang://install",
+    );
+    await expect(page.getByTestId("Download--manager-install")).toHaveAttribute(
+      "href",
+      "munchkin-multilang://install",
+    );
+    await expect(
+      page.getByTestId("Download--manager-uninstall"),
+    ).toHaveAttribute("href", "munchkin-multilang://uninstall");
 
     const panelText = await page.getByTestId("Download--release").innerText();
     expect(panelText).toContain(release.tag);
@@ -470,7 +483,10 @@ test.describe("landing shell", () => {
     await page.evaluate(() => {
       document.documentElement.style.scrollBehavior = "auto";
     });
-    await page.getByTestId("Hero--languages").click();
+    // The header nav (including the Languages link) is desktop-only; verify
+    // the anchor offset at a viewport where it is actually visible.
+    await page.setViewportSize({ width: 1280, height: 900 });
+    await page.getByTestId("Header--link-languages").click();
     await page.waitForFunction(() => {
       const header = document
         .querySelector('[data-testid="Header"]')
