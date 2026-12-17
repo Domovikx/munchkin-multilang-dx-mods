@@ -4,19 +4,19 @@
 
 ## Что проверено
 
-| Область | Команда/проверка | Результат |
-| --- | --- | --- |
-| Rust `deep_link` (argv, URL-валидация, IPC-приветствие, HKCU-ключ в тестовом подключе) | `cd apps/manager/src-tauri && cargo test` | 14 passed |
-| Rust clippy | `cargo clippy --all-targets -- -D warnings` (manager и workspace) | clean |
-| Rust workspace | `cargo test --workspace` | 55 passed |
-| TS unit (deep-link parser/resolver, manager-link helper, остальные) | `npm test` | 156 passed (15 files) |
-| TypeScript | `npm run typecheck` | clean |
-| Lint / формат | `npm run lint`, `npm run format:check` | clean |
-| Manager E2E (mock, headless) | `npm run e2e:manager` | 43 passed (38 существующих + 5 deep-link) |
-| Site E2E (headless) | `npm run e2e:site` | 32 passed |
-| Site build | `npm run build:site` | clean |
-| Runtime SelfTest | `dotnet run --project runtime/MunchkinMultilang.SelfTest` | 82 passed |
-| PO / QA / fonts / release | `npm run test:po`, `npm run test:qa`, `npm run fonts:audit`, `node --test tools/release/*.test.mts` | 7 / 38 passed (3 skipped) / all covered / 35 passed |
+| Область                                                                                | Команда/проверка                                                                                    | Результат                                           |
+| -------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- | --------------------------------------------------- |
+| Rust `deep_link` (argv, URL-валидация, IPC-приветствие, HKCU-ключ в тестовом подключе) | `cd apps/manager/src-tauri && cargo test`                                                           | 14 passed                                           |
+| Rust clippy                                                                            | `cargo clippy --all-targets -- -D warnings` (manager и workspace)                                   | clean                                               |
+| Rust workspace                                                                         | `cargo test --workspace`                                                                            | 55 passed                                           |
+| TS unit (deep-link parser/resolver, manager-link helper, остальные)                    | `npm test`                                                                                          | 156 passed (15 files)                               |
+| TypeScript                                                                             | `npm run typecheck`                                                                                 | clean                                               |
+| Lint / формат                                                                          | `npm run lint`, `npm run format:check`                                                              | clean                                               |
+| Manager E2E (mock, headless)                                                           | `npm run e2e:manager`                                                                               | 43 passed (38 существующих + 5 deep-link)           |
+| Site E2E (headless)                                                                    | `npm run e2e:site`                                                                                  | 32 passed                                           |
+| Site build                                                                             | `npm run build:site`                                                                                | clean                                               |
+| Runtime SelfTest                                                                       | `dotnet run --project runtime/MunchkinMultilang.SelfTest`                                           | 82 passed                                           |
+| PO / QA / fonts / release                                                              | `npm run test:po`, `npm run test:qa`, `npm run fonts:audit`, `node --test tools/release/*.test.mts` | 7 / 38 passed (3 skipped) / all covered / 35 passed |
 
 ## Что покрыто E2E
 

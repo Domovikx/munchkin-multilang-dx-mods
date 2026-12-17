@@ -27,30 +27,30 @@ export const SITE_DATA: SiteData = {
   contactEmail: "domovikx@gmail.com",
   legalGo: true,
   release: {
-    tag: "v2026.12.16-0534",
-    version: "2026.12.16-t0534",
-    date: "2026-12-16T05:34:00Z",
+    tag: "v2026.12.17-0515",
+    version: "2026.12.17-t0515",
+    date: "2026-12-17T05:15:00Z",
     pageUrl:
-      "https://github.com/Domovikx/munchkin-multilang-dx-mods/releases/tag/v2026.12.16-0534",
+      "https://github.com/Domovikx/munchkin-multilang-dx-mods/releases/tag/v2026.12.17-0515",
     notes:
-      "Munchkin Multilang v2026.12.16-0534: free unofficial fan translation (see manifest.json for languages and hashes).",
+      "Deep links from the landing page (munchkin-multilang://install and munchkin-multilang://uninstall), manager protocol registration and single-instance forwarding; Turkish language option labelled Türkçe (BUG-0008); shorter Belarusian and Hebrew EULA labels (BUG-0009).",
     manager: {
-      asset: "MunchkinMultilang-Manager-v2026.12.16-0534.exe",
-      version: "2026.12.16-t0534",
-      url: "https://github.com/Domovikx/munchkin-multilang-dx-mods/releases/download/v2026.12.16-0534/MunchkinMultilang-Manager-v2026.12.16-0534.exe",
-      size: 6476288,
+      asset: "MunchkinMultilang-Manager-v2026.12.17-0515.exe",
+      version: "2026.12.17-t0515",
+      url: "https://github.com/Domovikx/munchkin-multilang-dx-mods/releases/download/v2026.12.17-0515/MunchkinMultilang-Manager-v2026.12.17-0515.exe",
+      size: 6488576,
     },
     archive: {
       name: "main.7z",
-      url: "https://github.com/Domovikx/munchkin-multilang-dx-mods/releases/download/v2026.12.16-0534/main.7z",
-      size: 26705338,
+      url: "https://github.com/Domovikx/munchkin-multilang-dx-mods/releases/download/v2026.12.17-0515/main.7z",
+      size: 26710418,
       sha256:
-        "54c2641c9edc510b7a33321edd4a3f73192fa3fb0c9ba6168120679eb12a55d4",
+        "9a6c644ecd08c0f44165df1494746b32579e300889969fb76999c081fffd6659",
     },
     manifestUrl:
-      "https://github.com/Domovikx/munchkin-multilang-dx-mods/releases/download/v2026.12.16-0534/manifest.json",
+      "https://github.com/Domovikx/munchkin-multilang-dx-mods/releases/download/v2026.12.17-0515/manifest.json",
     checksumsUrl:
-      "https://github.com/Domovikx/munchkin-multilang-dx-mods/releases/download/v2026.12.16-0534/SHA256SUMS.txt",
+      "https://github.com/Domovikx/munchkin-multilang-dx-mods/releases/download/v2026.12.17-0515/SHA256SUMS.txt",
     languages: [
       {
         code: "zh-CN",
@@ -197,14 +197,14 @@ export const SITE_DATA: SiteData = {
         lines: 3065,
         translated: 3065,
         sha256:
-          "0a2672160fa4f3d51836f3280fa4e408483822b372c409ef842005a3641c3cd5",
+          "44a53d5de120e3bc1d0ac34dee7d821c299c30a4f8baa9dc29049deb789d308b",
       },
       {
         code: "be",
         lines: 3065,
         translated: 3065,
         sha256:
-          "21b6430d2bee47ff8cb0e4c221c6849c83189dd8b930aa5a42d4c5839f726be4",
+          "0450ee0f230c2afd541fb67355491e2caee176af1e7f0dca7d57f0f17d16a32c",
       },
     ],
     gameBuildMin: "22202510",
