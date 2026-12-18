@@ -277,6 +277,9 @@ export function validateReleaseArchive(
   if (!lower.has("doorstop_config.ini")) {
     errors.push("missing doorstop_config.ini in archive");
   }
+  if (!lower.has("bepinex/config/bepinex.cfg")) {
+    errors.push("missing BepInEx/config/BepInEx.cfg preset in archive");
+  }
   const pluginPrefix = "bepinex/plugins/munchkinmultilang/";
   if (!lower.has(`${pluginPrefix}munchkinmultilang.dll`)) {
     errors.push(
@@ -765,6 +768,14 @@ function buildPayloadPlan(
     path.join(paths.bepinexRoot, "doorstop_config.ini"),
     "doorstop_config.ini",
     "doorstop_config.ini",
+    files,
+  );
+  // Preset hides the BepInEx console/terminal window (BUG-0013); BepInEx merges
+  // it into the full config on first launch and keeps disk logging enabled.
+  addRequiredFile(
+    path.join(root, "runtime", "BepInEx.cfg"),
+    "BepInEx/config/BepInEx.cfg",
+    "BepInEx config preset (runtime/BepInEx.cfg)",
     files,
   );
   collectTree(paths.dotnetDir, "dotnet", "dotnet", files);

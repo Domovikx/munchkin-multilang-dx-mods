@@ -91,6 +91,7 @@ test("validateReleaseArchive checks required licenses and payload files", () => 
     "dotnet/System.Runtime.dll",
     "winhttp.dll",
     "doorstop_config.ini",
+    "BepInEx/config/BepInEx.cfg",
     "LICENSE",
     "LICENSE-CONTENT",
     "NOTICE-FANWORK.md",
@@ -108,6 +109,13 @@ test("validateReleaseArchive checks required licenses and payload files", () => 
   assert.equal(missing.ok, false);
   assert.ok(missing.errors.some((e) => e.includes("LICENSE")));
   assert.ok(missing.errors.some((e) => e.includes("OFL-1.1.txt")));
+  const noConsolePreset = validateReleaseArchive(
+    entries.filter((entry) => entry !== "BepInEx/config/BepInEx.cfg"),
+  );
+  assert.equal(noConsolePreset.ok, false);
+  assert.ok(
+    noConsolePreset.errors.some((e) => e.includes("BepInEx.cfg preset")),
+  );
 });
 
 test("parseSevenZipList extracts file paths and skips folders/header", () => {

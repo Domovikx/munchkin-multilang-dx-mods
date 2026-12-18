@@ -53,6 +53,7 @@ four are copied into the game folder:
 
 ```text
 BepInEx/core/...                              # BepInEx 6 (IL2CPP) core
+BepInEx/config/BepInEx.cfg                    # preset: console window off, disk log on (BUG-0013)
 BepInEx/plugins/MunchkinMultilang/
   MunchkinMultilang.dll                       # required
   fonts/... flags/...

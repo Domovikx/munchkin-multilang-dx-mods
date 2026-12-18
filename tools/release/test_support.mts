@@ -145,6 +145,7 @@ export function makeFixture(options: FixtureOptions = {}): Fixture {
     "tmp/bepinex/ext/doorstop_config.ini",
     "[General]\nenabled=true\n",
   );
+  write(root, "runtime/BepInEx.cfg", "[Logging.Console]\nEnabled = false\n");
   write(
     root,
     "runtime/MunchkinMultilang/bin/Release/net6.0/MunchkinMultilang.dll",

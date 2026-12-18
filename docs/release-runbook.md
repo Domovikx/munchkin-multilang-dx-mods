@@ -140,7 +140,7 @@ node tools/release/build_release.mts --tag v2026.12.15-1430 --dry --strict
 
 ### Артефакты staging `dist/release/<tag>/`
 
-- `main.7z` — раскладка установки: `BepInEx/core`, `dotnet`, `winhttp.dll`, `doorstop_config.ini`, `BepInEx/plugins/MunchkinMultilang/{MunchkinMultilang.dll, fonts/, flags/, languages/*.txt}`, в корне архива `LICENSE`, `LICENSE-CONTENT`, `NOTICE-FANWORK.md`, `THIRD-PARTY-NOTICES.md`, `SOURCE-OFFER.md` (если есть), `LICENSES/`.
+- `main.7z` — раскладка установки: `BepInEx/core`, `BepInEx/config/BepInEx.cfg` (пресет `runtime/BepInEx.cfg`: консоль BepInEx выключена, лог на диске включён — BUG-0013), `dotnet`, `winhttp.dll`, `doorstop_config.ini`, `BepInEx/plugins/MunchkinMultilang/{MunchkinMultilang.dll, fonts/, flags/, languages/*.txt}`, в корне архива `LICENSE`, `LICENSE-CONTENT`, `NOTICE-FANWORK.md`, `THIRD-PARTY-NOTICES.md`, `SOURCE-OFFER.md` (если есть), `LICENSES/`.
 - `MunchkinMultilang-Manager-<tag>.exe` — отдельный ассет GitHub Release (не внутри `.7z`).
 - `manifest.json` — schemaVersion 1:
   - `tag`, `gameBuildMin`, `gameBuildMax` (по умолчанию `22202510`, переопределяются `--game-build-min/--game-build-max`),

@@ -480,8 +480,13 @@ internal static class TmpFonts
             if (char.IsSurrogate(ch))
                 continue;
 
+            // Deduplicate in managed code before touching the IL2CPP dictionary:
+            // `text` is all tables concatenated (~6.7M chars), while only a few
+            // thousand are unique. Calling charLookup.ContainsKey for every raw
+            // char caused millions of interop calls and intermittent 0xC0000005
+            // crashes in coreclr during preload (BUG-0014).
             var unicode = (uint)ch;
-            if (charLookup.ContainsKey(unicode) || !seen.Add(unicode))
+            if (!seen.Add(unicode) || charLookup.ContainsKey(unicode))
                 continue;
 
             if (!FontEngine.TryGetGlyphIndex(unicode, out var glyphIndex) || glyphIndex == 0)
