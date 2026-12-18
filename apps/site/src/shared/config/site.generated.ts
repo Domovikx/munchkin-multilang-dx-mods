@@ -27,30 +27,30 @@ export const SITE_DATA: SiteData = {
   contactEmail: "domovikx@gmail.com",
   legalGo: true,
   release: {
-    tag: "v2026.12.18-0429",
-    version: "2026.12.18-t0429",
-    date: "2026-12-18T04:29:00Z",
+    tag: "v2026.12.18-0513",
+    version: "2026.12.18-t0513",
+    date: "2026-12-18T05:13:00Z",
     pageUrl:
-      "https://github.com/Domovikx/munchkin-multilang-dx-mods/releases/tag/v2026.12.18-0429",
+      "https://github.com/Domovikx/munchkin-multilang-dx-mods/releases/tag/v2026.12.18-0513",
     notes:
-      "Manager UX: installation controls and language picker are now on the first screen (1040x760) without scrolling, language selection is a compact select, offline payload/dry-run are collapsed; landing language list is simplified to compact flag chips without duplicate labels/badges. Includes earlier deep links, font atlas and install backup fixes.",
+      "Landing is now the install hub: one-click deep link via the manager plus a manual main.7z guide with the Steam folder example and archive contents; manager is slimmed down (compact language select, shorter game summary). Adds manual-guide translations for all 22 locales; includes earlier deep-link, font-atlas and backup fixes.",
     manager: {
-      asset: "MunchkinMultilang-Manager-v2026.12.18-0429.exe",
-      version: "2026.12.18-t0429",
-      url: "https://github.com/Domovikx/munchkin-multilang-dx-mods/releases/download/v2026.12.18-0429/MunchkinMultilang-Manager-v2026.12.18-0429.exe",
-      size: 6489088,
+      asset: "MunchkinMultilang-Manager-v2026.12.18-0513.exe",
+      version: "2026.12.18-t0513",
+      url: "https://github.com/Domovikx/munchkin-multilang-dx-mods/releases/download/v2026.12.18-0513/MunchkinMultilang-Manager-v2026.12.18-0513.exe",
+      size: 6489600,
     },
     archive: {
       name: "main.7z",
-      url: "https://github.com/Domovikx/munchkin-multilang-dx-mods/releases/download/v2026.12.18-0429/main.7z",
-      size: 26712988,
+      url: "https://github.com/Domovikx/munchkin-multilang-dx-mods/releases/download/v2026.12.18-0513/main.7z",
+      size: 26718607,
       sha256:
-        "16aa23b722fb8ed2d264a19fa9205dc157eb26d466634e9604e14b71398c6bf5",
+        "2ad63a2f98b168b250aab6646b0a5d588cdfa60b559ed83328171a57a4ab50f3",
     },
     manifestUrl:
-      "https://github.com/Domovikx/munchkin-multilang-dx-mods/releases/download/v2026.12.18-0429/manifest.json",
+      "https://github.com/Domovikx/munchkin-multilang-dx-mods/releases/download/v2026.12.18-0513/manifest.json",
     checksumsUrl:
-      "https://github.com/Domovikx/munchkin-multilang-dx-mods/releases/download/v2026.12.18-0429/SHA256SUMS.txt",
+      "https://github.com/Domovikx/munchkin-multilang-dx-mods/releases/download/v2026.12.18-0513/SHA256SUMS.txt",
     languages: [
       {
         code: "zh-CN",
