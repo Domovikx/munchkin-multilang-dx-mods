@@ -217,7 +217,6 @@ describe("state selectors and data loading", () => {
       value: "C:/Payload",
     });
     state = appReducer(state, { type: "dryRunChanged", value: true });
-    state = appReducer(state, { type: "purgeChanged", value: true });
     state = appReducer(state, {
       type: "dialogChanged",
       dialog: "confirm-uninstall",
@@ -237,7 +236,6 @@ describe("state selectors and data loading", () => {
     expect(state.selectedLanguage).toBe("ja");
     expect(state.offlinePayloadDir).toBe("C:/Payload");
     expect(state.dryRun).toBe(true);
-    expect(state.purgeBepInEx).toBe(true);
     expect(state.dialog).toBe("confirm-uninstall");
     expect(state.logExpanded).toBe(true);
     expect(state.lastVerify).toEqual(report);

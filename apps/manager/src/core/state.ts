@@ -24,7 +24,6 @@ export interface AppState {
   readonly selectedLanguage: string | null;
   readonly offlinePayloadDir: string;
   readonly dryRun: boolean;
-  readonly purgeBepInEx: boolean;
   readonly busy: Operation | null;
   readonly progress: ProgressEvent | null;
   readonly error: ApiError | null;
@@ -43,7 +42,6 @@ export const initialState: AppState = {
   selectedLanguage: null,
   offlinePayloadDir: "",
   dryRun: false,
-  purgeBepInEx: false,
   busy: null,
   progress: null,
   error: null,
@@ -89,7 +87,6 @@ export type AppAction =
   | { type: "languageSelected"; language: string }
   | { type: "payloadDirChanged"; value: string }
   | { type: "dryRunChanged"; value: boolean }
-  | { type: "purgeChanged"; value: boolean }
   | { type: "dialogChanged"; dialog: DialogState }
   | { type: "logExpandedChanged"; expanded: boolean }
   | { type: "verifyLoaded"; report: VerifyReport };
@@ -207,8 +204,6 @@ export function appReducer(state: AppState, action: AppAction): AppState {
       return { ...state, offlinePayloadDir: action.value };
     case "dryRunChanged":
       return { ...state, dryRun: action.value };
-    case "purgeChanged":
-      return { ...state, purgeBepInEx: action.value };
     case "dialogChanged":
       return { ...state, dialog: action.dialog };
     case "logExpandedChanged":

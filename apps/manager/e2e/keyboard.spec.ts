@@ -142,15 +142,6 @@ test.describe("keyboard and focus behaviour", () => {
             "data-testid",
           ) ?? "",
       ),
-    ).toBe("ConfirmDialog--purge");
-    await page.keyboard.press("Tab");
-    expect(
-      await page.evaluate(
-        () =>
-          (document.activeElement as HTMLElement | null)?.getAttribute(
-            "data-testid",
-          ) ?? "",
-      ),
     ).toBe("ConfirmDialog--cancel");
 
     await page.keyboard.press("Escape");

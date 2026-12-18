@@ -65,6 +65,7 @@ export function ActionPanel({
   const installed = status?.installed === true;
   const disabled = busy !== null;
   const installedTag = status?.modTag ?? null;
+  const playPrimary = installed && !(update?.updateAvailable === true);
   const verifyPaths = lastVerify
     ? [...lastVerify.missing, ...lastVerify.modified, ...lastVerify.unlisted]
     : [];
@@ -116,41 +117,63 @@ export function ActionPanel({
 
       <div {...stylex.props(styles.actions)}>
         <div {...stylex.props(styles.primaryRow)}>
-          <button
-            type="button"
-            {...stylex.props(
-              styles.button,
-              styles.buttonPrimary,
-              styles.primaryGrow,
-              focusable,
-              motionSafe,
-            )}
-            data-testid={testId(ROOT, "primary")}
-            data-action={primaryKind}
-            onClick={onPrimary}
-            disabled={!canInstall}
-          >
-            <IconDownload size={20} />
-            {t(primaryKind === "update" ? "Update mod" : "Install mod")}
-          </button>
-
-          {installed ? (
+          {playPrimary ? (
             <button
               type="button"
               {...stylex.props(
                 styles.button,
-                styles.buttonPlay,
+                styles.buttonPrimary,
+                styles.primaryGrow,
                 focusable,
                 motionSafe,
               )}
               data-testid={testId(ROOT, "play")}
+              data-action="play"
               onClick={onPlay}
               disabled={disabled}
             >
-              <IconPlay size={18} />
+              <IconPlay size={20} />
               {t("Play")}
             </button>
-          ) : null}
+          ) : (
+            <>
+              <button
+                type="button"
+                {...stylex.props(
+                  styles.button,
+                  styles.buttonPrimary,
+                  styles.primaryGrow,
+                  focusable,
+                  motionSafe,
+                )}
+                data-testid={testId(ROOT, "primary")}
+                data-action={primaryKind}
+                onClick={onPrimary}
+                disabled={!canInstall}
+              >
+                <IconDownload size={20} />
+                {t(primaryKind === "update" ? "Update mod" : "Install mod")}
+              </button>
+
+              {installed ? (
+                <button
+                  type="button"
+                  {...stylex.props(
+                    styles.button,
+                    styles.buttonPlay,
+                    focusable,
+                    motionSafe,
+                  )}
+                  data-testid={testId(ROOT, "play")}
+                  onClick={onPlay}
+                  disabled={disabled}
+                >
+                  <IconPlay size={18} />
+                  {t("Play")}
+                </button>
+              ) : null}
+            </>
+          )}
         </div>
 
         <div {...stylex.props(styles.buttonRow)}>

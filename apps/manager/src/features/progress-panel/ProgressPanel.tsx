@@ -25,14 +25,12 @@ export function ProgressPanel({ kind, progress }: ProgressPanelProps) {
     ? progressEventLabel(progress)
     : operationLabelKey(kind);
   const rounded = percent === null ? 0 : Math.round(percent);
-  const message =
-    progress?.path ??
-    (hasKnownTotal
-      ? t("Progress: {done} of {total}", {
-          done: progress.current,
-          total: progress.total,
-        })
-      : (progress?.message ?? null));
+  const message = hasKnownTotal
+    ? t("Progress: {done} of {total}", {
+        done: progress.current,
+        total: progress.total,
+      })
+    : (progress?.message ?? null);
 
   return (
     <section

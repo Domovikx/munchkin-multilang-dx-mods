@@ -8,18 +8,14 @@ export const ROOT = "ConfirmDialog";
 
 export interface ConfirmDialogProps {
   readonly open: boolean;
-  readonly purge: boolean;
   readonly busy: boolean;
-  readonly onPurgeChange: (value: boolean) => void;
   readonly onCancel: () => void;
   readonly onConfirm: () => void;
 }
 
 export function ConfirmDialog({
   open,
-  purge,
   busy,
-  onPurgeChange,
   onCancel,
   onConfirm,
 }: ConfirmDialogProps) {
@@ -91,27 +87,6 @@ export function ConfirmDialog({
         <p {...stylex.props(styles.message)}>
           {t("Remove the mod from this game installation?")}
         </p>
-        <div {...stylex.props(styles.option)}>
-          <label {...stylex.props(styles.checkbox)}>
-            <input
-              type="checkbox"
-              {...stylex.props(styles.checkboxInput, focusable)}
-              data-testid={testId(ROOT, "purge")}
-              checked={purge}
-              onChange={(event) => onPurgeChange(event.target.checked)}
-              disabled={busy}
-            />
-            {t("Uninstall with BepInEx")}
-          </label>
-          <p {...stylex.props(styles.hint)}>
-            {t(
-              "Remove BepInEx and its loader files when no other plugins are present.",
-            )}
-          </p>
-          {!purge ? (
-            <p {...stylex.props(styles.hint)}>{t("Keep BepInEx (default)")}</p>
-          ) : null}
-        </div>
         <div {...stylex.props(styles.buttons)}>
           <button
             ref={cancelRef}
@@ -135,7 +110,7 @@ export function ConfirmDialog({
             onClick={onConfirm}
             disabled={busy}
           >
-            {t("Confirm")}
+            {t("Uninstall mod")}
           </button>
         </div>
       </div>

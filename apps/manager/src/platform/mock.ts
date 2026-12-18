@@ -33,7 +33,8 @@ export type MockScenario =
   | "verify-failed"
   | "corrupt-manifest"
   | "hash-fail"
-  | "limited";
+  | "limited"
+  | "other-plugins";
 
 export interface MockCall {
   readonly name: string;
@@ -123,6 +124,7 @@ function parseScenario(value: string | null): MockScenario {
     "corrupt-manifest",
     "hash-fail",
     "limited",
+    "other-plugins",
   ];
   return known.includes(value as MockScenario)
     ? (value as MockScenario)
@@ -179,7 +181,8 @@ export function createMockBackend(options: MockOptions = {}): ManagerBackend {
   const seededInstalled =
     scenario === "update" ||
     scenario === "installed" ||
-    scenario === "verify-failed";
+    scenario === "verify-failed" ||
+    scenario === "other-plugins";
   let installed = seededInstalled;
   let installedTag: string | null = seededInstalled
     ? scenario === "update"
@@ -536,6 +539,13 @@ export function createMockBackend(options: MockOptions = {}): ManagerBackend {
         return rejectAsync(
           "file_locked",
           "plugin folder is in use (mock scenario)",
+        );
+      }
+      if (scenario === "other-plugins" && request.purgeBepInEx) {
+        return rejectAsync(
+          "purge_refused",
+          "BepInEx contains foreign plugins/patchers (plugins/OtherMod); purge cancelled",
+          ["plugins/OtherMod"],
         );
       }
       emitProgress({ phase: "uninstall", current: 0, total: 1, percent: 0 });

@@ -102,10 +102,12 @@ describe("manager UI catalog completeness (23 locales)", () => {
       const message = localizeError(locale, {
         code: "purge_refused",
         message: "raw",
-        details: ["plugins/OtherMod", "patchers/OtherPatcher"],
+        details: ["plugins/OtherMod"],
       });
-      expect(message).toContain("plugins/OtherMod");
-      expect(message).toContain("patchers/OtherPatcher");
+      expect(message).toBe(
+        t(locale, "Other mods are installed, so shared files were kept."),
+      );
+      expect(message).not.toMatch(/BepInEx/);
       expect(localizeError("en", { code: "file_locked", message: "raw" })).toBe(
         "A game file is locked. Close Munchkin Digital and try again.",
       );

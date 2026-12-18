@@ -69,6 +69,39 @@ test.describe("manager install/update/verify/uninstall flows (mock)", () => {
     expect(snapshot?.installed).toBe(false);
   });
 
+  test("uninstall dialog has no technical jargon and keeps shared files when other mods exist", async ({
+    page,
+  }) => {
+    await openApp(page, "other-plugins");
+    await waitForGameLoaded(page);
+    await page.getByTestId("ActionPanel--uninstall").click();
+    const dialog = page.getByTestId("ConfirmDialog");
+    await expect(dialog).toBeVisible();
+    const dialogText = await dialog.innerText();
+    expect(dialogText).not.toMatch(/BepInEx|plugin|runtime|loader/i);
+    await expect(page.getByTestId("ConfirmDialog--purge")).toHaveCount(0);
+    await page.getByTestId("ConfirmDialog--confirm").click();
+    await expect(page.getByTestId("GameCard--mod-status")).toHaveText(
+      "Not installed",
+    );
+    await expect(page.getByTestId("ErrorBanner")).toHaveCount(0);
+    const uninstallCalls = await page.evaluate(
+      () =>
+        (
+          window as unknown as {
+            __managerMock?: {
+              calls: Array<{ name: string; args?: unknown }>;
+            };
+          }
+        ).__managerMock?.calls.filter(
+          (call) => call.name === "uninstall_mod",
+        ) ?? [],
+    );
+    expect(uninstallCalls).toHaveLength(2);
+    expect(uninstallCalls[0]?.args).toMatchObject({ purgeBepInEx: true });
+    expect(uninstallCalls[1]?.args).toMatchObject({ purgeBepInEx: false });
+  });
+
   test("update flow: selects the installed language, updates and reports up to date", async ({
     page,
   }) => {
@@ -96,14 +129,26 @@ test.describe("manager install/update/verify/uninstall flows (mock)", () => {
     await expect(page.getByTestId("LogPanel")).toContainText(
       "Updated: 2 files",
     );
-    await expect(page.getByTestId("ActionPanel--primary")).toHaveText(
-      "Install mod",
-    );
+    await expect(page.getByTestId("ActionPanel--primary")).toHaveCount(0);
+    await expect(page.getByTestId("ActionPanel--play")).toBeVisible();
 
     await page.getByTestId("ActionPanel--verify").click();
     await expect(
       page.getByTestId("ActionPanel--verify-result"),
     ).toHaveAttribute("data-ok", "true");
+  });
+
+  test("default translation language follows the UI/system language when available", async ({
+    page,
+  }) => {
+    await openApp(page, "default", { systemLocale: "ru-RU" });
+    await waitForGameLoaded(page);
+    await expect(page.locator("html")).toHaveAttribute("lang", "ru");
+    await expect(page.getByTestId("LanguageGrid--select")).toHaveValue("ru");
+    // A manual choice is kept if the UI language changes afterwards.
+    await selectTranslationLanguage(page, "de");
+    await selectUiLocale(page, "fr");
+    await expect(page.getByTestId("LanguageGrid--select")).toHaveValue("de");
   });
 
   test("language select shows only manifest languages and installs the selected one", async ({

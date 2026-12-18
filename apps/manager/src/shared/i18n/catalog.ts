@@ -52,8 +52,7 @@ export const ERROR_MESSAGE_KEYS: Readonly<Record<string, MessageKey>> = {
   missing_plugin_dll: "The payload does not contain MunchkinMultilang.dll.",
   missing_language: "The selected language is not available in this release.",
   invalid_language: "Invalid language code.",
-  purge_refused:
-    "BepInEx was not removed because other plugins or patchers are installed: {items}",
+  purge_refused: "Other mods are installed, so shared files were kept.",
   not_installed: "The mod is not installed.",
   io_error: "File operation failed: {path}",
   install_manifest_invalid: "The installed file list is invalid or corrupted.",
@@ -75,13 +74,6 @@ export function errorKeyVars(error: ApiError): ErrorKeyInfo {
   const details = error.details ?? [];
   if (!key) {
     return { key: "Error", vars: {}, known: false };
-  }
-  if (error.code === "purge_refused") {
-    return {
-      key,
-      vars: { items: details.join(", ") || error.message },
-      known: true,
-    };
   }
   if (error.code === "io_error") {
     return {

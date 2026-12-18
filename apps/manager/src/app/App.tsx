@@ -8,6 +8,7 @@ import {
   buildUninstallLog,
   buildVerifyLog,
   fallbackLanguages,
+  isLanguageAvailable,
   type ErrorAction,
   type OperationKind,
 } from "../core/flow";
@@ -76,12 +77,13 @@ export function App({ backend }: AppProps) {
 }
 
 function ManagerApp({ backend }: AppProps) {
-  const { t } = useI18n();
+  const { t, locale } = useI18n();
   const [state, dispatch] = useReducer(appReducer, initialState);
   const stateRef = useRef(state);
   stateRef.current = state;
   const bootedRef = useRef(false);
   const deepLinkTakenRef = useRef(false);
+  const languageTouchedRef = useRef(false);
   const [pendingDeepLink, setPendingDeepLink] =
     useState<DeepLinkRequest | null>(null);
 
@@ -213,6 +215,25 @@ function ManagerApp({ backend }: AppProps) {
     void runDetect();
   }, [runDetect]);
 
+  // Preselect the translation in the player's UI/system language when the
+  // release includes it. Stop following the UI locale as soon as the player
+  // picks a language or starts an install/update themselves.
+  useEffect(() => {
+    if (languageTouchedRef.current) return;
+    if (state.game?.detected !== true || state.busy !== null) return;
+    if (locale === "en") return;
+    const manifest = state.update?.manifest ?? null;
+    if (!isLanguageAvailable(locale, manifest)) return;
+    if (state.selectedLanguage === locale) return;
+    dispatch({ type: "languageSelected", language: locale });
+  }, [
+    locale,
+    state.game?.detected,
+    state.busy,
+    state.update?.manifest,
+    state.selectedLanguage,
+  ]);
+
   const runCheckUpdate = useCallback(async () => {
     if (!stateRef.current.game?.detected) return;
     dispatch({ type: "operationStarted", kind: "check-update" });
@@ -250,6 +271,7 @@ function ManagerApp({ backend }: AppProps) {
       const current = stateRef.current;
       const language = languageOverride ?? current.selectedLanguage;
       if (!current.game?.detected || !language) return;
+      languageTouchedRef.current = true;
       if (language !== current.selectedLanguage) {
         dispatch({ type: "languageSelected", language });
       }
@@ -325,36 +347,46 @@ function ManagerApp({ backend }: AppProps) {
     }
   }, [backend]);
 
-  const runUninstall = useCallback(
-    async (purge: boolean) => {
-      const current = stateRef.current;
-      if (!current.game?.detected) return;
-      dispatch({ type: "dialogChanged", dialog: "none" });
-      dispatch({ type: "operationStarted", kind: "uninstall" });
+  const runUninstall = useCallback(async () => {
+    const current = stateRef.current;
+    if (!current.game?.detected) return;
+    dispatch({ type: "dialogChanged", dialog: "none" });
+    dispatch({ type: "operationStarted", kind: "uninstall" });
+    try {
+      let report;
       try {
-        const report = await backend.uninstallMod({
-          purgeBepInEx: purge,
+        // Clean removal by default: also remove shared launcher files when no
+        // other mods use them. If another mod is installed, keep those files
+        // and remove only our mod — no technical choice for the user.
+        report = await backend.uninstallMod({
+          purgeBepInEx: true,
           dryRun: current.dryRun,
         });
-        dispatch({
-          type: "operationFinished",
-          kind: "uninstall",
-          log: buildUninstallLog(report),
-        });
-        dispatch({ type: "dialogChanged", dialog: "none" });
-        if (!report.dryRun) {
-          await refreshAfterChange(current.selectedLanguage ?? "");
-        }
       } catch (error) {
-        dispatch({
-          type: "operationFailed",
-          error: parseApiError(error),
-          context: "uninstall",
+        const parsed = parseApiError(error);
+        if (parsed.code !== "purge_refused") throw error;
+        report = await backend.uninstallMod({
+          purgeBepInEx: false,
+          dryRun: current.dryRun,
         });
       }
-    },
-    [backend, refreshAfterChange],
-  );
+      dispatch({
+        type: "operationFinished",
+        kind: "uninstall",
+        log: buildUninstallLog(report),
+      });
+      dispatch({ type: "dialogChanged", dialog: "none" });
+      if (!report.dryRun) {
+        await refreshAfterChange(current.selectedLanguage ?? "");
+      }
+    } catch (error) {
+      dispatch({
+        type: "operationFailed",
+        error: parseApiError(error),
+        context: "uninstall",
+      });
+    }
+  }, [backend, refreshAfterChange]);
 
   const selectPayloadFolder = useCallback(async () => {
     try {
@@ -453,7 +485,7 @@ function ManagerApp({ backend }: AppProps) {
           void runVerify();
           break;
         case "uninstall":
-          void runUninstall(current.purgeBepInEx);
+          void runUninstall();
           break;
         case "status":
           void refreshStatus();
@@ -542,9 +574,10 @@ function ManagerApp({ backend }: AppProps) {
                 selected={state.selectedLanguage}
                 installedLanguages={state.status?.installedLanguages ?? []}
                 disabled={state.busy !== null}
-                onSelect={(code) =>
-                  dispatch({ type: "languageSelected", language: code })
-                }
+                onSelect={(code) => {
+                  languageTouchedRef.current = true;
+                  dispatch({ type: "languageSelected", language: code });
+                }}
               />
             </div>
           </div>
@@ -571,13 +604,11 @@ function ManagerApp({ backend }: AppProps) {
       </div>
       <ConfirmDialog
         open={state.dialog === "confirm-uninstall"}
-        purge={state.purgeBepInEx}
         busy={state.busy !== null}
-        onPurgeChange={(value) => dispatch({ type: "purgeChanged", value })}
         onCancel={() => {
           if (!state.busy) dispatch({ type: "dialogChanged", dialog: "none" });
         }}
-        onConfirm={() => void runUninstall(state.purgeBepInEx)}
+        onConfirm={() => void runUninstall()}
       />
     </div>
   );
