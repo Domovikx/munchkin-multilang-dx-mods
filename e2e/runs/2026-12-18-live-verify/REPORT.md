@@ -1,7 +1,9 @@
-# Живая проверка релиза `v2026.12.18-0812` — установка, удаление и запуск игры (2026-12-18)
+# Живая проверка релиза `v2026.12.18-1948` (и первый проход 0812) — установка, удаление и запуск игры (2026-12-18)
 
 - **Спека:** [`specs/2026-12-18-boosty-steam-announce.md`](../../../specs/2026-12-18-boosty-steam-announce.md) (раздел 5)
-- **Релиз:** [`v2026.12.18-0812`](https://github.com/Domovikx/munchkin-multilang-dx-mods/releases/tag/v2026.12.18-0812)
+- **Финальный релиз:** [`v2026.12.18-1948`](https://github.com/Domovikx/munchkin-multilang-dx-mods/releases/tag/v2026.12.18-1948)
+  (исправления BUG-0013 — окно-консоль BepInEx и BUG-0014 — краш шрифта; см. раздел 5 ниже)
+- **Первый проход:** [`v2026.12.18-0812`](https://github.com/Domovikx/munchkin-multilang-dx-mods/releases/tag/v2026.12.18-0812)
 - **Игра:** Munchkin Digital, Steam App ID `1722860`, buildid `22202510`, версия `2.1.0` (`2.1.0.1303` в `Player.log`), Unity `2022.3.62f2`, Windows 11
 - **Папка игры:** `C:\Program Files (x86)\Steam\steamapps\common\Munchkin Digital`
 - **Метод:** скачанные с GitHub релизные ассеты → CLI-режим того же exe менеджера
@@ -100,3 +102,32 @@
   `shots/manager-installed-ru.png`. В этом каталоге сохранены копии
   доказательств: логи, статусы, `uninstall-purge.json`, `verify-manager.json`,
   свежий кадр `01-main-menu-ru.jpg`.
+
+## 5. Ре-верификация `v2026.12.18-1948` (после BUG-0013 / BUG-0014)
+
+Первый проход 0812 выявил два дефекта: лишнее окно-консоль BepInEx (BUG-0013) и
+периодический краш `0xC0000005` в `coreclr.dll` при предзагрузке динамического
+шрифта (BUG-0014, 3 падения из 6 запусков). В 1948 исправлено:
+`TmpFonts.AddChars` дедуплицирует символы до обращения к IL2CPP-словарю; в
+payload добавлен пресет `runtime/BepInEx.cfg` → `BepInEx/config/BepInEx.cfg`
+(`[Logging.Console] Enabled = false`, `[Logging.Disk] Enabled = true`).
+
+| #   | Шаг                               | Команда/действие                                                                                                             | Результат                                                                                                                                                                                                                                                                                                                                                                              |
+| --- | --------------------------------- | ---------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1   | Ассеты 1948 с GitHub              | `curl -L` 4 файлов релиза                                                                                                    | SHA-256 = `SHA256SUMS.txt`: `main.7z` `e8d87c7053cba1792e8d8725ee083b37823a0b116d935a632cbf08b6555b262e` (26 714 808 Б), менеджер `fe298fb0c62a948023cf5c629ba2737a4c1d2179a0292578e1a53ce6df73d62e` (6 484 480 Б), `manifest.json` `5a04a70f77adbd3527dba3fe06e37e71f0a56b93082b76bfa144f114bf740582` (4 160 Б)                                                                       |
+| 2   | Обновление с 0812 менеджером 1948 | `--update --language ru --cache-dir <пустой Temp-кэш>` → [`update-1948.json`](update-1948.json)                              | exit 0; `tag=v2026.12.18-1948`; скачан новый `main.7z` с GitHub; `copied=BepInEx/config/BepInEx.cfg`, `updated=MunchkinMultilang.dll + version.txt`, 288 unchanged, `warnings=[]`                                                                                                                                                                                                      |
+| 3   | Проверка после обновления         | `--verify` → [`verify-1948.json`](verify-1948.json); `--status` → [`status-installed-1948.json`](status-installed-1948.json) | `ok=true`, `checked=291`, `missing/modified/unlisted=[]`; `modVersion=v2026.12.18-1948`, `language=ru`, 22 языка, `installManifestValid=true`                                                                                                                                                                                                                                          |
+| 4   | Пресет конфига                    | чтение `BepInEx/config/BepInEx.cfg` до запуска                                                                               | 291 Б пресет: `[Logging.Console] Enabled = false`, `[Logging.Disk] Enabled = true`                                                                                                                                                                                                                                                                                                     |
+| 5   | Запуск игры из 1948               | скрытый desktop, окно 1038×614, ожидание 25 с, снимок `PrintWindow`, остановка                                               | окно только `UnityWndClass \| Munchkin`; `ConsoleWindowClass` отсутствует (`console_window_lines=0`); [`LogOutput-1948.log`](LogOutput-1948.log): `Chainloader startup complete`, `locale=ru_RU applied=3065/3065`, `tmp asset ready: glyphs=291`, `font-audit locale=ru_ru chars=152 missing=0`, `Error`/`Fatal` — 0; свежий кадр [`01-main-menu-ru.jpg`](01-main-menu-ru.jpg) (1948) |
+| 6   | Стабильность (10 запусков)        | 10 × скрытый desktop, 10 с на запуск                                                                                         | **10/10 OK**, 0 крашей, 0 окон-консолей, 10/10 `glyphs=291`                                                                                                                                                                                                                                                                                                                            |
+| 7   | Итоговое состояние                | `--status` → [`status-final-1948.json`](status-final-1948.json); `hashcheck.mjs`                                             | установлен 1948 (ru), `runtimeLoaded=true`, `installManifestValid=true`; 239 игровых файлов = baseline (`changed=0, missing=0, addedOutsideMod=0`); после запуска BepInEx развернул пресет в полный `BepInEx.cfg` (7612 Б) с `Enabled = false`                                                                                                                                         |
+
+Примечание: повторные попытки `--update` с кэшем внутри `tmp/` репозитория
+падали на `move payload-v2026.12.18-1948: Отказано в доступе (os error 5)`
+(похоже на блокировку/сканер в рабочей папке); с кэшем в
+`%LOCALAPPDATA%\Temp` и в штатном `%LOCALAPPDATA%\MunchkinMultilang` обновление
+проходит. Реальный пользователь использует штатный кэш `%LOCALAPPDATA%`.
+
+Первый проход 0812 и его артефакты (`LogOutput-manual-ru.log`,
+`LogOutput-manager-install-ru.log`, `status-*.json`, `verify-manager.json`,
+`uninstall-purge.json`) сохранены выше как история; финальный статус — 1948.
