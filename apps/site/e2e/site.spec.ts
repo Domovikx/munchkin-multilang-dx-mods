@@ -305,10 +305,25 @@ test.describe("landing shell", () => {
     expect(codes).toContain("ca");
 
     const languagesText = await page.getByTestId("Languages").innerText();
-    expect(languagesText).toContain("Available in game (23)");
-    expect(languagesText).toContain("In game");
-    expect(languagesText).toContain("Original");
+    expect(languagesText).toContain(
+      "All 22 translations plus the English original are already in the game.",
+    );
+    for (const native of [
+      "English",
+      "Русский",
+      "简体中文",
+      "Українська",
+      "עברית",
+      "Беларуская",
+    ]) {
+      expect(languagesText).toContain(native);
+    }
     for (const stale of [
+      "Available in game",
+      "In game",
+      "Original",
+      "Russian",
+      "Chinese (Simplified)",
       "Text coverage",
       "Base game",
       "Planned",
