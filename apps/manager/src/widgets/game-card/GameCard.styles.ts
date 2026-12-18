@@ -16,8 +16,8 @@ export const styles = stylex.create({
   card: {
     display: "flex",
     flexDirection: "column",
-    gap: spacing.lg,
-    padding: spacing.xl,
+    gap: spacing.md,
+    padding: spacing.lg,
     borderRadius: radii.lg,
     borderWidth: sizes.borderWidth,
     borderStyle: "solid",
@@ -91,21 +91,23 @@ export const styles = stylex.create({
   },
   facts: {
     display: "grid",
-    gridTemplateColumns: "minmax(150px, 190px) 1fr",
+    gridTemplateColumns: "repeat(auto-fit, minmax(210px, 1fr))",
     gap: `${spacing.sm} ${spacing.lg}`,
     margin: 0,
-    "@media (max-width: 640px)": {
-      gridTemplateColumns: "1fr",
-    },
   },
   fact: {
-    display: "contents",
+    display: "flex",
+    flexDirection: "column",
+    gap: "2px",
+    minWidth: 0,
+  },
+  factWide: {
+    gridColumn: "1 / -1",
   },
   term: {
     fontFamily: fonts.ui,
-    fontSize: fontSizes.sm,
+    fontSize: fontSizes.xs,
     color: colors.textSubtle,
-    alignSelf: "baseline",
   },
   value: {
     margin: 0,
@@ -150,11 +152,6 @@ export const styles = stylex.create({
     borderColor: colors.success,
     backgroundColor: "rgba(147, 210, 127, 0.1)",
   },
-  badgeWarn: {
-    color: colors.accentText,
-    borderColor: colors.accent,
-    backgroundColor: "rgba(232, 147, 58, 0.12)",
-  },
   badgeDanger: {
     color: colors.danger,
     borderColor: colors.danger,
@@ -162,7 +159,7 @@ export const styles = stylex.create({
   },
   range: {
     fontFamily: fonts.ui,
-    fontSize: fontSizes.sm,
+    fontSize: fontSizes.xs,
     color: colors.textMuted,
   },
   warning: {

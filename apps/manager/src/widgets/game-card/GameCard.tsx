@@ -33,7 +33,6 @@ export function GameCard({
         ? styles.badgeDanger
         : styles.badgeNeutral;
   const installed = status?.installed === true;
-  const installedLanguages = status?.installedLanguages ?? [];
 
   return (
     <section {...rootTestId(ROOT)} {...stylex.props(styles.card)}>
@@ -78,7 +77,7 @@ export function GameCard({
       ) : (
         <>
           <dl {...stylex.props(styles.facts)}>
-            <div {...stylex.props(styles.fact)}>
+            <div {...stylex.props(styles.fact, styles.factWide)}>
               <dt {...stylex.props(styles.term)}>{t("Game folder")}</dt>
               <dd
                 {...stylex.props(styles.value, styles.mono)}
@@ -146,44 +145,12 @@ export function GameCard({
               </dd>
             </div>
             <div {...stylex.props(styles.fact)}>
-              <dt {...stylex.props(styles.term)}>{t("Installed languages")}</dt>
-              <dd
-                {...stylex.props(styles.value, styles.mono)}
-                data-testid={testId(ROOT, "installed-languages")}
-              >
-                {installedLanguages.length > 0
-                  ? installedLanguages.join(", ")
-                  : "—"}
-              </dd>
-            </div>
-            <div {...stylex.props(styles.fact)}>
               <dt {...stylex.props(styles.term)}>{t("Active language")}</dt>
               <dd
                 {...stylex.props(styles.value)}
                 data-testid={testId(ROOT, "active-language")}
               >
                 {status?.language ?? "—"}
-              </dd>
-            </div>
-            <div {...stylex.props(styles.fact)}>
-              <dt {...stylex.props(styles.term)}>{t("Runtime")}</dt>
-              <dd
-                {...stylex.props(styles.value)}
-                data-testid={testId(ROOT, "runtime")}
-              >
-                {installed
-                  ? t(
-                      status?.runtimeLoaded
-                        ? "Runtime loaded"
-                        : "Runtime not detected",
-                    )
-                  : "—"}
-              </dd>
-            </div>
-            <div {...stylex.props(styles.fact)}>
-              <dt {...stylex.props(styles.term)}>{t("Plugin")}</dt>
-              <dd {...stylex.props(styles.value)}>
-                {installed ? t("Installed") : t("Missing")}
               </dd>
             </div>
           </dl>
