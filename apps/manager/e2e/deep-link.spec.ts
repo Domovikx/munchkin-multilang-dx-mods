@@ -45,10 +45,7 @@ test.describe("manager deep links (mock)", () => {
       mockDeepLink: "munchkin-multilang://install?lang=de",
     });
 
-    await expect(page.getByTestId("LanguageGrid--option-de")).toHaveAttribute(
-      "aria-checked",
-      "true",
-    );
+    await expect(page.getByTestId("LanguageGrid--select")).toHaveValue("de");
     await expect(page.getByTestId("GameCard--mod-status")).toHaveText(
       "Installed",
       { timeout: 10_000 },
@@ -74,16 +71,11 @@ test.describe("manager deep links (mock)", () => {
   }) => {
     await openApp(page);
     await waitForGameLoaded(page);
-    await expect(
-      page.getByTestId("LanguageGrid--option-zh-CN"),
-    ).toHaveAttribute("aria-checked", "true");
+    await expect(page.getByTestId("LanguageGrid--select")).toHaveValue("zh-CN");
 
     await injectDeepLink(page, "munchkin-multilang://install?lang=de");
 
-    await expect(page.getByTestId("LanguageGrid--option-de")).toHaveAttribute(
-      "aria-checked",
-      "true",
-    );
+    await expect(page.getByTestId("LanguageGrid--select")).toHaveValue("de");
     await expect(page.getByTestId("GameCard--mod-status")).toHaveText(
       "Installed",
       { timeout: 10_000 },
@@ -181,9 +173,7 @@ test.describe("manager deep links (mock)", () => {
     await expect(page.getByTestId("GameCard--mod-status")).toHaveText(
       "Not installed",
     );
-    await expect(
-      page.getByTestId("LanguageGrid--option-zh-CN"),
-    ).toHaveAttribute("aria-checked", "true");
+    await expect(page.getByTestId("LanguageGrid--select")).toHaveValue("zh-CN");
     expect(await mockCalls(page)).not.toEqual(
       expect.arrayContaining([
         expect.objectContaining({ name: "install_mod" }),

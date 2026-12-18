@@ -9,7 +9,6 @@ import {
   sizes,
   spacing,
   focusRing,
-  reducedMotion,
 } from "@munchkin-multilang/ui/tokens.stylex";
 
 export const styles = stylex.create({
@@ -17,13 +16,18 @@ export const styles = stylex.create({
     display: "flex",
     flexDirection: "column",
     gap: spacing.md,
-    padding: spacing.xl,
+    padding: spacing.lg,
     borderRadius: radii.lg,
     borderWidth: sizes.borderWidth,
     borderStyle: "solid",
     borderColor: colors.border,
     backgroundColor: colors.bgElevated,
     boxShadow: "0 10px 30px rgba(0, 0, 0, 0.35)",
+  },
+  head: {
+    display: "flex",
+    flexDirection: "column",
+    gap: spacing.xs,
   },
   heading: {
     margin: 0,
@@ -35,56 +39,18 @@ export const styles = stylex.create({
   hint: {
     margin: 0,
     fontFamily: fonts.ui,
-    fontSize: fontSizes.sm,
+    fontSize: fontSizes.xs,
     lineHeight: lineHeights.normal,
     color: colors.textMuted,
   },
-  grid: {
-    display: "grid",
-    gridTemplateColumns: "repeat(auto-fill, minmax(215px, 1fr))",
-    gap: spacing.sm,
-  },
-  option: {
-    display: "flex",
-    flexDirection: "column",
-    gap: spacing.xs,
-    alignItems: "stretch",
-    minHeight: sizes.tapTarget,
-    padding: spacing.md,
-    borderRadius: radii.md,
-    borderWidth: sizes.borderWidth,
-    borderStyle: "solid",
-    borderColor: colors.border,
-    backgroundColor: colors.bgSunken,
-    color: colors.text,
-    textAlign: "start",
-    cursor: "pointer",
-    transitionDuration: "120ms",
-    transitionProperty: "border-color, background-color, transform",
-    transitionTimingFunction: "cubic-bezier(0.2, 0, 0, 1)",
-    ":hover": {
-      borderColor: colors.teal,
-      backgroundColor: colors.bgRaised,
-    },
-    ":disabled": {
-      opacity: 0.6,
-      cursor: "not-allowed",
-    },
-  },
-  optionSelected: {
-    borderColor: colors.accent,
-    backgroundColor: colors.bgRaised,
-    boxShadow: "inset 0 0 0 1px rgba(232, 147, 58, 0.45)",
-  },
-  optionTop: {
+  selectRow: {
     display: "flex",
     alignItems: "center",
     gap: spacing.sm,
-    minWidth: 0,
   },
   flag: {
-    width: sizes.flagMd,
-    height: sizes.flagMd,
+    width: "28px",
+    height: "28px",
     borderRadius: radii.pill,
     flexShrink: 0,
     objectFit: "cover",
@@ -92,21 +58,37 @@ export const styles = stylex.create({
     borderStyle: "solid",
     borderColor: colors.border,
   },
-  native: {
-    fontFamily: fonts.body,
-    fontSize: fontSizes.md,
-    fontWeight: fontWeights.semibold,
-    lineHeight: lineHeights.snug,
-    color: colors.text,
-    overflowWrap: "anywhere",
+  select: {
     flexGrow: 1,
     minWidth: 0,
+    minHeight: sizes.tapTargetLarge,
+    paddingInline: spacing.md,
+    paddingBlock: spacing.xs,
+    borderRadius: radii.md,
+    borderWidth: sizes.borderWidth,
+    borderStyle: "solid",
+    borderColor: colors.borderStrong,
+    backgroundColor: colors.bgSunken,
+    color: colors.text,
+    fontFamily: fonts.ui,
+    fontSize: fontSizes.md,
+    fontWeight: fontWeights.semibold,
+    cursor: "pointer",
+    ":disabled": {
+      opacity: 0.6,
+      cursor: "not-allowed",
+    },
   },
-  badgeWrap: {
+  meta: {
+    margin: 0,
+    fontFamily: fonts.ui,
+    fontSize: fontSizes.sm,
+    lineHeight: lineHeights.normal,
+    color: colors.textMuted,
     display: "flex",
     alignItems: "center",
     gap: spacing.xs,
-    flexShrink: 0,
+    flexWrap: "wrap",
   },
   badge: {
     paddingInline: spacing.xs,
@@ -118,22 +100,9 @@ export const styles = stylex.create({
     fontSize: "11px",
     fontWeight: fontWeights.semibold,
     whiteSpace: "nowrap",
-  },
-  badgeInstalled: {
     color: colors.success,
     borderColor: colors.success,
     backgroundColor: "rgba(147, 210, 127, 0.12)",
-  },
-  meta: {
-    fontFamily: fonts.ui,
-    fontSize: fontSizes.xs,
-    lineHeight: lineHeights.normal,
-    color: colors.textMuted,
-  },
-  code: {
-    fontFamily: fonts.mono,
-    fontSize: "11px",
-    color: colors.textSubtle,
   },
   empty: {
     margin: 0,
@@ -150,4 +119,3 @@ export const styles = stylex.create({
 });
 
 export const focusable = focusRing.ring;
-export const motionSafe = reducedMotion.safe;

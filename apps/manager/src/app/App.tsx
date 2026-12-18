@@ -499,25 +499,7 @@ function ManagerApp({ backend }: AppProps) {
           {state.error ? (
             <ErrorBanner error={state.error} onAction={handleErrorAction} />
           ) : null}
-          <GameCard
-            game={state.game}
-            status={state.status}
-            update={state.update}
-            loading={busyKind === "detect" || busyKind === "boot"}
-            onRefresh={() => void refreshStatus()}
-          />
           <div {...stylex.props(styles.columns)}>
-            <div {...stylex.props(styles.column)}>
-              <LanguageGrid
-                languages={languages}
-                selected={state.selectedLanguage}
-                installedLanguages={state.status?.installedLanguages ?? []}
-                disabled={state.busy !== null}
-                onSelect={(code) =>
-                  dispatch({ type: "languageSelected", language: code })
-                }
-              />
-            </div>
             <div {...stylex.props(styles.column)}>
               <ActionPanel
                 status={state.status}
@@ -554,7 +536,25 @@ function ManagerApp({ backend }: AppProps) {
                 />
               ) : null}
             </div>
+            <div {...stylex.props(styles.column)}>
+              <LanguageGrid
+                languages={languages}
+                selected={state.selectedLanguage}
+                installedLanguages={state.status?.installedLanguages ?? []}
+                disabled={state.busy !== null}
+                onSelect={(code) =>
+                  dispatch({ type: "languageSelected", language: code })
+                }
+              />
+            </div>
           </div>
+          <GameCard
+            game={state.game}
+            status={state.status}
+            update={state.update}
+            loading={busyKind === "detect" || busyKind === "boot"}
+            onRefresh={() => void refreshStatus()}
+          />
           <LogPanel
             entries={state.log}
             expanded={state.logExpanded}

@@ -20,9 +20,7 @@ test.describe("manager install/update/verify/uninstall flows (mock)", () => {
     await expect(page.getByTestId("ActionPanel--play")).toHaveCount(0);
 
     // Default translation language is the top-demand manifest language (zh-CN).
-    await expect(
-      page.getByTestId("LanguageGrid--option-zh-CN"),
-    ).toHaveAttribute("aria-checked", "true");
+    await expect(page.getByTestId("LanguageGrid--select")).toHaveValue("zh-CN");
     await page.getByTestId("ActionPanel--primary").click();
     await expect(page.getByTestId("ProgressPanel")).toBeVisible();
     await expect(page.getByTestId("GameCard--mod-status")).toHaveText(
@@ -85,10 +83,7 @@ test.describe("manager install/update/verify/uninstall flows (mock)", () => {
     await expect(page.getByTestId("ActionPanel--primary")).toHaveText(
       "Update mod",
     );
-    await expect(page.getByTestId("LanguageGrid--option-ru")).toHaveAttribute(
-      "aria-checked",
-      "true",
-    );
+    await expect(page.getByTestId("LanguageGrid--select")).toHaveValue("ru");
 
     await page.getByTestId("ActionPanel--primary").click();
     await expect(page.getByTestId("ActionPanel--update-badge")).toHaveText(
@@ -111,24 +106,24 @@ test.describe("manager install/update/verify/uninstall flows (mock)", () => {
     ).toHaveAttribute("data-ok", "true");
   });
 
-  test("language grid shows only manifest languages and installs the selected one", async ({
+  test("language select shows only manifest languages and installs the selected one", async ({
     page,
   }) => {
     await openApp(page, "limited");
     await waitForGameLoaded(page);
-    const options = page.locator('[data-testid^="LanguageGrid--option-"]');
+    const select = page.getByTestId("LanguageGrid--select");
+    const options = select.locator("option");
     await expect(options).toHaveCount(3);
-    await expect(page.getByTestId("LanguageGrid--option-ru")).toBeVisible();
-    await expect(page.getByTestId("LanguageGrid--option-de")).toBeVisible();
-    await expect(page.getByTestId("LanguageGrid--option-ja")).toBeVisible();
-    await expect(page.getByTestId("LanguageGrid--option-en")).toHaveCount(0);
-    await expect(page.getByTestId("LanguageGrid--option-fr")).toHaveCount(0);
+    expect(
+      await options.evaluateAll((elements) =>
+        elements.map((element) => (element as HTMLOptionElement).value),
+      ),
+    ).toEqual(["ru", "de", "ja"]);
+    await expect(select.locator('option[value="en"]')).toHaveCount(0);
+    await expect(select.locator('option[value="fr"]')).toHaveCount(0);
 
     await selectTranslationLanguage(page, "de");
-    await expect(page.getByTestId("LanguageGrid--option-de")).toHaveAttribute(
-      "aria-checked",
-      "true",
-    );
+    await expect(select).toHaveValue("de");
     await page.getByTestId("ActionPanel--primary").click();
     await expect(page.getByTestId("GameCard--mod-status")).toHaveText(
       "Installed",
@@ -144,6 +139,7 @@ test.describe("manager install/update/verify/uninstall flows (mock)", () => {
   test("dry run reports a plan without changing the game", async ({ page }) => {
     await openApp(page);
     await waitForGameLoaded(page);
+    await page.getByTestId("ActionPanel--advanced-toggle").click();
     await page.getByTestId("ActionPanel--dry-run").check();
     await page.getByTestId("ActionPanel--primary").click();
     await expect(page.getByTestId("LogPanel")).toContainText(
@@ -192,6 +188,7 @@ test.describe("manager install/update/verify/uninstall flows (mock)", () => {
   test("browse button fills the offline payload folder", async ({ page }) => {
     await openApp(page);
     await waitForGameLoaded(page);
+    await page.getByTestId("ActionPanel--advanced-toggle").click();
     await page.getByTestId("ActionPanel--payload-browse").click();
     await expect(page.getByTestId("ActionPanel--payload-input")).toHaveValue(
       "C:\\Downloads\\munchkin-payload",

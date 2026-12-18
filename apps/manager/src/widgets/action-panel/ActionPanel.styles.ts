@@ -16,8 +16,8 @@ export const styles = stylex.create({
   card: {
     display: "flex",
     flexDirection: "column",
-    gap: spacing.lg,
-    padding: spacing.xl,
+    gap: spacing.md,
+    padding: spacing.lg,
     borderRadius: radii.lg,
     borderWidth: sizes.borderWidth,
     borderStyle: "solid",
@@ -25,17 +25,19 @@ export const styles = stylex.create({
     backgroundColor: colors.bgElevated,
     boxShadow: "0 10px 30px rgba(0, 0, 0, 0.35)",
   },
+  topRow: {
+    display: "flex",
+    alignItems: "center",
+    justifyContent: "space-between",
+    gap: spacing.sm,
+    flexWrap: "wrap",
+  },
   heading: {
     margin: 0,
     fontFamily: fonts.title,
     fontSize: fontSizes.xl,
     fontWeight: fontWeights.regular,
     color: colors.text,
-  },
-  section: {
-    display: "flex",
-    flexDirection: "column",
-    gap: spacing.sm,
   },
   releaseRow: {
     display: "flex",
@@ -50,10 +52,6 @@ export const styles = stylex.create({
     fontSize: fontSizes.sm,
     lineHeight: lineHeights.normal,
     color: colors.textMuted,
-  },
-  releaseTag: {
-    color: colors.text,
-    fontWeight: fontWeights.semibold,
   },
   badge: {
     display: "inline-flex",
@@ -139,6 +137,16 @@ export const styles = stylex.create({
     flexDirection: "column",
     gap: spacing.sm,
   },
+  primaryRow: {
+    display: "flex",
+    gap: spacing.sm,
+    flexWrap: "wrap",
+    alignItems: "stretch",
+  },
+  primaryGrow: {
+    flexGrow: 1,
+    minWidth: "180px",
+  },
   button: {
     display: "inline-flex",
     alignItems: "center",
@@ -171,9 +179,10 @@ export const styles = stylex.create({
   },
   buttonSmall: {
     minHeight: sizes.tapTarget,
-    paddingInline: spacing.md,
+    paddingInline: spacing.sm,
     paddingBlock: spacing.xs,
     fontSize: fontSizes.sm,
+    textAlign: "center",
   },
   buttonPrimary: {
     backgroundColor: colors.accent,
@@ -206,13 +215,33 @@ export const styles = stylex.create({
     },
   },
   buttonRow: {
-    display: "flex",
+    display: "grid",
+    gridTemplateColumns: "repeat(2, minmax(0, 1fr))",
     gap: spacing.sm,
-    flexWrap: "wrap",
   },
-  rowGrow: {
-    flexGrow: 1,
-    minWidth: "140px",
+  advanced: {
+    borderTopWidth: sizes.borderWidth,
+    borderTopStyle: "solid",
+    borderTopColor: colors.border,
+    paddingTop: spacing.xs,
+  },
+  summary: {
+    cursor: "pointer",
+    fontFamily: fonts.ui,
+    fontSize: fontSizes.sm,
+    fontWeight: fontWeights.semibold,
+    color: colors.textMuted,
+    paddingBlock: spacing.xs,
+    borderRadius: radii.sm,
+    ":hover": {
+      color: colors.text,
+    },
+  },
+  detailsBody: {
+    display: "flex",
+    flexDirection: "column",
+    gap: spacing.sm,
+    paddingTop: spacing.sm,
   },
   verifyBox: {
     display: "flex",

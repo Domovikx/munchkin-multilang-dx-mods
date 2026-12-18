@@ -39,6 +39,7 @@ test.describe("layout, responsive and reduced motion", () => {
       await waitForGameLoaded(page);
       await expectNoHorizontalOverflow(page);
 
+      await page.getByTestId("ActionPanel--advanced-toggle").click();
       await page.getByTestId("ActionPanel--dry-run").check();
       await page.getByTestId("ActionPanel--primary").click();
       await expect(page.getByTestId("LogPanel")).toContainText(
@@ -70,6 +71,55 @@ test.describe("layout, responsive and reduced motion", () => {
       expect(box.x + box.width).toBeLessThanOrEqual(801);
     }
     await expectNoHorizontalOverflow(page);
+  });
+
+  test("default 1040x760 window shows all install controls without scrolling", async ({
+    page,
+  }) => {
+    await page.setViewportSize({ width: 1040, height: 760 });
+    await openApp(page);
+    await waitForGameLoaded(page);
+    const state = await page.evaluate(() => {
+      const ids = [
+        "ActionPanel--primary",
+        "ActionPanel--check-update",
+        "ActionPanel--verify",
+        "ActionPanel--uninstall",
+        "ActionPanel--open-log",
+        "ActionPanel--advanced-toggle",
+        "LanguageGrid--select",
+      ];
+      const boxes: Record<string, { top: number; bottom: number }> = {};
+      for (const id of ids) {
+        const rect = document
+          .querySelector(`[data-testid="${id}"]`)
+          ?.getBoundingClientRect();
+        boxes[id] = rect
+          ? { top: rect.top, bottom: rect.bottom }
+          : { top: -1, bottom: 99999 };
+      }
+      const action = document
+        .querySelector('[data-testid="ActionPanel"]')
+        ?.getBoundingClientRect();
+      const game = document
+        .querySelector('[data-testid="GameCard"]')
+        ?.getBoundingClientRect();
+      return {
+        boxes,
+        innerHeight: window.innerHeight,
+        actionTop: action?.top ?? 99999,
+        gameTop: game?.top ?? -1,
+        scrollY: window.scrollY,
+      };
+    });
+    expect(state.scrollY).toBe(0);
+    expect(state.innerHeight).toBe(760);
+    for (const [id, box] of Object.entries(state.boxes)) {
+      expect(box.top, `${id} top`).toBeGreaterThanOrEqual(0);
+      expect(box.bottom, `${id} bottom`).toBeLessThanOrEqual(760);
+    }
+    // Installation comes before secondary game details.
+    expect(state.actionTop).toBeLessThan(state.gameTop);
   });
 
   test("tap targets are at least 40px and reduced motion is honoured", async ({

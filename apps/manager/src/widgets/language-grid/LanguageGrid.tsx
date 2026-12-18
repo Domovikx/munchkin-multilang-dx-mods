@@ -1,3 +1,4 @@
+import { useId } from "react";
 import * as stylex from "@stylexjs/stylex";
 import { flagAssetUrl } from "@munchkin-multilang/ui/assets";
 import type { LocaleCode } from "@munchkin-multilang/ui/locales";
@@ -6,7 +7,7 @@ import { languageDisplay } from "../../core/flow";
 import { useI18n } from "../../shared/i18n";
 import { formatInteger, formatPercent } from "../../shared/lib/format";
 import { rootTestId, testId } from "../../shared/ui/testid";
-import { styles, focusable, motionSafe } from "./LanguageGrid.styles";
+import { styles, focusable } from "./LanguageGrid.styles";
 
 export const ROOT = "LanguageGrid";
 
@@ -18,6 +19,10 @@ export interface LanguageGridProps {
   readonly onSelect: (code: string) => void;
 }
 
+/**
+ * Compact translation-language picker: one native select instead of a wall of
+ * 22 cards, so the install controls stay above the fold.
+ */
 export function LanguageGrid({
   languages,
   selected,
@@ -26,83 +31,79 @@ export function LanguageGrid({
   onSelect,
 }: LanguageGridProps) {
   const { t } = useI18n();
+  const selectId = useId();
+  const selectedEntry =
+    languages.find((entry) => entry.code === selected) ?? null;
+  const installed = selected ? installedLanguages.includes(selected) : false;
+  const fraction =
+    selectedEntry && selectedEntry.lines > 0
+      ? selectedEntry.translated / selectedEntry.lines
+      : 0;
 
   return (
     <section {...rootTestId(ROOT)} {...stylex.props(styles.card)}>
-      <h2 {...stylex.props(styles.heading)}>
-        {t("Choose translation language")}
-      </h2>
-      <p {...stylex.props(styles.hint)} data-testid={testId(ROOT, "hint")}>
-        {t("Only languages included in this release can be installed.")}
-      </p>
+      <div {...stylex.props(styles.head)}>
+        <h2 {...stylex.props(styles.heading)}>
+          {t("Choose translation language")}
+        </h2>
+        <p {...stylex.props(styles.hint)} data-testid={testId(ROOT, "hint")}>
+          {t("Only languages included in this release can be installed.")}
+        </p>
+      </div>
       {languages.length === 0 ? (
         <p {...stylex.props(styles.empty)} data-testid={testId(ROOT, "empty")}>
           {t("Only languages included in this release can be installed.")}
         </p>
       ) : (
-        <div
-          {...stylex.props(styles.grid)}
-          role="radiogroup"
-          aria-label={t("Choose translation language")}
-        >
-          {languages.map((entry) => {
-            const display = languageDisplay(entry.code);
-            const isSelected = entry.code === selected;
-            const isInstalled = installedLanguages.includes(entry.code);
-            const fraction =
-              entry.lines > 0 ? entry.translated / entry.lines : 0;
-            return (
-              <button
-                key={entry.code}
-                type="button"
-                role="radio"
-                aria-checked={isSelected}
-                {...stylex.props(
-                  styles.option,
-                  isSelected && styles.optionSelected,
-                  focusable,
-                  motionSafe,
-                )}
-                data-testid={testId(ROOT, `option-${entry.code}`)}
-                data-language={entry.code}
-                disabled={disabled}
-                onClick={() => onSelect(entry.code)}
-              >
-                <span {...stylex.props(styles.optionTop)}>
-                  <img
-                    src={flagAssetUrl(entry.code as LocaleCode)}
-                    alt=""
-                    width={24}
-                    height={24}
-                    {...stylex.props(styles.flag)}
-                  />
-                  <span {...stylex.props(styles.native)}>
-                    {display.nativeLabel}
-                  </span>
-                  {isInstalled ? (
-                    <span {...stylex.props(styles.badgeWrap)}>
-                      <span
-                        {...stylex.props(styles.badge, styles.badgeInstalled)}
-                      >
-                        {t("Installed")}
-                      </span>
-                    </span>
-                  ) : null}
-                </span>
-                <span {...stylex.props(styles.meta)}>
-                  {t("Lines: {translated} of {lines}", {
-                    translated: formatInteger(entry.translated),
-                    lines: formatInteger(entry.lines),
-                  })}
-                </span>
-                <span {...stylex.props(styles.meta)}>
-                  {formatPercent(fraction)} ·{" "}
-                  <span {...stylex.props(styles.code)}>{entry.code}</span>
-                </span>
-              </button>
-            );
-          })}
-        </div>
+        <>
+          <div {...stylex.props(styles.selectRow)}>
+            {selected ? (
+              <img
+                src={flagAssetUrl(selected as LocaleCode)}
+                alt=""
+                width={28}
+                height={28}
+                {...stylex.props(styles.flag)}
+              />
+            ) : null}
+            <select
+              id={selectId}
+              {...stylex.props(styles.select, focusable)}
+              aria-label={t("Choose translation language")}
+              data-testid={testId(ROOT, "select")}
+              value={selected ?? ""}
+              disabled={disabled}
+              onChange={(event) => onSelect(event.target.value)}
+            >
+              {languages.map((entry) => {
+                const display = languageDisplay(entry.code);
+                return (
+                  <option key={entry.code} value={entry.code}>
+                    {display.nativeLabel} ({entry.code})
+                  </option>
+                );
+              })}
+            </select>
+          </div>
+          {selectedEntry ? (
+            <p
+              {...stylex.props(styles.meta)}
+              data-testid={testId(ROOT, "selected")}
+            >
+              {t("Lines: {translated} of {lines}", {
+                translated: formatInteger(selectedEntry.translated),
+                lines: formatInteger(selectedEntry.lines),
+              })}{" "}
+              · {formatPercent(fraction)}
+              {installed ? (
+                <>
+                  {" · "}
+                  <span {...stylex.props(styles.badge)}>{t("Installed")}</span>
+                </>
+              ) : null}
+            </p>
+          ) : null}
+        </>
       )}
     </section>
   );

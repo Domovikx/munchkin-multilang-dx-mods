@@ -52,8 +52,7 @@ export async function selectTranslationLanguage(
   page: Page,
   code: string,
 ): Promise<void> {
-  await page.locator(`[data-testid="LanguageGrid--option-${code}"]`).click();
-  await page
-    .locator(`[data-testid="LanguageGrid--option-${code}"]`)
-    .waitFor({ state: "visible" });
+  const select = page.getByTestId("LanguageGrid--select");
+  await select.selectOption(code);
+  await select.waitFor({ state: "visible" });
 }
