@@ -1,13 +1,15 @@
 import { useCallback, useEffect, useReducer, useRef, useState } from "react";
 import * as stylex from "@stylexjs/stylex";
-import { detectLocale, type LocaleCode } from "@munchkin-multilang/ui/locales";
+import {
+  detectLocale,
+  isLocaleCode,
+  type LocaleCode,
+} from "@munchkin-multilang/ui/locales";
 import type { ManagerBackend } from "../platform";
 import {
-  availableLanguages,
   buildInstallLog,
   buildUninstallLog,
   buildVerifyLog,
-  fallbackLanguages,
   isLanguageAvailable,
   type ErrorAction,
   type OperationKind,
@@ -30,7 +32,6 @@ import { ProgressPanel } from "../features/progress-panel";
 import { ActionPanel } from "../widgets/action-panel";
 import { ConfirmDialog } from "../widgets/confirm-dialog";
 import { GameCard } from "../widgets/game-card";
-import { LanguageGrid } from "../widgets/language-grid";
 import { LanguageSwitcher } from "../widgets/language-switcher";
 import { TopBar } from "../widgets/top-bar";
 import { styles } from "./App.styles";
@@ -77,13 +78,12 @@ export function App({ backend }: AppProps) {
 }
 
 function ManagerApp({ backend }: AppProps) {
-  const { t, locale } = useI18n();
+  const { t, locale, setLocale } = useI18n();
   const [state, dispatch] = useReducer(appReducer, initialState);
   const stateRef = useRef(state);
   stateRef.current = state;
   const bootedRef = useRef(false);
   const deepLinkTakenRef = useRef(false);
-  const languageTouchedRef = useRef(false);
   const [pendingDeepLink, setPendingDeepLink] =
     useState<DeepLinkRequest | null>(null);
 
@@ -215,11 +215,9 @@ function ManagerApp({ backend }: AppProps) {
     void runDetect();
   }, [runDetect]);
 
-  // Preselect the translation in the player's UI/system language when the
-  // release includes it. Stop following the UI locale as soon as the player
-  // picks a language or starts an install/update themselves.
+  // DRY: the UI language IS the translation language. Switching the language
+  // in the header always selects the same translation (when available).
   useEffect(() => {
-    if (languageTouchedRef.current) return;
     if (state.game?.detected !== true || state.busy !== null) return;
     if (locale === "en") return;
     const manifest = state.update?.manifest ?? null;
@@ -271,7 +269,6 @@ function ManagerApp({ backend }: AppProps) {
       const current = stateRef.current;
       const language = languageOverride ?? current.selectedLanguage;
       if (!current.game?.detected || !language) return;
-      languageTouchedRef.current = true;
       if (language !== current.selectedLanguage) {
         dispatch({ type: "languageSelected", language });
       }
@@ -324,8 +321,11 @@ function ManagerApp({ backend }: AppProps) {
       state.selectedLanguage,
     );
     const kind = primaryActionKind(state);
+    if (language && isLocaleCode(language) && language !== locale) {
+      setLocale(language);
+    }
     void runInstall(kind, false, language ?? undefined);
-  }, [pendingDeepLink, state, runInstall]);
+  }, [pendingDeepLink, state, runInstall, locale, setLocale]);
 
   const runVerify = useCallback(async () => {
     if (!stateRef.current.game?.detected) return;
@@ -507,13 +507,6 @@ function ManagerApp({ backend }: AppProps) {
     ],
   );
 
-  const manifestLanguages = availableLanguages(state.update?.manifest ?? null);
-  const languages =
-    manifestLanguages.length > 0
-      ? manifestLanguages
-      : state.game?.detected === true
-        ? fallbackLanguages()
-        : [];
   const busyKind = state.busy?.kind ?? null;
   const primaryKind = primaryActionKind(state);
   const canInstall =
@@ -531,56 +524,37 @@ function ManagerApp({ backend }: AppProps) {
           {state.error ? (
             <ErrorBanner error={state.error} onAction={handleErrorAction} />
           ) : null}
-          <div {...stylex.props(styles.columns)}>
-            <div {...stylex.props(styles.column)}>
-              <ActionPanel
-                status={state.status}
-                update={state.update}
-                offlinePayloadDir={state.offlinePayloadDir}
-                dryRun={state.dryRun}
-                busy={busyKind}
-                canInstall={canInstall}
-                primaryKind={primaryKind}
-                lastVerify={state.lastVerify}
-                onPrimary={() => void runInstall(primaryKind)}
-                onVerify={() => void runVerify()}
-                onUninstall={() =>
-                  dispatch({
-                    type: "dialogChanged",
-                    dialog: "confirm-uninstall",
-                  })
-                }
-                onPlay={() => void playGame()}
-                onCheckUpdate={() => void runCheckUpdate()}
-                onPayloadDirChange={(value) =>
-                  dispatch({ type: "payloadDirChanged", value })
-                }
-                onSelectPayloadFolder={() => void selectPayloadFolder()}
-                onDryRunChange={(value) =>
-                  dispatch({ type: "dryRunChanged", value })
-                }
-                onOpenLog={openLog}
-              />
-              {state.busy ? (
-                <ProgressPanel
-                  kind={state.busy.kind}
-                  progress={state.progress}
-                />
-              ) : null}
-            </div>
-            <div {...stylex.props(styles.column)}>
-              <LanguageGrid
-                languages={languages}
-                selected={state.selectedLanguage}
-                installedLanguages={state.status?.installedLanguages ?? []}
-                disabled={state.busy !== null}
-                onSelect={(code) => {
-                  languageTouchedRef.current = true;
-                  dispatch({ type: "languageSelected", language: code });
-                }}
-              />
-            </div>
-          </div>
+          <ActionPanel
+            status={state.status}
+            update={state.update}
+            offlinePayloadDir={state.offlinePayloadDir}
+            dryRun={state.dryRun}
+            busy={busyKind}
+            canInstall={canInstall}
+            primaryKind={primaryKind}
+            lastVerify={state.lastVerify}
+            onPrimary={() => void runInstall(primaryKind)}
+            onVerify={() => void runVerify()}
+            onUninstall={() =>
+              dispatch({
+                type: "dialogChanged",
+                dialog: "confirm-uninstall",
+              })
+            }
+            onPlay={() => void playGame()}
+            onCheckUpdate={() => void runCheckUpdate()}
+            onPayloadDirChange={(value) =>
+              dispatch({ type: "payloadDirChanged", value })
+            }
+            onSelectPayloadFolder={() => void selectPayloadFolder()}
+            onDryRunChange={(value) =>
+              dispatch({ type: "dryRunChanged", value })
+            }
+            onOpenLog={openLog}
+          />
+          {state.busy ? (
+            <ProgressPanel kind={state.busy.kind} progress={state.progress} />
+          ) : null}
           <GameCard
             game={state.game}
             status={state.status}

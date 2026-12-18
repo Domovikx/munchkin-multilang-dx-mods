@@ -14,12 +14,13 @@ test.describe("manager DOM structure guards", () => {
       "TopBar",
       "LanguageSwitcher",
       "GameCard",
-      "LanguageGrid",
       "ActionPanel",
       "LogPanel",
     ]) {
       await expect(page.getByTestId(root)).toBeVisible();
     }
+    await expect(page.getByTestId("LanguageGrid")).toHaveCount(0);
+    await expect(page.getByTestId("TopBar")).toContainText("DomovikX");
 
     const untaggedControls = await page.evaluate(() =>
       Array.from(document.querySelectorAll("button, input"))

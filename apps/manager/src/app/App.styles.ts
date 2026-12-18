@@ -29,21 +29,6 @@ export const styles = stylex.create({
     flexDirection: "column",
     gap: spacing.xl,
   },
-  columns: {
-    display: "grid",
-    gridTemplateColumns: "minmax(0, 1.15fr) minmax(0, 0.85fr)",
-    gap: spacing.lg,
-    alignItems: "start",
-    "@media (max-width: 900px)": {
-      gridTemplateColumns: "minmax(0, 1fr)",
-    },
-  },
-  column: {
-    display: "flex",
-    flexDirection: "column",
-    gap: spacing.lg,
-    minWidth: 0,
-  },
   footer: {
     marginTop: spacing.sm,
     paddingTop: spacing.lg,

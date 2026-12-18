@@ -52,7 +52,6 @@ export async function selectTranslationLanguage(
   page: Page,
   code: string,
 ): Promise<void> {
-  const select = page.getByTestId("LanguageGrid--select");
-  await select.selectOption(code);
-  await select.waitFor({ state: "visible" });
+  // DRY: the UI language selector is also the translation-language selector.
+  await selectUiLocale(page, code);
 }

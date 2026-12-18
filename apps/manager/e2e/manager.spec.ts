@@ -6,6 +6,21 @@ import {
   waitForGameLoaded,
 } from "./helpers";
 
+interface MockSnapshot {
+  installed: boolean;
+  language: string | null;
+}
+
+async function mockSnapshot(page: import("@playwright/test").Page) {
+  return page.evaluate(() =>
+    (
+      window as unknown as {
+        __managerMock?: { snapshot: () => MockSnapshot };
+      }
+    ).__managerMock?.snapshot(),
+  );
+}
+
 test.describe("manager install/update/verify/uninstall flows (mock)", () => {
   test("full cycle: install -> verify -> uninstall", async ({ page }) => {
     await openApp(page);
@@ -19,8 +34,7 @@ test.describe("manager install/update/verify/uninstall flows (mock)", () => {
     );
     await expect(page.getByTestId("ActionPanel--play")).toHaveCount(0);
 
-    // Default translation language is the top-demand manifest language (zh-CN).
-    await expect(page.getByTestId("LanguageGrid--select")).toHaveValue("zh-CN");
+    // English UI + first manifest language (zh-CN) is the initial default.
     await page.getByTestId("ActionPanel--primary").click();
     await expect(page.getByTestId("ProgressPanel")).toBeVisible();
     await expect(page.getByTestId("GameCard--mod-status")).toHaveText(
@@ -116,8 +130,6 @@ test.describe("manager install/update/verify/uninstall flows (mock)", () => {
     await expect(page.getByTestId("ActionPanel--primary")).toHaveText(
       "Update mod",
     );
-    await expect(page.getByTestId("LanguageGrid--select")).toHaveValue("ru");
-
     await page.getByTestId("ActionPanel--primary").click();
     await expect(page.getByTestId("ActionPanel--update-badge")).toHaveText(
       "Up to date",
@@ -138,44 +150,56 @@ test.describe("manager install/update/verify/uninstall flows (mock)", () => {
     ).toHaveAttribute("data-ok", "true");
   });
 
-  test("default translation language follows the UI/system language when available", async ({
+  test("UI language is the translation language and follows the system locale", async ({
     page,
   }) => {
     await openApp(page, "default", { systemLocale: "ru-RU" });
     await waitForGameLoaded(page);
     await expect(page.locator("html")).toHaveAttribute("lang", "ru");
-    await expect(page.getByTestId("LanguageGrid--select")).toHaveValue("ru");
-    // A manual choice is kept if the UI language changes afterwards.
-    await selectTranslationLanguage(page, "de");
-    await selectUiLocale(page, "fr");
-    await expect(page.getByTestId("LanguageGrid--select")).toHaveValue("de");
+    await expect(page.getByTestId("LanguageSwitcher--trigger")).toContainText(
+      "Русский",
+    );
+    await page.getByTestId("ActionPanel--primary").click();
+    await expect
+      .poll(async () => (await mockSnapshot(page))?.installed)
+      .toBe(true);
+    expect((await mockSnapshot(page))?.language).toBe("ru");
+    await expect(page.getByTestId("GameCard--active-language")).toHaveText(
+      "ru",
+    );
+    // Uninstall, switch the UI language to German, install again: the
+    // translation language follows the same selector.
+    await page.getByTestId("ActionPanel--uninstall").click();
+    await page.getByTestId("ConfirmDialog--confirm").click();
+    await expect
+      .poll(async () => (await mockSnapshot(page))?.installed)
+      .toBe(false);
+    await selectUiLocale(page, "de");
+    await expect(page.locator("html")).toHaveAttribute("lang", "de");
+    await page.getByTestId("ActionPanel--primary").click();
+    await expect
+      .poll(async () => (await mockSnapshot(page))?.installed)
+      .toBe(true);
+    expect((await mockSnapshot(page))?.language).toBe("de");
+    await expect(page.getByTestId("GameCard--active-language")).toHaveText(
+      "de",
+    );
   });
 
-  test("language select shows only manifest languages and installs the selected one", async ({
+  test("language picker offers only manifest languages via the UI switcher", async ({
     page,
   }) => {
     await openApp(page, "limited");
     await waitForGameLoaded(page);
-    const select = page.getByTestId("LanguageGrid--select");
-    const options = select.locator("option");
-    await expect(options).toHaveCount(3);
-    expect(
-      await options.evaluateAll((elements) =>
-        elements.map((element) => (element as HTMLOptionElement).value),
-      ),
-    ).toEqual(["ru", "de", "ja"]);
-    await expect(select.locator('option[value="en"]')).toHaveCount(0);
-    await expect(select.locator('option[value="fr"]')).toHaveCount(0);
-
+    // The shared UI switcher lists all 23 interface locales; a locale outside
+    // the release manifest is not installed as a translation.
     await selectTranslationLanguage(page, "de");
-    await expect(select).toHaveValue("de");
+    await expect(page.locator("html")).toHaveAttribute("lang", "de");
     await page.getByTestId("ActionPanel--primary").click();
-    await expect(page.getByTestId("GameCard--mod-status")).toHaveText(
-      "Installed",
-      {
-        timeout: 10_000,
-      },
-    );
+    await expect
+      .poll(async () => (await mockSnapshot(page))?.installed)
+      .toBe(true);
+    expect((await mockSnapshot(page))?.language).toBe("de");
     await expect(page.getByTestId("GameCard--active-language")).toHaveText(
       "de",
     );

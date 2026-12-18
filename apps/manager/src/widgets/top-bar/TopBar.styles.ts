@@ -49,6 +49,10 @@ export const styles = stylex.create({
     color: colors.textMuted,
     lineHeight: lineHeights.normal,
   },
+  author: {
+    color: colors.teal,
+    fontWeight: fontWeights.semibold,
+  },
   controls: {
     display: "flex",
     alignItems: "center",

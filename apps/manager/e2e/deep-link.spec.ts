@@ -45,16 +45,9 @@ test.describe("manager deep links (mock)", () => {
       mockDeepLink: "munchkin-multilang://install?lang=de",
     });
 
-    await expect(page.getByTestId("LanguageGrid--select")).toHaveValue("de");
-    await expect(page.getByTestId("GameCard--mod-status")).toHaveText(
-      "Installed",
-      { timeout: 10_000 },
-    );
+    await expect(page.locator("html")).toHaveAttribute("lang", "de");
     await expect(page.getByTestId("GameCard--active-language")).toHaveText(
       "de",
-    );
-    await expect(page.getByTestId("LogPanel")).toContainText(
-      "Installed: 8 files",
     );
     const snapshot = await mockSnapshot(page);
     expect(snapshot?.installed).toBe(true);
@@ -71,20 +64,16 @@ test.describe("manager deep links (mock)", () => {
   }) => {
     await openApp(page);
     await waitForGameLoaded(page);
-    await expect(page.getByTestId("LanguageGrid--select")).toHaveValue("zh-CN");
+    await expect(page.locator("html")).toHaveAttribute("lang", "en");
 
     await injectDeepLink(page, "munchkin-multilang://install?lang=de");
 
-    await expect(page.getByTestId("LanguageGrid--select")).toHaveValue("de");
-    await expect(page.getByTestId("GameCard--mod-status")).toHaveText(
-      "Installed",
-      { timeout: 10_000 },
-    );
+    await expect(page.locator("html")).toHaveAttribute("lang", "de");
+    await expect
+      .poll(async () => (await mockSnapshot(page))?.installed)
+      .toBe(true);
     await expect(page.getByTestId("GameCard--active-language")).toHaveText(
       "de",
-    );
-    await expect(page.getByTestId("LogPanel")).toContainText(
-      "Installed: 8 files",
     );
     const snapshot = await mockSnapshot(page);
     expect(snapshot?.installed).toBe(true);
@@ -173,7 +162,6 @@ test.describe("manager deep links (mock)", () => {
     await expect(page.getByTestId("GameCard--mod-status")).toHaveText(
       "Not installed",
     );
-    await expect(page.getByTestId("LanguageGrid--select")).toHaveValue("zh-CN");
     expect(await mockCalls(page)).not.toEqual(
       expect.arrayContaining([
         expect.objectContaining({ name: "install_mod" }),

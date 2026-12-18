@@ -218,6 +218,9 @@ export const styles = stylex.create({
     display: "grid",
     gridTemplateColumns: "repeat(2, minmax(0, 1fr))",
     gap: spacing.sm,
+    "@media (min-width: 760px)": {
+      gridTemplateColumns: "repeat(4, minmax(0, 1fr))",
+    },
   },
   advanced: {
     borderTopWidth: sizes.borderWidth,

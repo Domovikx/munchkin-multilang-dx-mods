@@ -87,7 +87,7 @@ test.describe("layout, responsive and reduced motion", () => {
         "ActionPanel--uninstall",
         "ActionPanel--open-log",
         "ActionPanel--advanced-toggle",
-        "LanguageGrid--select",
+        "LanguageSwitcher--trigger",
       ];
       const boxes: Record<string, { top: number; bottom: number }> = {};
       for (const id of ids) {

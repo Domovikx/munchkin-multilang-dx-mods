@@ -21,7 +21,10 @@ export function TopBar({ onOpenUrl, children }: TopBarProps) {
         <h1 {...stylex.props(styles.title)}>
           Munchkin <span {...stylex.props(styles.accent)}>Multilang</span>
         </h1>
-        <p {...stylex.props(styles.subtitle)}>{t("Fan translation manager")}</p>
+        <p {...stylex.props(styles.subtitle)}>
+          {t("Fan translation manager")} ·{" "}
+          <span {...stylex.props(styles.author)}>DomovikX</span>
+        </p>
       </div>
       <div {...stylex.props(styles.controls)}>
         <button
