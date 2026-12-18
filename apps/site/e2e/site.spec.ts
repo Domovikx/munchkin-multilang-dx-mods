@@ -289,7 +289,7 @@ test.describe("landing shell", () => {
     });
   });
 
-  test("install paths and screenshots are ordered above languages", async ({
+  test("install paths, languages and screenshots follow the conversion order", async ({
     page,
   }) => {
     await page.goto("/");
@@ -297,8 +297,8 @@ test.describe("landing shell", () => {
       const ids = [
         "Hero",
         "Download",
-        "Screenshots",
         "Languages",
+        "Screenshots",
         "HowItWorks",
         "Faq",
       ];
@@ -315,9 +315,9 @@ test.describe("landing shell", () => {
     for (const entry of order) expect(entry.top).not.toBeNaN();
     const tops = order.map((entry) => entry.top);
     expect(tops).toEqual([...tops].sort((a, b) => a - b));
-    const screenshots = order.find((entry) => entry.id === "Screenshots")!;
     const languages = order.find((entry) => entry.id === "Languages")!;
-    expect(screenshots.top).toBeLessThan(languages.top);
+    const screenshots = order.find((entry) => entry.id === "Screenshots")!;
+    expect(languages.top).toBeLessThan(screenshots.top);
     await expect(page.getByTestId("Header--link-screenshots")).toHaveAttribute(
       "href",
       "#screenshots",

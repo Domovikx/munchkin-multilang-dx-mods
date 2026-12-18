@@ -63,8 +63,8 @@ export function App() {
       <main id="main" {...stylex.props(styles.main)}>
         <Hero />
         <Download />
-        <Screenshots />
         <Languages />
+        <Screenshots />
         <HowItWorks />
         <Faq />
       </main>

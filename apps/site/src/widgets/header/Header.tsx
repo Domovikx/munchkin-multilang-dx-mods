@@ -9,8 +9,8 @@ export const ROOT = "Header";
 
 const NAV_ITEMS = [
   { href: "#download", key: "Download" },
-  { href: "#screenshots", key: "Screenshots" },
   { href: "#languages", key: "Languages" },
+  { href: "#screenshots", key: "Screenshots" },
   { href: "#how-it-works", key: "How it works" },
   { href: "#faq", key: "FAQ" },
 ] as const;
