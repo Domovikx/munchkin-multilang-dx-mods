@@ -1,7 +1,7 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
   "productName": "Munchkin Multilang",
-  "version": "2026.12.18-t0812",
+  "version": "2026.12.18-t1948",
   "identifier": "com.domovikx.munchkinmultilang",
   "build": {
     "beforeDevCommand": "npm run dev",
@@ -25,7 +25,9 @@
   },
   "bundle": {
     "active": false,
-    "targets": ["nsis"],
+    "targets": [
+      "nsis"
+    ],
     "icon": [
       "icons/32x32.png",
       "icons/128x128.png",

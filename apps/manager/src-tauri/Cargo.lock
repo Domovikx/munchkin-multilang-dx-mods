@@ -2061,7 +2061,7 @@ dependencies = [
 
 [[package]]
 name = "munchkin-multilang-manager"
-version = "2026.12.18-t0812"
+version = "2026.12.18-t1948"
 dependencies = [
  "mlx-manager",
  "open",
