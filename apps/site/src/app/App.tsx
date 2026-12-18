@@ -62,10 +62,10 @@ export function App() {
       <Header />
       <main id="main" {...stylex.props(styles.main)}>
         <Hero />
+        <Screenshots />
         <Languages />
         <HowItWorks />
         <Download />
-        <Screenshots />
         <Faq />
       </main>
       <Footer />

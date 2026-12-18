@@ -8,10 +8,10 @@ import { styles } from "./Header.styles";
 export const ROOT = "Header";
 
 const NAV_ITEMS = [
+  { href: "#screenshots", key: "Screenshots" },
   { href: "#languages", key: "Languages" },
   { href: "#how-it-works", key: "How it works" },
   { href: "#download", key: "Download" },
-  { href: "#screenshots", key: "Screenshots" },
   { href: "#faq", key: "FAQ" },
 ] as const;
 

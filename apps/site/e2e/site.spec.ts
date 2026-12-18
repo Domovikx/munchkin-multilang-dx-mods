@@ -275,6 +275,41 @@ test.describe("landing shell", () => {
     });
   });
 
+  test("screenshots block is placed above the languages section", async ({
+    page,
+  }) => {
+    await page.goto("/");
+    const order = await page.evaluate(() => {
+      const ids = [
+        "Hero",
+        "Screenshots",
+        "Languages",
+        "HowItWorks",
+        "Download",
+        "Faq",
+      ];
+      return ids.map((id) => {
+        const node = document.querySelector(`[data-testid="${id}"]`);
+        return {
+          id,
+          top: node
+            ? node.getBoundingClientRect().top + window.scrollY
+            : Number.NaN,
+        };
+      });
+    });
+    for (const entry of order) expect(entry.top).not.toBeNaN();
+    const tops = order.map((entry) => entry.top);
+    expect(tops).toEqual([...tops].sort((a, b) => a - b));
+    const screenshots = order.find((entry) => entry.id === "Screenshots")!;
+    const languages = order.find((entry) => entry.id === "Languages")!;
+    expect(screenshots.top).toBeLessThan(languages.top);
+    await expect(page.getByTestId("Header--link-screenshots")).toHaveAttribute(
+      "href",
+      "#screenshots",
+    );
+  });
+
   test("all 23 languages are listed as available in game in demand order", async ({
     page,
   }) => {

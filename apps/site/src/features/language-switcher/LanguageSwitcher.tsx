@@ -1,4 +1,4 @@
-import { useEffect, useId, useRef, useState } from "react";
+import { useEffect, useId, useLayoutEffect, useRef, useState } from "react";
 import * as stylex from "@stylexjs/stylex";
 import { UI_LOCALES, textDirection } from "@munchkin-multilang/ui/locales";
 import { focusRing, reducedMotion } from "@munchkin-multilang/ui/tokens.stylex";
@@ -25,6 +25,7 @@ export function LanguageSwitcher() {
   const triggerRef = useRef<HTMLButtonElement>(null);
   const menuRef = useRef<HTMLUListElement>(null);
   const optionRefs = useRef<Array<HTMLButtonElement | null>>([]);
+  const anchorRef = useRef<{ element: Element; top: number } | null>(null);
   const menuId = useId();
   const currentIndex = Math.max(
     0,
@@ -32,6 +33,43 @@ export function LanguageSwitcher() {
   );
   const current = UI_LOCALES[currentIndex] ?? UI_LOCALES[0];
   const [activeIndex, setActiveIndex] = useState(currentIndex);
+
+  // Switching the UI language can reflow sections above the viewport (e.g.
+  // the FAQ is pinned under the header). Keep the section nearest the header
+  // anchored so the reader does not lose their place.
+  useLayoutEffect(() => {
+    const anchor = anchorRef.current;
+    anchorRef.current = null;
+    if (!anchor || !anchor.element.isConnected) return;
+    const delta = anchor.element.getBoundingClientRect().top - anchor.top;
+    if (Math.abs(delta) > 0.5) {
+      window.scrollTo({
+        top: window.scrollY + delta,
+        behavior: "instant",
+      });
+    }
+  }, [locale]);
+
+  const captureAnchor = (): void => {
+    const headerBottom =
+      document.querySelector("header")?.getBoundingClientRect().bottom ?? 0;
+    let best: Element | null = null;
+    let bestDistance = Number.POSITIVE_INFINITY;
+    for (const section of document.querySelectorAll("#main > section")) {
+      const rect = section.getBoundingClientRect();
+      if (rect.bottom <= headerBottom) continue;
+      const distance = Math.abs(rect.top - headerBottom);
+      if (distance < bestDistance) {
+        bestDistance = distance;
+        best = section;
+      }
+    }
+    if (best)
+      anchorRef.current = {
+        element: best,
+        top: best.getBoundingClientRect().top,
+      };
+  };
 
   // Move focus to the active option and keep it inside the scrolled list
   // without scrolling the page (the menu lives inside a sticky header).
@@ -168,6 +206,7 @@ export function LanguageSwitcher() {
                   data-locale={entry.code}
                   data-testid={`${ROOT}--option-${entry.code}`}
                   onClick={() => {
+                    captureAnchor();
                     void setLocale(entry.code);
                     close(true);
                   }}
