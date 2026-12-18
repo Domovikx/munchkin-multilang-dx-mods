@@ -28,6 +28,8 @@ const HERO_LEAD =
   "Free, unofficial fan translation for Munchkin Digital: 22 complete translations for menus, cards, rules, jokes and DLC. No game files are changed.";
 const CTA = "Download the manager";
 const INSTALL_CTA = "Install via manager";
+const MANUAL_CTA = "Manual install";
+const GUIDE_TITLE = "How to install manually";
 const REMOVE_CTA = "Remove mod via manager";
 const MANAGER_HINT =
   "If the manager is not installed yet, download and run it once — after that this button opens it directly.";
@@ -67,6 +69,10 @@ test.describe("23 UI locales", () => {
       const expectedCta = code === "en" ? CTA : SITE_MESSAGES[CTA][code];
       const expectedInstallCta =
         code === "en" ? INSTALL_CTA : SITE_MESSAGES[INSTALL_CTA][code];
+      const expectedManualCta =
+        code === "en" ? MANUAL_CTA : SITE_MESSAGES[MANUAL_CTA][code];
+      const expectedGuideTitle =
+        code === "en" ? GUIDE_TITLE : SITE_MESSAGES[GUIDE_TITLE][code];
       const expectedRemoveCta =
         code === "en" ? REMOVE_CTA : SITE_MESSAGES[REMOVE_CTA][code];
       const expectedHint =
@@ -93,6 +99,12 @@ test.describe("23 UI locales", () => {
       );
       await expect(page.getByTestId("Hero--manager-install")).toContainText(
         expectedInstallCta,
+      );
+      await expect(page.getByTestId("Hero--manual-install")).toContainText(
+        expectedManualCta,
+      );
+      await expect(page.getByTestId("Download--guide")).toContainText(
+        expectedGuideTitle,
       );
       await expect(
         page.getByTestId("Download--manager-install"),
@@ -129,6 +141,8 @@ test.describe("23 UI locales", () => {
         expect(expectedLead).not.toBe(HERO_LEAD);
         expect(expectedCta).not.toBe(CTA);
         expect(expectedInstallCta).not.toBe(INSTALL_CTA);
+        expect(expectedManualCta).not.toBe(MANUAL_CTA);
+        expect(expectedGuideTitle).not.toBe(GUIDE_TITLE);
         expect(expectedRemoveCta).not.toBe(REMOVE_CTA);
         expect(expectedHint).not.toBe(MANAGER_HINT);
         expect(expectedFaq).not.toBe(FAQ_Q);

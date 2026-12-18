@@ -197,6 +197,72 @@ export function Download() {
                 </div>
               </article>
             </div>
+            <div data-testid={`${ROOT}--guide`} {...stylex.props(styles.guide)}>
+              <h4 {...stylex.props(styles.guideTitle)}>
+                {t("How to install manually")}
+              </h4>
+              <ol {...stylex.props(styles.guideSteps)}>
+                <li {...stylex.props(styles.guideStep)}>
+                  <span aria-hidden="true" {...stylex.props(styles.stepNumber)}>
+                    1
+                  </span>
+                  <div {...stylex.props(styles.stepBody)}>
+                    <p {...stylex.props(styles.stepText)}>
+                      {t(
+                        "In Steam right-click Munchkin Digital, choose Manage, then Browse local files.",
+                      )}
+                    </p>
+                    <pre
+                      data-testid={`${ROOT}--guide-path`}
+                      dir="ltr"
+                      {...stylex.props(styles.pathExample)}
+                    >
+                      {
+                        "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Munchkin Digital\\"
+                      }
+                    </pre>
+                  </div>
+                </li>
+                <li {...stylex.props(styles.guideStep)}>
+                  <span aria-hidden="true" {...stylex.props(styles.stepNumber)}>
+                    2
+                  </span>
+                  <div {...stylex.props(styles.stepBody)}>
+                    <p {...stylex.props(styles.stepText)}>
+                      {t(
+                        "Download main.7z and extract everything into that folder, next to Munchkin.exe:",
+                      )}
+                    </p>
+                    <pre
+                      dir="ltr"
+                      {...stylex.props(styles.folderTree)}
+                    >{`Munchkin Digital\\
+  Munchkin.exe
+  BepInEx\\
+  dotnet\\
+  winhttp.dll
+  doorstop_config.ini`}</pre>
+                  </div>
+                </li>
+                <li {...stylex.props(styles.guideStep)}>
+                  <span aria-hidden="true" {...stylex.props(styles.stepNumber)}>
+                    3
+                  </span>
+                  <div {...stylex.props(styles.stepBody)}>
+                    <p {...stylex.props(styles.stepText)}>
+                      {t(
+                        "Launch Munchkin Digital from Steam: the installed languages appear in the game settings. The first launch with the mod may take a minute or two longer.",
+                      )}
+                    </p>
+                  </div>
+                </li>
+              </ol>
+              <p {...stylex.props(styles.guideNote)}>
+                {t(
+                  "BepInEx, dotnet and the plugin folder sit next to the game. Nothing inside Munchkin_Data is modified.",
+                )}
+              </p>
+            </div>
           </div>
         ) : (
           <div

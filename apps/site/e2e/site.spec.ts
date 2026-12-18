@@ -143,6 +143,7 @@ test.describe("landing shell", () => {
       "#download",
     );
     await expect(page.getByTestId("Hero--manager-install")).toHaveCount(0);
+    await expect(page.getByTestId("Hero--manual-install")).toHaveCount(0);
     await expect(page.getByTestId("Hero--manager-hint")).toHaveCount(0);
     await expect(page.getByTestId("Download--watch-releases")).toHaveAttribute(
       "href",
@@ -185,6 +186,10 @@ test.describe("landing shell", () => {
       "href",
       "munchkin-multilang://install",
     );
+    await expect(page.getByTestId("Hero--manual-install")).toHaveAttribute(
+      "href",
+      "#download",
+    );
     await expect(page.getByTestId("Download--manager-install")).toHaveAttribute(
       "href",
       "munchkin-multilang://install",
@@ -192,6 +197,15 @@ test.describe("landing shell", () => {
     await expect(
       page.getByTestId("Download--manager-uninstall"),
     ).toHaveAttribute("href", "munchkin-multilang://uninstall");
+    const guide = page.getByTestId("Download--guide");
+    await expect(guide).toBeVisible();
+    await expect(guide).toContainText("How to install manually");
+    await expect(page.getByTestId("Download--guide-path")).toContainText(
+      "steamapps\\common\\Munchkin Digital\\",
+    );
+    await expect(guide).toContainText("BepInEx\\");
+    await expect(guide).toContainText("Munchkin.exe");
+    await expect(guide).toContainText("doorstop_config.ini");
 
     const panelText = await page.getByTestId("Download--release").innerText();
     expect(panelText).toContain(release.tag);
@@ -275,17 +289,17 @@ test.describe("landing shell", () => {
     });
   });
 
-  test("screenshots block is placed above the languages section", async ({
+  test("install paths and screenshots are ordered above languages", async ({
     page,
   }) => {
     await page.goto("/");
     const order = await page.evaluate(() => {
       const ids = [
         "Hero",
+        "Download",
         "Screenshots",
         "Languages",
         "HowItWorks",
-        "Download",
         "Faq",
       ];
       return ids.map((id) => {
@@ -307,6 +321,10 @@ test.describe("landing shell", () => {
     await expect(page.getByTestId("Header--link-screenshots")).toHaveAttribute(
       "href",
       "#screenshots",
+    );
+    await expect(page.getByTestId("Header--link-download")).toHaveAttribute(
+      "href",
+      "#download",
     );
   });
 

@@ -1,6 +1,7 @@
 import { useState } from "react";
 import * as stylex from "@stylexjs/stylex";
 import { joinBaseUrl } from "@munchkin-multilang/ui/assets";
+import { focusRing } from "@munchkin-multilang/ui/tokens.stylex";
 import { SITE_DATA } from "../../shared/config/site";
 import { SCREENSHOT_ALT_KEYS } from "../../shared/config/screenshot-alts";
 import { useSiteI18n } from "../../shared/i18n/i18n";
@@ -44,36 +45,56 @@ export function Hero() {
               <Badge tone="teal">{t("No game files changed")}</Badge>
             </div>
             <div {...stylex.props(styles.actionsWrap)}>
-              <div {...stylex.props(styles.actions)}>
-                {release ? (
-                  <LinkButton
-                    href={managerDeepLink("install", locale)}
-                    icon="download"
-                    data-testid={`${ROOT}--manager-install`}
-                  >
-                    {t("Install via manager")}
-                  </LinkButton>
-                ) : null}
-                <LinkButton
-                  href={release ? release.manager.url : "#download"}
-                  external={Boolean(release)}
-                  variant={release ? "secondary" : "primary"}
-                  icon="download"
-                  data-testid={`${ROOT}--download`}
-                >
-                  {t("Download the manager")}
-                </LinkButton>
-              </div>
               {release ? (
-                <p
-                  data-testid={`${ROOT}--manager-hint`}
-                  {...stylex.props(styles.managerHint)}
-                >
-                  {t(
-                    "If the manager is not installed yet, download and run it once — after that this button opens it directly.",
-                  )}
-                </p>
-              ) : null}
+                <>
+                  <div {...stylex.props(styles.actions)}>
+                    <LinkButton
+                      href={managerDeepLink("install", locale)}
+                      icon="download"
+                      data-testid={`${ROOT}--manager-install`}
+                    >
+                      {t("Install via manager")}
+                    </LinkButton>
+                    <LinkButton
+                      href="#download"
+                      variant="secondary"
+                      icon="download"
+                      data-testid={`${ROOT}--manual-install`}
+                    >
+                      {t("Manual install")}
+                    </LinkButton>
+                  </div>
+                  <div {...stylex.props(styles.managerHintRow)}>
+                    <p
+                      data-testid={`${ROOT}--manager-hint`}
+                      {...stylex.props(styles.managerHint)}
+                    >
+                      {t(
+                        "If the manager is not installed yet, download and run it once — after that this button opens it directly.",
+                      )}
+                    </p>
+                    <a
+                      href={release.manager.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      data-testid={`${ROOT}--download`}
+                      {...stylex.props(styles.managerDownload, focusRing.ring)}
+                    >
+                      {t("Download the manager")}
+                    </a>
+                  </div>
+                </>
+              ) : (
+                <div {...stylex.props(styles.actions)}>
+                  <LinkButton
+                    href="#download"
+                    icon="download"
+                    data-testid={`${ROOT}--download`}
+                  >
+                    {t("Download the manager")}
+                  </LinkButton>
+                </div>
+              )}
             </div>
           </div>
 
