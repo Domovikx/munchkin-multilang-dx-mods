@@ -106,3 +106,19 @@
 - Менеджер: лежит в `C:\Users\Domo\Downloads\MunchkinMultilang-Manager-v2026.12.19-0612.exe`,
   протокол `munchkin-multilang://` зарегистрирован на него; процессов
   игры/менеджера не осталось.
+
+## 7. Лендинг и проверки
+
+- `scripts/site_data.mts --write` синхронизировал `site.generated.ts` на
+  `v2026.12.19-0612` (manager `3 825 152` Б, `main.7z` `26 712 363` Б, sha256
+  из опубликованного `manifest.json`).
+- GitHub Pages workflow `50453755272` (`pages.yml`, run по `main`) — success
+  (legal gate, build, deploy).
+- Живой бандл `assets/index-DPItvKM6.js` содержит `v2026.12.19-0612`,
+  `One-click install`, `Download main.7z`, `Verify download` и новый hint;
+  старого `v2026.12.18-1948` в бандле нет. Ссылка на exe релиза отдаёт
+  `302 → 200` и размер `3 825 152` Б.
+- Проверки кода: `npm test` 160/160, `npm run e2e:site` 35/35,
+  `npm run e2e:manager` 46/46, `cargo test --workspace`,
+  `cargo test` в `apps/manager/src-tauri` — зелёные; `typecheck`, `lint`,
+  `format:check` — чисто.
