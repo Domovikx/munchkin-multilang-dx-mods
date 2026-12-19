@@ -26,8 +26,7 @@ const BASE_URL =
 const HERO_TITLE = "Play Munchkin in your language";
 const HERO_LEAD =
   "Free, unofficial fan translation for Munchkin Digital: 22 complete translations for menus, cards, rules, jokes and DLC. No game files are changed.";
-const CTA = "Download the manager";
-const INSTALL_CTA = "Install via manager";
+const INSTALL_CTA = "Install translation";
 const MANUAL_CTA = "Manual install";
 const GUIDE_TITLE = "How to install manually";
 const REMOVE_CTA = "Remove mod via manager";
@@ -66,7 +65,6 @@ test.describe("23 UI locales", () => {
         code === "en" ? HERO_TITLE : SITE_MESSAGES[HERO_TITLE][code];
       const expectedLead =
         code === "en" ? HERO_LEAD : SITE_MESSAGES[HERO_LEAD][code];
-      const expectedCta = code === "en" ? CTA : SITE_MESSAGES[CTA][code];
       const expectedInstallCta =
         code === "en" ? INSTALL_CTA : SITE_MESSAGES[INSTALL_CTA][code];
       const expectedManualCta =
@@ -85,14 +83,11 @@ test.describe("23 UI locales", () => {
         code === "en" ? META_DESC : SITE_MESSAGES[META_DESC][code];
 
       expect(expectedTitle.trim().length).toBeGreaterThan(0);
-      expect(expectedCta.trim().length).toBeGreaterThan(0);
       expect(expectedFaq.trim().length).toBeGreaterThan(0);
 
       await expect(page.getByTestId("Hero--title")).toHaveText(expectedTitle);
       await expect(page.getByTestId("Hero--lead")).toHaveText(expectedLead);
-      await expect(page.getByTestId("Hero--download")).toContainText(
-        expectedCta,
-      );
+      await expect(page.getByTestId("Hero--download")).toHaveCount(0);
       await expect(page.getByTestId("Hero--manager-install")).toHaveAttribute(
         "href",
         managerDeepLink("install", code),
@@ -100,6 +95,7 @@ test.describe("23 UI locales", () => {
       await expect(page.getByTestId("Hero--manager-install")).toContainText(
         expectedInstallCta,
       );
+      await expect(page.getByTestId("Hero--manager-hint")).toHaveCount(0);
       await expect(page.getByTestId("Hero--manual-install")).toContainText(
         expectedManualCta,
       );
@@ -118,9 +114,6 @@ test.describe("23 UI locales", () => {
       await expect(
         page.getByTestId("Download--manager-uninstall"),
       ).toContainText(expectedRemoveCta);
-      await expect(page.getByTestId("Hero--manager-hint")).toHaveText(
-        expectedHint,
-      );
       await expect(page.getByTestId("Download--manager-hint")).toHaveText(
         expectedHint,
       );
@@ -139,7 +132,6 @@ test.describe("23 UI locales", () => {
       if (code !== "en") {
         expect(expectedTitle).not.toBe(HERO_TITLE);
         expect(expectedLead).not.toBe(HERO_LEAD);
-        expect(expectedCta).not.toBe(CTA);
         expect(expectedInstallCta).not.toBe(INSTALL_CTA);
         expect(expectedManualCta).not.toBe(MANUAL_CTA);
         expect(expectedGuideTitle).not.toBe(GUIDE_TITLE);
@@ -289,7 +281,7 @@ test.describe("23 UI locales", () => {
       ).toBe(code);
 
       const body = (await page.locator("body").textContent()) ?? "";
-      for (const key of [HERO_TITLE, HERO_LEAD, CTA, FAQ_Q] as const) {
+      for (const key of [HERO_TITLE, HERO_LEAD, INSTALL_CTA, FAQ_Q] as const) {
         if (previous && previous !== code) {
           const stale = translated(key, previous);
           const current = translated(key, code);

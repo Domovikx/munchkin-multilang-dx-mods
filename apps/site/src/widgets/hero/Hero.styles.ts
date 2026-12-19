@@ -68,33 +68,6 @@ export const styles = stylex.create({
     flexWrap: "wrap",
     gap: spacing.md,
   },
-  managerHintRow: {
-    display: "flex",
-    flexWrap: "wrap",
-    alignItems: "baseline",
-    columnGap: spacing.sm,
-    rowGap: spacing.xs,
-  },
-  managerHint: {
-    margin: 0,
-    maxWidth: "58ch",
-    fontFamily: "var(--site-font-ui, sans-serif)",
-    fontSize: fontSizes.sm,
-    lineHeight: lineHeights.normal,
-    color: colors.textSubtle,
-  },
-  managerDownload: {
-    fontFamily: "var(--site-font-ui, sans-serif)",
-    fontSize: fontSizes.sm,
-    color: colors.link,
-    textDecorationLine: "underline",
-    textUnderlineOffset: "3px",
-    borderRadius: radii.sm,
-    whiteSpace: "nowrap",
-    ":hover": {
-      color: colors.accentHover,
-    },
-  },
   media: {
     margin: 0,
     borderRadius: radii.xl,

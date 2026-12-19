@@ -3,9 +3,7 @@
   "gameDir": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Munchkin Digital",
   "language": "ru",
   "tag": "v2026.12.18-1948",
-  "copied": [
-    "BepInEx/config/BepInEx.cfg"
-  ],
+  "copied": ["BepInEx/config/BepInEx.cfg"],
   "updated": [
     "BepInEx/plugins/MunchkinMultilang/MunchkinMultilang.dll",
     "BepInEx/plugins/MunchkinMultilang/version.txt"

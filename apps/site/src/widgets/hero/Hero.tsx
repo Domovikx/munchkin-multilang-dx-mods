@@ -1,7 +1,6 @@
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import * as stylex from "@stylexjs/stylex";
 import { joinBaseUrl } from "@munchkin-multilang/ui/assets";
-import { focusRing } from "@munchkin-multilang/ui/tokens.stylex";
 import { SITE_DATA } from "../../shared/config/site";
 import { SCREENSHOT_ALT_KEYS } from "../../shared/config/screenshot-alts";
 import { useSiteI18n } from "../../shared/i18n/i18n";
@@ -16,6 +15,7 @@ export const ROOT = "Hero";
 export function Hero() {
   const { t, locale } = useSiteI18n();
   const [heroLoaded, setHeroLoaded] = useState(false);
+  const installFallback = useRef<number | null>(null);
   const release = SITE_DATA.release;
   const inGameCount = SITE_DATA.languages.length;
   const translationCount = SITE_DATA.languages.filter(
@@ -26,6 +26,46 @@ export function Hero() {
     ? (SCREENSHOT_ALT_KEYS[heroShot.id] ?? "Main menu in Russian")
     : "Main menu in Russian";
 
+  const clearInstallFallback = () => {
+    if (installFallback.current !== null) {
+      window.clearTimeout(installFallback.current);
+      installFallback.current = null;
+    }
+  };
+
+  useEffect(() => clearInstallFallback, []);
+
+  /**
+   * Deep link opens the manager and starts installation when it is already
+   * installed. When no handler takes focus (first visit), fall back to the
+   * portable manager download so one button still works for everyone.
+   */
+  const handleInstallClick = () => {
+    if (!release) return;
+    clearInstallFallback();
+    const cancel = () => clearInstallFallback();
+    const onVisibility = () => {
+      if (document.hidden) clearInstallFallback();
+    };
+    window.addEventListener("blur", cancel, { once: true });
+    document.addEventListener("visibilitychange", onVisibility, {
+      once: true,
+    });
+    installFallback.current = window.setTimeout(() => {
+      window.removeEventListener("blur", cancel);
+      document.removeEventListener("visibilitychange", onVisibility);
+      installFallback.current = null;
+      if (document.hidden) return;
+      const link = document.createElement("a");
+      link.href = release.manager.url;
+      link.download = release.manager.asset;
+      link.rel = "noopener";
+      link.style.display = "none";
+      document.body.appendChild(link);
+      link.click();
+      link.remove();
+    }, 1600);
+  };
   return (
     <section id="top" data-testid={ROOT} {...stylex.props(styles.section)}>
       <Container>
@@ -46,44 +86,24 @@ export function Hero() {
             </div>
             <div {...stylex.props(styles.actionsWrap)}>
               {release ? (
-                <>
-                  <div {...stylex.props(styles.actions)}>
-                    <LinkButton
-                      href={managerDeepLink("install", locale)}
-                      icon="download"
-                      data-testid={`${ROOT}--manager-install`}
-                    >
-                      {t("Install via manager")}
-                    </LinkButton>
-                    <LinkButton
-                      href="#download"
-                      variant="secondary"
-                      icon="download"
-                      data-testid={`${ROOT}--manual-install`}
-                    >
-                      {t("Manual install")}
-                    </LinkButton>
-                  </div>
-                  <div {...stylex.props(styles.managerHintRow)}>
-                    <p
-                      data-testid={`${ROOT}--manager-hint`}
-                      {...stylex.props(styles.managerHint)}
-                    >
-                      {t(
-                        "If the manager is not installed yet, download and run it once — after that this button opens it directly.",
-                      )}
-                    </p>
-                    <a
-                      href={release.manager.url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      data-testid={`${ROOT}--download`}
-                      {...stylex.props(styles.managerDownload, focusRing.ring)}
-                    >
-                      {t("Download the manager")}
-                    </a>
-                  </div>
-                </>
+                <div {...stylex.props(styles.actions)}>
+                  <LinkButton
+                    href={managerDeepLink("install", locale)}
+                    onClick={handleInstallClick}
+                    icon="download"
+                    data-testid={`${ROOT}--manager-install`}
+                  >
+                    {t("Install translation")}
+                  </LinkButton>
+                  <LinkButton
+                    href="#download"
+                    variant="secondary"
+                    icon="download"
+                    data-testid={`${ROOT}--manual-install`}
+                  >
+                    {t("Manual install")}
+                  </LinkButton>
+                </div>
               ) : (
                 <div {...stylex.props(styles.actions)}>
                   <LinkButton
@@ -91,7 +111,7 @@ export function Hero() {
                     icon="download"
                     data-testid={`${ROOT}--download`}
                   >
-                    {t("Download the manager")}
+                    {t("Manual install")}
                   </LinkButton>
                 </div>
               )}
@@ -145,10 +165,10 @@ export function Hero() {
           </div>
           <div {...stylex.props(styles.stat)}>
             <span dir="ltr" {...stylex.props(styles.statValue)}>
-              .exe
+              1
             </span>
             <span {...stylex.props(styles.statLabel)}>
-              {t("Portable manager")}
+              {t("One-click install")}
             </span>
           </div>
         </div>

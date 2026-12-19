@@ -178,10 +178,8 @@ test.describe("landing shell", () => {
       "href",
       release.checksumsUrl,
     );
-    await expect(page.getByTestId("Hero--download")).toHaveAttribute(
-      "href",
-      release.manager.url,
-    );
+    await expect(page.getByTestId("Hero--download")).toHaveCount(0);
+    await expect(page.getByTestId("Hero--manager-hint")).toHaveCount(0);
     await expect(page.getByTestId("Hero--manager-install")).toHaveAttribute(
       "href",
       "munchkin-multilang://install",
@@ -216,6 +214,38 @@ test.describe("landing shell", () => {
     expect(panelText).toContain(formatFileSize("en", release.archive.size));
     expect(panelText).toContain(release.archive.sha256);
     await expect(page.getByTestId("Download--coming-soon")).toHaveCount(0);
+  });
+
+  test("hero install button falls back to the manager download when no protocol handler opens", async ({
+    page,
+  }) => {
+    const release = manifestFixture();
+    const fallbackUrl = `${SITE_ORIGIN}/fake-manager.exe`;
+    const data: SiteData = {
+      ...SITE_DATA,
+      release: {
+        ...release,
+        manager: { ...release.manager, url: fallbackUrl },
+      },
+    };
+    await page.route("**/fake-manager.exe", (route) =>
+      route.fulfill({
+        status: 200,
+        headers: {
+          "content-type": "application/octet-stream",
+          "content-disposition": `attachment; filename="${release.manager.asset}"`,
+        },
+        body: "MZ fake manager",
+      }),
+    );
+    await page.addInitScript((override) => {
+      window.__SITE_DATA_OVERRIDE__ = override;
+    }, data);
+    await page.goto("/");
+    const downloadPromise = page.waitForEvent("download", { timeout: 6000 });
+    await page.getByTestId("Hero--manager-install").click();
+    const download = await downloadPromise;
+    expect(download.suggestedFilename()).toBe(release.manager.asset);
   });
 
   test("visual screenshots 360/768/1440 (en, he, zh-CN) without overflow", async ({

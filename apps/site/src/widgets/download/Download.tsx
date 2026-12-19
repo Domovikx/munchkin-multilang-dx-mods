@@ -87,7 +87,7 @@ export function Download() {
                     icon="download"
                     data-testid={`${ROOT}--manager-install`}
                   >
-                    {t("Install via manager")}
+                    {t("Install translation")}
                   </LinkButton>
                   <LinkButton
                     href={release.manager.url}
