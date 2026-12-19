@@ -180,6 +180,22 @@ test.describe("landing shell", () => {
     );
     await expect(page.getByTestId("Hero--download")).toHaveCount(0);
     await expect(page.getByTestId("Hero--manager-hint")).toHaveCount(0);
+    await expect(page.getByTestId("Hero--manager-download")).toHaveAttribute(
+      "href",
+      release.manager.url,
+    );
+    await expect(page.getByTestId("Hero--manager-download")).toContainText(
+      "1. Download the manager",
+    );
+    await expect(page.getByTestId("Hero--manager-install")).toContainText(
+      "2. Install translation",
+    );
+    await expect(page.getByTestId("Download--manager-link")).toContainText(
+      "1. Download the manager",
+    );
+    await expect(page.getByTestId("Download--manager-install")).toContainText(
+      "2. Install translation",
+    );
     await expect(page.getByTestId("Hero--manager-install")).toHaveAttribute(
       "href",
       "munchkin-multilang://install",
@@ -262,6 +278,7 @@ test.describe("landing shell", () => {
       window.__SITE_DATA_OVERRIDE__ = override;
     }, data);
     await page.goto("/");
+    await expect(page.getByTestId("Hero--manager-download")).toBeVisible();
     const downloads: unknown[] = [];
     page.on("download", (download) => downloads.push(download));
     await page.getByTestId("Hero--manager-install").click();

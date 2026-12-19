@@ -27,6 +27,7 @@ const HERO_TITLE = "Play Munchkin in your language";
 const HERO_LEAD =
   "Free, unofficial fan translation for Munchkin Digital: 22 complete translations for menus, cards, rules, jokes and DLC. No game files are changed.";
 const INSTALL_CTA = "Install translation";
+const DOWNLOAD_CTA = "Download the manager";
 const MANUAL_CTA = "Manual install";
 const GUIDE_TITLE = "How to install manually";
 const REMOVE_CTA = "Remove mod via manager";
@@ -74,6 +75,8 @@ test.describe("23 UI locales", () => {
         code === "en" ? HERO_LEAD : SITE_MESSAGES[HERO_LEAD][code];
       const expectedInstallCta =
         code === "en" ? INSTALL_CTA : SITE_MESSAGES[INSTALL_CTA][code];
+      const expectedDownloadCta =
+        code === "en" ? DOWNLOAD_CTA : SITE_MESSAGES[DOWNLOAD_CTA][code];
       const expectedManualCta =
         code === "en" ? MANUAL_CTA : SITE_MESSAGES[MANUAL_CTA][code];
       const expectedGuideTitle =
@@ -109,8 +112,11 @@ test.describe("23 UI locales", () => {
         "href",
         managerDeepLink("install", code),
       );
+      await expect(page.getByTestId("Hero--manager-download")).toContainText(
+        `1. ${expectedDownloadCta}`,
+      );
       await expect(page.getByTestId("Hero--manager-install")).toContainText(
-        expectedInstallCta,
+        `2. ${expectedInstallCta}`,
       );
       await expect(page.getByTestId("Hero--manager-hint")).toHaveCount(0);
       await expect(page.getByTestId("Hero--manual-install")).toContainText(
@@ -131,8 +137,11 @@ test.describe("23 UI locales", () => {
       await expect(
         page.getByTestId("Download--manager-install"),
       ).toHaveAttribute("href", managerDeepLink("install", code));
+      await expect(page.getByTestId("Download--manager-link")).toContainText(
+        `1. ${expectedDownloadCta}`,
+      );
       await expect(page.getByTestId("Download--manager-install")).toContainText(
-        expectedInstallCta,
+        `2. ${expectedInstallCta}`,
       );
       await expect(page.getByTestId("Download--manager-uninstall")).toHaveCount(
         0,

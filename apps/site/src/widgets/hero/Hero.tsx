@@ -1,5 +1,6 @@
 import { useState } from "react";
 import * as stylex from "@stylexjs/stylex";
+import { focusRing } from "@munchkin-multilang/ui/tokens.stylex";
 import { joinBaseUrl } from "@munchkin-multilang/ui/assets";
 import { SITE_DATA } from "../../shared/config/site";
 import { SCREENSHOT_ALT_KEYS } from "../../shared/config/screenshot-alts";
@@ -49,24 +50,34 @@ export function Hero() {
             </div>
             <div {...stylex.props(styles.actionsWrap)}>
               {release ? (
-                <div {...stylex.props(styles.actions)}>
-                  <LinkButton
-                    href={managerDeepLink("install", locale)}
-                    onClick={handleInstallClick}
-                    icon="download"
-                    data-testid={`${ROOT}--manager-install`}
-                  >
-                    {t("Install translation")}
-                  </LinkButton>
-                  <LinkButton
+                <>
+                  <div {...stylex.props(styles.actions)}>
+                    <LinkButton
+                      href={release.manager.url}
+                      download={release.manager.asset}
+                      icon="download"
+                      data-testid={`${ROOT}--manager-download`}
+                    >
+                      {`1. ${t("Download the manager")}`}
+                    </LinkButton>
+                    <LinkButton
+                      href={managerDeepLink("install", locale)}
+                      onClick={handleInstallClick}
+                      variant="secondary"
+                      icon="download"
+                      data-testid={`${ROOT}--manager-install`}
+                    >
+                      {`2. ${t("Install translation")}`}
+                    </LinkButton>
+                  </div>
+                  <a
                     href="#download"
-                    variant="secondary"
-                    icon="download"
                     data-testid={`${ROOT}--manual-install`}
+                    {...stylex.props(styles.manualLink, focusRing.ring)}
                   >
                     {t("Manual install")}
-                  </LinkButton>
-                </div>
+                  </a>
+                </>
               ) : (
                 <div {...stylex.props(styles.actions)}>
                   <LinkButton
@@ -89,15 +100,6 @@ export function Hero() {
                       "If the manager is not installed yet, download and run it once — after that this button opens it directly.",
                     )}
                   </p>
-                  <LinkButton
-                    href={release.manager.url}
-                    download={release.manager.asset}
-                    variant="secondary"
-                    icon="download"
-                    data-testid={`${ROOT}--manager-download`}
-                  >
-                    {t("Download the manager")}
-                  </LinkButton>
                 </div>
               ) : null}
             </div>

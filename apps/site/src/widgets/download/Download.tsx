@@ -91,21 +91,21 @@ export function Download() {
                 </ul>
                 <div {...stylex.props(styles.cardActions)}>
                   <LinkButton
-                    href={managerDeepLink("install", locale)}
-                    onClick={handleInstallClick}
-                    icon="download"
-                    data-testid={`${ROOT}--manager-install`}
-                  >
-                    {t("Install translation")}
-                  </LinkButton>
-                  <LinkButton
                     href={release.manager.url}
-                    external
-                    variant="secondary"
+                    download={release.manager.asset}
                     icon="download"
                     data-testid={`${ROOT}--manager-link`}
                   >
-                    {t("Download the manager")}
+                    {`1. ${t("Download the manager")}`}
+                  </LinkButton>
+                  <LinkButton
+                    href={managerDeepLink("install", locale)}
+                    onClick={handleInstallClick}
+                    variant="secondary"
+                    icon="download"
+                    data-testid={`${ROOT}--manager-install`}
+                  >
+                    {`2. ${t("Install translation")}`}
                   </LinkButton>
                 </div>
                 <p

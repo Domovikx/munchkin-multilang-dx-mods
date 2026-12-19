@@ -6,6 +6,7 @@ import {
   lineHeights,
   radii,
   shadows,
+  sizes,
   spacing,
 } from "@munchkin-multilang/ui/tokens.stylex";
 
@@ -87,6 +88,20 @@ export const styles = stylex.create({
     fontSize: fontSizes.sm,
     lineHeight: lineHeights.normal,
     color: colors.textMuted,
+  },
+  manualLink: {
+    alignSelf: "flex-start",
+    display: "inline-flex",
+    alignItems: "center",
+    minHeight: sizes.tapTarget,
+    fontFamily: "var(--site-font-ui, sans-serif)",
+    fontSize: fontSizes.md,
+    color: colors.link,
+    textDecorationLine: "underline",
+    textUnderlineOffset: "3px",
+    ":hover": {
+      color: colors.accentHover,
+    },
   },
   media: {
     margin: 0,
