@@ -1,0 +1,15 @@
+{
+  "ok": false,
+  "installed": true,
+  "tag": "v2026.12.19-0612",
+  "checked": 291,
+  "missing": [],
+  "modified": [
+    "BepInEx/config/BepInEx.cfg"
+  ],
+  "unlisted": [],
+  "log": [
+    "verified 291 files",
+    "modified: BepInEx/config/BepInEx.cfg"
+  ]
+}

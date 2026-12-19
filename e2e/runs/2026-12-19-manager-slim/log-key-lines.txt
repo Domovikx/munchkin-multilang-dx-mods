@@ -1,0 +1,3 @@
+[Info   :Munchkin Multilang] locale=ru_RU applied=3065/3065 base_keys=3135
+[Info   :Munchkin Multilang] [font] tmp asset ready: glyphs=291 (last batch +291) chain=MM Alegreya, NotoSansJP-VariableFont_wght SDF, NotoSansKR-VariableFont_wght SDF, NotoSansSC-VariableFont_wght SDF
+[Info   :Munchkin Multilang] [font-audit] locale=ru_ru chars=152 missing=0
