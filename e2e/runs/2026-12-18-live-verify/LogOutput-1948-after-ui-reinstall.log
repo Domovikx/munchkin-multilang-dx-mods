@@ -1,0 +1,146 @@
+[Message: Preloader] BepInEx 6.0.0-be.793 - Munchkin (14.03.2026 6:08:24)
+[Message: Preloader] Built from commit dbc82f05b8ea34833de5b6a723eb60dd8398e0b1
+[Info   :   BepInEx] System platform: Windows 10 64-bit
+[Info   :   BepInEx] Process bitness: 64-bit (x64)
+[Info   :   BepInEx] Running under Unity 2022.3.62f2
+[Info   :   BepInEx] Runtime version: 6.0.7
+[Info   :   BepInEx] Runtime information: .NET 6.0.7
+[Message:InteropManager] Extracting unity base libraries from C:\Program Files (x86)\Steam\steamapps\common\Munchkin Digital\BepInEx\unity-libs\2022.3.62.zip
+[Message:InteropManager] Running Cpp2IL to generate dummy assemblies from C:\Program Files (x86)\Steam\steamapps\common\Munchkin Digital\Munchkin_Data/il2cpp_data/Metadata/global-metadata.dat
+[Info   :    Cpp2IL] [Library] Initializing Metadata...
+[Info   :    Cpp2IL] [Library] Using actual IL2CPP Metadata version 31,1
+[Info   :    Cpp2IL] [Library] Initialized Metadata in 161ms
+[Info   :    Cpp2IL] [Library] Using binary type Portable Executable (from LibCpp2IL)
+[Info   :    Cpp2IL] [Library] Searching Binary for Required Data...
+[Info   :    Cpp2IL] [Library] Got Binary codereg: 0x182B256D0, metareg: 0x18308C440 in 61ms.
+[Info   :    Cpp2IL] [Library] Initializing Binary...
+[Info   :    Cpp2IL] [Library] Initialized Binary in 106ms
+[Info   :    Cpp2IL] [Library] Mapping pointers to Il2CppMethodDefinitions...
+[Info   :    Cpp2IL] [Library] Processed 125187 OK (111ms)
+[Info   :    Cpp2IL] [Program] Creating application model...
+[Info   :    Cpp2IL] [Program] Application model created in 2078,2342ms
+[Info   :InteropManager] Cpp2IL finished in 00:00:08.5560824
+[Info   :InteropManager] Generating interop assemblies
+[Info   :Il2CppInteropGen] Reading assemblies...
+[Info   :Il2CppInteropGen] Done in 00:00:00.0048415
+[Info   :Il2CppInteropGen] Reading unity assemblies...
+[Info   :Il2CppInteropGen] Done in 00:00:01.6945554
+[Info   :Il2CppInteropGen] Creating rewrite assemblies...
+[Info   :Il2CppInteropGen] Done in 00:00:00.2333052
+[Info   :Il2CppInteropGen] Computing renames...
+[Info   :Il2CppInteropGen] Done in 00:00:00.0603822
+[Info   :Il2CppInteropGen] Creating typedefs...
+[Info   :Il2CppInteropGen] Done in 00:00:00.0269844
+[Info   :Il2CppInteropGen] Computing struct blittability...
+[Info   :Il2CppInteropGen] Done in 00:00:00.0110482
+[Info   :Il2CppInteropGen] Filling typedefs...
+[Info   :Il2CppInteropGen] Done in 00:00:00.1528433
+[Info   :Il2CppInteropGen] Filling generic constraints...
+[Info   :Il2CppInteropGen] Done in 00:00:00.0054191
+[Info   :Il2CppInteropGen] Creating members...
+[Info   :Il2CppInteropGen] Done in 00:00:00.9148028
+[Info   :Il2CppInteropGen] Scanning method cross-references...
+[Info   :Il2CppInteropGen] Done in 00:00:01.0489285
+[Info   :Il2CppInteropGen] Finalizing method declarations...
+[Info   :Il2CppInteropGen] Done in 00:00:02.8046154
+[Info   :Il2CppInteropGen] 63 total potentially dead methods
+[Info   :Il2CppInteropGen] Filling method parameters...
+[Info   :Il2CppInteropGen] Done in 00:00:00.6370292
+[Info   :Il2CppInteropGen] Creating static constructors...
+[Info   :Il2CppInteropGen] Done in 00:00:00.3480283
+[Info   :Il2CppInteropGen] Creating value type fields...
+[Info   :Il2CppInteropGen] Done in 00:00:00.0119315
+[Info   :Il2CppInteropGen] Creating enums...
+[Info   :Il2CppInteropGen] Done in 00:00:00.0602803
+[Info   :Il2CppInteropGen] Creating IntPtr constructors...
+[Info   :Il2CppInteropGen] Done in 00:00:00.0207191
+[Info   :Il2CppInteropGen] Creating non-blittable struct constructors...
+[Info   :Il2CppInteropGen] Done in 00:00:00.0029184
+[Info   :Il2CppInteropGen] Creating generic method static constructors...
+[Info   :Il2CppInteropGen] Done in 00:00:00.0385551
+[Info   :Il2CppInteropGen] Creating field accessors...
+[Info   :Il2CppInteropGen] Done in 00:00:02.0018390
+[Info   :Il2CppInteropGen] Filling methods...
+[Info   :Il2CppInteropGen] Done in 00:00:00.8263873
+[Info   :Il2CppInteropGen] Generating implicit conversions...
+[Info   :Il2CppInteropGen] Done in 00:00:00.0193130
+[Info   :Il2CppInteropGen] Implementing awaiters...
+[Info   :Il2CppInteropGen] Type dwd.core.await.SimpleUnitySafeAwaiter was found to implement INotifyCompletion, but no suitable method was found. 0 method(s) were found with the required name.
+[Info   :Il2CppInteropGen] Type dwd.core.await.SimpleUnitySafeAwaiter`1 was found to implement INotifyCompletion, but no suitable method was found. 0 method(s) were found with the required name.
+[Info   :Il2CppInteropGen] Type WaitForUpdate+MainThreadAwaiter was found to implement INotifyCompletion, but no suitable method was found. 0 method(s) were found with the required name.
+[Info   :Il2CppInteropGen] Done in 00:00:00.0089043
+[Info   :Il2CppInteropGen] Creating properties...
+[Info   :Il2CppInteropGen] Done in 00:00:00.2862020
+[Info   :Il2CppInteropGen] Unstripping types...
+[Info   :Il2CppInteropGen] Done in 00:00:00.0317514
+[Info   :Il2CppInteropGen] Unstripping fields...
+[Info   :Il2CppInteropGen] Restored 452 fields
+[Info   :Il2CppInteropGen] Failed to restore 4 fields
+[Info   :Il2CppInteropGen] Done in 00:00:00.0069287
+[Info   :Il2CppInteropGen] Unstripping methods...
+[Info   :Il2CppInteropGen] Restored 14092 methods
+[Info   :Il2CppInteropGen] Failed to restore 928 methods
+[Info   :Il2CppInteropGen] Done in 00:00:00.5247903
+[Info   :Il2CppInteropGen] Unstripping method bodies...
+[Info   :Il2CppInteropGen] IL unstrip statistics: 7811 successful, 1237 failed
+[Info   :Il2CppInteropGen] Done in 00:00:00.3830724
+[Info   :Il2CppInteropGen] Writing xref cache...
+[Info   :Il2CppInteropGen] Done in 00:00:00.6080618
+[Info   :Il2CppInteropGen] Writing assemblies...
+[Info   :Il2CppInteropGen] Done in 00:00:04.1217554
+[Info   :Il2CppInteropGen] Writing method pointer map...
+[Info   :Il2CppInteropGen] Done in 00:00:00.0271999
+[Info   :Il2CppInteropGen] Clearing static data...
+[Info   :Il2CppInteropGen] Done in 00:00:00.0000025
+[Info   :Il2CppInteropGen] Done!
+[Info   : Preloader] 0 patcher plugins loaded
+[Info   : Preloader] 0 assemblies discovered
+[Message:AssemblyPatcher] Executing 0 patch(es)
+[Message:   BepInEx] Chainloader initialized
+[Warning:Il2CppInterop] Class::Init signatures have been exhausted, using a substitute!
+[Info   :Il2CppInterop] Registered mono type Il2CppInterop.Runtime.DelegateSupport+Il2CppToMonoDelegateReference in il2cpp domain
+[Info   :   BepInEx] 1 plugin to load
+[Info   :   BepInEx] Loading [Munchkin Multilang 0.1.0]
+[Info   :Munchkin Multilang] Munchkin Multilang 0.1.0
+[Info   :Munchkin Multilang] game=Munchkin version=2.1.0 unity=2022.3.62f2
+[Info   :Munchkin Multilang] plugin directory: C:\Program Files (x86)\Steam\steamapps\common\Munchkin Digital\BepInEx\plugins\MunchkinMultilang
+[Info   :Munchkin Multilang] force-language mode: 'ru' is applied on top of the game locale
+[Info   :Munchkin Multilang] data directory: C:\Program Files (x86)\Steam\steamapps\common\Munchkin Digital\BepInEx\plugins\MunchkinMultilang\languages; filter=ru_RU; files=22
+[Info   :Munchkin Multilang] loaded locale=be_BY keys=3065 empty_values=0 file=be.txt
+[Info   :Munchkin Multilang] loaded locale=ca_ES keys=3065 empty_values=0 file=ca.txt
+[Info   :Munchkin Multilang] loaded locale=cs_CZ keys=3069 empty_values=0 file=cs.txt
+[Info   :Munchkin Multilang] loaded locale=da_DK keys=3065 empty_values=0 file=da.txt
+[Info   :Munchkin Multilang] loaded locale=de_DE keys=3069 empty_values=0 file=de.txt
+[Info   :Munchkin Multilang] loaded locale=es_ES keys=3069 empty_values=0 file=es.txt
+[Info   :Munchkin Multilang] loaded locale=fi_FI keys=3065 empty_values=0 file=fi.txt
+[Info   :Munchkin Multilang] loaded locale=fr_FR keys=3069 empty_values=0 file=fr.txt
+[Info   :Munchkin Multilang] loaded locale=he_IL keys=3065 empty_values=0 file=he.txt
+[Info   :Munchkin Multilang] loaded locale=it_IT keys=3069 empty_values=0 file=it.txt
+[Info   :Munchkin Multilang] loaded locale=ja_JP keys=3069 empty_values=0 file=ja.txt
+[Info   :Munchkin Multilang] loaded locale=ko_KR keys=3069 empty_values=0 file=ko.txt
+[Info   :Munchkin Multilang] loaded locale=nl_NL keys=3065 empty_values=0 file=nl.txt
+[Info   :Munchkin Multilang] loaded locale=pl_PL keys=3069 empty_values=0 file=pl.txt
+[Info   :Munchkin Multilang] loaded locale=pt_BR keys=3065 empty_values=0 file=pt-BR.txt
+[Info   :Munchkin Multilang] loaded locale=pt_PT keys=3069 empty_values=0 file=pt.txt
+[Info   :Munchkin Multilang] loaded locale=ru_RU keys=3065 empty_values=0 file=ru.txt
+[Info   :Munchkin Multilang] loaded locale=sv_SE keys=3065 empty_values=0 file=sv.txt
+[Info   :Munchkin Multilang] loaded locale=tr_TR keys=3069 empty_values=0 file=tr.txt
+[Info   :Munchkin Multilang] loaded locale=uk_UA keys=3069 empty_values=0 file=uk.txt
+[Info   :Munchkin Multilang] loaded locale=zh_CN keys=3069 empty_values=0 file=zh-CN.txt
+[Info   :Munchkin Multilang] loaded locale=zh_TW keys=3069 empty_values=0 file=zh-TW.txt
+[Info   :Munchkin Multilang] loaded locales: be_BY (3065 keys, be.txt), ca_ES (3065 keys, ca.txt), cs_CZ (3069 keys, cs.txt), da_DK (3065 keys, da.txt), de_DE (3069 keys, de.txt), es_ES (3069 keys, es.txt), fi_FI (3065 keys, fi.txt), fr_FR (3069 keys, fr.txt), he_IL (3065 keys, he.txt), it_IT (3069 keys, it.txt), ja_JP (3069 keys, ja.txt), ko_KR (3069 keys, ko.txt), nl_NL (3065 keys, nl.txt), pl_PL (3069 keys, pl.txt), pt_BR (3065 keys, pt-BR.txt), pt_PT (3069 keys, pt.txt), ru_RU (3065 keys, ru.txt), sv_SE (3065 keys, sv.txt), tr_TR (3069 keys, tr.txt), uk_UA (3069 keys, uk.txt), zh_CN (3069 keys, zh-CN.txt), zh_TW (3069 keys, zh-TW.txt)
+[Info   :Munchkin Multilang] font-fallback: liberation=unknown (AssetUnavailable, startup); will retry
+[Info   :Munchkin Multilang] fallback chain: NotoSansJP-VariableFont_wght SDF, NotoSansKR-VariableFont_wght SDF, NotoSansSC-VariableFont_wght SDF
+[Info   :Munchkin Multilang] font-probe: cyrillic=missing latin-ext=missing cjk-ja=missing cjk-zh=missing hangul=missing fonts=1 (startup)
+[Info   :Munchkin Multilang] extra locales: patched LocaleDropdown.Start
+[Info   :Munchkin Multilang] extra locales: patched LocaleDropdown.Event_SetLocale
+[Info   :Munchkin Multilang] localizers: patched _execute_d__2.MoveNext
+[Info   :Munchkin Multilang] localizer patch installed: TryLocalize -> Boolean TryLocalize(System.String, System.String ByRef, Il2CppInterop.Runtime.InteropTypes.Arrays.Il2CppReferenceArray`1[Il2CppSystem.Object])
+[Info   :Munchkin Multilang] localizer patch installed: Has -> Boolean Has(System.String)
+[Info   :Munchkin Multilang] Harmony localizer hook installed; locales loaded=22
+[Message:   BepInEx] Chainloader startup complete
+[Info   :Munchkin Multilang] locale=ru_RU applied=3065/3065 base_keys=3135
+[Info   :Munchkin Multilang] [font] built dynamic TMP asset 'MM Alegreya' point=48 atlas=4096 padding=5 file=Alegreya.ttf
+[Info   :Munchkin Multilang] [font] tmp asset ready: glyphs=291 (last batch +291) chain=MM Alegreya, NotoSansJP-VariableFont_wght SDF, NotoSansKR-VariableFont_wght SDF, NotoSansSC-VariableFont_wght SDF
+[Info   :Munchkin Multilang] [font-audit] locale=ru_ru chars=152 missing=0
+[Info   :Munchkin Multilang] font-fallback: liberation=unknown (AssetUnavailable, first-merge); will retry

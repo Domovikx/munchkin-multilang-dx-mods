@@ -131,3 +131,44 @@ payload добавлен пресет `runtime/BepInEx.cfg` → `BepInEx/config/
 Первый проход 0812 и его артефакты (`LogOutput-manual-ru.log`,
 `LogOutput-manager-install-ru.log`, `status-*.json`, `verify-manager.json`,
 `uninstall-purge.json`) сохранены выше как история; финальный статус — 1948.
+
+## 6. Реальный UI-путь «удалить → установить» через диплинки (2026-12-19)
+
+Проверен реальный exe менеджера `MunchkinMultilang-Manager-v2026.12.18-1948.exe`
+из `C:\Users\Domo\Downloads` (тот же путь, что в `HKCU\Software\Classes\munchkin-multilang`),
+запущенный на скрытом desktop с аргументом-диплинком; UI Tauri/WebView2 управлялся
+через `WEBVIEW2_ADDITIONAL_BROWSER_ARGUMENTS=--remote-debugging-port=9335` и
+Playwright `connectOverCDP` (фокус рабочего стола владельца не трогался).
+
+- **Причина жалобы «Установить перевод не работает»:** ключ протокола указывал на
+  `C:\Users\Domo\Downloads\MunchkinMultilang-Manager-v2026.12.18-1948.exe`, а
+  файла там не было (портативный exe был перемещён/удалён). Файл восстановлен из
+  релиза (sha256 совпадает), лендинг дополнительно получил фолбэк: если обработчик
+  протокола не открыл приложение / сломан, после возврата фокуса или через 1.6 с
+  автоматически скачивается менеджер (`fix(site): fall back ...`, `c8b6bc5`).
+- **Удаление через диплинк:** запуск exe с `munchkin-multilang://uninstall` →
+  открылся реальный `ConfirmDialog` («Удалить мод из этой установки игры?») →
+  клик «Удалить мод» → статус «Не установлено», журнал «Мод удалён»; папка игры
+  очищена до ванильных файлов (`BepInEx/`, `dotnet/`, `winhttp.dll`,
+  `doorstop_config.ini` удалены), CLI `--status` → `installed=false`.
+  Скриншоты: [`manager-confirm-uninstall-ru.png`](manager-confirm-uninstall-ru.png),
+  [`manager-uninstalled-ru.png`](manager-uninstalled-ru.png).
+- **Установка через диплинк:** запуск exe с `munchkin-multilang://install?lang=ru`
+  → установка запустилась автоматически, реальный UI показал «В актуальном
+  состоянии», «Установлено: 291 файлов», язык `ru`, версия `v2026.12.18-1948`:
+  [`manager-installed-1948-real-ui.png`](manager-installed-1948-real-ui.png).
+  CLI `--verify` → `ok=true`, 291 файл, без missing/modified; `--status` →
+  установлен 1948, `ru`, 22 языка.
+- **Запуск игры после переустановки:** первый запуск после свежей установки
+  занял больше времени (BepInEx заново генерировал interop; ранний запуск с
+  ожиданием 25 с был прерван — это не дефект, в гайде уже написано «первый
+  запуск 1–2 минуты»); повторный запуск с ожиданием 110 с дошёл до окна
+  `Munchkin`, лог [`LogOutput-1948-after-ui-reinstall.log`](LogOutput-1948-after-ui-reinstall.log):
+  `Chainloader startup complete`, `locale=ru_RU applied=3065/3065`,
+  `tmp asset ready: glyphs=291`, `font-audit missing=0`, `Error`/`Fatal` — 0,
+  окно-консоль отсутствует; свежий кадр [`01-main-menu-ru.jpg`](01-main-menu-ru.jpg)
+  переснят после переустановки.
+- **Итог:** игра оставлена с установленным 1948 (ru), `--verify` ok (291),
+  239 игровых файлов = baseline, процессы игры/менеджера не запущены.
+  Статусы: [`status-final-after-ui-flow.json`](status-final-after-ui-flow.json),
+  [`verify-final-after-ui-flow.json`](verify-final-after-ui-flow.json).
