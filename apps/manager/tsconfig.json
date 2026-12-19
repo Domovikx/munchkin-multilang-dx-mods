@@ -5,7 +5,7 @@
     "jsx": "react-jsx",
     "rootDir": "src",
     "outDir": "dist",
-    "types": ["vite/client"]
+    "types": ["vite/client", "node"]
   },
   "include": ["src"],
   "references": [

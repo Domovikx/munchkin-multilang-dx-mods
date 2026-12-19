@@ -12,8 +12,9 @@ files and never writes to `Munchkin_Data/`, `Munchkin.exe` or other game files.
   - release manifest v1 (`schemaVersion`, `tag`, `gameBuildMin/Max`,
     `mainArchive{url,size,sha256}`, `manager{asset,version}`, `languages[]`,
     `notes`) parsing + schema validation;
-  - safe downloads through trait `Downloader` (HTTP implementation: reqwest +
-    rustls): retry/resume, `download-progress` byte callbacks, size + SHA-256
+  - safe downloads through trait `Downloader` (HTTP implementation: Windows
+    WinHTTP/Schannel, keeping the portable exe small; non-Windows tests use
+    reqwest + rustls): retry/resume, `download-progress` byte callbacks, size + SHA-256
     verification before extraction; manifest cache fallback;
   - safe 7z extraction (`sevenz-rust`): path validation (no `..`/absolute/drive
     paths, no symlinks/reparse points, duplicate entry check), top-level

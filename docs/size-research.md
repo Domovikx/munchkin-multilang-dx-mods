@@ -60,6 +60,43 @@ custom-protocol assets measured 4.5 MiB.) The exe compresses with 7z to
 it in an archive would add a manual unpack step and break the manager download
 contract.
 
+## Manager exe — second pass 2026-12-19
+
+**Result: 6,484,480 B (6.18 MiB) → 3,826,176 B (3.65 MiB), −2,658,304 B /
+−41.0 %.** The portable exe is now smaller than the old bare Tauri build
+without assets (4.5 MiB).
+
+What changed:
+
+- **Manager-only font subsets (WOFF2).** The manager shipped the shared
+  game-UI fonts (8 TTF, 3.72 MB raw / 1.74 MB brotli) although it renders only
+  its own UI strings in 23 locales. `tools/fonts/build_manager_fonts.mts`
+  (`npm run fonts:manager`) cuts WOFF2 subsets into
+  `apps/manager/src/assets/fonts/` (518,832 B raw, already brotli-compressed);
+  `fonts.test.ts` guards glyph coverage for every locale. A few CJK manager
+  glyphs missing from the shared subsets were added to
+  `packages/ui/assets/fonts/NotoSerif{JP,SC,TC,KR}.ttf` (≤ +3 KB each).
+- **Fonts no longer leak through flag imports.** The manager imported
+  `flagAssetUrl` from `@munchkin-multilang/ui/assets`, whose `new URL(...)`
+  constants for all 8 TTF fonts pulled them into the Vite build. Flags now live
+  in `packages/ui/src/flags.ts` (`@munchkin-multilang/ui/flags`); the manager
+  imports only flags.
+- **WinHTTP instead of reqwest + rustls on Windows.** `HttpDownloader` for
+  Windows now uses WinHTTP/Schannel (`windows-sys`) with the same retry,
+  Range-resume, progress, size/SHA-256 contract; non-Windows builds/tests keep
+  reqwest + rustls. Full live download of `main.7z` (26.7 MB, verified SHA-256)
+  and Range resume from a 1 MB `.part` were tested in 6–10 s.
+- **Leaner Tauri features.** `default-features = false` with only `wry`,
+  `compression`, `common-controls-v6` (drops unused `dynamic-acl`, `x11`,
+  `dbus`; app commands/events verified in the live hidden-desktop UI).
+
+Remaining size levers considered and rejected: UPX/self-extracting packing
+(1–2 MB smaller compressed, but antivirus/SmartScreen false positives on an
+unsigned fan exe — not acceptable), removing the folder picker (`rfd`) or
+replacing `chrono`/`open` (small wins, more unsafe Windows code), and moving
+fonts to a remote lazy download (only ~0.5 MB WOFF2, but breaks offline first
+run; runtime payload `main.7z` is already downloaded lazily on install).
+
 ## Repository weight (not a user download)
 
 `e2e/runs/` is ~100 MiB of compressed JPG E2E evidence (413 files), mostly the

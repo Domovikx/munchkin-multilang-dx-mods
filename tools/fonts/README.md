@@ -119,6 +119,13 @@ UnityPy-скриптом (см. `docs/06-fonts.md`, раздел «Провер�
 - `docs/font-casting/README.md` — кастинг, рекомендации, живая проверка.
 - `docs/01-research.md` §2.7, `docs/05-sa.md` §4.4.
 
+## Manager font subsets
+
+- `tools/fonts/build_manager_fonts.mts` (`npm run fonts:manager`) — build
+  manager-only WOFF2 subsets (UI strings in all 23 locales) from
+  `packages/ui/assets/fonts` into `apps/manager/src/assets/fonts/`; glyph
+  coverage is guarded by `apps/manager/src/assets/fonts.test.ts`.
+
 ## Runtime chain audit
 
 - `tools/fonts/build_cjk_subsets.mts` (`npm run fonts:cjk`) — build

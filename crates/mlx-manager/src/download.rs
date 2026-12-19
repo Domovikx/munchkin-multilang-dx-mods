@@ -3,7 +3,9 @@
 use crate::error::{ErrorCode, ManagerError, Result};
 use crate::sha256::sha256_file;
 use std::fs::{self, OpenOptions};
-use std::io::{Read, Write};
+#[cfg(not(windows))]
+use std::io::Read;
+use std::io::Write;
 use std::path::Path;
 use std::time::Duration;
 
@@ -149,12 +151,463 @@ pub fn download_verified(
     }))
 }
 
-/// Blocking HTTP downloader (reqwest + rustls). No cookies, no auth.
+#[cfg(windows)]
+mod http_impl {
+    use super::*;
+    use std::ffi::c_void;
+    use windows_sys::Win32::Foundation::GetLastError;
+    use windows_sys::Win32::Networking::WinHttp::{
+        WINHTTP_ACCESS_TYPE_DEFAULT_PROXY, WINHTTP_FLAG_SECURE, WINHTTP_QUERY_CONTENT_LENGTH,
+        WINHTTP_QUERY_FLAG_NUMBER, WINHTTP_QUERY_FLAG_NUMBER64, WINHTTP_QUERY_STATUS_CODE,
+        WinHttpCloseHandle, WinHttpConnect, WinHttpOpen, WinHttpOpenRequest,
+        WinHttpQueryDataAvailable, WinHttpQueryHeaders, WinHttpReadData, WinHttpReceiveResponse,
+        WinHttpSendRequest, WinHttpSetTimeouts,
+    };
+
+    fn wide(value: &str) -> Vec<u16> {
+        value.encode_utf16().chain(std::iter::once(0)).collect()
+    }
+
+    fn win_error(code: ErrorCode, context: impl std::fmt::Display) -> ManagerError {
+        let last = unsafe { GetLastError() };
+        ManagerError::new(code, format!("{context} (WinHTTP error {last})"))
+    }
+
+    struct Handle(*mut c_void);
+
+    impl Handle {
+        fn new(ptr: *mut c_void, code: ErrorCode, context: &str) -> Result<Self> {
+            if ptr.is_null() {
+                Err(win_error(code, context))
+            } else {
+                Ok(Self(ptr))
+            }
+        }
+    }
+
+    impl Drop for Handle {
+        fn drop(&mut self) {
+            unsafe {
+                WinHttpCloseHandle(self.0);
+            }
+        }
+    }
+
+    #[derive(Debug, Clone, PartialEq, Eq)]
+    struct ParsedUrl {
+        secure: bool,
+        host: String,
+        port: u16,
+        path: String,
+    }
+
+    impl ParsedUrl {
+        fn parse(url: &str) -> Result<Self> {
+            let invalid = || {
+                ManagerError::new(
+                    ErrorCode::NetworkError,
+                    format!("invalid URL for HTTP request: {url}"),
+                )
+            };
+            let (scheme, rest) = url.split_once("://").ok_or_else(invalid)?;
+            let secure = match scheme.to_ascii_lowercase().as_str() {
+                "https" => true,
+                "http" => false,
+                _ => return Err(invalid()),
+            };
+            let (authority, path) = match rest.find('/') {
+                Some(index) => (&rest[..index], &rest[index..]),
+                None => (rest, "/"),
+            };
+            if authority.is_empty() {
+                return Err(invalid());
+            }
+            let (host, port) = if let Some(bracketed) = authority.strip_prefix('[') {
+                let end = bracketed.find(']').ok_or_else(invalid)?;
+                let host = &bracketed[..end];
+                let tail = &bracketed[end + 1..];
+                let port = match tail.strip_prefix(':') {
+                    Some(raw) => raw.parse::<u16>().map_err(|_| invalid())?,
+                    None if tail.is_empty() => {
+                        if secure {
+                            443
+                        } else {
+                            80
+                        }
+                    }
+                    None => return Err(invalid()),
+                };
+                (host.to_string(), port)
+            } else if let Some((host, raw_port)) = authority.rsplit_once(':') {
+                if !raw_port.is_empty() && raw_port.chars().all(|c| c.is_ascii_digit()) {
+                    let port = raw_port.parse::<u16>().map_err(|_| invalid())?;
+                    (host.to_string(), port)
+                } else {
+                    (authority.to_string(), if secure { 443 } else { 80 })
+                }
+            } else {
+                (authority.to_string(), if secure { 443 } else { 80 })
+            };
+            if host.is_empty() {
+                return Err(invalid());
+            }
+            Ok(Self {
+                secure,
+                host,
+                port,
+                path: path.to_string(),
+            })
+        }
+    }
+
+    /// WinHTTP keeps the request, connection and session handles alive together.
+    struct Request {
+        request: Handle,
+        _connect: Handle,
+        _session: Handle,
+    }
+
+    impl Request {
+        fn open(
+            agent: &str,
+            parsed: &ParsedUrl,
+            header: Option<&str>,
+            code: ErrorCode,
+            url: &str,
+        ) -> Result<Self> {
+            let agent_wide = wide(agent);
+            let session = Handle::new(
+                unsafe {
+                    WinHttpOpen(
+                        agent_wide.as_ptr(),
+                        WINHTTP_ACCESS_TYPE_DEFAULT_PROXY,
+                        std::ptr::null(),
+                        std::ptr::null(),
+                        0,
+                    )
+                },
+                code,
+                "cannot create HTTP client",
+            )?;
+            if unsafe { WinHttpSetTimeouts(session.0, 20_000, 20_000, 60_000, 1_800_000) } == 0 {
+                return Err(win_error(code, "cannot configure HTTP timeouts"));
+            }
+            let host_wide = wide(&parsed.host);
+            let connect = Handle::new(
+                unsafe { WinHttpConnect(session.0, host_wide.as_ptr(), parsed.port, 0) },
+                code,
+                "cannot connect to HTTP host",
+            )?;
+            let verb_wide = wide("GET");
+            let path_wide = wide(&parsed.path);
+            let flags = if parsed.secure {
+                WINHTTP_FLAG_SECURE
+            } else {
+                0
+            };
+            let request = Handle::new(
+                unsafe {
+                    WinHttpOpenRequest(
+                        connect.0,
+                        verb_wide.as_ptr(),
+                        path_wide.as_ptr(),
+                        std::ptr::null(),
+                        std::ptr::null(),
+                        std::ptr::null(),
+                        flags,
+                    )
+                },
+                code,
+                "cannot create HTTP request",
+            )?;
+            let header_wide = header.map(wide);
+            let (header_ptr, header_len) = match header_wide.as_ref() {
+                Some(value) => (value.as_ptr(), (value.len() - 1) as u32),
+                None => (std::ptr::null(), 0),
+            };
+            if unsafe {
+                WinHttpSendRequest(request.0, header_ptr, header_len, std::ptr::null(), 0, 0, 0)
+            } == 0
+            {
+                return Err(win_error(code, format!("request failed for {url}")));
+            }
+            if unsafe { WinHttpReceiveResponse(request.0, std::ptr::null_mut()) } == 0 {
+                return Err(win_error(code, format!("cannot read response from {url}")));
+            }
+            Ok(Self {
+                request,
+                _connect: connect,
+                _session: session,
+            })
+        }
+
+        fn status(&self, url: &str) -> Result<u32> {
+            let mut status = 0u32;
+            let mut size = std::mem::size_of::<u32>() as u32;
+            let ok = unsafe {
+                WinHttpQueryHeaders(
+                    self.request.0,
+                    WINHTTP_QUERY_STATUS_CODE | WINHTTP_QUERY_FLAG_NUMBER,
+                    std::ptr::null(),
+                    (&mut status as *mut u32).cast::<c_void>(),
+                    &mut size,
+                    std::ptr::null_mut(),
+                )
+            };
+            if ok == 0 {
+                return Err(win_error(
+                    ErrorCode::NetworkError,
+                    format!("cannot read HTTP status for {url}"),
+                ));
+            }
+            Ok(status)
+        }
+
+        fn content_length(&self) -> Option<u64> {
+            let mut length64 = 0u64;
+            let mut size = std::mem::size_of::<u64>() as u32;
+            let ok = unsafe {
+                WinHttpQueryHeaders(
+                    self.request.0,
+                    WINHTTP_QUERY_CONTENT_LENGTH | WINHTTP_QUERY_FLAG_NUMBER64,
+                    std::ptr::null(),
+                    (&mut length64 as *mut u64).cast::<c_void>(),
+                    &mut size,
+                    std::ptr::null_mut(),
+                )
+            };
+            if ok != 0 {
+                return Some(length64);
+            }
+            let mut length32 = 0u32;
+            let mut size = std::mem::size_of::<u32>() as u32;
+            let ok = unsafe {
+                WinHttpQueryHeaders(
+                    self.request.0,
+                    WINHTTP_QUERY_CONTENT_LENGTH | WINHTTP_QUERY_FLAG_NUMBER,
+                    std::ptr::null(),
+                    (&mut length32 as *mut u32).cast::<c_void>(),
+                    &mut size,
+                    std::ptr::null_mut(),
+                )
+            };
+            (ok != 0).then_some(u64::from(length32))
+        }
+
+        fn read_chunk(&self, url: &str, buffer: &mut [u8]) -> Result<usize> {
+            let mut available = 0u32;
+            if unsafe { WinHttpQueryDataAvailable(self.request.0, &mut available) } == 0 {
+                return Err(win_error(
+                    ErrorCode::DownloadFailed,
+                    format!("connection interrupted while downloading {url}"),
+                ));
+            }
+            if available == 0 {
+                return Ok(0);
+            }
+            let to_read = available.min(buffer.len() as u32);
+            let mut read = 0u32;
+            if unsafe {
+                WinHttpReadData(
+                    self.request.0,
+                    buffer.as_mut_ptr().cast::<c_void>(),
+                    to_read,
+                    &mut read,
+                )
+            } == 0
+            {
+                return Err(win_error(
+                    ErrorCode::DownloadFailed,
+                    format!("connection interrupted while downloading {url}"),
+                ));
+            }
+            Ok(read as usize)
+        }
+
+        fn read_to_string(&self, url: &str) -> Result<String> {
+            let mut bytes = Vec::new();
+            let mut buffer = [0_u8; 64 * 1024];
+            loop {
+                let read = self.read_chunk(url, &mut buffer)?;
+                if read == 0 {
+                    break;
+                }
+                bytes.extend_from_slice(&buffer[..read]);
+            }
+            String::from_utf8(bytes).map_err(|error| {
+                ManagerError::new(
+                    ErrorCode::NetworkError,
+                    format!("response from {url} is not valid UTF-8: {error}"),
+                )
+            })
+        }
+    }
+
+    /// Blocking HTTP downloader backed by Windows WinHTTP/Schannel.
+    pub struct HttpDownloader {
+        user_agent: String,
+    }
+
+    impl HttpDownloader {
+        pub const USER_AGENT: &'static str = "MunchkinMultilang-Manager/0.1";
+
+        pub fn new() -> Result<Self> {
+            Ok(Self {
+                user_agent: Self::USER_AGENT.to_string(),
+            })
+        }
+
+        fn fetch_text_attempt(
+            &self,
+            url: &str,
+            parsed: &ParsedUrl,
+        ) -> std::result::Result<String, (ManagerError, bool)> {
+            let request = Request::open(
+                &self.user_agent,
+                parsed,
+                Some("Accept: application/json, text/plain, */*"),
+                ErrorCode::NetworkError,
+                url,
+            )
+            .map_err(|error| (error, true))?;
+            let status = request.status(url).map_err(|error| (error, true))?;
+            if (200..=299).contains(&status) {
+                return request.read_to_string(url).map_err(|error| (error, true));
+            }
+            let code = if status == 404 {
+                ErrorCode::ManifestFetchFailed
+            } else {
+                ErrorCode::NetworkError
+            };
+            let error = ManagerError::new(code, format!("HTTP {status} for {url}")).detail(url);
+            let retry = status >= 500;
+            Err((error, retry))
+        }
+    }
+
+    impl Downloader for HttpDownloader {
+        fn fetch_attempt(
+            &self,
+            url: &str,
+            part: &Path,
+            resume_from: u64,
+            expected_size: u64,
+            progress: &mut dyn FnMut(u64, u64),
+        ) -> Result<()> {
+            let parsed = ParsedUrl::parse(url)?;
+            let range_header = (resume_from > 0).then_some(format!("Range: bytes={resume_from}-"));
+            let request = Request::open(
+                &self.user_agent,
+                &parsed,
+                range_header.as_deref(),
+                ErrorCode::DownloadFailed,
+                url,
+            )?;
+            let status = request.status(url)?;
+            if !(200..=299).contains(&status) {
+                return Err(ManagerError::new(
+                    ErrorCode::DownloadFailed,
+                    format!("HTTP {status} for {url}"),
+                ));
+            }
+            let append = resume_from > 0 && status == 206;
+            let start = if append { resume_from } else { 0 };
+            let mut file = if append {
+                OpenOptions::new()
+                    .create(true)
+                    .append(true)
+                    .open(part)
+                    .map_err(|error| ManagerError::io("open", part, &error))?
+            } else {
+                OpenOptions::new()
+                    .create(true)
+                    .write(true)
+                    .truncate(true)
+                    .open(part)
+                    .map_err(|error| ManagerError::io("open", part, &error))?
+            };
+            let total = if expected_size > 0 {
+                expected_size
+            } else {
+                start + request.content_length().unwrap_or(0)
+            };
+            let mut done = start;
+            progress(done, total);
+            let mut buffer = [0_u8; 64 * 1024];
+            loop {
+                let read = request.read_chunk(url, &mut buffer)?;
+                if read == 0 {
+                    break;
+                }
+                file.write_all(&buffer[..read])
+                    .map_err(|error| ManagerError::io("write", part, &error))?;
+                done += read as u64;
+                progress(done, total);
+            }
+            file.flush()
+                .map_err(|error| ManagerError::io("flush", part, &error))?;
+            Ok(())
+        }
+
+        fn fetch_text(&self, url: &str) -> Result<String> {
+            let parsed = ParsedUrl::parse(url)?;
+            let mut last_error: Option<ManagerError> = None;
+            for attempt in 0..MAX_ATTEMPTS {
+                match self.fetch_text_attempt(url, &parsed) {
+                    Ok(text) => return Ok(text),
+                    Err((error, retry)) => {
+                        last_error = Some(error);
+                        if retry && attempt + 1 < MAX_ATTEMPTS {
+                            std::thread::sleep(RETRY_DELAY);
+                            continue;
+                        }
+                        break;
+                    }
+                }
+            }
+            Err(last_error.unwrap_or_else(|| {
+                ManagerError::new(ErrorCode::NetworkError, format!("request failed for {url}"))
+            }))
+        }
+    }
+
+    #[cfg(test)]
+    mod tests {
+        use super::*;
+
+        #[test]
+        fn parses_https_and_http_urls_with_default_and_custom_ports() {
+            let github = ParsedUrl::parse("https://github.com/owner/repo/releases").unwrap();
+            assert!(github.secure);
+            assert_eq!(github.host, "github.com");
+            assert_eq!(github.port, 443);
+            assert_eq!(github.path, "/owner/repo/releases");
+
+            let local = ParsedUrl::parse("http://127.0.0.1:8765/manifest.json?x=1").unwrap();
+            assert!(!local.secure);
+            assert_eq!(local.host, "127.0.0.1");
+            assert_eq!(local.port, 8765);
+            assert_eq!(local.path, "/manifest.json?x=1");
+
+            let bare = ParsedUrl::parse("https://example.test").unwrap();
+            assert_eq!(bare.path, "/");
+            assert!(ParsedUrl::parse("ftp://example.test/file").is_err());
+            assert!(ParsedUrl::parse("not a url").is_err());
+        }
+    }
+}
+
+#[cfg(windows)]
+pub use http_impl::HttpDownloader;
+
+/// Blocking HTTP downloader (reqwest + rustls) for non-Windows builds/tests.
+#[cfg(not(windows))]
 pub struct HttpDownloader {
     client: reqwest::blocking::Client,
     user_agent: String,
 }
 
+#[cfg(not(windows))]
 impl HttpDownloader {
     pub const USER_AGENT: &'static str = "MunchkinMultilang-Manager/0.1";
 
@@ -177,6 +630,7 @@ impl HttpDownloader {
     }
 }
 
+#[cfg(not(windows))]
 impl Downloader for HttpDownloader {
     fn fetch_attempt(
         &self,

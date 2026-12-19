@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import * as stylex from "@stylexjs/stylex";
-import { flagAssetUrl } from "@munchkin-multilang/ui/assets";
+import { flagAssetUrl } from "@munchkin-multilang/ui/flags";
 import { UI_LOCALES } from "@munchkin-multilang/ui/locales";
 import { nextMenuIndex } from "../../core/flow";
 import { useI18n } from "../../shared/i18n";

@@ -1,6 +1,6 @@
 import React from "react";
 import ReactDOM from "react-dom/client";
-import "@munchkin-multilang/ui/fonts.css";
+import "./assets/fonts/fonts.css";
 import "./app/styles/global.css";
 import { App } from "./app/App";
 import { createBackend } from "./platform";

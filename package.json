@@ -32,6 +32,7 @@
     "fonts:coverage": "node tools/fonts/coverage_demo.mts",
     "translate:po": "node tools/translate/translate_po.mts",
     "i18n:languages": "node tools/i18n/languages.mts",
+    "fonts:manager": "node tools/fonts/build_manager_fonts.mts",
     "fonts:cjk": "node tools/fonts/build_cjk_subsets.mts",
     "fonts:audit": "node tools/fonts/audit_runtime_fonts.mts",
     "test:fonts": "node --test tools/fonts/*.test.mts",
