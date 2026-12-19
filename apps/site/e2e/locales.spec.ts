@@ -31,7 +31,14 @@ const MANUAL_CTA = "Manual install";
 const GUIDE_TITLE = "How to install manually";
 const REMOVE_CTA = "Remove mod via manager";
 const MANAGER_HINT =
-  "If the manager is not installed yet, download and run it once — after that this button opens it directly.";
+  "Opens the manager with your language selected. First time? The same button downloads the manager — run it once.";
+const DOWNLOAD_LEAD =
+  "Two ways to install: one click with the Windows manager, or manually from the archive. All files are on GitHub Releases.";
+const ARCHIVE_CTA = "Download main.7z";
+const VERIFY_LABEL = "Verify download";
+const REMOVE_QUESTION = "How do I remove the translation?";
+const REMOVE_ANSWER =
+  "Open the manager and remove the mod — it deletes only the files the mod added. The game itself is not changed.";
 const FAQ_Q = "Is this official?";
 const ALT = "Main menu in Russian";
 const META_TITLE =
@@ -75,6 +82,16 @@ test.describe("23 UI locales", () => {
         code === "en" ? REMOVE_CTA : SITE_MESSAGES[REMOVE_CTA][code];
       const expectedHint =
         code === "en" ? MANAGER_HINT : SITE_MESSAGES[MANAGER_HINT][code];
+      const expectedDownloadLead =
+        code === "en" ? DOWNLOAD_LEAD : SITE_MESSAGES[DOWNLOAD_LEAD][code];
+      const expectedArchiveCta =
+        code === "en" ? ARCHIVE_CTA : SITE_MESSAGES[ARCHIVE_CTA][code];
+      const expectedVerifyLabel =
+        code === "en" ? VERIFY_LABEL : SITE_MESSAGES[VERIFY_LABEL][code];
+      const expectedRemoveQuestion =
+        code === "en" ? REMOVE_QUESTION : SITE_MESSAGES[REMOVE_QUESTION][code];
+      const expectedRemoveAnswer =
+        code === "en" ? REMOVE_ANSWER : SITE_MESSAGES[REMOVE_ANSWER][code];
       const expectedFaq = code === "en" ? FAQ_Q : SITE_MESSAGES[FAQ_Q][code];
       const expectedAlt = code === "en" ? ALT : SITE_MESSAGES[ALT][code];
       const expectedMetaTitle =
@@ -99,6 +116,15 @@ test.describe("23 UI locales", () => {
       await expect(page.getByTestId("Hero--manual-install")).toContainText(
         expectedManualCta,
       );
+      await expect(page.getByTestId("Download")).toContainText(
+        expectedDownloadLead,
+      );
+      await expect(page.getByTestId("Download--archive-link")).toContainText(
+        expectedArchiveCta,
+      );
+      await expect(
+        page.getByTestId("Download--verify").locator("summary"),
+      ).toContainText(expectedVerifyLabel);
       await expect(page.getByTestId("Download--guide")).toContainText(
         expectedGuideTitle,
       );
@@ -108,17 +134,27 @@ test.describe("23 UI locales", () => {
       await expect(page.getByTestId("Download--manager-install")).toContainText(
         expectedInstallCta,
       );
-      await expect(
-        page.getByTestId("Download--manager-uninstall"),
-      ).toHaveAttribute("href", managerDeepLink("uninstall", code));
-      await expect(
-        page.getByTestId("Download--manager-uninstall"),
-      ).toContainText(expectedRemoveCta);
+      await expect(page.getByTestId("Download--manager-uninstall")).toHaveCount(
+        0,
+      );
       await expect(page.getByTestId("Download--manager-hint")).toHaveText(
         expectedHint,
       );
       await expect(page.getByTestId("Faq--trigger-0")).toContainText(
         expectedFaq,
+      );
+      await expect(page.getByTestId("Faq--trigger-11")).toContainText(
+        expectedRemoveQuestion,
+      );
+      await expect(page.getByTestId("Faq--answer-11")).toContainText(
+        expectedRemoveAnswer,
+      );
+      await expect(page.getByTestId("Faq--uninstall")).toHaveAttribute(
+        "href",
+        managerDeepLink("uninstall", code),
+      );
+      await expect(page.getByTestId("Faq--uninstall")).toContainText(
+        expectedRemoveCta,
       );
       await expect(page).toHaveTitle(expectedMetaTitle);
       await expect(page.locator('meta[name="description"]')).toHaveAttribute(
@@ -137,9 +173,15 @@ test.describe("23 UI locales", () => {
         expect(expectedGuideTitle).not.toBe(GUIDE_TITLE);
         expect(expectedRemoveCta).not.toBe(REMOVE_CTA);
         expect(expectedHint).not.toBe(MANAGER_HINT);
+        expect(expectedDownloadLead).not.toBe(DOWNLOAD_LEAD);
+        expect(expectedArchiveCta).not.toBe(ARCHIVE_CTA);
+        expect(expectedVerifyLabel).not.toBe(VERIFY_LABEL);
+        expect(expectedRemoveQuestion).not.toBe(REMOVE_QUESTION);
+        expect(expectedRemoveAnswer).not.toBe(REMOVE_ANSWER);
         expect(expectedFaq).not.toBe(FAQ_Q);
         expect(expectedAlt).not.toBe(ALT);
         await expect(page.locator("body")).not.toContainText(HERO_LEAD);
+        await expect(page.locator("body")).not.toContainText(DOWNLOAD_LEAD);
         await expect(page.locator("body")).not.toContainText(FAQ_Q);
       }
 

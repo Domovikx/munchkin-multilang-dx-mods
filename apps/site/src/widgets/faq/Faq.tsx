@@ -3,6 +3,7 @@ import * as stylex from "@stylexjs/stylex";
 import { focusRing, reducedMotion } from "@munchkin-multilang/ui/tokens.stylex";
 import { SITE_DATA } from "../../shared/config/site";
 import { useSiteI18n, type SiteCatalogKey } from "../../shared/i18n/i18n";
+import { managerDeepLink } from "../../shared/lib/manager-link";
 import { Container } from "../../shared/ui/Container";
 import { Icon } from "../../shared/ui/icons";
 import { SectionHeading } from "../../shared/ui/SectionHeading";
@@ -14,6 +15,10 @@ interface FaqEntry {
   readonly question: SiteCatalogKey;
   readonly answer: SiteCatalogKey;
   readonly needsEmail?: boolean;
+  readonly link?: {
+    readonly label: SiteCatalogKey;
+    readonly href: string;
+  };
 }
 
 const ENTRIES: readonly FaqEntry[] = [
@@ -72,6 +77,15 @@ const ENTRIES: readonly FaqEntry[] = [
     question: "Where are the source and licenses?",
     answer:
       "The code is MIT, the translation is CC BY-NC 4.0, and the fonts are OFL 1.1. Everything is linked in the footer.",
+  },
+  {
+    question: "How do I remove the translation?",
+    answer:
+      "Open the manager and remove the mod — it deletes only the files the mod added. The game itself is not changed.",
+    link: {
+      label: "Remove mod via manager",
+      href: managerDeepLink("uninstall"),
+    },
   },
 ];
 
@@ -136,11 +150,22 @@ export function Faq() {
                   hidden={!open}
                   data-testid={`${ROOT}--answer-${index}`}
                 >
-                  <p {...stylex.props(styles.answer)}>
-                    {entry.needsEmail
-                      ? t(entry.answer, { email: SITE_DATA.contactEmail })
-                      : t(entry.answer)}
-                  </p>
+                  <div {...stylex.props(styles.answerBody)}>
+                    <p {...stylex.props(styles.answer)}>
+                      {entry.needsEmail
+                        ? t(entry.answer, { email: SITE_DATA.contactEmail })
+                        : t(entry.answer)}
+                    </p>
+                    {entry.link ? (
+                      <a
+                        href={entry.link.href}
+                        data-testid={`${ROOT}--uninstall`}
+                        {...stylex.props(styles.answerLink, focusRing.ring)}
+                      >
+                        {t(entry.link.label)}
+                      </a>
+                    ) : null}
+                  </div>
                 </div>
               </article>
             );

@@ -34,8 +34,25 @@ export function App() {
     // the sections, so the browser cannot jump on its own.
     const hash = window.location.hash.slice(1);
     if (!hash) return;
-    const target = document.getElementById(decodeURIComponent(hash));
-    if (target) requestAnimationFrame(() => target.scrollIntoView());
+    let cancelled = false;
+    const targetId = decodeURIComponent(hash);
+    const align = () => {
+      if (cancelled) return;
+      document.getElementById(targetId)?.scrollIntoView();
+    };
+    requestAnimationFrame(align);
+    // Web fonts above the target shift section heights after the first paint
+    // (the first render requests them only after mount), so re-anchor once
+    // each font batch settles and deep links clear the sticky header.
+    const onFontsDone = () => {
+      if (!cancelled) requestAnimationFrame(align);
+    };
+    document.fonts?.addEventListener("loadingdone", onFontsDone);
+    void document.fonts?.ready.then(onFontsDone);
+    return () => {
+      cancelled = true;
+      document.fonts?.removeEventListener("loadingdone", onFontsDone);
+    };
   }, []);
 
   useEffect(() => {

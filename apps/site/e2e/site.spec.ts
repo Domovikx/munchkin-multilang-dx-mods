@@ -192,9 +192,18 @@ test.describe("landing shell", () => {
       "href",
       "munchkin-multilang://install",
     );
-    await expect(
-      page.getByTestId("Download--manager-uninstall"),
-    ).toHaveAttribute("href", "munchkin-multilang://uninstall");
+    await expect(page.getByTestId("Download--manager-uninstall")).toHaveCount(
+      0,
+    );
+    const verify = page.getByTestId("Download--verify");
+    await expect(verify.locator("summary")).toContainText("Verify download");
+    await expect(page.getByTestId("Download--manifest")).not.toBeVisible();
+    await verify.locator("summary").click();
+    await expect(page.getByTestId("Download--manifest")).toBeVisible();
+    await expect(page.getByTestId("Download--checksums")).toBeVisible();
+    await expect(page.getByTestId("Download--archive-link")).toContainText(
+      "Download main.7z",
+    );
     const guide = page.getByTestId("Download--guide");
     await expect(guide).toBeVisible();
     await expect(guide).toContainText("How to install manually");
@@ -208,45 +217,61 @@ test.describe("landing shell", () => {
     const panelText = await page.getByTestId("Download--release").innerText();
     expect(panelText).toContain(release.tag);
     expect(panelText).toContain("Portable .exe");
+    expect(panelText).toContain("One-click install");
+    expect(panelText).toContain("Manual install");
     expect(panelText).toContain(
       formatFileSize("en", release.manager.size ?? 0),
     );
     expect(panelText).toContain(formatFileSize("en", release.archive.size));
     expect(panelText).toContain(release.archive.sha256);
+
+    await page.getByTestId("Faq--trigger-11").click();
+    const uninstall = page.getByTestId("Faq--uninstall");
+    await expect(uninstall).toBeVisible();
+    await expect(uninstall).toHaveAttribute(
+      "href",
+      "munchkin-multilang://uninstall",
+    );
+    await expect(uninstall).toContainText("Remove mod via manager");
     await expect(page.getByTestId("Download--coming-soon")).toHaveCount(0);
   });
 
-  test("hero install button falls back to the manager download when no protocol handler opens", async ({
-    page,
-  }) => {
-    const release = manifestFixture();
-    const fallbackUrl = `${SITE_ORIGIN}/fake-manager.exe`;
-    const data: SiteData = {
-      ...SITE_DATA,
-      release: {
-        ...release,
-        manager: { ...release.manager, url: fallbackUrl },
-      },
-    };
-    await page.route("**/fake-manager.exe", (route) =>
-      route.fulfill({
-        status: 200,
-        headers: {
-          "content-type": "application/octet-stream",
-          "content-disposition": `attachment; filename="${release.manager.asset}"`,
+  for (const installButton of [
+    "Hero--manager-install",
+    "Download--manager-install",
+  ] as const) {
+    test(`${installButton} falls back to the manager download when no protocol handler opens`, async ({
+      page,
+    }) => {
+      const release = manifestFixture();
+      const fallbackUrl = `${SITE_ORIGIN}/fake-manager.exe`;
+      const data: SiteData = {
+        ...SITE_DATA,
+        release: {
+          ...release,
+          manager: { ...release.manager, url: fallbackUrl },
         },
-        body: "MZ fake manager",
-      }),
-    );
-    await page.addInitScript((override) => {
-      window.__SITE_DATA_OVERRIDE__ = override;
-    }, data);
-    await page.goto("/");
-    const downloadPromise = page.waitForEvent("download", { timeout: 6000 });
-    await page.getByTestId("Hero--manager-install").click();
-    const download = await downloadPromise;
-    expect(download.suggestedFilename()).toBe(release.manager.asset);
-  });
+      };
+      await page.route("**/fake-manager.exe", (route) =>
+        route.fulfill({
+          status: 200,
+          headers: {
+            "content-type": "application/octet-stream",
+            "content-disposition": `attachment; filename="${release.manager.asset}"`,
+          },
+          body: "MZ fake manager",
+        }),
+      );
+      await page.addInitScript((override) => {
+        window.__SITE_DATA_OVERRIDE__ = override;
+      }, data);
+      await page.goto("/");
+      const downloadPromise = page.waitForEvent("download", { timeout: 6000 });
+      await page.getByTestId(installButton).click();
+      const download = await downloadPromise;
+      expect(download.suggestedFilename()).toBe(release.manager.asset);
+    });
+  }
 
   test("visual screenshots 360/768/1440 (en, he, zh-CN) without overflow", async ({
     page,

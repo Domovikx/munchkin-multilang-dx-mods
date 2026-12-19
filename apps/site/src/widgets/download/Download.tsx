@@ -1,6 +1,7 @@
 import * as stylex from "@stylexjs/stylex";
 import { useSiteI18n } from "../../shared/i18n/i18n";
 import { formatDate, formatFileSize } from "../../shared/lib/format";
+import { useManagerInstall } from "../../shared/lib/manager-install";
 import { managerDeepLink } from "../../shared/lib/manager-link";
 import { Badge } from "../../shared/ui/Badge";
 import { Container } from "../../shared/ui/Container";
@@ -16,6 +17,9 @@ export const ROOT = "Download";
 export function Download() {
   const { t, locale } = useSiteI18n();
   const release = SITE_DATA.release;
+  const handleInstallClick = useManagerInstall(
+    release ? release.manager : null,
+  );
 
   return (
     <section id="download" data-testid={ROOT} {...stylex.props(styles.section)}>
@@ -23,12 +27,15 @@ export function Download() {
         <SectionHeading
           title={t("Download")}
           lead={t(
-            "Download the portable manager for Windows, or the archive for a manual install. All files are on GitHub Releases.",
+            "Two ways to install: one click with the Windows manager, or manually from the archive. All files are on GitHub Releases.",
           )}
         />
 
         {release ? (
-          <div data-testid={`${ROOT}--release`} {...stylex.props(styles.panel)}>
+          <div
+            data-testid={`${ROOT}--release`}
+            {...stylex.props(styles.content)}
+          >
             <div {...stylex.props(styles.grid)}>
               <article
                 data-testid={`${ROOT}--manager`}
@@ -37,30 +44,31 @@ export function Download() {
                 <div {...stylex.props(styles.cardHead)}>
                   <div {...stylex.props(styles.cardTitleWrap)}>
                     <h3 {...stylex.props(styles.cardTitle)}>
-                      {t("Manager for Windows")}
+                      {t("One-click install")}
                     </h3>
                     <p {...stylex.props(styles.cardSubtitle)}>
-                      {t("Portable .exe")} · {release.tag}
+                      {t("Manager for Windows")} · {t("Portable .exe")}
                     </p>
                   </div>
                   <span aria-hidden="true" {...stylex.props(styles.cardIcon)}>
                     <Icon name="download" size={22} />
                   </span>
                 </div>
-                <ul {...stylex.props(styles.metaList)}>
-                  <li>
-                    {t("Released {date}", {
+                <p {...stylex.props(styles.meta)}>
+                  {[
+                    release.tag,
+                    t("Released {date}", {
                       date: formatDate(locale, release.date),
-                    })}
-                  </li>
-                  {release.manager.size !== null ? (
-                    <li>
-                      {t("Size: {size}", {
-                        size: formatFileSize(locale, release.manager.size),
-                      })}
-                    </li>
-                  ) : null}
-                </ul>
+                    }),
+                    release.manager.size !== null
+                      ? t("Size: {size}", {
+                          size: formatFileSize(locale, release.manager.size),
+                        })
+                      : null,
+                  ]
+                    .filter((item): item is string => Boolean(item))
+                    .join(" · ")}
+                </p>
                 <ul {...stylex.props(styles.featureList)}>
                   <li {...stylex.props(styles.featureItem)}>
                     <span
@@ -84,6 +92,7 @@ export function Download() {
                 <div {...stylex.props(styles.cardActions)}>
                   <LinkButton
                     href={managerDeepLink("install", locale)}
+                    onClick={handleInstallClick}
                     icon="download"
                     data-testid={`${ROOT}--manager-install`}
                   >
@@ -98,32 +107,15 @@ export function Download() {
                   >
                     {t("Download the manager")}
                   </LinkButton>
-                  <LinkButton
-                    href={release.pageUrl}
-                    external
-                    variant="ghost"
-                    data-testid={`${ROOT}--release-page`}
-                  >
-                    {t("All releases")}
-                  </LinkButton>
                 </div>
-                <div {...stylex.props(styles.managerFoot)}>
-                  <p
-                    data-testid={`${ROOT}--manager-hint`}
-                    {...stylex.props(styles.managerHint)}
-                  >
-                    {t(
-                      "If the manager is not installed yet, download and run it once — after that this button opens it directly.",
-                    )}
-                  </p>
-                  <a
-                    href={managerDeepLink("uninstall")}
-                    data-testid={`${ROOT}--manager-uninstall`}
-                    {...stylex.props(styles.inlineLink, focusRing.ring)}
-                  >
-                    {t("Remove mod via manager")}
-                  </a>
-                </div>
+                <p
+                  data-testid={`${ROOT}--manager-hint`}
+                  {...stylex.props(styles.managerHint)}
+                >
+                  {t(
+                    "Opens the manager with your language selected. First time? The same button downloads the manager — run it once.",
+                  )}
+                </p>
               </article>
 
               <article
@@ -133,70 +125,78 @@ export function Download() {
                 <div {...stylex.props(styles.cardHead)}>
                   <div {...stylex.props(styles.cardTitleWrap)}>
                     <h3 {...stylex.props(styles.cardTitle)}>
-                      {t("Manual install archive")}
+                      {t("Manual install")}
                     </h3>
                     <p {...stylex.props(styles.cardSubtitle)}>
-                      {t("Version {version}", { version: release.tag })}
+                      <span {...stylex.props(styles.fileName)}>
+                        {release.archive.name}
+                      </span>{" "}
+                      · {formatFileSize(locale, release.archive.size)}
                     </p>
                   </div>
                   <span aria-hidden="true" {...stylex.props(styles.cardIcon)}>
                     <Icon name="database" size={22} />
                   </span>
                 </div>
-                <div {...stylex.props(styles.fileCard)}>
-                  <span {...stylex.props(styles.fileName)}>
-                    {release.archive.name}
-                  </span>
-                  <span {...stylex.props(styles.cardSubtitle)}>
-                    {t("Released {date}", {
+                <p {...stylex.props(styles.meta)}>
+                  {[
+                    release.tag,
+                    t("Released {date}", {
                       date: formatDate(locale, release.date),
-                    })}{" "}
-                    ·{" "}
-                    {t("Size: {size}", {
-                      size: formatFileSize(locale, release.archive.size),
-                    })}
-                  </span>
-                  <div {...stylex.props(styles.fileLinks)}>
-                    <LinkButton
-                      href={release.archive.url}
-                      external
-                      variant="secondary"
-                      icon="download"
-                      data-testid={`${ROOT}--archive-link`}
-                    >
-                      {t("Download")}
-                    </LinkButton>
+                    }),
+                  ].join(" · ")}
+                </p>
+                <div {...stylex.props(styles.archiveActions)}>
+                  <LinkButton
+                    href={release.archive.url}
+                    external
+                    variant="secondary"
+                    icon="download"
+                    data-testid={`${ROOT}--archive-link`}
+                  >
+                    {t("Download main.7z")}
+                  </LinkButton>
+                </div>
+                <details
+                  data-testid={`${ROOT}--verify`}
+                  {...stylex.props(styles.verify)}
+                >
+                  <summary
+                    {...stylex.props(styles.verifySummary, focusRing.ring)}
+                  >
+                    {t("Verify download")}
+                  </summary>
+                  <div {...stylex.props(styles.verifyBody)}>
+                    <div {...stylex.props(styles.fileLinks)}>
+                      <a
+                        href={release.manifestUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        data-testid={`${ROOT}--manifest`}
+                        {...stylex.props(styles.inlineLink, focusRing.ring)}
+                      >
+                        {t("Manifest")}
+                        <Icon name="external" size={16} />
+                      </a>
+                      <a
+                        href={release.checksumsUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        data-testid={`${ROOT}--checksums`}
+                        {...stylex.props(styles.inlineLink, focusRing.ring)}
+                      >
+                        {t("SHA-256 checksums")}
+                        <Icon name="external" size={16} />
+                      </a>
+                    </div>
+                    <code {...stylex.props(styles.sha)}>
+                      sha256: {release.archive.sha256}
+                    </code>
                   </div>
-                </div>
-                <div {...stylex.props(styles.fileCard)}>
-                  <span {...stylex.props(styles.fileLinks)}>
-                    <a
-                      href={release.manifestUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      data-testid={`${ROOT}--manifest`}
-                      {...stylex.props(styles.inlineLink, focusRing.ring)}
-                    >
-                      {t("Manifest")}
-                      <Icon name="external" size={16} />
-                    </a>
-                    <a
-                      href={release.checksumsUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      data-testid={`${ROOT}--checksums`}
-                      {...stylex.props(styles.inlineLink, focusRing.ring)}
-                    >
-                      {t("SHA-256 checksums")}
-                      <Icon name="external" size={16} />
-                    </a>
-                  </span>
-                  <span {...stylex.props(styles.sha)}>
-                    sha256: {release.archive.sha256}
-                  </span>
-                </div>
+                </details>
               </article>
             </div>
+
             <div data-testid={`${ROOT}--guide`} {...stylex.props(styles.guide)}>
               <h4 {...stylex.props(styles.guideTitle)}>
                 {t("How to install manually")}
@@ -298,7 +298,7 @@ export function Download() {
               "All downloads come from GitHub Releases. This page has no trackers and collects no data.",
             )}
           </p>
-          {release ? null : (
+          {release ? (
             <a
               href={SITE_DATA.links.releases}
               target="_blank"
@@ -309,7 +309,7 @@ export function Download() {
               {t("All releases")}
               <Icon name="external" size={16} />
             </a>
-          )}
+          ) : null}
         </div>
       </Container>
     </section>

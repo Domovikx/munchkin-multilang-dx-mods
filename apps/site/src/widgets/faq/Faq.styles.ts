@@ -67,13 +67,35 @@ export const styles = stylex.create({
   chevronOpen: {
     transform: "rotate(180deg)",
   },
-  answer: {
-    margin: 0,
+  answerBody: {
+    display: "flex",
+    flexDirection: "column",
+    alignItems: "flex-start",
+    gap: spacing.sm,
     paddingInline: spacing.xl,
     paddingBottom: spacing.xl,
+  },
+  answer: {
+    margin: 0,
     fontFamily: "var(--site-font-body, serif)",
     fontSize: fontSizes.md,
     lineHeight: lineHeights.relaxed,
     color: colors.textMuted,
+  },
+  answerLink: {
+    display: "inline-flex",
+    alignItems: "center",
+    gap: spacing.xs,
+    minHeight: sizes.tapTarget,
+    paddingInline: spacing.sm,
+    borderRadius: radii.sm,
+    color: colors.link,
+    fontFamily: "var(--site-font-ui, sans-serif)",
+    fontSize: fontSizes.md,
+    textDecorationLine: "underline",
+    textUnderlineOffset: "3px",
+    ":hover": {
+      color: colors.accentHover,
+    },
   },
 });
