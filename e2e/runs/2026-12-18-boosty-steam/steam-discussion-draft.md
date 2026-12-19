@@ -7,10 +7,10 @@
 - **Правила:** `indie-ops/skills/steam-guide/{SKILL,MAP}.md`: все ссылки — только `[url=…]текст[/url]`, без голых URL/доменов; без цен и донатов.
 - **Порядок:** тема опубликована; ссылку на гайд добавить после его публикации (сейчас ведёт на раздел Steam Guides).
 
-## 1. Заголовок (EN, 96 символов)
+## 1. Заголовок (EN, 81 символ)
 
 ```text
-[2.1.0+] Full Munchkin Digital translation in 23 languages — free, one-click install
+[2.1.0+] Full Munchkin Digital translation in 23 languages — free, 2-step install
 ```
 
 ## 2. Текст темы (BBCode, опубликовано)

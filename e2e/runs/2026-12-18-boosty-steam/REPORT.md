@@ -52,12 +52,12 @@
   `POST /forum/42903726/General/createtopic/0/` → `{"success":1,"gidtopic":"581690910205704281","topic_url":"https://steamcommunity.com/app/1722860/discussions/0/581690910205704281/"}`.
 - 2026-12-19 по просьбе владельца тема переведена на английский (аудитория Steam
   в основном англоязычная): заголовок
-  `[2.1.0+] Full Munchkin Digital translation in 23 languages — free, one-click install`,
+  `[2.1.0+] Full Munchkin Digital translation in 23 languages — free, 2-step install`,
   тело — полный EN-вариант с первой строкой языков, установкой в 3 шага,
   ссылками `[url]` и «Good to know» без цен/донатов.
 - **Статус:** тема прошла автопроверку и доступна публично:
   https://steamcommunity.com/app/1722860/discussions/0/581690910205704281/ .
-  После публикации гайда заменить ссылку на раздел Steam Guides прямой ссылкой на гайд.
+  После публикации гайда заменить ссылку на раздел Steam Guides прямой ссылкой на гайд. 2026-12-19: заголовок обновлён на «2-step install» (лендинг перешёл на шаги 1 скачать → 2 установить); после правки тема снова временно на автопроверке Steam — перепроверить позже.
 
 ### Гайд (готов, но не опубликован — ошибка Steam `fileuploadsuccess=8`)
 
