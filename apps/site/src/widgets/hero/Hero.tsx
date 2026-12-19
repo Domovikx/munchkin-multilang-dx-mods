@@ -15,7 +15,7 @@ export const ROOT = "Hero";
 export function Hero() {
   const { t, locale } = useSiteI18n();
   const [heroLoaded, setHeroLoaded] = useState(false);
-  const installFallback = useRef<number | null>(null);
+  const installCleanup = useRef<() => void>(() => {});
   const release = SITE_DATA.release;
   const inGameCount = SITE_DATA.languages.length;
   const translationCount = SITE_DATA.languages.filter(
@@ -26,35 +26,34 @@ export function Hero() {
     ? (SCREENSHOT_ALT_KEYS[heroShot.id] ?? "Main menu in Russian")
     : "Main menu in Russian";
 
-  const clearInstallFallback = () => {
-    if (installFallback.current !== null) {
-      window.clearTimeout(installFallback.current);
-      installFallback.current = null;
-    }
-  };
-
-  useEffect(() => clearInstallFallback, []);
+  useEffect(() => () => installCleanup.current(), []);
 
   /**
    * Deep link opens the manager and starts installation when it is already
    * installed. When no handler takes focus (first visit), fall back to the
    * portable manager download so one button still works for everyone.
+   * A handler that is registered but broken (missing/renamed exe) returns focus
+   * to the tab shortly afterwards; that also triggers the download fallback.
    */
   const handleInstallClick = () => {
     if (!release) return;
-    clearInstallFallback();
-    const cancel = () => clearInstallFallback();
-    const onVisibility = () => {
-      if (document.hidden) clearInstallFallback();
-    };
-    window.addEventListener("blur", cancel, { once: true });
-    document.addEventListener("visibilitychange", onVisibility, {
-      once: true,
-    });
-    installFallback.current = window.setTimeout(() => {
-      window.removeEventListener("blur", cancel);
+    installCleanup.current();
+    let fallbackTimer: number | null = null;
+    let focusTimer: number | null = null;
+
+    const cleanup = () => {
+      if (fallbackTimer !== null) window.clearTimeout(fallbackTimer);
+      if (focusTimer !== null) window.clearTimeout(focusTimer);
+      fallbackTimer = null;
+      focusTimer = null;
+      window.removeEventListener("blur", onBlur);
+      window.removeEventListener("focus", onFocus);
       document.removeEventListener("visibilitychange", onVisibility);
-      installFallback.current = null;
+      installCleanup.current = () => {};
+    };
+
+    const downloadManager = () => {
+      cleanup();
       if (document.hidden) return;
       const link = document.createElement("a");
       link.href = release.manager.url;
@@ -64,7 +63,33 @@ export function Hero() {
       document.body.appendChild(link);
       link.click();
       link.remove();
-    }, 1600);
+    };
+
+    const onFocus = () => {
+      if (focusTimer !== null) window.clearTimeout(focusTimer);
+      focusTimer = null;
+      downloadManager();
+    };
+
+    const onBlur = () => {
+      if (fallbackTimer !== null) {
+        window.clearTimeout(fallbackTimer);
+        fallbackTimer = null;
+      }
+      // If the protocol prompt was cancelled or the app failed to start,
+      // focus returns to the tab and we download the manager as fallback.
+      window.addEventListener("focus", onFocus, { once: true });
+      focusTimer = window.setTimeout(cleanup, 4000);
+    };
+
+    const onVisibility = () => {
+      if (document.hidden) cleanup();
+    };
+
+    window.addEventListener("blur", onBlur, { once: true });
+    document.addEventListener("visibilitychange", onVisibility);
+    installCleanup.current = cleanup;
+    fallbackTimer = window.setTimeout(downloadManager, 1600);
   };
   return (
     <section id="top" data-testid={ROOT} {...stylex.props(styles.section)}>
