@@ -1,6 +1,7 @@
 import type { SVGProps } from "react";
 
 export type IconName =
+  | "arrow-down"
   | "arrow-up"
   | "check"
   | "chevron-down"
@@ -50,6 +51,13 @@ export function Icon({ name, size = 20, ...rest }: IconProps) {
 
 function paths(name: IconName) {
   switch (name) {
+    case "arrow-down":
+      return (
+        <>
+          <path d="M12 5v14" />
+          <path d="m19 12-7 7-7-7" />
+        </>
+      );
     case "arrow-up":
       return (
         <>

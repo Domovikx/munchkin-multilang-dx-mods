@@ -185,17 +185,71 @@ test.describe("landing shell", () => {
       release.manager.url,
     );
     await expect(page.getByTestId("Hero--manager-download")).toContainText(
-      "1. Download the manager",
+      "Download the manager",
     );
     await expect(page.getByTestId("Hero--manager-install")).toContainText(
-      "2. Install translation",
+      "Install translation",
+    );
+    await expect(page.getByTestId("Hero--manager-download")).not.toContainText(
+      "1. Download",
+    );
+    await expect(page.getByTestId("Hero--manager-install")).not.toContainText(
+      "2. Install",
     );
     await expect(page.getByTestId("Download--manager-link")).toContainText(
-      "1. Download the manager",
+      "Download the manager",
     );
     await expect(page.getByTestId("Download--manager-install")).toContainText(
-      "2. Install translation",
+      "Install translation",
     );
+    await expect(page.getByTestId("Download--manager-link")).not.toContainText(
+      "1. Download",
+    );
+    await expect(
+      page.getByTestId("Download--manager-install"),
+    ).not.toContainText("2. Install");
+    const flowOrder = await page.evaluate(() => {
+      const rect = (id: string) => {
+        const node = document.querySelector(`[data-testid="${id}"]`);
+        return node ? node.getBoundingClientRect() : null;
+      };
+      const stepOf = (id: string) =>
+        document
+          .querySelector(`[data-testid="${id}"]`)
+          ?.getAttribute("data-step") ?? null;
+      const heroFirst = rect("Hero--manager-download");
+      const heroSecond = rect("Hero--manager-install");
+      const cardFirst = rect("Download--manager-link");
+      const cardSecond = rect("Download--manager-install");
+      return {
+        heroSteps: [
+          stepOf("Hero--manager-download"),
+          stepOf("Hero--manager-install"),
+        ],
+        cardSteps: [
+          stepOf("Download--manager-link"),
+          stepOf("Download--manager-install"),
+        ],
+        heroTopOrder:
+          heroFirst && heroSecond ? heroFirst.top < heroSecond.top : false,
+        heroStartAligned:
+          heroFirst && heroSecond
+            ? Math.abs(heroFirst.left - heroSecond.left) <= 1
+            : false,
+        cardTopOrder:
+          cardFirst && cardSecond ? cardFirst.top < cardSecond.top : false,
+        cardStartAligned:
+          cardFirst && cardSecond
+            ? Math.abs(cardFirst.left - cardSecond.left) <= 1
+            : false,
+      };
+    });
+    expect(flowOrder.heroSteps).toEqual(["1", "2"]);
+    expect(flowOrder.cardSteps).toEqual(["1", "2"]);
+    expect(flowOrder.heroTopOrder).toBe(true);
+    expect(flowOrder.heroStartAligned).toBe(true);
+    expect(flowOrder.cardTopOrder).toBe(true);
+    expect(flowOrder.cardStartAligned).toBe(true);
     await expect(page.getByTestId("Hero--manager-install")).toHaveAttribute(
       "href",
       "munchkin-multilang://install",
@@ -233,8 +287,10 @@ test.describe("landing shell", () => {
     const panelText = await page.getByTestId("Download--release").innerText();
     expect(panelText).toContain(release.tag);
     expect(panelText).toContain("Portable .exe");
-    expect(panelText).toContain("One-click install");
+    expect(panelText).toContain("Manager for Windows");
     expect(panelText).toContain("Manual install");
+    expect(panelText.toLowerCase()).not.toContain("one-click");
+    await expect(page.getByTestId("Download")).not.toContainText("one click");
     expect(panelText).toContain(
       formatFileSize("en", release.manager.size ?? 0),
     );
@@ -660,6 +716,8 @@ test.describe("landing shell", () => {
     const stats = await page.getByTestId("Hero").innerText();
     expect(stats).toContain("22");
     expect(stats).toContain("Complete translations");
+    expect(stats).toContain("Steps to install");
+    expect(stats).not.toContain("One-click install");
     expect(stats).not.toContain("Not in game yet");
 
     await page.evaluate(() => {

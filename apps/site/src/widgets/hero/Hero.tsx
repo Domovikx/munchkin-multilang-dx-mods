@@ -10,6 +10,7 @@ import { managerDeepLink } from "../../shared/lib/manager-link";
 import { Badge } from "../../shared/ui/Badge";
 import { Container } from "../../shared/ui/Container";
 import { LinkButton } from "../../shared/ui/LinkButton";
+import { ManagerInstallSteps } from "../../shared/ui/ManagerInstallSteps";
 import { styles } from "./Hero.styles";
 
 export const ROOT = "Hero";
@@ -51,25 +52,16 @@ export function Hero() {
             <div {...stylex.props(styles.actionsWrap)}>
               {release ? (
                 <>
-                  <div {...stylex.props(styles.actions)}>
-                    <LinkButton
-                      href={release.manager.url}
-                      download={release.manager.asset}
-                      icon="download"
-                      data-testid={`${ROOT}--manager-download`}
-                    >
-                      {`1. ${t("Download the manager")}`}
-                    </LinkButton>
-                    <LinkButton
-                      href={managerDeepLink("install", locale)}
-                      onClick={handleInstallClick}
-                      variant="secondary"
-                      icon="download"
-                      data-testid={`${ROOT}--manager-install`}
-                    >
-                      {`2. ${t("Install translation")}`}
-                    </LinkButton>
-                  </div>
+                  <ManagerInstallSteps
+                    managerUrl={release.manager.url}
+                    managerAsset={release.manager.asset}
+                    installHref={managerDeepLink("install", locale)}
+                    onInstallClick={handleInstallClick}
+                    downloadLabel={t("Download the manager")}
+                    installLabel={t("Install translation")}
+                    downloadTestId={`${ROOT}--manager-download`}
+                    installTestId={`${ROOT}--manager-install`}
+                  />
                   <a
                     href="#download"
                     data-testid={`${ROOT}--manual-install`}
@@ -152,10 +144,10 @@ export function Hero() {
           </div>
           <div {...stylex.props(styles.stat)}>
             <span dir="ltr" {...stylex.props(styles.statValue)}>
-              1
+              2
             </span>
             <span {...stylex.props(styles.statLabel)}>
-              {t("One-click install")}
+              {t("Steps to install")}
             </span>
           </div>
         </div>

@@ -122,9 +122,6 @@ export const styles = stylex.create({
     color: colors.teal,
   },
   cardActions: {
-    display: "flex",
-    flexWrap: "wrap",
-    gap: spacing.sm,
     marginTop: "auto",
     paddingTop: spacing.sm,
   },

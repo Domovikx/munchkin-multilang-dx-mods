@@ -34,7 +34,8 @@ const REMOVE_CTA = "Remove mod via manager";
 const MANAGER_HINT =
   "If the manager is not installed yet, download and run it once — after that this button opens it directly.";
 const DOWNLOAD_LEAD =
-  "Two ways to install: one click with the Windows manager, or manually from the archive. All files are on GitHub Releases.";
+  "Two ways to install: the Windows manager in two steps — download it once, then install the translation — or manually from the archive. All files are on GitHub Releases.";
+const STEPS_LABEL = "Steps to install";
 const ARCHIVE_CTA = "Download main.7z";
 const VERIFY_LABEL = "Verify download";
 const REMOVE_QUESTION = "How do I remove the translation?";
@@ -87,6 +88,8 @@ test.describe("23 UI locales", () => {
         code === "en" ? MANAGER_HINT : SITE_MESSAGES[MANAGER_HINT][code];
       const expectedDownloadLead =
         code === "en" ? DOWNLOAD_LEAD : SITE_MESSAGES[DOWNLOAD_LEAD][code];
+      const expectedStepsLabel =
+        code === "en" ? STEPS_LABEL : SITE_MESSAGES[STEPS_LABEL][code];
       const expectedArchiveCta =
         code === "en" ? ARCHIVE_CTA : SITE_MESSAGES[ARCHIVE_CTA][code];
       const expectedVerifyLabel =
@@ -112,10 +115,17 @@ test.describe("23 UI locales", () => {
         "href",
         managerDeepLink("install", code),
       );
+      await expect(page.getByTestId("Hero")).toContainText(expectedStepsLabel);
       await expect(page.getByTestId("Hero--manager-download")).toContainText(
-        `1. ${expectedDownloadCta}`,
+        expectedDownloadCta,
       );
+      await expect(
+        page.getByTestId("Hero--manager-download"),
+      ).not.toContainText(`1. ${expectedDownloadCta}`);
       await expect(page.getByTestId("Hero--manager-install")).toContainText(
+        expectedInstallCta,
+      );
+      await expect(page.getByTestId("Hero--manager-install")).not.toContainText(
         `2. ${expectedInstallCta}`,
       );
       await expect(page.getByTestId("Hero--manager-hint")).toHaveCount(0);
@@ -138,11 +148,17 @@ test.describe("23 UI locales", () => {
         page.getByTestId("Download--manager-install"),
       ).toHaveAttribute("href", managerDeepLink("install", code));
       await expect(page.getByTestId("Download--manager-link")).toContainText(
-        `1. ${expectedDownloadCta}`,
+        expectedDownloadCta,
       );
+      await expect(
+        page.getByTestId("Download--manager-link"),
+      ).not.toContainText(`1. ${expectedDownloadCta}`);
       await expect(page.getByTestId("Download--manager-install")).toContainText(
-        `2. ${expectedInstallCta}`,
+        expectedInstallCta,
       );
+      await expect(
+        page.getByTestId("Download--manager-install"),
+      ).not.toContainText(`2. ${expectedInstallCta}`);
       await expect(page.getByTestId("Download--manager-uninstall")).toHaveCount(
         0,
       );
@@ -177,6 +193,7 @@ test.describe("23 UI locales", () => {
       if (code !== "en") {
         expect(expectedTitle).not.toBe(HERO_TITLE);
         expect(expectedLead).not.toBe(HERO_LEAD);
+        expect(expectedStepsLabel).not.toBe(STEPS_LABEL);
         expect(expectedInstallCta).not.toBe(INSTALL_CTA);
         expect(expectedManualCta).not.toBe(MANUAL_CTA);
         expect(expectedGuideTitle).not.toBe(GUIDE_TITLE);

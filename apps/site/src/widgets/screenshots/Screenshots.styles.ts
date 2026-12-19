@@ -176,7 +176,7 @@ export const styles = stylex.create({
       opacity: 1,
     },
     "@media (max-width: 640px)": {
-      width: "68px",
+      width: "72px",
     },
   },
   thumbActive: {

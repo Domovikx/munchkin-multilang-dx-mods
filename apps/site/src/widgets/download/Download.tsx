@@ -7,6 +7,7 @@ import { Badge } from "../../shared/ui/Badge";
 import { Container } from "../../shared/ui/Container";
 import { Icon } from "../../shared/ui/icons";
 import { LinkButton } from "../../shared/ui/LinkButton";
+import { ManagerInstallSteps } from "../../shared/ui/ManagerInstallSteps";
 import { SectionHeading } from "../../shared/ui/SectionHeading";
 import { SITE_DATA } from "../../shared/config/site";
 import { focusRing } from "@munchkin-multilang/ui/tokens.stylex";
@@ -27,7 +28,7 @@ export function Download() {
         <SectionHeading
           title={t("Download")}
           lead={t(
-            "Two ways to install: one click with the Windows manager, or manually from the archive. All files are on GitHub Releases.",
+            "Two ways to install: the Windows manager in two steps — download it once, then install the translation — or manually from the archive. All files are on GitHub Releases.",
           )}
         />
 
@@ -44,10 +45,10 @@ export function Download() {
                 <div {...stylex.props(styles.cardHead)}>
                   <div {...stylex.props(styles.cardTitleWrap)}>
                     <h3 {...stylex.props(styles.cardTitle)}>
-                      {t("One-click install")}
+                      {t("Manager for Windows")}
                     </h3>
                     <p {...stylex.props(styles.cardSubtitle)}>
-                      {t("Manager for Windows")} · {t("Portable .exe")}
+                      {t("Portable .exe")}
                     </p>
                   </div>
                   <span aria-hidden="true" {...stylex.props(styles.cardIcon)}>
@@ -90,23 +91,17 @@ export function Download() {
                   </li>
                 </ul>
                 <div {...stylex.props(styles.cardActions)}>
-                  <LinkButton
-                    href={release.manager.url}
-                    download={release.manager.asset}
-                    icon="download"
-                    data-testid={`${ROOT}--manager-link`}
-                  >
-                    {`1. ${t("Download the manager")}`}
-                  </LinkButton>
-                  <LinkButton
-                    href={managerDeepLink("install", locale)}
-                    onClick={handleInstallClick}
-                    variant="secondary"
-                    icon="download"
-                    data-testid={`${ROOT}--manager-install`}
-                  >
-                    {`2. ${t("Install translation")}`}
-                  </LinkButton>
+                  <ManagerInstallSteps
+                    managerUrl={release.manager.url}
+                    managerAsset={release.manager.asset}
+                    installHref={managerDeepLink("install", locale)}
+                    onInstallClick={handleInstallClick}
+                    downloadLabel={t("Download the manager")}
+                    installLabel={t("Install translation")}
+                    downloadTestId={`${ROOT}--manager-link`}
+                    installTestId={`${ROOT}--manager-install`}
+                    fullWidth
+                  />
                 </div>
                 <p
                   data-testid={`${ROOT}--manager-hint`}
@@ -198,9 +193,9 @@ export function Download() {
             </div>
 
             <div data-testid={`${ROOT}--guide`} {...stylex.props(styles.guide)}>
-              <h4 {...stylex.props(styles.guideTitle)}>
+              <h3 {...stylex.props(styles.guideTitle)}>
                 {t("How to install manually")}
-              </h4>
+              </h3>
               <ol {...stylex.props(styles.guideSteps)}>
                 <li {...stylex.props(styles.guideStep)}>
                   <span aria-hidden="true" {...stylex.props(styles.stepNumber)}>
