@@ -17,7 +17,7 @@ export function Hero() {
   const { t, locale } = useSiteI18n();
   const [heroLoaded, setHeroLoaded] = useState(false);
   const release = SITE_DATA.release;
-  const handleInstallClick = useManagerInstall(
+  const { onClick: handleInstallClick, showFallback } = useManagerInstall(
     release ? release.manager : null,
   );
   const inGameCount = SITE_DATA.languages.length;
@@ -78,6 +78,28 @@ export function Hero() {
                   </LinkButton>
                 </div>
               )}
+              {release && showFallback ? (
+                <div
+                  role="status"
+                  data-testid={`${ROOT}--manager-fallback`}
+                  {...stylex.props(styles.fallback)}
+                >
+                  <p {...stylex.props(styles.fallbackText)}>
+                    {t(
+                      "If the manager is not installed yet, download and run it once — after that this button opens it directly.",
+                    )}
+                  </p>
+                  <LinkButton
+                    href={release.manager.url}
+                    download={release.manager.asset}
+                    variant="secondary"
+                    icon="download"
+                    data-testid={`${ROOT}--manager-download`}
+                  >
+                    {t("Download the manager")}
+                  </LinkButton>
+                </div>
+              ) : null}
             </div>
           </div>
 

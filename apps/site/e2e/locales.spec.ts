@@ -31,7 +31,7 @@ const MANUAL_CTA = "Manual install";
 const GUIDE_TITLE = "How to install manually";
 const REMOVE_CTA = "Remove mod via manager";
 const MANAGER_HINT =
-  "Opens the manager with your language selected. First time? The same button downloads the manager — run it once.";
+  "If the manager is not installed yet, download and run it once — after that this button opens it directly.";
 const DOWNLOAD_LEAD =
   "Two ways to install: one click with the Windows manager, or manually from the archive. All files are on GitHub Releases.";
 const ARCHIVE_CTA = "Download main.7z";

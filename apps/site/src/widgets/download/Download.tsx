@@ -17,7 +17,7 @@ export const ROOT = "Download";
 export function Download() {
   const { t, locale } = useSiteI18n();
   const release = SITE_DATA.release;
-  const handleInstallClick = useManagerInstall(
+  const { onClick: handleInstallClick } = useManagerInstall(
     release ? release.manager : null,
   );
 
@@ -113,7 +113,7 @@ export function Download() {
                   {...stylex.props(styles.managerHint)}
                 >
                   {t(
-                    "Opens the manager with your language selected. First time? The same button downloads the manager — run it once.",
+                    "If the manager is not installed yet, download and run it once — after that this button opens it directly.",
                   )}
                 </p>
               </article>

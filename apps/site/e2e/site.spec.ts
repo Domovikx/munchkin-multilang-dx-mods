@@ -236,42 +236,84 @@ test.describe("landing shell", () => {
     await expect(page.getByTestId("Download--coming-soon")).toHaveCount(0);
   });
 
-  for (const installButton of [
-    "Hero--manager-install",
-    "Download--manager-install",
-  ] as const) {
-    test(`${installButton} falls back to the manager download when no protocol handler opens`, async ({
-      page,
-    }) => {
-      const release = manifestFixture();
-      const fallbackUrl = `${SITE_ORIGIN}/fake-manager.exe`;
-      const data: SiteData = {
-        ...SITE_DATA,
-        release: {
-          ...release,
-          manager: { ...release.manager, url: fallbackUrl },
+  test("Hero install offers an explicit manager download instead of auto-downloading", async ({
+    page,
+  }) => {
+    const release = manifestFixture();
+    const fallbackUrl = `${SITE_ORIGIN}/fake-manager.exe`;
+    const data: SiteData = {
+      ...SITE_DATA,
+      release: {
+        ...release,
+        manager: { ...release.manager, url: fallbackUrl },
+      },
+    };
+    await page.route("**/fake-manager.exe", (route) =>
+      route.fulfill({
+        status: 200,
+        headers: {
+          "content-type": "application/octet-stream",
+          "content-disposition": `attachment; filename="${release.manager.asset}"`,
         },
-      };
-      await page.route("**/fake-manager.exe", (route) =>
-        route.fulfill({
-          status: 200,
-          headers: {
-            "content-type": "application/octet-stream",
-            "content-disposition": `attachment; filename="${release.manager.asset}"`,
-          },
-          body: "MZ fake manager",
-        }),
-      );
-      await page.addInitScript((override) => {
-        window.__SITE_DATA_OVERRIDE__ = override;
-      }, data);
-      await page.goto("/");
-      const downloadPromise = page.waitForEvent("download", { timeout: 6000 });
-      await page.getByTestId(installButton).click();
-      const download = await downloadPromise;
-      expect(download.suggestedFilename()).toBe(release.manager.asset);
+        body: "MZ fake manager",
+      }),
+    );
+    await page.addInitScript((override) => {
+      window.__SITE_DATA_OVERRIDE__ = override;
+    }, data);
+    await page.goto("/");
+    const downloads: unknown[] = [];
+    page.on("download", (download) => downloads.push(download));
+    await page.getByTestId("Hero--manager-install").click();
+    await page.waitForTimeout(250);
+    await page.getByTestId("Hero--manager-install").click();
+    await expect(page.getByTestId("Hero--manager-fallback")).toBeVisible({
+      timeout: 5000,
     });
-  }
+    await page.waitForTimeout(300);
+    expect(downloads).toHaveLength(0);
+    await expect(page.getByTestId("Hero--manager-download")).toHaveAttribute(
+      "href",
+      fallbackUrl,
+    );
+    const downloadPromise = page.waitForEvent("download", { timeout: 6000 });
+    // A headless browser keeps the external-protocol prompt modal open after
+    // the deep-link click, so activate the download link via its DOM click.
+    await page
+      .getByTestId("Hero--manager-download")
+      .evaluate((element) => (element as HTMLElement).click());
+    const download = await downloadPromise;
+    expect(download.suggestedFilename()).toBe(release.manager.asset);
+  });
+
+  test("Download install button never auto-downloads the manager", async ({
+    page,
+  }) => {
+    const release = manifestFixture();
+    const fallbackUrl = `${SITE_ORIGIN}/fake-manager.exe`;
+    const data: SiteData = {
+      ...SITE_DATA,
+      release: {
+        ...release,
+        manager: { ...release.manager, url: fallbackUrl },
+      },
+    };
+    await page.addInitScript((override) => {
+      window.__SITE_DATA_OVERRIDE__ = override;
+    }, data);
+    await page.goto("/");
+    const downloads: unknown[] = [];
+    page.on("download", (download) => downloads.push(download));
+    await page.getByTestId("Download--manager-install").click();
+    await page.waitForTimeout(2200);
+    await page.getByTestId("Download--manager-install").click();
+    await page.waitForTimeout(2200);
+    expect(downloads).toHaveLength(0);
+    await expect(page.getByTestId("Download--manager-link")).toHaveAttribute(
+      "href",
+      fallbackUrl,
+    );
+  });
 
   test("visual screenshots 360/768/1440 (en, he, zh-CN) without overflow", async ({
     page,
