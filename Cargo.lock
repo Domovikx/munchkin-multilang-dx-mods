@@ -627,7 +627,7 @@ dependencies = [
 
 [[package]]
 name = "mlx-cli"
-version = "2026.12.20-t1712"
+version = "2026.12.20-t1720"
 dependencies = [
  "mlx-l10n",
  "serde",
@@ -636,7 +636,7 @@ dependencies = [
 
 [[package]]
 name = "mlx-l10n"
-version = "2026.12.20-t1712"
+version = "2026.12.20-t1720"
 dependencies = [
  "serde",
  "serde_json",
@@ -644,7 +644,7 @@ dependencies = [
 
 [[package]]
 name = "mlx-manager"
-version = "2026.12.20-t1712"
+version = "2026.12.20-t1720"
 dependencies = [
  "chrono",
  "reqwest",
