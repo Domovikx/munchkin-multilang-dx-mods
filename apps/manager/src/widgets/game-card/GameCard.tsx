@@ -150,7 +150,11 @@ export function GameCard({
                 {...stylex.props(styles.value)}
                 data-testid={testId(ROOT, "active-language")}
               >
-                {status?.language ?? "—"}
+                {status?.configuredLanguage ??
+                  (status?.language === "auto"
+                    ? t("Auto (game language)")
+                    : status?.language) ??
+                  "—"}
               </dd>
             </div>
           </dl>

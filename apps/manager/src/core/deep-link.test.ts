@@ -191,6 +191,13 @@ describe("resolveDeepLinkLanguage", () => {
         "de",
       ),
     ).toBe("de");
+    expect(
+      resolveDeepLinkLanguage(
+        { action: "install", lang: null },
+        manifestWith(["ru", "de"]),
+        "auto",
+      ),
+    ).toBe("auto");
   });
 
   it("uses the requested registry language when no manifest is available", () => {

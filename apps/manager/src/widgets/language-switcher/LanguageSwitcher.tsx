@@ -136,7 +136,10 @@ export function LanguageSwitcher() {
           height={24}
           {...stylex.props(styles.flag)}
         />
-        <span {...stylex.props(styles.label)}>{current.nativeLabel}</span>
+        <span {...stylex.props(styles.labelWrap)}>
+          <span {...stylex.props(styles.caption)}>{t("Language")}</span>
+          <span {...stylex.props(styles.label)}>{current.nativeLabel}</span>
+        </span>
         <span
           {...stylex.props(
             styles.chevron,

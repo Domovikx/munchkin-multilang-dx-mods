@@ -49,6 +49,16 @@ const ENTRIES: readonly FaqEntry[] = [
       "Windows 10 or 11 and the Steam version of Munchkin Digital. The manager is a portable .exe: it needs no admin rights unless the game folder is protected, and it installs everything else the mod needs.",
   },
   {
+    question: "Windows warns about the manager — is it safe?",
+    answer:
+      "The manager is an unsigned fan-made .exe. If SmartScreen warns, click More info → Run anyway; antivirus may flag winhttp.dll (the BepInEx loader) — a false positive. Keep the exe in place: step 2 launches it. Download only from this site or GitHub Releases.",
+  },
+  {
+    question: "Do I need to choose a translation language?",
+    answer:
+      "All 22 translations are installed at once — the selected language is only the initial one; switch languages in the game settings.",
+  },
+  {
     question: "Where does it install?",
     answer:
       "The manager adds the mod's own files to the game folder: BepInEx, dotnet, the plugin and two loader files (winhttp.dll and doorstop_config.ini). Files of the game itself, including Munchkin_Data, are not modified. If Steam's file verification removes the loader files, reinstall the mod from the manager.",

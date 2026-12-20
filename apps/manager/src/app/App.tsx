@@ -215,11 +215,17 @@ function ManagerApp({ backend }: AppProps) {
     void runDetect();
   }, [runDetect]);
 
-  // DRY: the UI language IS the translation language. Switching the language
-  // in the header always selects the same translation (when available).
+  // Switching the UI language also picks the initial translation language.
+  // English UI keeps the startup language on auto (follows the game locale);
+  // every translation is installed regardless (all 22 tables are copied).
   useEffect(() => {
     if (state.game?.detected !== true || state.busy !== null) return;
-    if (locale === "en") return;
+    if (locale === "en") {
+      if (state.selectedLanguage !== "auto") {
+        dispatch({ type: "languageSelected", language: "auto" });
+      }
+      return;
+    }
     const manifest = state.update?.manifest ?? null;
     if (!isLanguageAvailable(locale, manifest)) return;
     if (state.selectedLanguage === locale) return;
@@ -315,11 +321,16 @@ function ManagerApp({ backend }: AppProps) {
       dispatch({ type: "dialogChanged", dialog: "confirm-uninstall" });
       return;
     }
-    const language = resolveDeepLinkLanguage(
-      pendingDeepLink,
-      state.update?.manifest ?? null,
-      state.selectedLanguage,
-    );
+    const language =
+      pendingDeepLink.action === "install" &&
+      !pendingDeepLink.lang &&
+      locale === "en"
+        ? "auto"
+        : resolveDeepLinkLanguage(
+            pendingDeepLink,
+            state.update?.manifest ?? null,
+            state.selectedLanguage,
+          );
     const kind = primaryActionKind(state);
     if (language && isLocaleCode(language) && language !== locale) {
       setLocale(language);

@@ -88,6 +88,9 @@ export function resolveDeepLinkLanguage(
   current: string | null | undefined,
 ): string | null {
   const requested = request?.action === "install" ? request.lang : null;
+  if (request?.action === "install" && !requested && current === "auto") {
+    return "auto";
+  }
   const languages = availableLanguages(manifest);
   if (manifest) {
     if (requested && languages.some((entry) => entry.code === requested)) {

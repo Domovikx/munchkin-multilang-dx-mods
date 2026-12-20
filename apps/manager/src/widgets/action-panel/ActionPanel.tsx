@@ -114,6 +114,14 @@ export function ActionPanel({
           {t("Download and install files from GitHub Releases.")}
         </p>
       )}
+      <p
+        {...stylex.props(styles.hint)}
+        data-testid={testId(ROOT, "all-languages")}
+      >
+        {t(
+          "All 22 translations are installed at once — switch the language in the game settings.",
+        )}
+      </p>
 
       <div {...stylex.props(styles.actions)}>
         <div {...stylex.props(styles.primaryRow)}>

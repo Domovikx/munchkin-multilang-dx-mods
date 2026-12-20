@@ -55,6 +55,19 @@ export const styles = stylex.create({
     borderStyle: "solid",
     borderColor: colors.border,
   },
+  labelWrap: {
+    display: "flex",
+    flexDirection: "column",
+    alignItems: "flex-start",
+    lineHeight: 1.1,
+  },
+  caption: {
+    fontFamily: fonts.ui,
+    fontSize: fontSizes.xs,
+    fontWeight: fontWeights.regular,
+    color: colors.textSubtle,
+    whiteSpace: "nowrap",
+  },
   label: {
     whiteSpace: "nowrap",
   },

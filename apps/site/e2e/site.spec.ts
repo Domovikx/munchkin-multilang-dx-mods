@@ -297,7 +297,7 @@ test.describe("landing shell", () => {
     expect(panelText).toContain(formatFileSize("en", release.archive.size));
     expect(panelText).toContain(release.archive.sha256);
 
-    await page.getByTestId("Faq--trigger-11").click();
+    await page.getByTestId("Faq--trigger-13").click();
     const uninstall = page.getByTestId("Faq--uninstall");
     await expect(uninstall).toBeVisible();
     await expect(uninstall).toHaveAttribute(

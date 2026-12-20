@@ -34,7 +34,7 @@ test.describe("manager install/update/verify/uninstall flows (mock)", () => {
     );
     await expect(page.getByTestId("ActionPanel--play")).toHaveCount(0);
 
-    // English UI + first manifest language (zh-CN) is the initial default.
+    // English UI keeps the startup language on auto; all translations are installed.
     await page.getByTestId("ActionPanel--primary").click();
     await expect(page.getByTestId("ProgressPanel")).toBeVisible();
     await expect(page.getByTestId("GameCard--mod-status")).toHaveText(
@@ -47,7 +47,11 @@ test.describe("manager install/update/verify/uninstall flows (mock)", () => {
       "v2026.12.15-1430",
     );
     await expect(page.getByTestId("GameCard--active-language")).toHaveText(
-      "zh-CN",
+      "Auto (game language)",
+    );
+    expect((await mockSnapshot(page))?.language).toBe("auto");
+    await expect(page.getByTestId("ActionPanel--all-languages")).toContainText(
+      "All 22 translations are installed at once",
     );
     await expect(page.getByTestId("ActionPanel--play")).toBeVisible();
     await expect(page.getByTestId("LogPanel")).toContainText(

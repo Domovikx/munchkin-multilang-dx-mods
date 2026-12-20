@@ -111,6 +111,22 @@ export function Download() {
                     "If the manager is not installed yet, download and run it once — after that this button opens it directly.",
                   )}
                 </p>
+                <p
+                  data-testid={`${ROOT}--all-translations`}
+                  {...stylex.props(styles.managerHint)}
+                >
+                  {t(
+                    "All 22 translations are installed at once — the selected language is only the initial one; switch languages in the game settings.",
+                  )}
+                </p>
+                <p
+                  data-testid={`${ROOT}--windows-warning`}
+                  {...stylex.props(styles.managerHint)}
+                >
+                  {t(
+                    "The manager is an unsigned fan-made .exe. If SmartScreen warns, click More info → Run anyway; antivirus may flag winhttp.dll (the BepInEx loader) — a false positive. Keep the exe in place: step 2 launches it. Download only from this site or GitHub Releases.",
+                  )}
+                </p>
               </article>
 
               <article

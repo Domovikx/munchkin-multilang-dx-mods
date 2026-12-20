@@ -168,10 +168,10 @@ test.describe("23 UI locales", () => {
       await expect(page.getByTestId("Faq--trigger-0")).toContainText(
         expectedFaq,
       );
-      await expect(page.getByTestId("Faq--trigger-11")).toContainText(
+      await expect(page.getByTestId("Faq--trigger-13")).toContainText(
         expectedRemoveQuestion,
       );
-      await expect(page.getByTestId("Faq--answer-11")).toContainText(
+      await expect(page.getByTestId("Faq--answer-13")).toContainText(
         expectedRemoveAnswer,
       );
       await expect(page.getByTestId("Faq--uninstall")).toHaveAttribute(

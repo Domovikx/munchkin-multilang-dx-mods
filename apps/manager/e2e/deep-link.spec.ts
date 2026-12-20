@@ -143,7 +143,7 @@ test.describe("manager deep links (mock)", () => {
     expect(calls.filter((call) => call.name === "install_mod")).toHaveLength(1);
     expect(
       calls.filter((call) => call.name === "install_mod")[0]?.args,
-    ).toMatchObject({ language: "zh-CN" });
+    ).toMatchObject({ language: "auto" });
     expect(calls.some((call) => call.name === "uninstall_mod")).toBe(false);
 
     await page.getByTestId("ConfirmDialog--cancel").click();

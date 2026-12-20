@@ -249,11 +249,13 @@ export function createMockBackend(options: MockOptions = {}): ManagerBackend {
 
   const statusSnapshot = (requested: string | null): StatusInfo => {
     const effective =
-      configuredLanguage && installedLanguages.includes(configuredLanguage)
-        ? configuredLanguage
-        : requested && installedLanguages.includes(requested)
-          ? requested
-          : (installedLanguages[0] ?? null);
+      requested?.toLowerCase() === "auto" && installed && !configuredLanguage
+        ? "auto"
+        : configuredLanguage && installedLanguages.includes(configuredLanguage)
+          ? configuredLanguage
+          : requested && installedLanguages.includes(requested)
+            ? requested
+            : (installedLanguages[0] ?? null);
     const stat = manifestLanguages.find(
       (entry) => entry.code === (effective ?? language),
     );
@@ -305,7 +307,14 @@ export function createMockBackend(options: MockOptions = {}): ManagerBackend {
     if (!request.language) {
       return rejectAsync("invalid_language", "language is required");
     }
-    if (!manifestLanguages.some((entry) => entry.code === request.language)) {
+    const isAutoLanguage = request.language.toLowerCase() === "auto";
+    const targetLanguage = isAutoLanguage
+      ? manifestLanguages[0]?.code
+      : request.language;
+    if (
+      !targetLanguage ||
+      !manifestLanguages.some((entry) => entry.code === targetLanguage)
+    ) {
       return rejectAsync(
         "missing_language",
         `language ${request.language} is not available in release ${manifest.tag}`,
@@ -414,20 +423,20 @@ export function createMockBackend(options: MockOptions = {}): ManagerBackend {
 
     const hadInstall = installed;
     const copied = hadInstall
-      ? [`BepInEx/plugins/MunchkinMultilang/languages/${request.language}.txt`]
+      ? [`BepInEx/plugins/MunchkinMultilang/languages/${targetLanguage}.txt`]
       : files;
     const updated = hadInstall
       ? [
           "BepInEx/plugins/MunchkinMultilang/MunchkinMultilang.dll",
-          `BepInEx/plugins/MunchkinMultilang/languages/${request.language}.txt`,
+          `BepInEx/plugins/MunchkinMultilang/languages/${targetLanguage}.txt`,
         ]
       : [];
     const unchanged = hadInstall ? ["winhttp.dll", "doorstop_config.ini"] : [];
 
     installed = true;
     installedTag = manifest.tag;
-    language = request.language;
-    configuredLanguage = request.language;
+    language = isAutoLanguage ? "auto" : request.language;
+    configuredLanguage = isAutoLanguage ? null : request.language;
     const nextLanguages = new Set<string>(installedLanguages);
     nextLanguages.add(request.language);
     for (const entry of manifestLanguages) nextLanguages.add(entry.code);
@@ -437,7 +446,7 @@ export function createMockBackend(options: MockOptions = {}): ManagerBackend {
     return {
       dryRun: false,
       gameDir: game.path,
-      language: request.language,
+      language: isAutoLanguage ? "auto" : request.language,
       tag: manifest.tag,
       copied,
       updated,

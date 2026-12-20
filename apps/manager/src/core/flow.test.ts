@@ -87,6 +87,7 @@ describe("language selection flow", () => {
 
   it("resolves selected language with sensible fallbacks", () => {
     const manifest = manifestWith(["ru", "de", "ja"]);
+    expect(resolveSelectedLanguage("auto", null, null, manifest)).toBe("auto");
     expect(resolveSelectedLanguage("ja", null, status(), manifest)).toBe("ja");
     expect(resolveSelectedLanguage("fr", "pl", status(), manifest)).toBe("de");
     expect(

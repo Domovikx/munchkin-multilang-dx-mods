@@ -130,6 +130,12 @@ struct PayloadPlan {
     warnings: Vec<String>,
 }
 
+/// `auto` installs every translation included in the payload and leaves the
+/// startup language on auto (follows the game locale; switch live in game).
+pub fn is_auto_language(language: &str) -> bool {
+    language.trim().eq_ignore_ascii_case("auto")
+}
+
 pub fn validate_language(language: &str) -> Result<()> {
     let valid = !language.is_empty()
         && language.len() <= 16
@@ -282,7 +288,7 @@ pub fn install_with_options(
 
     let mut warnings = Vec::new();
     if let Some(manifest) = options.manifest.as_ref() {
-        if !manifest.has_language(language) {
+        if !is_auto_language(language) && !manifest.has_language(language) {
             return Err(ManagerError::new(
                 ErrorCode::MissingLanguage,
                 format!(
@@ -1016,16 +1022,22 @@ pub fn status_for(game_dir: &Path, requested_language: Option<&str>) -> StatusSn
         snapshot.installed_languages = read_language_codes(&languages_dir);
         let is_installed =
             |code: &str| snapshot.installed_languages.iter().any(|item| item == code);
-        snapshot.language = configured_language
-            .as_deref()
-            .filter(|code| is_installed(code))
-            .map(str::to_string)
-            .or_else(|| {
-                requested_language
-                    .filter(|code| is_installed(code))
-                    .map(str::to_string)
-            })
-            .or_else(|| snapshot.installed_languages.first().cloned());
+        let auto_requested = configured_language.is_none()
+            && requested_language.is_some_and(|code| code.eq_ignore_ascii_case("auto"));
+        snapshot.language = if auto_requested {
+            Some("auto".to_string())
+        } else {
+            configured_language
+                .as_deref()
+                .filter(|code| is_installed(code))
+                .map(str::to_string)
+                .or_else(|| {
+                    requested_language
+                        .filter(|code| is_installed(code))
+                        .map(str::to_string)
+                })
+                .or_else(|| snapshot.installed_languages.first().cloned())
+        };
         if let Some(code) = snapshot.language.clone() {
             snapshot.translated_lines = read_language_lines(&languages_dir, &code);
         }
@@ -1078,10 +1090,11 @@ fn plan_payload(
     let languages_dir = payload_dir.join("languages");
     if languages_dir.is_dir() {
         let language_name = format!("{language}.txt");
+        let include_all = is_auto_language(language);
         for entry in read_entries(&languages_dir)? {
             let name = entry.file_name().to_string_lossy().to_string();
-            if name == language_name {
-                let rel = PathBuf::from("languages").join(&language_name);
+            if include_all || name == language_name {
+                let rel = PathBuf::from("languages").join(&name);
                 let already = plan
                     .plugin_files
                     .iter()
@@ -1136,17 +1149,31 @@ fn plan_payload(
         .detail(format!("BepInEx/plugins/{PLUGIN_DIR_NAME}/{PLUGIN_DLL}")));
     }
 
-    let language_rel = PathBuf::from("languages").join(format!("{language}.txt"));
-    let has_language = plan
-        .plugin_files
-        .iter()
-        .any(|(_, rel)| rel.eq(&language_rel));
-    if !has_language {
-        return Err(ManagerError::new(
-            ErrorCode::MissingLanguage,
-            format!("payload has no language file languages/{language}.txt"),
-        )
-        .detail(format!("languages/{language}.txt")));
+    if is_auto_language(language) {
+        let has_any_language = plan.plugin_files.iter().any(|(_, rel)| {
+            let posix = to_posix(rel).to_lowercase();
+            posix.starts_with("languages/") && posix.ends_with(".txt")
+        });
+        if !has_any_language {
+            return Err(ManagerError::new(
+                ErrorCode::MissingLanguage,
+                "payload has no language files under languages/",
+            )
+            .detail("languages/*.txt"));
+        }
+    } else {
+        let language_rel = PathBuf::from("languages").join(format!("{language}.txt"));
+        let has_language = plan
+            .plugin_files
+            .iter()
+            .any(|(_, rel)| rel.eq(&language_rel));
+        if !has_language {
+            return Err(ManagerError::new(
+                ErrorCode::MissingLanguage,
+                format!("payload has no language file languages/{language}.txt"),
+            )
+            .detail(format!("languages/{language}.txt")));
+        }
     }
 
     if !bepinex.join("core").is_dir() {
@@ -1717,6 +1744,36 @@ mod tests {
         assert!(report.dry_run);
         assert!(!game.join("BepInEx").exists());
         assert!(report.log.iter().any(|line| line.contains("dry-run")));
+    }
+
+    #[test]
+    fn auto_language_installs_all_translations_and_sets_auto_config() {
+        let dir = TempDir::new("auto-all-langs");
+        let game = make_game(&dir);
+        let payload = make_payload(&dir, "ru");
+        fs::write(
+            payload.join("languages").join("de.txt"),
+            "# comment\r\nhello=hallo\r\n".as_bytes(),
+        )
+        .unwrap();
+        let report = install_from_payload(&game, &payload, "auto", false).unwrap();
+        assert!(
+            report
+                .log
+                .iter()
+                .any(|line| line.contains("config language set to auto"))
+        );
+        let plugin = plugin_dir(&game);
+        assert!(plugin.join("languages").join("ru.txt").is_file());
+        assert!(plugin.join("languages").join("de.txt").is_file());
+        let config = fs::read_to_string(
+            game.join("BepInEx")
+                .join("config")
+                .join("com.domovikx.munchkinmultilang.cfg"),
+        )
+        .unwrap();
+        assert!(config.contains("Language = auto"));
+        assert!(read_configured_language(&game).is_none());
     }
 
     #[test]

@@ -95,6 +95,7 @@ export function resolveSelectedLanguage(
   status: StatusInfo | null,
   manifest: ReleaseManifest | null | undefined,
 ): string | null {
+  if (preferred?.toLowerCase() === "auto") return "auto";
   const languages = availableLanguages(manifest);
   const candidates = [
     preferred,

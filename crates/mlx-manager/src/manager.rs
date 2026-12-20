@@ -336,7 +336,7 @@ pub fn install_release(
         .with_path(game_dir));
     }
     crate::install::validate_language(language)?;
-    if !manifest.has_language(language) {
+    if !crate::install::is_auto_language(language) && !manifest.has_language(language) {
         return Err(ManagerError::new(
             ErrorCode::MissingLanguage,
             format!(
