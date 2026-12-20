@@ -90,6 +90,18 @@ internal static class LocaleCatalog
         return null;
     }
 
+    /// <summary>
+    /// Locale whose fonts must back the current table: force-language mode
+    /// overlays the configured table onto the base game locale, so the base
+    /// locale (often <c>en_US</c>) must not decide the CJK/Hebrew fallback.
+    /// </summary>
+    public static string EffectiveFontLocale(string? forcedLocale, string? baseLocale)
+    {
+        if (!string.IsNullOrWhiteSpace(forcedLocale))
+            return NormalizeLocale(forcedLocale);
+        return NormalizeLocale(baseLocale ?? string.Empty);
+    }
+
     /// <summary>Resolve the configured language filter: empty/<c>auto</c> = all installed locales.</summary>
     public static string? ResolveFilter(string? languageFilter)
     {

@@ -205,6 +205,8 @@ internal static class Program
         Check(LocaleCatalog.IsBaseLocale("en-US"), "locale: en-US is base");
         Check(!LocaleCatalog.IsBaseLocale("ru_RU"), "locale: ru_RU is not base");
         Equal("ru_ru", LocaleCatalog.NormalizeLocale("ru-RU"), "locale: normalize");
+        Equal("zh_cn", LocaleCatalog.EffectiveFontLocale("zh-CN", "en_US"), "locale: forced zh font over en base");
+        Equal("en_us", LocaleCatalog.EffectiveFontLocale(null, "en-US"), "locale: base font when auto");
         Check(LocaleCatalog.ResolveFilter("auto") is null, "locale: auto filter");
         Equal("ru_RU", LocaleCatalog.ResolveFilter("ru"), "locale: filter ru");
     }

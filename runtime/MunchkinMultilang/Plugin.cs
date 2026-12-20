@@ -150,7 +150,13 @@ public sealed class Plugin : BasePlugin
     {
         try
         {
-            var files = CjkFontsForLocale(localeName);
+            // Force-language mode overlays the configured table onto the base
+            // game locale (en_US on a fresh install). Pick fonts for the table
+            // that is actually shown, not for the base TextAsset name: without
+            // this zh-CN on an English base locale never loads NotoSerifSC and
+            // renders tofu in the main menu.
+            var effectiveLocale = LocaleCatalog.EffectiveFontLocale(ForcedLocale, localeName);
+            var files = CjkFontsForLocale(effectiveLocale);
             if (files is not null)
             {
                 foreach (var file in files)
@@ -165,7 +171,7 @@ public sealed class Plugin : BasePlugin
             var audit = new System.Text.StringBuilder();
             foreach (var value in table.Values)
                 audit.Append(value);
-            TmpFonts.Audit(LocaleCatalog.NormalizeLocale(localeName), audit.ToString());
+            TmpFonts.Audit(LocaleCatalog.NormalizeLocale(effectiveLocale), audit.ToString());
         }
         catch (Exception error)
         {
@@ -221,6 +227,13 @@ public sealed class Plugin : BasePlugin
         ConfiguredLanguage = code;
         var locale = LocaleCatalog.LocaleFromFileStem(code);
         ForcedLocale = locale is null ? null : LocaleCatalog.NormalizeLocale(locale);
+        if (ForcedLocale is not null && Tables.TryGetValue(ForcedLocale, out var table))
+        {
+            var text = new System.Text.StringBuilder();
+            foreach (var value in table.Values)
+                text.Append(value);
+            EnsureLocaleFonts(locale ?? ForcedLocale, text.ToString(), table);
+        }
         if (_languageConfig is not null)
         {
             _languageConfig.Value = code;
