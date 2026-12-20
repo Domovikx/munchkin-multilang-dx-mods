@@ -75,6 +75,14 @@ export function languageDisplay(code: string): LanguageDisplay {
     : { code, nativeLabel: code, label: code };
 }
 
+/** Human-readable active language: native name plus the code (`Deutsch (de)`). */
+export function activeLanguageDisplay(code: string): string {
+  const display = languageDisplay(code);
+  return display.nativeLabel === display.code
+    ? display.code
+    : `${display.nativeLabel} (${display.code})`;
+}
+
 export function isLanguageAvailable(
   code: string | null | undefined,
   manifest: ReleaseManifest | null | undefined,

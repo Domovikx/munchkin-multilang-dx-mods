@@ -13,6 +13,7 @@ dist/
 
 # Logs / temp
 *.log
+!docs/translation-incidents.log
 tmp/
 .tmp/
 coverage/

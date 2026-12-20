@@ -24,7 +24,7 @@ const STEPS: readonly Step[] = [
   {
     icon: "download",
     title: "Install",
-    body: "Run the manager, pick your language and install the translation.",
+    body: "Run the manager and install the translation — all 22 languages are installed at once.",
   },
   {
     icon: "gamepad",

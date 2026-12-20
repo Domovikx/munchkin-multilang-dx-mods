@@ -47,7 +47,7 @@ test.describe("manager deep links (mock)", () => {
 
     await expect(page.locator("html")).toHaveAttribute("lang", "de");
     await expect(page.getByTestId("GameCard--active-language")).toHaveText(
-      "de",
+      "Deutsch (de)",
     );
     const snapshot = await mockSnapshot(page);
     expect(snapshot?.installed).toBe(true);
@@ -73,7 +73,7 @@ test.describe("manager deep links (mock)", () => {
       .poll(async () => (await mockSnapshot(page))?.installed)
       .toBe(true);
     await expect(page.getByTestId("GameCard--active-language")).toHaveText(
-      "de",
+      "Deutsch (de)",
     );
     const snapshot = await mockSnapshot(page);
     expect(snapshot?.installed).toBe(true);

@@ -169,7 +169,7 @@ test.describe("manager install/update/verify/uninstall flows (mock)", () => {
       .toBe(true);
     expect((await mockSnapshot(page))?.language).toBe("ru");
     await expect(page.getByTestId("GameCard--active-language")).toHaveText(
-      "ru",
+      "Русский (ru)",
     );
     // Uninstall, switch the UI language to German, install again: the
     // translation language follows the same selector.
@@ -186,7 +186,7 @@ test.describe("manager install/update/verify/uninstall flows (mock)", () => {
       .toBe(true);
     expect((await mockSnapshot(page))?.language).toBe("de");
     await expect(page.getByTestId("GameCard--active-language")).toHaveText(
-      "de",
+      "Deutsch (de)",
     );
   });
 
@@ -205,7 +205,7 @@ test.describe("manager install/update/verify/uninstall flows (mock)", () => {
       .toBe(true);
     expect((await mockSnapshot(page))?.language).toBe("de");
     await expect(page.getByTestId("GameCard--active-language")).toHaveText(
-      "de",
+      "Deutsch (de)",
     );
   });
 

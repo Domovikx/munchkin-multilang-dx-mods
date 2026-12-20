@@ -10,6 +10,7 @@ import type {
 } from "../shared/api/types";
 import {
   actionLabelKey,
+  activeLanguageDisplay,
   availableLanguages,
   buildInstallLog,
   buildUninstallLog,
@@ -111,6 +112,9 @@ describe("language selection flow", () => {
   it("exposes display info for registry and unknown codes", () => {
     expect(languageDisplay("ru").nativeLabel).toBe("Русский");
     expect(languageDisplay("xx").nativeLabel).toBe("xx");
+    expect(activeLanguageDisplay("de")).toBe("Deutsch (de)");
+    expect(activeLanguageDisplay("zh-CN")).toBe("简体中文 (zh-CN)");
+    expect(activeLanguageDisplay("xx")).toBe("xx");
   });
 });
 

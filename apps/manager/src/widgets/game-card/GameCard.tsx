@@ -1,6 +1,6 @@
 import * as stylex from "@stylexjs/stylex";
 import type { GameInfo, StatusInfo, UpdateCheck } from "../../shared/api/types";
-import { compatibilityKey } from "../../core/flow";
+import { activeLanguageDisplay, compatibilityKey } from "../../core/flow";
 import { useI18n } from "../../shared/i18n";
 import { IconRefresh, IconSearch } from "../../shared/ui/icons";
 import { rootTestId, testId } from "../../shared/ui/testid";
@@ -150,11 +150,13 @@ export function GameCard({
                 {...stylex.props(styles.value)}
                 data-testid={testId(ROOT, "active-language")}
               >
-                {status?.configuredLanguage ??
-                  (status?.language === "auto"
+                {status?.configuredLanguage
+                  ? activeLanguageDisplay(status.configuredLanguage)
+                  : status?.language === "auto"
                     ? t("Auto (game language)")
-                    : status?.language) ??
-                  "—"}
+                    : status?.language
+                      ? activeLanguageDisplay(status.language)
+                      : "—"}
               </dd>
             </div>
           </dl>

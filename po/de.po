@@ -36,7 +36,7 @@ msgstr "Kontoname verstößt gegen die Regeln."
 #. dlc: base
 msgctxt "auto.update.body"
 msgid "An update is available."
-msgstr "Ein Update is verfügbar."
+msgstr "Ein Update ist verfügbar."
 
 #. category: ui
 #. dlc: base
