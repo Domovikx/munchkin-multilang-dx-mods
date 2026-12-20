@@ -78,7 +78,7 @@ msgstr "返回"
 #. dlc: base
 msgctxt "button.block"
 msgid "Block"
-msgstr "封鎖"
+msgstr "封锁"
 
 #. category: ui
 #. dlc: base
@@ -96,7 +96,7 @@ msgstr "关闭"
 #. dlc: base
 msgctxt "button.commit"
 msgid "Commit"
-msgstr "承諾"
+msgstr "提交"
 
 #. category: ui
 #. dlc: base
@@ -114,7 +114,7 @@ msgstr "继续游戏"
 #. dlc: base
 msgctxt "button.createfriendgame"
 msgid "Create Friend Game"
-msgstr "建立好友遊戲"
+msgstr "建立好友游戏"
 
 #. category: ui
 #. dlc: base
@@ -156,13 +156,13 @@ msgstr "退出"
 #. dlc: base
 msgctxt "button.expand"
 msgid "Expand"
-msgstr "展開"
+msgstr "展开"
 
 #. category: ui
 #. dlc: base
 msgctxt "button.hold"
 msgid "Hold"
-msgstr "長按"
+msgstr "长按"
 
 #. category: ui
 #. dlc: base
@@ -174,7 +174,7 @@ msgstr "邀请"
 #. dlc: base
 msgctxt "button.invitefriend"
 msgid "Invite Friend"
-msgstr "邀請好友"
+msgstr "邀请好友"
 
 #. category: ui
 #. dlc: base
@@ -270,13 +270,13 @@ msgstr "退出"
 #. dlc: base
 msgctxt "button.reconnect"
 msgid "Reconnect"
-msgstr "重新連線"
+msgstr "重新连线"
 
 #. category: ui
 #. dlc: base
 msgctxt "button.reject"
 msgid "Reject"
-msgstr "拒絕"
+msgstr "拒绝"
 
 #. category: ui
 #. dlc: base
@@ -294,7 +294,7 @@ msgstr "重新开始"
 #. dlc: base
 msgctxt "button.resume"
 msgid "Resume"
-msgstr "繼續"
+msgstr "继续"
 
 #. category: ui
 #. dlc: base
@@ -426,7 +426,7 @@ msgstr "发送好友邀请时发生错误：帐号不存在。"
 #. dlc: base
 msgctxt "dialogmessages.addfriend.inviteexists"
 msgid "Invite already sent to this user."
-msgstr "邀請已送出至該使用者。"
+msgstr "邀请已发送给该用户。"
 
 #. category: messages
 #. dlc: base
@@ -462,7 +462,7 @@ msgstr "无法连接到游戏。错误：{0}"
 #. dlc: base
 msgctxt "dialogmessages.continuegame.failure.gameended"
 msgid "Game has ended for having no remaining human players"
-msgstr "由於不存在人類玩家，遊戲已結束"
+msgstr "由于不存在人类玩家，游戏已结束"
 
 #. category: messages
 #. dlc: base
@@ -618,7 +618,7 @@ msgstr "Dire Wolf 游戏资讯"
 #. dlc: base
 msgctxt "direbytes.link"
 msgid "Link"
-msgstr "關聯"
+msgstr "关联"
 
 #. category: other
 #. dlc: base
@@ -888,13 +888,13 @@ msgstr "仅好友"
 #. dlc: base
 msgctxt "leaderboards.gamescore"
 msgid "Sort by Game Score"
-msgstr "按遊戲分數排列"
+msgstr "按游戏分数排列"
 
 #. category: ui
 #. dlc: base
 msgctxt "leaderboards.seasonscore"
 msgid "Sort by Season Score"
-msgstr "按賽季分數排列"
+msgstr "按赛季分数排列"
 
 #. category: ui
 #. dlc: base
@@ -1020,7 +1020,7 @@ msgstr "变更用户"
 #. dlc: base
 msgctxt "mainmenu.friendgame"
 msgid "Friend Game"
-msgstr "好友遊戲"
+msgstr "好友游戏"
 
 #. category: ui
 #. dlc: base
@@ -1122,31 +1122,31 @@ msgstr "你与{0}的游戏已经结束。要显示最终结果吗？"
 #. dlc: base
 msgctxt "multiplayer.gameCompleted.2"
 msgid "Your game with {0} and {1} is complete. View the results?"
-msgstr "與{0}和{1}的遊戲已完成。要檢視結果嗎？"
+msgstr "你与{0}和{1}的游戏已经结束。要显示最终结果吗？"
 
 #. category: ui
 #. dlc: base
 msgctxt "multiplayer.gameCompleted.3"
 msgid "Your game with {0}, {1}, and {2} is complete. View the results?"
-msgstr "與{0}、{1}和{2}的遊戲已完成。要檢視結果嗎？"
+msgstr "你与{0}、{1}和{2}的游戏已经结束。要显示最终结果吗？"
 
 #. category: ui
 #. dlc: base
 msgctxt "multiplayer.gameCompleted.4"
 msgid "Your game with {0}, {1}, {2}, and {3} is complete. View the results?"
-msgstr "與{0}、{1}、{2}和{3}的遊戲已完成。要檢視結果嗎？"
+msgstr "你与{0}、{1}、{2}和{3}的游戏已经结束。要显示最终结果吗？"
 
 #. category: ui
 #. dlc: base
 msgctxt "multiplayer.gameCompleted.5"
 msgid "Your game with {0}, {1}, {2}, {3} and {4} is complete. View the results?"
-msgstr "與{0}、{1}、{2}、{3}和{4}的遊戲已完成。要檢視結果嗎？"
+msgstr "你与{0}、{1}、{2}、{3}和{4}的游戏已经结束。要显示最终结果吗？"
 
 #. category: ui
 #. dlc: base
 msgctxt "multiplayer.gameCompleted.6"
 msgid "Your game with {0}, {1}, {2}, {3}, {4}, and {5} is complete. View the results?"
-msgstr "與{0}、{1}、{2}、{3}、{4}和{5}的遊戲已完成。要檢視結果嗎？"
+msgstr "你与{0}、{1}、{2}、{3}、{4}和{5}的游戏已经结束。要显示最终结果吗？"
 
 #. category: ui
 #. dlc: base
@@ -1176,13 +1176,13 @@ msgstr "由于长时间未行动，您已经被移出了游戏"
 #. dlc: base
 msgctxt "multiplayer.matchchat"
 msgid "Match Chat"
-msgstr "比賽交談"
+msgstr "对局聊天"
 
 #. category: ui
 #. dlc: base
 msgctxt "multiplayer.matchCreated"
 msgid "Your game has started. Go to that match now?"
-msgstr "你的遊戲已開始。要立即前往該比賽嗎？"
+msgstr "你的游戏已经开始。要立即前往该局游戏吗？"
 
 #. category: ui
 #. dlc: base
@@ -1230,13 +1230,13 @@ msgstr "在与{0}、{1}和{2}的游戏中，您已选择了投降。"
 #. dlc: base
 msgctxt "multiplayer.matchResigned.5"
 msgid "You've been resigned from your match with {0}, {1}, {2}, and {3}."
-msgstr "你已放棄與{0}、{1}、{2}和{3}的比賽。"
+msgstr "你已放弃与{0}、{1}、{2}和{3}的比赛。"
 
 #. category: ui
 #. dlc: base
 msgctxt "multiplayer.matchResigned.6"
 msgid "You've been resigned from your match with {0}, {1}, {2}, {3}, and {4}."
-msgstr "你已放棄與{0}、{1}、{2}、{3}和{4}的比賽。"
+msgstr "你已放弃与{0}、{1}、{2}、{3}和{4}的比赛。"
 
 #. category: ui
 #. dlc: base
@@ -1320,7 +1320,7 @@ msgstr "显示加密的房间"
 #. dlc: base
 msgctxt "multiplayer.variants"
 msgid "Variants"
-msgstr "變體"
+msgstr "变体"
 
 #. category: ui
 #. dlc: base
@@ -1350,13 +1350,13 @@ msgstr "在与{0}、{1}和{2}的游戏中已经轮到了你的回合。要跳转
 #. dlc: base
 msgctxt "name.ai.easy"
 msgid "AI (Easy)"
-msgstr "AI（簡單）"
+msgstr "AI（简单）"
 
 #. category: terms
 #. dlc: base
 msgctxt "name.ai.hard"
 msgid "AI (Hard)"
-msgstr "AI（困難）"
+msgstr "AI（困难）"
 
 #. category: terms
 #. dlc: base
@@ -1506,7 +1506,7 @@ msgstr "你已被移出此游戏并被禁止参与在线活动。如果你认为
 #. dlc: base
 msgctxt "playonline.error.cannotcreateasyncgame"
 msgid "You are already waiting in another async game lobby."
-msgstr "你已在另一非同步遊戲大廳中等待開始。"
+msgstr "你已在另一非同步游戏大厅中等待开始。"
 
 #. category: ui
 #. dlc: base
@@ -1524,7 +1524,7 @@ msgstr "游戏已满。"
 #. dlc: base
 msgctxt "playonline.error.waitingoncasual"
 msgid "You are already waiting on another async game to start."
-msgstr "你已在等待另一非同步遊戲的開始。"
+msgstr "你已在等待另一非同步游戏的开始。"
 
 #. category: ui
 #. dlc: base
@@ -1542,7 +1542,7 @@ msgstr "好友"
 #. dlc: base
 msgctxt "playonline.friendplayer.nofriendonline"
 msgid "No Friends Online"
-msgstr "沒有好友連線"
+msgstr "没有好友连线"
 
 #. category: ui
 #. dlc: base
@@ -1578,7 +1578,7 @@ msgstr "<color=#858585>正在等待玩家</color>"
 #. dlc: base
 msgctxt "playonline.yourturn"
 msgid "It's Your Turn"
-msgstr "你的階段"
+msgstr "你的阶段"
 
 #. category: ui
 #. dlc: base
@@ -1590,13 +1590,13 @@ msgstr "无法读取游戏。"
 #. dlc: base
 msgctxt "prompt.choosemanyplayers.header"
 msgid "Choose Players"
-msgstr "選擇玩家"
+msgstr "选择玩家"
 
 #. category: messages
 #. dlc: base
 msgctxt "prompt.chooseplayer.header"
 msgid "Choose Player"
-msgstr "選擇玩家"
+msgstr "选择玩家"
 
 #. category: messages
 #. dlc: base
@@ -1620,7 +1620,7 @@ msgstr "你有已经保存的游戏进度。你想要继续此进度，还是删
 #. dlc: base
 msgctxt "prompt.continuesaved.desc.tutorial"
 msgid "You have a saved tutorial game in progress. Would you like to continue that game or delete it and start a new one?"
-msgstr "存在進行中教學遊戲的存檔。是否希望繼續該局遊戲，還是刪除該存檔並重新開局？"
+msgstr "存在进行中教学游戏的存档。是否希望继续该局游戏，还是删除该存档并重新开局？"
 
 #. category: messages
 #. dlc: base
@@ -1632,7 +1632,7 @@ msgstr "继续游戏"
 #. dlc: base
 msgctxt "prompt.continuesaved.title.tutorial"
 msgid "Continue Tutorial Game"
-msgstr "繼續教學遊戲"
+msgstr "继续教学游戏"
 
 #. category: messages
 #. dlc: base
@@ -1656,13 +1656,13 @@ msgstr "继续已保存游戏还是重新开始？"
 #. dlc: base
 msgctxt "prompt.dailychallenge.timeremaining.long"
 msgid "Time Remaining: {0:%d}d, {0:%h}h, {0:%m}m"
-msgstr "剩餘時間：{0:%d}天{0:%h}小時{0:%m}分鐘"
+msgstr "剩余时间：{0:%d}天{0:%h}小时{0:%m}分钟"
 
 #. category: messages
 #. dlc: base
 msgctxt "prompt.dailychallenge.timeremaining.short"
 msgid "Time Remaining: {0:%s}s"
-msgstr "剩餘時間：{0:%s}秒"
+msgstr "剩余时间：{0:%s}秒"
 
 #. category: messages
 #. dlc: base
@@ -1692,13 +1692,13 @@ msgstr "已启用"
 #. dlc: base
 msgctxt "prompt.discard.header"
 msgid "Discard"
-msgstr "捨棄"
+msgstr "弃牌"
 
 #. category: messages
 #. dlc: base
 msgctxt "prompt.discarded"
 msgid "Discarded"
-msgstr "已捨棄"
+msgstr "已弃牌"
 
 #. category: messages
 #. dlc: base
@@ -1710,7 +1710,7 @@ msgstr "欢迎来到你的第一场实时游戏。你有90秒钟时间完成一�
 #. dlc: base
 msgctxt "prompt.friend.gameinvite.declined"
 msgid "{0} declined your game invite."
-msgstr "{0}拒絕了你的遊戲邀請，導致你的遊戲因玩家過少而從大廳中被移除。"
+msgstr "{0}拒绝了你的游戏邀请，导致你的游戏因玩家过少而从大厅中被移除。"
 
 #. category: messages
 #. dlc: base
@@ -1728,7 +1728,7 @@ msgstr "游戏邀请"
 #. dlc: base
 msgctxt "prompt.friend.gameinvite.recieved"
 msgid "You received an invitation to a game from {0}! Would you like to join?"
-msgstr "你收到了{0}發來的遊戲邀請！要加入嗎？"
+msgstr "你收到了{0}发来的游戏邀请！要加入吗？"
 
 #. category: messages
 #. dlc: base
@@ -1788,7 +1788,7 @@ msgstr "最近段位"
 #. dlc: base
 msgctxt "prompt.leaderboard.score.label"
 msgid "Score"
-msgstr "分數"
+msgstr "分数"
 
 #. category: messages
 #. dlc: base
@@ -1854,7 +1854,7 @@ msgstr "你的实时游戏已经开始。因为回合时间限制，请尽快进
 #. dlc: base
 msgctxt "prompt.reportplayer.dropdown"
 msgid "Select your reason for reporting"
-msgstr "選擇舉報緣由"
+msgstr "选择举报缘由"
 
 #. category: messages
 #. dlc: base
@@ -1962,7 +1962,7 @@ msgstr "客户端版本："
 #. dlc: base
 msgctxt "settings.controllermap"
 msgid "Controller Map"
-msgstr "控制器對應"
+msgstr "控制器映射"
 
 #. category: ui
 #. dlc: base
@@ -2064,7 +2064,7 @@ msgstr "综合"
 #. dlc: base
 msgctxt "settings.hotkeys"
 msgid "Hotkeys"
-msgstr "快速鍵"
+msgstr "快捷键"
 
 #. category: ui
 #. dlc: base
@@ -2262,7 +2262,7 @@ msgstr "开启聊天"
 #. dlc: base
 msgctxt "tooltip.privategame"
 msgid "Password Required"
-msgstr "需要密碼"
+msgstr "需要密码"
 
 #. category: terms
 #. dlc: base
@@ -2328,7 +2328,7 @@ msgstr "电脑难度：{0}"
 #. dlc: base
 msgctxt "waitingforplayers.joinconfirmation"
 msgid "Game Joined! Use the back button to leave this screen and be notified when your game begins!"
-msgstr "已加入遊戲！使用返回按鈕離開此畫面，並在遊戲開始時獲得告知！"
+msgstr "已加入游戏！使用返回按钮离开此画面，并在游戏开始时获得告知！"
 
 #. category: ui
 #. dlc: base
@@ -2556,7 +2556,7 @@ msgstr "特殊"
 #. dlc: base
 msgctxt "challenges.startgame"
 msgid "Start Game"
-msgstr "Start Game"
+msgstr "开始游戏"
 
 #. category: terms
 #. dlc: base
@@ -2796,19 +2796,19 @@ msgstr "0只手 (!)"
 #. dlc: base
 msgctxt "friends.cancelRequest"
 msgid "Cancel"
-msgstr "Cancel"
+msgstr "取消"
 
 #. category: ui
 #. dlc: base
 msgctxt "friends.game.invite.accept"
 msgid "Accept"
-msgstr "Accept"
+msgstr "接受"
 
 #. category: ui
 #. dlc: base
 msgctxt "friends.game.invite.decline"
 msgid "Decline"
-msgstr "Decline"
+msgstr "拒绝"
 
 #. category: ui
 #. dlc: base
@@ -2856,13 +2856,13 @@ msgstr "加入游戏"
 #. dlc: base
 msgctxt "header.campaign"
 msgid "Campaign"
-msgstr "Campaign"
+msgstr "战役"
 
 #. category: messages
 #. dlc: base
 msgctxt "kin.combat.rewards.draft.pick"
 msgid "Pick [pick]: Select a Card"
-msgstr "选择 [pick]: 选一张卡"
+msgstr "选择 [pick]：选一张牌"
 
 #. category: messages
 #. dlc: base
@@ -2904,7 +2904,7 @@ msgstr "换过来了！"
 #. dlc: base
 msgctxt "lobby.resign.confirmation"
 msgid "Are you sure you want to resign from this match?"
-msgstr "Are you sure you want to resign from this match?"
+msgstr "你确定要退出这场对局吗？"
 
 #. category: ui
 #. dlc: base
@@ -2946,7 +2946,7 @@ msgstr "在线游戏"
 #. dlc: base
 msgctxt "player.localperson"
 msgid "You"
-msgstr "You"
+msgstr "你"
 
 #. category: ui
 #. dlc: base
@@ -15276,7 +15276,7 @@ msgstr "对手正在准备一个“诅咒”。"
 #. dlc: base
 msgctxt "kin.tooltip.1"
 msgid "kin.tooltip.1"
-msgstr "kin.tooltip.1"
+msgstr "提示"
 
 #. category: messages
 #. dlc: base
