@@ -1977,7 +1977,7 @@ dependencies = [
 
 [[package]]
 name = "mlx-manager"
-version = "2026.12.20-t0946"
+version = "2026.12.20-t1648"
 dependencies = [
  "chrono",
  "reqwest 0.12.28",
@@ -2014,7 +2014,7 @@ dependencies = [
 
 [[package]]
 name = "munchkin-multilang-manager"
-version = "2026.12.20-t0946"
+version = "2026.12.20-t1648"
 dependencies = [
  "mlx-manager",
  "open",
