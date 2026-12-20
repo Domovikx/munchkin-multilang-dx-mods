@@ -1,0 +1,725 @@
+{
+  "capturedAt": "2026-12-19T10:04:37.891Z",
+  "gameDir": "C:/Program Files (x86)/Steam/steamapps/common/Munchkin Digital",
+  "source": "clean Steam install (no mod, no manager)",
+  "fileCount": 179,
+  "totalBytes": 358259482,
+  "files": {
+    "GameAssembly.dll": {
+      "size": 61643576,
+      "sha256": "8085919753aba57cdfea88d5945d9eaac98892d21a51fdd342771244169a57fc"
+    },
+    "Munchkin.exe": {
+      "size": 676664,
+      "sha256": "1cee8a20ef912c358b91a8ed6a2117e98b1406e67e9009a3ca47e078ceceefd9"
+    },
+    "Munchkin_Data/Plugins/x86_64/DUALGRAPHICS.dll": {
+      "size": 20280,
+      "sha256": "ffbdfc5fda7273739e55e7c9901b11b9bbfc080f5355b55771b3d9587ea758b5"
+    },
+    "Munchkin_Data/Plugins/x86_64/FirebaseCppApp-13_1_0.dll": {
+      "size": 14732600,
+      "sha256": "f0de64fbd1047489260e05bc1661edaf386048b782fcbcdfd69ef3807650c264"
+    },
+    "Munchkin_Data/Plugins/x86_64/FirebaseCppMessaging.dll": {
+      "size": 138040,
+      "sha256": "090b14ab8a70735e9e427bb3ff0aaf4bdc4f124bf65f1a3ae9f8582be770adf3"
+    },
+    "Munchkin_Data/Plugins/x86_64/InControlNative.dll": {
+      "size": 223544,
+      "sha256": "7c9b9d1bf6e5a829ef536c9d92834499287891b70ac3e96221352c8a6bf2f76b"
+    },
+    "Munchkin_Data/Plugins/x86_64/Microsoft.Xbox.Services.141.GDK.C.Thunks.dll": {
+      "size": 2208192,
+      "sha256": "5c9b2500b5f153dd07e28c3ed5524aaf73d8d2dd08cda90e45cadc38a63abbdc"
+    },
+    "Munchkin_Data/Plugins/x86_64/OSUtils.dll": {
+      "size": 2492728,
+      "sha256": "3c6db9cb1a0fb7bbda099c521d6349b871ba49cc2e51698b6d1da2254cb3c4e6"
+    },
+    "Munchkin_Data/Plugins/x86_64/XCurl.dll": {
+      "size": 165688,
+      "sha256": "cf16f7d56b09812a07bd940546891aa0193605de111ceb4b10c66b0e0a826d47"
+    },
+    "Munchkin_Data/Plugins/x86_64/XGamingRuntimeThunks.dll": {
+      "size": 108464,
+      "sha256": "980ce5afbd9277698dbcdd0f20f18ffb29c351b525f27ec2e02b1288a27b0c9b"
+    },
+    "Munchkin_Data/Plugins/x86_64/XInputInterface64.dll": {
+      "size": 78648,
+      "sha256": "db6efcbfa97a7472bc008fd67896dcf2f60304a3f5b4aea8146619b4f22a71de"
+    },
+    "Munchkin_Data/Plugins/x86_64/lib_burst_generated.dll": {
+      "size": 152888,
+      "sha256": "2014020f8de26e230dc3ab46991502d70581138ee1a67bcf526e52dd7faaa6c9"
+    },
+    "Munchkin_Data/Plugins/x86_64/steam_api64.dll": {
+      "size": 319584,
+      "sha256": "670d654aa3255c5061cf0236a1cdbb2f5076cbd5ae44f613b6f4921558e83e2d"
+    },
+    "Munchkin_Data/Resources/unity default resources": {
+      "size": 1564240,
+      "sha256": "a11e3e24520676183b3750564b4d9f5a90e8f41fd3523cbfb0c49f3989453da2"
+    },
+    "Munchkin_Data/Resources/unity_builtin_extra": {
+      "size": 377572,
+      "sha256": "cabb6896edf6febf0066deb0cd9f695c7e8f1ec2564575ae42af7109f1b89bc9"
+    },
+    "Munchkin_Data/RuntimeInitializeOnLoads.json": {
+      "size": 3017,
+      "sha256": "ff949ea09f12f04f25d5c5e1faffcdda14cc026de26b5a828565cd60018eeecb"
+    },
+    "Munchkin_Data/ScriptingAssemblies.json": {
+      "size": 5578,
+      "sha256": "0dcf9b00e1abcb1bc5b9b382c83676aa8908ac4217442768f5cb6be488b55a19"
+    },
+    "Munchkin_Data/StreamingAssets/Data/Base-Door.bin": {
+      "size": 172902,
+      "sha256": "c3fe2e1d7a69d1ec4899aa39af8eef349c2908697f6a31ad1ce47715d3a3fba8"
+    },
+    "Munchkin_Data/StreamingAssets/Data/Base-Treasure.bin": {
+      "size": 143311,
+      "sha256": "91346f94225f8490e76bea25048e31e3912ce17f7a1da5010bfb52dda3fb66c4"
+    },
+    "Munchkin_Data/StreamingAssets/Data/ClericalErrors-Door.bin": {
+      "size": 130286,
+      "sha256": "2b813a6d940adcbf22955dd2f19b61b24568a726b8635486fdc1378d9513bfad"
+    },
+    "Munchkin_Data/StreamingAssets/Data/ClericalErrors-Treasure.bin": {
+      "size": 97944,
+      "sha256": "3ffb91224a0ebd302024dd7e2c31a9fb467ba33cea978983362dae5d1cb37c6c"
+    },
+    "Munchkin_Data/StreamingAssets/Data/PixelsAndPaperPromos-Door.bin": {
+      "size": 15703,
+      "sha256": "ad4f049ba476eb85eec15d0d432b9793f2227782bc47baa3339d08b1563964c1"
+    },
+    "Munchkin_Data/StreamingAssets/Data/PixelsAndPaperPromos-Treasure.bin": {
+      "size": 18604,
+      "sha256": "efe7a0b9be144a7fca5eb4fff26936fe2ba55ad0e6fbb96ad13f5ae32d9668e8"
+    },
+    "Munchkin_Data/StreamingAssets/Data/UnnaturalAxe-Door.bin": {
+      "size": 128455,
+      "sha256": "51429a623be738d676a5b11021a14ce04092f532f958783fd89aa5825175c0e9"
+    },
+    "Munchkin_Data/StreamingAssets/Data/UnnaturalAxe-Treasure.bin": {
+      "size": 92988,
+      "sha256": "bde179bf5163d6a87fc57e58dfa9d8871e404dec7d7fac7db9c637574b0bab74"
+    },
+    "Munchkin_Data/StreamingAssets/Localization/android/localization": {
+      "size": 443721,
+      "sha256": "1616fdb6522349c07ee541daf10118784745889f19956db339c513f76d0f5c49"
+    },
+    "Munchkin_Data/StreamingAssets/Localization/ios/localization": {
+      "size": 443709,
+      "sha256": "c36c4ab5cd069bf49a0287f9afdf0611b2624dc7f31536d8b61170ab41d23995"
+    },
+    "Munchkin_Data/StreamingAssets/Localization/osx/localization": {
+      "size": 443720,
+      "sha256": "d9335ce484c4f4aad25c1ec1b72bb3b0e4466515e9a41b68a9aaf2c90bfaa263"
+    },
+    "Munchkin_Data/StreamingAssets/Localization/win/localization": {
+      "size": 443721,
+      "sha256": "7c62a03a09747f6a1ce0fb21185c3dd47e4fb06f1d40e1de8144a5a27ee3c899"
+    },
+    "Munchkin_Data/StreamingAssets/aa/AddressablesLink/link.xml": {
+      "size": 68654,
+      "sha256": "5677ae2152d7b2f68b01dffed313ed7fcb0a169e8999425f75605fec6b92c73e"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/0598bcf6853ae1526ea53a6d73520ccb.bundle": {
+      "size": 48163,
+      "sha256": "b2a40b0077f44dd42e3b57db669076edb505cf3027f3dc05c4c88386c2fbd387"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/0676a5edd9c57b854d9927e6bb99d4ee.bundle": {
+      "size": 70320,
+      "sha256": "3c4789d027b304d3e5cba01e9345952e897e32772e66cd4861f1a9b0d53cf71c"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/093dc2990ea9658110fe2e361eb2f109.bundle": {
+      "size": 18112,
+      "sha256": "686d35ac435590c85f449abda2b16fe7b3bde143088296c7343e8da8fcb2bb7a"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/0a668635c547074e431db6e459b0741d.bundle": {
+      "size": 155483,
+      "sha256": "ba31cdd71eb7d830566fb132f3f2eb1c59c9b1ceefac6995b76b597d92276509"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/0c3941ab991be841238e5ce90b991750.bundle": {
+      "size": 77156,
+      "sha256": "36ae9fdd805721d4671e31224f24fc56e2aab61ffc87134427140c2e5c9f4ac1"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/0dde09a785a84de5daeb1261b5e569de.bundle": {
+      "size": 33185,
+      "sha256": "03dc22e1231c0941acc478acccc16b16417b02651138f0389c491a6f318e41f4"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/0e73d9b1d9bb93b9881b239f6d7d8707.bundle": {
+      "size": 1536684,
+      "sha256": "4c7ba19d1fe451d08c1b80598f08cfa03fd05fd953af03e2a70f68ecc5f6d6f8"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/0eba3a6470ca131551b5f040f3317912.bundle": {
+      "size": 812165,
+      "sha256": "dd28f782d4f1cf3c6931655425ed60b9a09dc59a4eff5a6f42abe692563e2fa6"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/0f42c8f24bbae3ac96a54337258c7485.bundle": {
+      "size": 42695,
+      "sha256": "f1bda9863480b885215fed38d3b3c2b68e0e11db2049ca3e47fc78c00e488bce"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/1281746e2194d0d36bafb880f35e10d9.bundle": {
+      "size": 1525119,
+      "sha256": "78a740492d26d4793b52c205cc5c491e7f966871766c30b6282c0d6ab989b4bb"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/19341c13408bfc9d0d9554afeb668ce6.bundle": {
+      "size": 48747,
+      "sha256": "aca5299f2bbb17b9c1dd0edf94ccf6f31e0516fbb53ac10e23e400a08e714fe8"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/1bfb45d99fce27a2a8dfe49fcd606e09.bundle": {
+      "size": 1609962,
+      "sha256": "68f6dc1e3d68392d3e3587b7beef0d8e3577c713ccb7cd978aa0006c6f9432f8"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/1fa286a7fa910d6cc5e6f306d576648e.bundle": {
+      "size": 12923,
+      "sha256": "89ce5d9b591245bbc9ebbea6271c1cac70a1cdda6b096f78a2388a561c34ca35"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/20fabf5550d050d9e747042e639ceff0.bundle": {
+      "size": 26530,
+      "sha256": "a0fcec9bbcd26b35ef64d8126fc78672c41da7c933d70da027d6b04312774c4a"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/21fea4e990cb5503978933b216ed6d6a.bundle": {
+      "size": 13524,
+      "sha256": "872d448b529aaa16ae295af14af2621e7b4c57a207bfb104c0eefcbff77ff042"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/24fa5784a594a3216a06c65457b7b0e9.bundle": {
+      "size": 9715099,
+      "sha256": "6b6c72f68943badd5a08a256c4a3c574aa165225465410d1cc5c2f0d5c723d87"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/261eafd55025a413e66cd2f2589b0bd1.bundle": {
+      "size": 980412,
+      "sha256": "faeb620857e244b2bff69e05dbce7f01714780e6358837a9e3be46fcf95d241e"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/2b05dbc35746bab34aa18f907440f63f.bundle": {
+      "size": 1993151,
+      "sha256": "fcba153be6a1d02543044429851b3312f25e45edbec8e460117a981d07c14718"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/2de82d295aaa54dd2d5a89a4e2bc1e6e.bundle": {
+      "size": 97680,
+      "sha256": "77fb9e0a72a4153acc8d5d55c31ff1682f81990b3572c198aca6610f991c4819"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/2f9e7440d881fa8867e9c49308abf0e4.bundle": {
+      "size": 9516,
+      "sha256": "076dd462bdf5655827493809a079928f500b9a71889221140983e80ce747d6de"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/39d857d9e5b11108ae50b2c86f03c454.bundle": {
+      "size": 22278,
+      "sha256": "fe7525cfe4bcf19e39e3544467cef22b9d4a91d54eb779b53e12658f20df62f9"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/3a6a17da0e01dc060fe15bb475450a23.bundle": {
+      "size": 2038520,
+      "sha256": "82bebdab07ec5ac93d5574ab1213a0b8a90cf5f2bc244c6b3199071b5a66716b"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/3a9ad76b5fe8b5bffc6a9f88d40957dd.bundle": {
+      "size": 445871,
+      "sha256": "8c4284f3121e00726de157ffdcf9d0e8e4f5aa643379dcc53fb2f14d365c8ee4"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/3c10e4d9245c26fd0bf8524b67836e7a.bundle": {
+      "size": 6511,
+      "sha256": "42992ce25d5a132959f6e806108a17ec124b3740c4783dc550c724e252a97283"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/3d9de582abb559489f3b8751c1ddc11d.bundle": {
+      "size": 922192,
+      "sha256": "ae690c7ed7883e2c861dd38d4840cdb22c31e80e1e36fa5f41d5031631a80d80"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/3e019cde57014609e8d376a526bf5131.bundle": {
+      "size": 2008,
+      "sha256": "481d92150d1b2784e1270447d0c85bdb94671e5047b27528de7e4210ca59bd20"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/3fa33ec307db4fe11cd1c33f235de4bc.bundle": {
+      "size": 47185,
+      "sha256": "509ad35a1bf3b0eb9d38244913a15fac6fb2a3b7737176a74e20e840a6045762"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/41a6a4285c89a497da0ac500abda5ca5.bundle": {
+      "size": 13869,
+      "sha256": "95703d04d4d75dc27ce09f35b8cf45f9024c4d0f2475f593720b9b034f992e2a"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/425b059da602650d8c4a8683fee31b98.bundle": {
+      "size": 5825,
+      "sha256": "6cab1ea9310193672f94ccb12f4d4a6d5b55a10b265e421e7568067378df4ea2"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/43cd4690e55bcb8a6f9cecd5913a6e18.bundle": {
+      "size": 14170,
+      "sha256": "62acab817cf5d65ab636003826374ba4dd7492c76486714340d4ace6ec10bc01"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/4834421103d12da05c832175f87989ce.bundle": {
+      "size": 243829,
+      "sha256": "f81b77eb1e50505db967139e2b90325f9233f3dd0e896e65cb5efca2aedc8f12"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/4aedf93fa48e97a4440df2d709a14145.bundle": {
+      "size": 13445,
+      "sha256": "7d9016f125ac93911e775f41e5c87b493d6b4aa81bb38a60b82526119101b800"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/4bb568753cfec5629dfda93601dab957.bundle": {
+      "size": 1900,
+      "sha256": "7a43b20b81b5b8e3c787ab1d4def50cee8e08de0306498c0ec5bcc62d30b9413"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/4c3893d38d12948f43ca2b2f38be02d9.bundle": {
+      "size": 16012,
+      "sha256": "257b0eabaa6eb4c0c88910420fdcda6e3d37ce9b5fd0be4e901191b70fb39ef4"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/4f1d8cbc56e3fdaa1bccee875524e20b.bundle": {
+      "size": 1508380,
+      "sha256": "1274e6629af787bbe6cfbd55269f001d2efd7ca20223e9b40ced5a976b450a1b"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/4f948ad39b27838dc02d3408a941a095.bundle": {
+      "size": 127576,
+      "sha256": "29b345f4baefeec0ebe0268c3e309dd156594b0a8f1ee4b87969e16c7a1dffbc"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/50fb88a79695a3445089b6a2105e22cc.bundle": {
+      "size": 299009,
+      "sha256": "688482f6fdb6ee2376d6aea6100c37a8391d17d398de750470b9ae4fd7589fc2"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/587a474f443e3c92b52949f06445919c.bundle": {
+      "size": 155252,
+      "sha256": "66d32e41c258aa9218baed04626fdf4859ec30321f1be9c0f0e97f952060d194"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/5987ea380faaa8f562779ca03a5ff594.bundle": {
+      "size": 988243,
+      "sha256": "39e758000936c15fe079afb6c29b6b182732c0614f5e8763215426897b79fa6d"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/59cfb5cdcafed492397efd00d0c86fe8.bundle": {
+      "size": 555179,
+      "sha256": "8481c6620a98ecd37519f581a70449276e05020304769ee7fdd090af19c76d06"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/5a48ad269ec6b0263f57547a14f27d46.bundle": {
+      "size": 825136,
+      "sha256": "08b57972852013567f4f3781d66385a443c6f09038749e865a613558469cdd05"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/5d978eec2a4863e0b96825b6b5f5bd73.bundle": {
+      "size": 14420,
+      "sha256": "c20101d9e76e48efd44a7ce6a724883e5b99f36033c20f9123062e7a78679422"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/6239059bcb90f40c424268d7d112371c.bundle": {
+      "size": 173341,
+      "sha256": "d1dda51ca6fc6221efb8ed560084c1bb66abeb58e70803a4ede718c72f1e0947"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/67ca87b85d142ec5cf180118944b438c.bundle": {
+      "size": 1385,
+      "sha256": "9a641e4d6265c4f2c6a43c07199d9a6c545fdf2f9e49882eed7d75681c0056fa"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/6903e03b3671b38e87968343ba7212d6.bundle": {
+      "size": 11937,
+      "sha256": "3af304b02b68d08aa0c7d6a519b79f2d790ea1f1b2faee3e5959ed31a0d75647"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/6a164d0b01b2c61f6c9e73031a5b457b.bundle": {
+      "size": 7336,
+      "sha256": "551d1cc6219bed187900e4695f0159071a47f342bda465de43dcac722a988316"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/6df8e6d8294251cddf8d71cc3c885074.bundle": {
+      "size": 2928732,
+      "sha256": "ef5c200c1f6374080e84b2e19210412084c71cdcf374dcb502c3a4a17d875fc2"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/71d486766d10873d32e4ad244ca16b27.bundle": {
+      "size": 4100,
+      "sha256": "bd95f0c47785bd1fd2b16d132101e1610fba69650b743c6a452bd11c32c83214"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/7484aa6d8158c812ecaf2ac41a4f8e70.bundle": {
+      "size": 100889,
+      "sha256": "2766de7cdd2e709b1f901f2eb9948fa2121a01c750e19269dfa51b0e5df0046d"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/74efc8523bf912e2ad0de94854be3fa0.bundle": {
+      "size": 11381,
+      "sha256": "63a30b7f898912aa2bd8732f24bffa1e9c840cc857a81e391f7537b80eea3a70"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/75d3c52adcef155c9863afb1b46b28d9.bundle": {
+      "size": 640127,
+      "sha256": "98a114a3cd243ae22fd003cf145d5a60d53d0c13f84cb2f29d125187f2574b50"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/768ec19f7786dbf8d8c890a8bdcfe980.bundle": {
+      "size": 364301,
+      "sha256": "a4f3864b6c84236ada85a7c1571a3061b92573f0ff19ec88ff31c814a7634446"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/76bd8105df0b44f4cbe4655c2d3ca3d7.bundle": {
+      "size": 2424663,
+      "sha256": "b7f14d9b327fc1b4271cd8a06445eeb97275ec97194a7b7895e88840af53b367"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/7842a0059643f0ca6156424ecd72cb45.bundle": {
+      "size": 1538221,
+      "sha256": "e0ddaadce4089efab7414feab26acf86e1c16fd5771b770bc4ef5b3215759325"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/7991bdbc27af6c319331cdacd9880a5d.bundle": {
+      "size": 252870,
+      "sha256": "3d64d973791b375a05678b31e6cbc5343b95363617d092bc4c8b61c7a764cad2"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/7adc5c9d98882feb5454446f0b6203e2.bundle": {
+      "size": 323430,
+      "sha256": "7160b0824f9eee26331174d5bc870562363906c2622536885d6d2d5422b9822d"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/7b8b1360005cc40529d72ae611bee3f5.bundle": {
+      "size": 14912,
+      "sha256": "c20ac5923450f8ecd1a29715525713c6addeb2b0236064034a17b8e1e7aade08"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/81202051e5756c3673448d5c2658ffa2.bundle": {
+      "size": 4423901,
+      "sha256": "d48e8de76d3bff0ee41c97e216ad2f3604501edaf1ad08b31164e9a9c26e93d5"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/82b31b2d947739290c7dfb93e62464a3.bundle": {
+      "size": 9731,
+      "sha256": "56e4848ec375aad56af15fe9f608d10129648f9b540a3769cd77ff9569a08f3c"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/84ded8d47cf80b5f76786b30d35c9ade.bundle": {
+      "size": 1074463,
+      "sha256": "c9f9589121e498e6c64e6ff64472c05f8114c27c3aab26f8fb4a17d2c17b4825"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/89033ff4fb4dc67be3515253b5dee20a.bundle": {
+      "size": 7778,
+      "sha256": "0a617e066a6cd144545301ed6fc040faafe10ac0daa55bac7c3c4ec75171807a"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/89f075b8c08e78435df1f1dbaf51429d.bundle": {
+      "size": 158589,
+      "sha256": "5a0e7d315f3d760290666301edf4fe1b0221c6f8056d3a0e81ed6601b55b14bb"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/8b926b8fbb137307afb747bdaf67d345.bundle": {
+      "size": 2262959,
+      "sha256": "64a361c80f8a215f09595fbeddae0d37708ce07c919bf5677a18276886c45453"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/8d3bd3354e8075cc9e0365527f093925.bundle": {
+      "size": 6495659,
+      "sha256": "3ac644663a64dc3256ba41bac18ca76363a941e406696ff1104f1f66d81fcc44"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/915ad37175e0ef31a6df0625184f2e68.bundle": {
+      "size": 4622335,
+      "sha256": "79d5f0b34f9774779f9a37bce1fb092f0561a0a07d6068ffd76ce009c7016ebf"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/945f084ec439d89c0656c39ea902149b.bundle": {
+      "size": 29287,
+      "sha256": "d378e02b8f293216e54ed8cc61079818ab2a6d528b0416aa958f2e837d9e277f"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/967bb04deb13c9478c002a5923bee165.bundle": {
+      "size": 2819412,
+      "sha256": "5f0b984039ad27503c3ff0a340c0b93739e4994bf1e085b75b9c816a712fc71e"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/99bd630fcf6d49740d07a45c197d13df.bundle": {
+      "size": 7793,
+      "sha256": "46ceadeebf2d69cf01dd99e56f0b9e3936829f1e7e5cc8ac2837940f6990f80b"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/9aa55f72640fd36ffd7fe23dc5934b2b.bundle": {
+      "size": 11693764,
+      "sha256": "07addb93da40f5f92a660a2171a11b521acdbff03d63da50bd9a7ad4ca38705d"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/9b89929cf1786084983d8f190b70f7c5.bundle": {
+      "size": 1191512,
+      "sha256": "af8eae717de187db1a4299c8ab4d18400b03c7c7e9c98b630b806f181c5e7242"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/9dd6a018566e18ca7cef5d118c3331cd.bundle": {
+      "size": 14095,
+      "sha256": "488a5b14c38583ca0ae268c53fa892262f4272a461c387d85439eb8b69eea352"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/a272f2507fbbfda2c80711bb8859e559.bundle": {
+      "size": 4388881,
+      "sha256": "aa1a0b07609b4531038b8b650cd4cedf4d10d73c888262fd17c1f4197419a380"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/a6133a1e161a91d3ca777f693249166d.bundle": {
+      "size": 47496,
+      "sha256": "cfb321b86a7e6553505995090730536f7dd15f6e8430eff9b4e97927bd472077"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/a678ad6bc7a1b7a6ffd0764c19e1866a.bundle": {
+      "size": 18363,
+      "sha256": "7ec4360e4f7a3190ce294c6c263e7266214426f9deaa957bfcb785167e2df75d"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/a683a54528f1c2f1ef2eed172917e2b2.bundle": {
+      "size": 127066,
+      "sha256": "e9714931e49f946e762f2296b117feee99a0e43cb19b70fff48c7aeeebed6323"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/a6daaf9e2637df0f5c49a010c958c1c9.bundle": {
+      "size": 2036839,
+      "sha256": "db92803f89f0c9b5f3f70bd940fa64e6a123f06e1c00b1e99887caacce6379aa"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/a7bd5d84bfbcb11631110f6a66fe0eb3.bundle": {
+      "size": 1435870,
+      "sha256": "c0a45e41fdad05180a32ebac028dfe0e6964f71ff661d7d4e3079bd64e646484"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/a90caaf88822a033f9f3522fe24317f0.bundle": {
+      "size": 595465,
+      "sha256": "46101f1f1d647db4cf48e3d2f3dd521fa2b0eab0d73a8f35e389a181c968af28"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/ad28f488c475d057e3e1e668e11012be.bundle": {
+      "size": 409268,
+      "sha256": "dfb466f6c19c8112affca001036e477bb5e77d61d5c8e2be4411e344919097ec"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/af39e8b0719826141bedbdb2b8ee4e99.bundle": {
+      "size": 15361,
+      "sha256": "ec82f0e533071167cd0a7cdc49456588d39aeeab49880e998412976cb1b201b9"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/af5bf930e7610277766904bc98229b91.bundle": {
+      "size": 1917,
+      "sha256": "734567384b09f1756a7a96fef67fe54b6ed24894ee884a3be67c2adba9ddfdb3"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/aspectratioconfigs_assets_all_ffc38d07af28d2344e51f5276a4fb338.bundle": {
+      "size": 1725,
+      "sha256": "3120fae1a434bc620612da37526b1df83f5e464e90fb3fa9624e362f8f6f6483"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/b128559f4fc703b3d6d3b4224ce5e70a.bundle": {
+      "size": 314476,
+      "sha256": "10c639279f7c88383f9345093d7afdb7e12da6d0e8f209ac28ff5125c9b9bcf4"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/b3a6be9a3056d6676fc3db474d88e1dc.bundle": {
+      "size": 1244824,
+      "sha256": "c6e129b5976bbbdba35e39e432ab660d7d924ed15681b206a9ee867b3bb7878a"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/b6ce893c25b0582bcbaf8015f188a916.bundle": {
+      "size": 10162,
+      "sha256": "0eb908b03fe780527b9448f744750bafd7d889c9025a08005123212c2f3d135b"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/bbf50470d337b5a62ae11d8b42f0c058.bundle": {
+      "size": 3296829,
+      "sha256": "9795f43b6a4e5d5dfbc52fc11f45d0cf4ddd1059482a598ed45723d53cd8845c"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/bd77d6025726335600bb3608d4c280a4.bundle": {
+      "size": 153401,
+      "sha256": "084e46a8f18e5e16b583227288b2c33d317c81ec792fd256f7d7205213039ccb"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/bd8b69b4d08fa7e9b8822ed21be7d3be.bundle": {
+      "size": 11595,
+      "sha256": "a14228d171b103433ebae2efccaa6f8e580255e242e5b4b26380b046eaee0d4b"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/be7bda5db2838189d440397444299aa6.bundle": {
+      "size": 3476010,
+      "sha256": "9c2b9077656410ec36976f82cf7da6d75c2cfec96273c4426d29eab00974c995"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/beb6303cbdd282062b6356683d75be27.bundle": {
+      "size": 15079,
+      "sha256": "587cfa547896a05ae6fbea29f436986d41a2b92df9ab2bd4a3c184cb8f43885b"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/bf400b5b24096ac5c4858cea1a60f08b.bundle": {
+      "size": 13274,
+      "sha256": "7419ea44349f164d1c4acf8c7c21f0a21ec05048a57961dbb9f1c149bf0c5e2f"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/c36a1aff115cd61e7894aa7a542a641d.bundle": {
+      "size": 923546,
+      "sha256": "7ca95aa147038e453cbd0c440a85eb8326567800aed9ddf05cbd70813b7b660f"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/c3a2a9a4e856455426d510e5087a112f.bundle": {
+      "size": 119938,
+      "sha256": "75b5041ca5011e25ba1f240b40e27e3c4bdf126276bcab18fdac8e52b05caebc"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/c679bcc1c35d21475ae964d50135322c.bundle": {
+      "size": 13241,
+      "sha256": "0ec0db5b41a4256028bd53a93c33b0706cd43bcddee118d5c73a3ec04c7e9e8b"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/c77b773b2e4398c5ae67440e1de74ae7.bundle": {
+      "size": 1555931,
+      "sha256": "eed6d3d7ee2cf39c26494a8059640067b8d2432464133233bdd251d694139b27"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/c7f92c3232a8fd238844584a6aefd25c.bundle": {
+      "size": 98642,
+      "sha256": "50e1d54784272f26dc5184bb63a9de1c57277bc7ee6f8cd65259884f99aa4c73"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/c8da5c8158c339949688b882ee4b087e.bundle": {
+      "size": 2375781,
+      "sha256": "e690539ce936f9f19bf699282602ef5279c1565abc40bf42b4cd74c6e942e09b"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/caa371acf864813abd586226b502ed04.bundle": {
+      "size": 5586075,
+      "sha256": "1d9a4403f744e27495a6e0c2066dfd35b8bde5de356b6f473cea5efc3bc16684"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/cce48eb1451150ddfa1c98f7b0e5124b.bundle": {
+      "size": 282334,
+      "sha256": "4b6e4c24bd39fa567c7a5b778e84460f8bed777f5fcfca6c40ddf25d09fd173c"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/ce494a2105cedc0fbefe888085e89915.bundle": {
+      "size": 341834,
+      "sha256": "3169f3218d7a4b71713cd93c28007cc32d71d75f47eca24d2752c7fa65f3d4d6"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/d356b83e376dae03d5fa69b339eb0756.bundle": {
+      "size": 3174,
+      "sha256": "9abde477b74bce683c0bc23261bfd6c5b10c262376b40cf8c839a89b23d9be07"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/d44dcbca1f2c10e168994f8f2072df57.bundle": {
+      "size": 1237700,
+      "sha256": "092601985f46b51036e0d4c0b852ca440d33c19e816467b171c199eced4cbda3"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/d48bdd493166216b7610b72c04330f99.bundle": {
+      "size": 257170,
+      "sha256": "b822bbbc6ae920326c9fe64ba6e19460179b2a62635522749906adc165868c5f"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/d8c22eb73ff76f676014f134805e10ef.bundle": {
+      "size": 35209,
+      "sha256": "58d9c8d03f7fa0e6344697252686254c0578752702db10bffb61b39014c4ff7f"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/d8d00c6015cadc70c8a4919778a298ab.bundle": {
+      "size": 183328,
+      "sha256": "12d0807db67d55a6a17cbc45f04b960380f5e1f6e7429c728714a76509e32f7c"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/da58943e799aede798e308b7ce4daa19.bundle": {
+      "size": 1206413,
+      "sha256": "ff845257810ea4a3aae24d61cf08c02f6318c6e4bd9656e83b090dd2592fa347"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/dac9757d1ad03d8f4a9db17a66c7fc9a.bundle": {
+      "size": 93008,
+      "sha256": "f392246f89d571ee7938773f4ea65382e085a0129306315e3d9f7b21bdc8ef3d"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/db99d2646224dedb767d2ed6b4e80423.bundle": {
+      "size": 168645,
+      "sha256": "26bfcefc23b73a2c4e4f7ce40ff5db1ba5c39f9f110062a8eeb68ba4254fad50"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/de5f90907d5d3e2e6abcb4b4596077f2.bundle": {
+      "size": 345679,
+      "sha256": "52f53e0390efa4afde9c70aedcd00d8e617c6dcccd8cc55dd750a7bcbc2cd6e0"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/df003782239d3669b496d686b37c2c0a.bundle": {
+      "size": 158330,
+      "sha256": "e0cecc0d3c662a273b4a1fc39d41d4b8380d1b80658ab1313a77a416d6afd3bc"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/df0e5716eca02d13b5eb3339a7f86ba9.bundle": {
+      "size": 25671,
+      "sha256": "385cee97f93b4888cbe026021f36027446b1283f4fd9f16bdad20ec2d945be01"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/e2f32e133c0bf633ea424b0c3f3d7be7.bundle": {
+      "size": 1286898,
+      "sha256": "18154bf3d1127b0bc19cfd09f477d4e73993fe9f5e43b2a896c72ca8cb560d7d"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/ef96eb87f094c31c813ae530a9399632.bundle": {
+      "size": 93332,
+      "sha256": "d80f19a86c88541b10e0b88746a6f55b79df77bd34c0df5f15a78064b8d57fb7"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/f56715eeffa158b7aa8dac8db10ea823.bundle": {
+      "size": 411292,
+      "sha256": "9a3b6740df7387d629b2da9536ea5493193b485163af24e47bdcb53c50cc4774"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/f6dc043c7f037a91b31d8e9d2331b10f.bundle": {
+      "size": 1544281,
+      "sha256": "1d5dc53fe649fbf94a4eada60767b16d549e8e2a365f640cac0c349396e5b161"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/f71ad37d503fd8d9f9276a67fa8d5eb3.bundle": {
+      "size": 1191720,
+      "sha256": "eeaf9c2972f19590125b7910060a4c174cb3a7c7d202a6768ba9d6dc80f452f5"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/f77b9885ceb5fe1e8fbf98bcfec4fb8d.bundle": {
+      "size": 11524,
+      "sha256": "269a5700d5845ad63a26d6a7a730c6b5611c04a9048dc8bc9c8bede524698acf"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/fa724c449ba7a2dfce34d681a19fbff2.bundle": {
+      "size": 14633,
+      "sha256": "2a9e099cf1ba1451b204dc3ac9f6d2bd91c405eb5a4047ef875c578238ebac62"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/fda74e4fa628cf8197108b17619cb290.bundle": {
+      "size": 15608,
+      "sha256": "e4bb034d84e485ef0371f1f85d880dc1851c0d39cfc2ac4fcf8cae228294c5cf"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/kabbagesphone_assets_all_8145fa63eb5eccf48cc7d4bc90330939.bundle": {
+      "size": 463681,
+      "sha256": "ae66b44c7737ef4e6490dfe9fdad3d7bfa644ec129eb4d4a108c5b22929b0041"
+    },
+    "Munchkin_Data/StreamingAssets/aa/StandaloneWindows64/localization-locales_assets_all.bundle": {
+      "size": 2782,
+      "sha256": "410650c8b7927e07a00f991bdd0b29197d9eec53bafb4d50a5cc3949755a3ac8"
+    },
+    "Munchkin_Data/StreamingAssets/aa/catalog.json": {
+      "size": 885492,
+      "sha256": "b430f82acb3918fe94ff5756e19df6189177ce3f4c6b9dc831119cbf73e6301b"
+    },
+    "Munchkin_Data/StreamingAssets/aa/settings.json": {
+      "size": 1606,
+      "sha256": "9dbac9dab5867104606f1046bee096f8bd1bbb82c06f2d108b90cd90dbdc438b"
+    },
+    "Munchkin_Data/StreamingAssets/google-services-desktop.json": {
+      "size": 1318,
+      "sha256": "984c27a29d81f7a2447f5d9b7bfde75e2eed1c2f238d7b9166d1ff95ca3eb385"
+    },
+    "Munchkin_Data/app.info": {
+      "size": 26,
+      "sha256": "b8151993438bd54269e7382ccc6900084c66a7956d8753ee73ff8c3ceba85399"
+    },
+    "Munchkin_Data/boot.config": {
+      "size": 164,
+      "sha256": "0b5819bfcdd427c71a0e7d993b2734ff614582cd40aec9e177d1cc2d99fe0705"
+    },
+    "Munchkin_Data/game.cfg": {
+      "size": 506,
+      "sha256": "eeb4564bb8ca7c39e0d6dab842d3d1d6f06d27366dcc608597d03469db6046c9"
+    },
+    "Munchkin_Data/globalgamemanagers": {
+      "size": 442540,
+      "sha256": "289b51a65b447d00b91f1a2cd3a3db601d8f99e72c3ba49574276c30819d38ec"
+    },
+    "Munchkin_Data/globalgamemanagers.assets": {
+      "size": 943720,
+      "sha256": "b1540b1333bfd581ce6ac6fc8e665d3b68823c13ebd68ea15b702e8b662ce65b"
+    },
+    "Munchkin_Data/il2cpp_data/Metadata/global-metadata.dat": {
+      "size": 16853344,
+      "sha256": "e83a9fda672beb97b66732e5800431b88806837ec6e45705f6667b13da627b86"
+    },
+    "Munchkin_Data/il2cpp_data/Resources/Coffee.UIParticle.R.dll-resources.dat": {
+      "size": 17,
+      "sha256": "b18f7dbe957def1b2814e59a62a06831a7760d25b73abf97afc772b2a8814bdb"
+    },
+    "Munchkin_Data/il2cpp_data/Resources/Microsoft.Extensions.DependencyInjection.Abstractions.dll-resources.dat": {
+      "size": 2599,
+      "sha256": "73bc89f7faa77df3e9bc44998575403b677f4edbdd281b39843dc21132feb05b"
+    },
+    "Munchkin_Data/il2cpp_data/Resources/Microsoft.Extensions.DependencyInjection.dll-resources.dat": {
+      "size": 4294,
+      "sha256": "1593a8cf5ea95fa024d9bfc19b1e63e4883940fec2ecc567c1699796320f5fc6"
+    },
+    "Munchkin_Data/il2cpp_data/Resources/Microsoft.Extensions.Logging.Abstractions.dll-resources.dat": {
+      "size": 476,
+      "sha256": "dae9ba51b800f4de095c6b1b379afa2d572a123396ec87eae6e49fd2ff0d7435"
+    },
+    "Munchkin_Data/il2cpp_data/Resources/Microsoft.Extensions.Logging.dll-resources.dat": {
+      "size": 478,
+      "sha256": "c9a49d86b1c302c698d9037dbd213c488b28e973bd665ecf704caaed5a108ec7"
+    },
+    "Munchkin_Data/il2cpp_data/Resources/Microsoft.Extensions.Options.dll-resources.dat": {
+      "size": 1212,
+      "sha256": "146de4a859dfbf29be81c317d01e77c8e4eba2afa8fa9a79d45acf7508b49685"
+    },
+    "Munchkin_Data/il2cpp_data/Resources/Microsoft.Extensions.Primitives.dll-resources.dat": {
+      "size": 1084,
+      "sha256": "c96083d68dbe802844467602c65f045609fea64086865bb7d9cb5ba47b183901"
+    },
+    "Munchkin_Data/il2cpp_data/Resources/System.Data.dll-resources.dat": {
+      "size": 93718,
+      "sha256": "98a7950ec6de3242c2e190dfa630188dfa32511a125542b94baa952d1c757d49"
+    },
+    "Munchkin_Data/il2cpp_data/Resources/System.Drawing.dll-resources.dat": {
+      "size": 25453,
+      "sha256": "7c33aa707bc3fdc83991b81a97d6fc622b140762a767300f08f616c2c0a91255"
+    },
+    "Munchkin_Data/il2cpp_data/Resources/mscorlib.dll-resources.dat": {
+      "size": 337563,
+      "sha256": "c5baa176a5b72cd545266340e42102d393a5e43d38c95796bc828918bb95277f"
+    },
+    "Munchkin_Data/level0": {
+      "size": 1716,
+      "sha256": "862614037527a49b09a5d1088fe15d19ff3851f33b90fce109770ecb60ea2a9d"
+    },
+    "Munchkin_Data/resources.assets": {
+      "size": 56700880,
+      "sha256": "8c7123e25646c4c819cc1bbbdc7c418c72739d5feb5eebc55ebc00e6a13b45a3"
+    },
+    "Munchkin_Data/resources.assets.resS": {
+      "size": 41251552,
+      "sha256": "b32296085b96632f13d16bd7bc6dde1ae2b0b535080a06b84b6a531c2029ab31"
+    },
+    "Munchkin_Data/resources.resource": {
+      "size": 12179264,
+      "sha256": "ac18dc2ad3bea9e50501a1a67688329b236fba0e06662d36d2281dd4ce56f37f"
+    },
+    "Munchkin_Data/sharedassets0.assets": {
+      "size": 289,
+      "sha256": "c9a9280ddccca40a18f62236fb2ff3f6ac2c16dcedb327b97125075ac89462cd"
+    },
+    "UnityCrashHandler64.exe": {
+      "size": 1185200,
+      "sha256": "96587e7be1175b2793af53ce867e4539bafde15e8ee4c57141a38290ff60b459"
+    },
+    "UnityPlayer.dll": {
+      "size": 31006120,
+      "sha256": "43fb0aea1b80c74963dae88ec7fc1c3c1993d893ce94d12972000fcc9b653ad1"
+    },
+    "baselib.dll": {
+      "size": 419760,
+      "sha256": "e4d1fc45c23b320496f851b8be98914a7507418c174e9a6567afcc4f92472894"
+    },
+    "installscript_win.vdf": {
+      "size": 430,
+      "sha256": "0c4ab0823c1a7ca59a24da4c3b56a9f657f65a366cc8683bde2464d368008516"
+    }
+  }
+}
