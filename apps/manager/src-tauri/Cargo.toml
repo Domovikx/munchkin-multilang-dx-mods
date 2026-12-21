@@ -1,6 +1,6 @@
 [package]
 name = "munchkin-multilang-manager"
-version = "2026.12.21-t0418"
+version = "2026.12.21-t0436"
 description = "Munchkin Multilang manager"
 authors = ["DomovikX"]
 edition = "2021"
