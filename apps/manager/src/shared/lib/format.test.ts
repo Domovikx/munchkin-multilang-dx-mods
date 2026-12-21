@@ -2,10 +2,12 @@ import { describe, expect, it } from "vitest";
 import {
   clampPercent,
   formatBytes,
+  formatEta,
   formatInteger,
   formatPercent,
   progressOf,
   shortTag,
+  updateDownloadRate,
 } from "./format";
 import { parseApiError } from "../api/errors";
 
@@ -39,6 +41,60 @@ describe("format helpers", () => {
     expect(progressOf(1, 4)).toBe(25);
     expect(progressOf(1, 0)).toBe(0);
     expect(progressOf(10, 4)).toBe(100);
+  });
+
+  it("computes download speed and ETA from progress events", () => {
+    const first = updateDownloadRate(
+      null,
+      { phase: "download", current: 100, total: 1000 },
+      0,
+    );
+    expect(first).toEqual({
+      startedAt: 0,
+      startBytes: 100,
+      bytesPerSecond: 0,
+      etaSeconds: null,
+    });
+    const second = updateDownloadRate(
+      first,
+      { phase: "download", current: 300, total: 1000 },
+      2000,
+    );
+    expect(second?.bytesPerSecond).toBe(100);
+    expect(second?.etaSeconds).toBe(7);
+    expect(
+      updateDownloadRate(
+        first,
+        { phase: "download", current: 300, total: 1000 },
+        0,
+      ),
+    ).toEqual(first);
+    expect(
+      updateDownloadRate(
+        first,
+        { phase: "extract", current: 1, total: 2 },
+        2000,
+      ),
+    ).toBeNull();
+    expect(
+      updateDownloadRate(
+        first,
+        { phase: "download", current: 1, total: 0 },
+        2000,
+      ),
+    ).toBeNull();
+  });
+
+  it("formats ETA durations compactly", () => {
+    expect(formatEta(null)).toBeNull();
+    expect(formatEta(-1)).toBeNull();
+    expect(formatEta(0)).toBe("0s");
+    expect(formatEta(12.2)).toBe("13s");
+    expect(formatEta(59.1)).toBe("1m");
+    expect(formatEta(60)).toBe("1m");
+    expect(formatEta(125)).toBe("2m 5s");
+    expect(formatEta(3660)).toBe("1h 1m");
+    expect(formatEta(7200)).toBe("2h");
   });
 });
 

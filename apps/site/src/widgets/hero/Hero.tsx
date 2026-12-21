@@ -3,6 +3,7 @@ import * as stylex from "@stylexjs/stylex";
 import { focusRing } from "@munchkin-multilang/ui/tokens.stylex";
 import { joinBaseUrl } from "@munchkin-multilang/ui/assets";
 import { SITE_DATA } from "../../shared/config/site";
+import { heroScreenshotForLocale } from "../../shared/config/hero-screenshot";
 import { SCREENSHOT_ALT_KEYS } from "../../shared/config/screenshot-alts";
 import { useSiteI18n } from "../../shared/i18n/i18n";
 import { useManagerInstall } from "../../shared/lib/manager-install";
@@ -26,7 +27,7 @@ export function Hero() {
   const translationCount = SITE_DATA.languages.filter(
     (language) => language.code !== "en",
   ).length;
-  const heroShot = SITE_DATA.screenshots[0];
+  const heroShot = heroScreenshotForLocale(SITE_DATA.screenshots, locale);
   const heroAltKey = heroShot
     ? (SCREENSHOT_ALT_KEYS[heroShot.id] ?? "Main menu in Russian")
     : "Main menu in Russian";

@@ -15,6 +15,7 @@ export type IconName =
   | "gamepad"
   | "globe"
   | "heart"
+  | "menu"
   | "refresh"
   | "shield"
   | "type";
@@ -133,6 +134,14 @@ function paths(name: IconName) {
     case "heart":
       return (
         <path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z" />
+      );
+    case "menu":
+      return (
+        <>
+          <path d="M4 7h16" />
+          <path d="M4 12h16" />
+          <path d="M4 17h16" />
+        </>
       );
     case "refresh":
       return (

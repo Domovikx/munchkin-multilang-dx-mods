@@ -172,7 +172,7 @@ export function Screenshots() {
         <SectionHeading
           title={t("Screenshots")}
           lead={t(
-            "Real screenshots from the game with the translation installed: Russian and Chinese interface, cards and the language menu. No mockups.",
+            "Real screenshots from the game with the translation installed: interface, cards and the language menu. No mockups.",
           )}
         />
         <div

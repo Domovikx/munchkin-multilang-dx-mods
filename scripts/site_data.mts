@@ -135,6 +135,12 @@ export const SITE_SCREENSHOTS: readonly SiteScreenshot[] = [
     width: 1280,
     height: 720,
   },
+  {
+    id: "main-menu-de",
+    file: "docs/10-main-menu-de.jpg",
+    width: 1280,
+    height: 720,
+  },
 ];
 
 export interface BuildSiteDataOptions {

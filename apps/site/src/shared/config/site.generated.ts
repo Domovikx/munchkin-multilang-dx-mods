@@ -838,5 +838,11 @@ export const SITE_DATA: SiteData = {
       width: 1280,
       height: 720,
     },
+    {
+      id: "main-menu-de",
+      file: "docs/10-main-menu-de.jpg",
+      width: 1280,
+      height: 720,
+    },
   ],
 };

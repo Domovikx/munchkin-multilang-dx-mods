@@ -11,4 +11,5 @@ export const SCREENSHOT_ALT_KEYS: Readonly<Record<string, SiteMessageKey>> = {
   "main-menu-ja": "Main menu in Japanese",
   "main-menu-zh-cn": "Main menu in Simplified Chinese",
   "combat-zh-cn": "Combat in Simplified Chinese",
+  "main-menu-de": "Main menu in German",
 };

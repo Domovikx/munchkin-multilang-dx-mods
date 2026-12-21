@@ -743,6 +743,43 @@ test.describe("landing shell", () => {
     });
   });
 
+  test("mobile navigation menu opens, closes on Escape and navigates to sections", async ({
+    page,
+  }) => {
+    await page.setViewportSize({ width: 360, height: 780 });
+    await page.goto("/");
+    const toggle = page.getByTestId("Header--menu-toggle");
+    const mobileMenu = page.getByTestId("Header--mobile-menu");
+    await expect(toggle).toBeVisible();
+    await expect(toggle).toHaveAttribute("aria-expanded", "false");
+    await expect(page.getByTestId("Header--nav")).toBeHidden();
+    await expect(mobileMenu).toHaveCount(0);
+
+    await toggle.click();
+    await expect(toggle).toHaveAttribute("aria-expanded", "true");
+    await expect(mobileMenu).toBeVisible();
+    await expect(
+      mobileMenu.getByTestId("Header--mobile-link-download"),
+    ).toHaveAttribute("href", "#download");
+    await expect(
+      mobileMenu.getByTestId("Header--mobile-link-faq"),
+    ).toBeVisible();
+
+    await page.keyboard.press("Escape");
+    await expect(mobileMenu).toHaveCount(0);
+    await expect(toggle).toHaveAttribute("aria-expanded", "false");
+    await expect(toggle).toBeFocused();
+
+    await toggle.click();
+    await mobileMenu.getByTestId("Header--mobile-link-faq").click();
+    await expect(mobileMenu).toHaveCount(0);
+    await expect(page).toHaveURL(/#faq$/);
+
+    await page.setViewportSize({ width: 1440, height: 900 });
+    await expect(toggle).toBeHidden();
+    await expect(page.getByTestId("Header--nav")).toBeVisible();
+  });
+
   test("reduced-motion preference disables smooth scrolling", async ({
     page,
   }) => {

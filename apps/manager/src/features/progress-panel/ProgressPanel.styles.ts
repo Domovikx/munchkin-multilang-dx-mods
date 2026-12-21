@@ -76,6 +76,14 @@ export const styles = stylex.create({
     color: colors.textSubtle,
     overflowWrap: "anywhere",
   },
+  rate: {
+    margin: 0,
+    fontFamily: fonts.mono,
+    fontSize: fontSizes.xs,
+    lineHeight: lineHeights.normal,
+    color: colors.teal,
+    overflowWrap: "anywhere",
+  },
 });
 
 export const motionSafe = reducedMotion.safe;

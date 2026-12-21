@@ -43,6 +43,21 @@ const REMOVE_ANSWER =
   "Open the manager and remove the mod — it deletes only the files the mod added. The game itself is not changed.";
 const FAQ_Q = "Is this official?";
 const ALT = "Main menu in Russian";
+const HERO_ALT_BY_LOCALE: Partial<Record<LocaleCode, SiteKey>> = {
+  ru: "Main menu in Russian",
+  "zh-CN": "Main menu in Simplified Chinese",
+  ja: "Main menu in Japanese",
+  de: "Main menu in German",
+};
+function heroAltKey(code: LocaleCode): SiteKey {
+  return HERO_ALT_BY_LOCALE[code] ?? ALT;
+}
+const HERO_FILE_BY_LOCALE: Partial<Record<LocaleCode, string>> = {
+  ru: "01-main-menu-ru.jpg",
+  "zh-CN": "08-main-menu-zh-cn.jpg",
+  ja: "07-main-menu-ja.jpg",
+  de: "10-main-menu-de.jpg",
+};
 const META_TITLE =
   "Munchkin Multilang — unofficial multilingual fan translation for Munchkin Digital";
 const META_DESC =
@@ -99,7 +114,7 @@ test.describe("23 UI locales", () => {
       const expectedRemoveAnswer =
         code === "en" ? REMOVE_ANSWER : SITE_MESSAGES[REMOVE_ANSWER][code];
       const expectedFaq = code === "en" ? FAQ_Q : SITE_MESSAGES[FAQ_Q][code];
-      const expectedAlt = code === "en" ? ALT : SITE_MESSAGES[ALT][code];
+      const expectedAlt = translated(heroAltKey(code), code);
       const expectedMetaTitle =
         code === "en" ? META_TITLE : SITE_MESSAGES[META_TITLE][code];
       const expectedMetaDesc =
@@ -189,6 +204,12 @@ test.describe("23 UI locales", () => {
       await expect(
         page.getByTestId("Hero--media").locator("img"),
       ).toHaveAttribute("alt", expectedAlt);
+      await expect(
+        page.getByTestId("Hero--media").locator("img"),
+      ).toHaveAttribute(
+        "src",
+        new RegExp(`/${HERO_FILE_BY_LOCALE[code] ?? "01-main-menu-ru\\.jpg"}$`),
+      );
 
       if (code !== "en") {
         expect(expectedTitle).not.toBe(HERO_TITLE);
@@ -341,7 +362,7 @@ test.describe("23 UI locales", () => {
       );
       await expect(
         page.getByTestId("Hero--media").locator("img"),
-      ).toHaveAttribute("alt", translated(ALT, code));
+      ).toHaveAttribute("alt", translated(heroAltKey(code), code));
       expect(
         await page.evaluate(() =>
           localStorage.getItem("munchkin-multilang.site.locale"),
@@ -402,6 +423,18 @@ test.describe("23 UI locales", () => {
     await trigger.focus();
     await page.keyboard.press("Enter");
     await expect(menu).toBeVisible();
+    const scrollbar = await menu.evaluate((element) => {
+      const style = getComputedStyle(element);
+      return {
+        overflowY: style.overflowY,
+        scrollbarWidth: style.scrollbarWidth,
+        scrollHeight: element.scrollHeight,
+        clientHeight: element.clientHeight,
+      };
+    });
+    expect(scrollbar.overflowY).toBe("auto");
+    expect(scrollbar.scrollbarWidth).toBe("thin");
+    expect(scrollbar.scrollHeight).toBeGreaterThan(scrollbar.clientHeight);
     expect(await activeTestId()).toBe("LanguageSwitcher--option-en");
     await page.keyboard.press("ArrowDown");
     expect(await activeTestId()).toBe("LanguageSwitcher--option-zh-CN");
@@ -563,6 +596,7 @@ test.describe("23 UI locales", () => {
           const brand = box('[data-testid="Header--brand"]');
           const nav = box('[data-testid="Header--nav"]');
           const switcher = box('[data-testid="LanguageSwitcher"]');
+          const menuButton = box('[data-testid="Header--menu-toggle"]');
           const header = box('[data-testid="Header"]');
           const brandLink = document.querySelector<HTMLElement>(
             '[data-testid="Header--brand"]',
@@ -579,7 +613,10 @@ test.describe("23 UI locales", () => {
             brandNav: overlaps(brand, nav),
             brandSwitcher: overlaps(brand, switcher),
             navSwitcher: overlaps(nav, switcher),
+            brandMenu: overlaps(brand, menuButton),
+            switcherMenu: overlaps(switcher, menuButton),
             navVisible: Boolean(nav),
+            menuVisible: Boolean(menuButton),
             brandNameVisible: Boolean(
               brandName && getComputedStyle(brandName).display !== "none",
             ),
@@ -601,6 +638,8 @@ test.describe("23 UI locales", () => {
           false,
         );
         expect(layout.navSwitcher, `${at} nav/switcher overlap`).toBe(false);
+        expect(layout.brandMenu, `${at} brand/menu overlap`).toBe(false);
+        expect(layout.switcherMenu, `${at} switcher/menu overlap`).toBe(false);
         expect(layout.brandAria, `${at} brand accessible name`).toBe(
           "Munchkin Multilang",
         );
@@ -609,6 +648,7 @@ test.describe("23 UI locales", () => {
           `${at} trigger label clipped`,
         ).toBeLessThanOrEqual(1);
         expect(layout.navVisible, `${at} nav visible`).toBe(width >= 960);
+        expect(layout.menuVisible, `${at} menu visible`).toBe(width < 960);
         expect(layout.brandNameVisible, `${at} brand name visible`).toBe(
           width >= 1120 || (width > 560 && width < 960),
         );

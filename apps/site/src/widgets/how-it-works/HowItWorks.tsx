@@ -52,7 +52,7 @@ const ADVANTAGES: readonly Advantage[] = [
   {
     icon: "type",
     title: "Open-license fonts",
-    body: "Cyrillic, Latin, CJK and Hebrew text displays correctly thanks to our own open-license fonts. No game fonts are redistributed.",
+    body: "Cyrillic, Latin, Chinese, Japanese, Korean and Hebrew text displays correctly thanks to our own open-license fonts. No game fonts are redistributed.",
   },
   {
     icon: "database",

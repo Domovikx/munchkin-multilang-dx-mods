@@ -38,7 +38,7 @@ describe("common catalog completeness", () => {
   });
 
   it("fills every key in all 22 translated locales with no extras", () => {
-    expect(keys.length).toBe(22);
+    expect(keys.length).toBe(23);
     for (const key of keys) {
       const row = COMMON_MESSAGES[key];
       expect(Object.keys(row).sort()).toEqual([...TRANSLATION_LOCALES].sort());
@@ -84,6 +84,7 @@ describe("common catalog completeness", () => {
   it("has placeholders only where expected", () => {
     const withPlaceholders = keys.filter((key) => placeholders(key).length > 0);
     expect(withPlaceholders.sort()).toEqual([
+      "Download speed: {speed}/s · {eta} left",
       "Progress: {done} of {total}",
       "Version {version}",
     ]);

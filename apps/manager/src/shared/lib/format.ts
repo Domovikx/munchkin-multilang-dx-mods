@@ -1,5 +1,7 @@
 /** Pure formatting helpers (no DOM, no i18n) used by widgets and tests. */
 
+import type { ProgressEvent } from "../api/types";
+
 export function clampPercent(value: number): number {
   if (!Number.isFinite(value)) return 0;
   return Math.max(0, Math.min(100, value));
@@ -41,4 +43,68 @@ export function shortTag(tag: string | null | undefined): string {
 export function progressOf(current: number, total: number): number {
   if (total <= 0) return 0;
   return clampPercent((current / total) * 100);
+}
+
+export interface DownloadRateState {
+  readonly startedAt: number;
+  readonly startBytes: number;
+  readonly bytesPerSecond: number;
+  readonly etaSeconds: number | null;
+}
+
+/**
+ * Average download speed/ETA from the first byte event of the current download.
+ * Pure clock-injected helper so the manager UI can show rate without backend state.
+ */
+export function updateDownloadRate(
+  previous: DownloadRateState | null,
+  event: Pick<ProgressEvent, "phase" | "current" | "total">,
+  now: number,
+): DownloadRateState | null {
+  if (
+    event.phase !== "download" ||
+    !Number.isFinite(now) ||
+    !Number.isFinite(event.current) ||
+    !Number.isFinite(event.total) ||
+    event.total <= 0 ||
+    event.current < 0
+  ) {
+    return null;
+  }
+  if (!previous) {
+    return {
+      startedAt: now,
+      startBytes: event.current,
+      bytesPerSecond: 0,
+      etaSeconds: null,
+    };
+  }
+  const elapsedSeconds = (now - previous.startedAt) / 1000;
+  if (elapsedSeconds <= 0) return previous;
+  const movedBytes = Math.max(0, event.current - previous.startBytes);
+  const bytesPerSecond = movedBytes / elapsedSeconds;
+  const remainingBytes = Math.max(0, event.total - event.current);
+  return {
+    startedAt: previous.startedAt,
+    startBytes: previous.startBytes,
+    bytesPerSecond,
+    etaSeconds: bytesPerSecond > 0 ? remainingBytes / bytesPerSecond : null,
+  };
+}
+
+/** Compact human duration for ETA (`42s`, `2m 5s`, `1h 3m`). */
+export function formatEta(seconds: number | null): string | null {
+  if (seconds === null || !Number.isFinite(seconds) || seconds < 0) return null;
+  const rounded = Math.ceil(seconds);
+  if (rounded < 60) return `${rounded}s`;
+  const totalMinutes = Math.floor(rounded / 60);
+  const remainingSeconds = rounded % 60;
+  if (totalMinutes < 60) {
+    return remainingSeconds > 0
+      ? `${totalMinutes}m ${remainingSeconds}s`
+      : `${totalMinutes}m`;
+  }
+  const hours = Math.floor(totalMinutes / 60);
+  const minutes = totalMinutes % 60;
+  return minutes > 0 ? `${hours}h ${minutes}m` : `${hours}h`;
 }

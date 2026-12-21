@@ -72,10 +72,13 @@ What changed:
   game-UI fonts (8 TTF, 3.72 MB raw / 1.74 MB brotli) although it renders only
   its own UI strings in 23 locales. `tools/fonts/build_manager_fonts.mts`
   (`npm run fonts:manager`) cuts WOFF2 subsets into
-  `apps/manager/src/assets/fonts/` (518,832 B raw, already brotli-compressed);
+  `apps/manager/src/assets/fonts/` (524,972 B raw, already brotli-compressed);
   `fonts.test.ts` guards glyph coverage for every locale. A few CJK manager
   glyphs missing from the shared subsets were added to
   `packages/ui/assets/fonts/NotoSerif{JP,SC,TC,KR}.ttf` (≤ +3 KB each).
+  Gotcha: new manager/common UI strings can introduce CJK glyphs missing from
+  the WOFF2 subsets — rerun `npm run fonts:manager`; the fonts test fails until
+  they are regenerated.
 - **Fonts no longer leak through flag imports.** The manager imported
   `flagAssetUrl` from `@munchkin-multilang/ui/assets`, whose `new URL(...)`
   constants for all 8 TTF fonts pulled them into the Vite build. Flags now live

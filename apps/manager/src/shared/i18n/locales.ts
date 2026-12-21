@@ -831,7 +831,7 @@ export const MANAGER_MESSAGES = dict({
     it: "Aggiornato",
     cs: "Aktuální verze",
     ja: "最新バージョンです",
-    "zh-CN": "已更新到最新版本",
+    "zh-CN": "已是最新版本",
     de: "Aktuell",
     fr: "À jour",
     es: "Al día",
