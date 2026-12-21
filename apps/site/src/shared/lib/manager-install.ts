@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { readManagerDownload } from "./manager-download";
 
 export interface ManagerInstallTarget {
   readonly url: string;
@@ -26,7 +27,9 @@ export function useManagerInstall(
   const onClick = () => {
     if (!target) return;
     cleanupRef.current();
-    setShowFallback(false);
+    // A first-time visitor who clicks step 2 before downloading the manager
+    // gets the guidance immediately instead of waiting for the timer.
+    setShowFallback(readManagerDownload(target.asset) === null);
     let fallbackTimer: number | null = null;
     let focusTimer: number | null = null;
 
@@ -55,6 +58,7 @@ export function useManagerInstall(
     };
 
     const onBlur = () => {
+      setShowFallback(false);
       if (fallbackTimer !== null) {
         window.clearTimeout(fallbackTimer);
         fallbackTimer = null;
@@ -64,7 +68,10 @@ export function useManagerInstall(
     };
 
     const onVisibility = () => {
-      if (document.hidden) cleanup();
+      if (document.hidden) {
+        setShowFallback(false);
+        cleanup();
+      }
     };
 
     window.addEventListener("blur", onBlur, { once: true });

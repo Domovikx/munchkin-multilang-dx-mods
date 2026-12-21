@@ -378,6 +378,7 @@ test.describe("landing shell", () => {
     const downloads: unknown[] = [];
     page.on("download", (download) => downloads.push(download));
     await page.getByTestId("Download--manager-install").click();
+    await expect(page.getByTestId("Download--manager-fallback")).toBeVisible();
     await page.waitForTimeout(2200);
     await page.getByTestId("Download--manager-install").click();
     await page.waitForTimeout(2200);
@@ -386,6 +387,66 @@ test.describe("landing shell", () => {
       "href",
       fallbackUrl,
     );
+  });
+
+  test("manager download is remembered and repeat clicks do not duplicate files", async ({
+    page,
+  }) => {
+    const release = manifestFixture();
+    const fallbackUrl = `${SITE_ORIGIN}/fake-manager.exe`;
+    const data: SiteData = {
+      ...SITE_DATA,
+      release: {
+        ...release,
+        manager: { ...release.manager, url: fallbackUrl },
+      },
+    };
+    await page.route("**/fake-manager.exe", (route) =>
+      route.fulfill({
+        status: 200,
+        headers: {
+          "content-type": "application/octet-stream",
+          "content-disposition": `attachment; filename="${release.manager.asset}"`,
+        },
+        body: "MZ fake manager",
+      }),
+    );
+    await page.addInitScript((override) => {
+      window.__SITE_DATA_OVERRIDE__ = override;
+    }, data);
+    await page.goto("/");
+    const downloads: string[] = [];
+    page.on("download", (download) =>
+      downloads.push(download.suggestedFilename()),
+    );
+    const firstDownload = page.waitForEvent("download");
+    await page.getByTestId("Hero--manager-download").click();
+    expect((await firstDownload).suggestedFilename()).toBe(
+      release.manager.asset,
+    );
+    await expect(
+      page.getByTestId("Hero--manager-download-status"),
+    ).toContainText(release.manager.asset);
+    await expect(
+      page.getByTestId("Download--manager-link-status"),
+    ).toContainText(release.manager.asset);
+    await page.waitForTimeout(200);
+    await page.getByTestId("Hero--manager-download").click();
+    await page.getByTestId("Download--manager-link").click();
+    await page.waitForTimeout(400);
+    expect(downloads).toHaveLength(1);
+
+    await page.reload();
+    await expect(
+      page.getByTestId("Hero--manager-download-status"),
+    ).toContainText("no need to download it again");
+    await expect(
+      page.getByTestId("Download--manager-link-status"),
+    ).toBeVisible();
+    const redownload = page.waitForEvent("download");
+    await page.getByTestId("Hero--manager-download-again").click();
+    expect((await redownload).suggestedFilename()).toBe(release.manager.asset);
+    expect(downloads).toHaveLength(2);
   });
 
   test("visual screenshots 360/768/1440 (en, he, zh-CN) without overflow", async ({

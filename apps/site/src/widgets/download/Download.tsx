@@ -18,7 +18,7 @@ export const ROOT = "Download";
 export function Download() {
   const { t, locale } = useSiteI18n();
   const release = SITE_DATA.release;
-  const { onClick: handleInstallClick } = useManagerInstall(
+  const { onClick: handleInstallClick, showFallback } = useManagerInstall(
     release ? release.manager : null,
   );
 
@@ -102,6 +102,17 @@ export function Download() {
                     installTestId={`${ROOT}--manager-install`}
                     fullWidth
                   />
+                  {showFallback ? (
+                    <p
+                      role="status"
+                      data-testid={`${ROOT}--manager-fallback`}
+                      {...stylex.props(styles.managerFallback)}
+                    >
+                      {t(
+                        "If the manager is not installed yet, download and run it once — after that this button opens it directly.",
+                      )}
+                    </p>
+                  ) : null}
                 </div>
                 <p
                   data-testid={`${ROOT}--manager-hint`}
