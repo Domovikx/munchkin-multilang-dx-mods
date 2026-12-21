@@ -6,8 +6,6 @@ import { SITE_DATA } from "../../shared/config/site";
 import { heroScreenshotForLocale } from "../../shared/config/hero-screenshot";
 import { SCREENSHOT_ALT_KEYS } from "../../shared/config/screenshot-alts";
 import { useSiteI18n } from "../../shared/i18n/i18n";
-import { useManagerInstall } from "../../shared/lib/manager-install";
-import { managerDeepLink } from "../../shared/lib/manager-link";
 import { Badge } from "../../shared/ui/Badge";
 import { Container } from "../../shared/ui/Container";
 import { LinkButton } from "../../shared/ui/LinkButton";
@@ -20,9 +18,6 @@ export function Hero() {
   const { t, locale } = useSiteI18n();
   const [heroLoaded, setHeroLoaded] = useState(false);
   const release = SITE_DATA.release;
-  const { onClick: handleInstallClick, showFallback } = useManagerInstall(
-    release ? release.manager : null,
-  );
   const inGameCount = SITE_DATA.languages.length;
   const translationCount = SITE_DATA.languages.filter(
     (language) => language.code !== "en",
@@ -56,8 +51,6 @@ export function Hero() {
                   <ManagerInstallSteps
                     managerUrl={release.manager.url}
                     managerAsset={release.manager.asset}
-                    installHref={managerDeepLink("install", locale)}
-                    onInstallClick={handleInstallClick}
                     downloadLabel={t("Download the manager")}
                     installLabel={t("Install translation")}
                     downloadTestId={`${ROOT}--manager-download`}
@@ -82,19 +75,6 @@ export function Hero() {
                   </LinkButton>
                 </div>
               )}
-              {release && showFallback ? (
-                <div
-                  role="status"
-                  data-testid={`${ROOT}--manager-fallback`}
-                  {...stylex.props(styles.fallback)}
-                >
-                  <p {...stylex.props(styles.fallbackText)}>
-                    {t(
-                      "If the manager is not installed yet, download and run it once — after that this button opens it directly.",
-                    )}
-                  </p>
-                </div>
-              ) : null}
             </div>
           </div>
 

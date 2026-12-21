@@ -144,7 +144,6 @@ test.describe("landing shell", () => {
     );
     await expect(page.getByTestId("Hero--manager-install")).toHaveCount(0);
     await expect(page.getByTestId("Hero--manual-install")).toHaveCount(0);
-    await expect(page.getByTestId("Hero--manager-hint")).toHaveCount(0);
     await expect(page.getByTestId("Download--watch-releases")).toHaveAttribute(
       "href",
       SITE_DATA.links.releases,
@@ -179,7 +178,6 @@ test.describe("landing shell", () => {
       release.checksumsUrl,
     );
     await expect(page.getByTestId("Hero--download")).toHaveCount(0);
-    await expect(page.getByTestId("Hero--manager-hint")).toHaveCount(0);
     await expect(page.getByTestId("Hero--manager-download")).toHaveAttribute(
       "href",
       release.manager.url,
@@ -250,17 +248,23 @@ test.describe("landing shell", () => {
     expect(flowOrder.heroStartAligned).toBe(true);
     expect(flowOrder.cardTopOrder).toBe(true);
     expect(flowOrder.cardStartAligned).toBe(true);
-    await expect(page.getByTestId("Hero--manager-install")).toHaveAttribute(
-      "href",
-      "munchkin-multilang://install",
+    expect(
+      await page.getByTestId("Hero--manager-install").getAttribute("href"),
+    ).toBeNull();
+    await expect(page.getByTestId("Hero--manager-install-hint")).toContainText(
+      "Run the downloaded manager and click “Install translation” in the manager.",
     );
     await expect(page.getByTestId("Hero--manual-install")).toHaveAttribute(
       "href",
       "#download",
     );
-    await expect(page.getByTestId("Download--manager-install")).toHaveAttribute(
-      "href",
-      "munchkin-multilang://install",
+    expect(
+      await page.getByTestId("Download--manager-install").getAttribute("href"),
+    ).toBeNull();
+    await expect(
+      page.getByTestId("Download--manager-install-hint"),
+    ).toContainText(
+      "Run the downloaded manager and click “Install translation” in the manager.",
     );
     await expect(page.getByTestId("Download--manager-uninstall")).toHaveCount(
       0,
@@ -308,7 +312,7 @@ test.describe("landing shell", () => {
     await expect(page.getByTestId("Download--coming-soon")).toHaveCount(0);
   });
 
-  test("Hero install offers an explicit manager download instead of auto-downloading", async ({
+  test("Hero and Download offer explicit manager download and static step 2 instruction", async ({
     page,
   }) => {
     const release = manifestFixture();
@@ -335,61 +339,34 @@ test.describe("landing shell", () => {
     }, data);
     await page.goto("/");
     await expect(page.getByTestId("Hero--manager-download")).toBeVisible();
+    expect(
+      await page.getByTestId("Hero--manager-install").getAttribute("href"),
+    ).toBeNull();
+    expect(
+      await page.getByTestId("Download--manager-install").getAttribute("href"),
+    ).toBeNull();
+    const step2Hint =
+      "Run the downloaded manager and click “Install translation” in the manager.";
+    await expect(page.getByTestId("Hero--manager-install-hint")).toHaveText(
+      step2Hint,
+    );
+    await expect(page.getByTestId("Download--manager-install-hint")).toHaveText(
+      step2Hint,
+    );
     const downloads: unknown[] = [];
     page.on("download", (download) => downloads.push(download));
     await page.getByTestId("Hero--manager-install").click();
-    await page.waitForTimeout(250);
-    await page.getByTestId("Hero--manager-install").click();
-    await expect(page.getByTestId("Hero--manager-fallback")).toBeVisible({
-      timeout: 5000,
-    });
+    await page.getByTestId("Download--manager-install").click();
     await page.waitForTimeout(300);
     expect(downloads).toHaveLength(0);
-    await expect(page.getByTestId("Hero--manager-download")).toHaveAttribute(
-      "href",
-      fallbackUrl,
-    );
     const downloadPromise = page.waitForEvent("download", { timeout: 6000 });
-    // A headless browser keeps the external-protocol prompt modal open after
-    // the deep-link click, so activate the download link via its DOM click.
-    await page
-      .getByTestId("Hero--manager-download")
-      .evaluate((element) => (element as HTMLElement).click());
+    await page.getByTestId("Hero--manager-download").click();
     const download = await downloadPromise;
     expect(download.suggestedFilename()).toBe(release.manager.asset);
+    expect(downloads).toHaveLength(1);
   });
 
-  test("Download install button never auto-downloads the manager", async ({
-    page,
-  }) => {
-    const release = manifestFixture();
-    const fallbackUrl = `${SITE_ORIGIN}/fake-manager.exe`;
-    const data: SiteData = {
-      ...SITE_DATA,
-      release: {
-        ...release,
-        manager: { ...release.manager, url: fallbackUrl },
-      },
-    };
-    await page.addInitScript((override) => {
-      window.__SITE_DATA_OVERRIDE__ = override;
-    }, data);
-    await page.goto("/");
-    const downloads: unknown[] = [];
-    page.on("download", (download) => downloads.push(download));
-    await page.getByTestId("Download--manager-install").click();
-    await expect(page.getByTestId("Download--manager-fallback")).toBeVisible();
-    await page.waitForTimeout(2200);
-    await page.getByTestId("Download--manager-install").click();
-    await page.waitForTimeout(2200);
-    expect(downloads).toHaveLength(0);
-    await expect(page.getByTestId("Download--manager-link")).toHaveAttribute(
-      "href",
-      fallbackUrl,
-    );
-  });
-
-  test("manager download is remembered and repeat clicks do not duplicate files", async ({
+  test("manager download status survives reload and Download again re-downloads after deletion", async ({
     page,
   }) => {
     const release = manifestFixture();
@@ -419,33 +396,42 @@ test.describe("landing shell", () => {
     page.on("download", (download) =>
       downloads.push(download.suggestedFilename()),
     );
+    await expect(page.getByTestId("Hero--manager-download")).toContainText(
+      "Download the manager",
+    );
     const firstDownload = page.waitForEvent("download");
     await page.getByTestId("Hero--manager-download").click();
     expect((await firstDownload).suggestedFilename()).toBe(
       release.manager.asset,
     );
-    await expect(
-      page.getByTestId("Hero--manager-download-status"),
-    ).toContainText(release.manager.asset);
-    await expect(
-      page.getByTestId("Download--manager-link-status"),
-    ).toContainText(release.manager.asset);
-    await page.waitForTimeout(200);
-    await page.getByTestId("Hero--manager-download").click();
-    await page.getByTestId("Download--manager-link").click();
-    await page.waitForTimeout(400);
-    expect(downloads).toHaveLength(1);
+    const status =
+      "Manager downloaded. Open it from Downloads and run it once.";
+    await expect(page.getByTestId("Hero--manager-download-status")).toHaveText(
+      status,
+    );
+    await expect(page.getByTestId("Download--manager-link-status")).toHaveText(
+      status,
+    );
+    await expect(page.getByTestId("Hero--manager-download")).toContainText(
+      "Download again",
+    );
+    await expect(page.getByTestId("Download--manager-link")).toContainText(
+      "Download again",
+    );
 
+    // Simulate deleting the exe: the primary step-1 action saves it again.
     await page.reload();
-    await expect(
-      page.getByTestId("Hero--manager-download-status"),
-    ).toContainText("no need to download it again");
-    await expect(
-      page.getByTestId("Download--manager-link-status"),
-    ).toBeVisible();
-    const redownload = page.waitForEvent("download");
-    await page.getByTestId("Hero--manager-download-again").click();
-    expect((await redownload).suggestedFilename()).toBe(release.manager.asset);
+    await expect(page.getByTestId("Hero--manager-download-status")).toHaveText(
+      status,
+    );
+    await expect(page.getByTestId("Hero--manager-download")).toContainText(
+      "Download again",
+    );
+    const secondDownload = page.waitForEvent("download");
+    await page.getByTestId("Hero--manager-download").click();
+    expect((await secondDownload).suggestedFilename()).toBe(
+      release.manager.asset,
+    );
     expect(downloads).toHaveLength(2);
   });
 

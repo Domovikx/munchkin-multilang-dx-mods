@@ -1,8 +1,6 @@
 import * as stylex from "@stylexjs/stylex";
 import { useSiteI18n } from "../../shared/i18n/i18n";
 import { formatDate, formatFileSize } from "../../shared/lib/format";
-import { useManagerInstall } from "../../shared/lib/manager-install";
-import { managerDeepLink } from "../../shared/lib/manager-link";
 import { Badge } from "../../shared/ui/Badge";
 import { Container } from "../../shared/ui/Container";
 import { Icon } from "../../shared/ui/icons";
@@ -18,9 +16,6 @@ export const ROOT = "Download";
 export function Download() {
   const { t, locale } = useSiteI18n();
   const release = SITE_DATA.release;
-  const { onClick: handleInstallClick, showFallback } = useManagerInstall(
-    release ? release.manager : null,
-  );
 
   return (
     <section id="download" data-testid={ROOT} {...stylex.props(styles.section)}>
@@ -94,34 +89,13 @@ export function Download() {
                   <ManagerInstallSteps
                     managerUrl={release.manager.url}
                     managerAsset={release.manager.asset}
-                    installHref={managerDeepLink("install", locale)}
-                    onInstallClick={handleInstallClick}
                     downloadLabel={t("Download the manager")}
                     installLabel={t("Install translation")}
                     downloadTestId={`${ROOT}--manager-link`}
                     installTestId={`${ROOT}--manager-install`}
                     fullWidth
                   />
-                  {showFallback ? (
-                    <p
-                      role="status"
-                      data-testid={`${ROOT}--manager-fallback`}
-                      {...stylex.props(styles.managerFallback)}
-                    >
-                      {t(
-                        "If the manager is not installed yet, download and run it once — after that this button opens it directly.",
-                      )}
-                    </p>
-                  ) : null}
                 </div>
-                <p
-                  data-testid={`${ROOT}--manager-hint`}
-                  {...stylex.props(styles.managerHint)}
-                >
-                  {t(
-                    "If the manager is not installed yet, download and run it once — after that this button opens it directly.",
-                  )}
-                </p>
                 <p
                   data-testid={`${ROOT}--all-translations`}
                   {...stylex.props(styles.managerHint)}
