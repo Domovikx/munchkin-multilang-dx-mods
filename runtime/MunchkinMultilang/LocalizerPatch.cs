@@ -17,6 +17,8 @@ internal static class LocalizerPatches
     internal static void Install(Harmony harmony)
     {
         PatchMethod(harmony, "TryLocalize", 3, nameof(OnTryLocalizePrefix));
+        PatchMethod(harmony, "Localize", 2, nameof(OnLocalizePrefix));
+        PatchMethod(harmony, "LocalizeWithWarning", 3, nameof(OnLocalizeWithWarningPrefix));
         PatchMethod(harmony, "Has", 1, nameof(OnHasPrefix));
     }
 
@@ -50,14 +52,14 @@ internal static class LocalizerPatches
     private static MethodInfo? FindDeclaredMethod(Type type, string name, int arity)
     {
         foreach (var method in type.GetMethods(
-                     BindingFlags.Public | BindingFlags.Instance | BindingFlags.DeclaredOnly))
+                     BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Instance | BindingFlags.DeclaredOnly))
         {
             if (method.Name != name)
                 continue;
             var parameters = method.GetParameters();
             if (parameters.Length != arity)
                 continue;
-            if (arity >= 3 && parameters[2].ParameterType == typeof(Il2CppSystem.Object[]))
+            if (parameters[^1].ParameterType == typeof(Il2CppSystem.Object[]))
                 continue;
             return method;
         }
@@ -74,6 +76,30 @@ internal static class LocalizerPatches
         catch (Exception error)
         {
             Plugin.NotePatchFailure("TryLocalize", error);
+        }
+    }
+
+    private static void OnLocalizePrefix(LocalizationLookup __instance, string __0)
+    {
+        try
+        {
+            Plugin.InjectKey(__instance, __0);
+        }
+        catch (Exception error)
+        {
+            Plugin.NotePatchFailure("Localize", error);
+        }
+    }
+
+    private static void OnLocalizeWithWarningPrefix(LocalizationLookup __instance, string __0)
+    {
+        try
+        {
+            Plugin.InjectKey(__instance, __0);
+        }
+        catch (Exception error)
+        {
+            Plugin.NotePatchFailure("LocalizeWithWarning", error);
         }
     }
 

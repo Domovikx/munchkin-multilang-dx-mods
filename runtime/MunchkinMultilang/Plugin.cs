@@ -462,8 +462,8 @@ internal static class TextAssetPatch
 
     private static readonly object CacheLock = new();
 
-    /// <summary>One entry per TextAsset name; a content mismatch (CDN refresh) forces a re-merge.</summary>
-    private static readonly Dictionary<string, CachedMerge> Cache = new(StringComparer.Ordinal);
+    /// <summary>One entry per TextAsset name, keyed by original CSV + active table identity.</summary>
+    private static readonly MergeCache Cache = new();
 
     /// <summary>Names already reported by the probe, so the log stays readable.</summary>
     private static readonly HashSet<string> ProbedNames = new(StringComparer.Ordinal);
@@ -493,8 +493,7 @@ internal static class TextAssetPatch
 
             lock (CacheLock)
             {
-                if (Cache.TryGetValue(name, out var cached)
-                    && string.Equals(cached.Original, __result, StringComparison.Ordinal))
+                if (Cache.TryGet(name, __result, table, out var cached))
                 {
                     __result = cached.Merged;
                     Plugin.EnsureLocaleFonts(name, cached.Original + " " + cached.Merged, table);
@@ -505,7 +504,7 @@ internal static class TextAssetPatch
 
                 var original = __result;
                 var merged = TranslationTable.Merge(original, table);
-                Cache[name] = new CachedMerge(original, merged.Text);
+                Cache.Store(name, original, merged.Text, table);
                 __result = merged.Text;
                 Plugin.Logger.LogInfo(
                     $"locale={name} applied={merged.Applied}/{merged.Total} base_keys={merged.BaseKeys}");
@@ -521,18 +520,5 @@ internal static class TextAssetPatch
             // A broken translation must never take the game down.
             Plugin.Logger.LogError($"TextAsset.text hook failed: {error}");
         }
-    }
-
-    private sealed class CachedMerge
-    {
-        public CachedMerge(string original, string merged)
-        {
-            Original = original;
-            Merged = merged;
-        }
-
-        public string Original { get; }
-
-        public string Merged { get; }
     }
 }

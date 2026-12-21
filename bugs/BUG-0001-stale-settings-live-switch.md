@@ -63,3 +63,7 @@
   затем RU→BE→JA; после каждого — `localizers refreshed: text=95`, панель/фон/
   caption согласованы. Скрины `final03-switch1-be.png`, `final04-switch2-en.png`,
   `final05-switch3-ru.png`, `final07-be-to-ja.png`.
+- 2026-12-21 — регрессия в новом сценарии force-language `ru` на базе `en_US`
+  (кэш `TextAsset` по имени ассета отдавал старый `ru`-merge): исправлено в
+  BUG-0020 (`MergeCache` + патчи `Localize`), SelfTest 90 проверок + живой прогон
+  `e2e/runs/2026-12-21-lang-switch-force/`.

@@ -13,6 +13,7 @@
     <!-- Pure logic only: no BepInEx/Unity references, no NuGet packages. -->
     <Compile Include="../MunchkinMultilang/TranslationTable.cs" Link="TranslationTable.cs" />
     <Compile Include="../MunchkinMultilang/LocaleCatalog.cs" Link="LocaleCatalog.cs" />
+    <Compile Include="../MunchkinMultilang/MergeCache.cs" Link="MergeCache.cs" />
     <Compile Include="../MunchkinMultilang/FallbackOrder.cs" Link="FallbackOrder.cs" />
   </ItemGroup>
 </Project>

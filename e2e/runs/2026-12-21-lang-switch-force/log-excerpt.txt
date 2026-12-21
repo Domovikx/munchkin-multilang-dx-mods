@@ -1,0 +1,14 @@
+19:[Info   :Munchkin Multilang] force-language mode: 'ru' is applied on top of the game locale
+50:[Info   :Munchkin Multilang] localizer patch installed: TryLocalize -> Boolean TryLocalize(System.String, System.String ByRef, Il2CppInterop.Runtime.InteropTypes.Arrays.Il2CppReferenceArray`1[Il2CppSystem.Object])
+51:[Info   :Munchkin Multilang] localizer patch installed: Localize -> System.String Localize(System.String, Il2CppInterop.Runtime.InteropTypes.Arrays.Il2CppReferenceArray`1[Il2CppSystem.Object])
+52:[Info   :Munchkin Multilang] localizer patch installed: LocalizeWithWarning -> System.String LocalizeWithWarning(System.String, Boolean, Il2CppInterop.Runtime.InteropTypes.Arrays.Il2CppReferenceArray`1[Il2CppSystem.Object])
+53:[Info   :Munchkin Multilang] localizer patch installed: Has -> Boolean Has(System.String)
+56:[Info   :Test Language Switch] TestSwitch loaded
+57:[Info   :Test Language Switch] TestSwitch patched EventSystem.Update
+59:[Info   :Munchkin Multilang] locale=en_US applied=3065/3065 base_keys=3135
+62:[Info   :Munchkin Multilang] [font-audit] locale=ru_ru chars=152 missing=0
+65:[Info   :Test Language Switch] TestSwitch switching to be on en_US base
+66:[Info   :Munchkin Multilang] [font-audit] locale=be_by chars=168 missing=0
+67:[Info   :Munchkin Multilang] locale=en_US applied=3065/3065 base_keys=3135
+71:[Info   :Test Language Switch] TestSwitch switch executed
+72:[Info   :Munchkin Multilang] localizers refreshed: text=25 pre=0 dropdowns=0 platform=0 versions=0 (run-change-locale)

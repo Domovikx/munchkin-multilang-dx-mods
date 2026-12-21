@@ -28,6 +28,7 @@ internal static class Program
         MergeAppendsMissingKeys();
         LocaleMapping();
         LocaleDiscovery();
+        MergeCacheIdentity();
         FallbackOrdering();
 
         Console.WriteLine(
@@ -242,6 +243,36 @@ internal static class Program
         {
             Directory.Delete(directory, recursive: true);
         }
+    }
+
+    private static void MergeCacheIdentity()
+    {
+        var cache = new MergeCache();
+        var ru = new Dictionary<string, string> { ["settings.title"] = "Настройки" };
+        var be = new Dictionary<string, string> { ["settings.title"] = "Настройкі" };
+        const string original = "settings.title=Settings\n";
+        const string ruMerged = "settings.title=Настройки\n";
+        const string beMerged = "settings.title=Настройкі\n";
+
+        cache.Store("en_US", original, ruMerged, ru);
+        Check(
+            cache.TryGet("en_US", original, ru, out var hit) && hit.Merged == ruMerged,
+            "merge cache: same asset/original/table hits");
+        Check(
+            !cache.TryGet("en_US", original, be, out _),
+            "merge cache: different table misses (force ru -> be on en base)");
+
+        cache.Store("en_US", original, beMerged, be);
+        Check(
+            cache.TryGet("en_US", original, be, out var beHit) && beHit.Merged == beMerged,
+            "merge cache: new table stores its own merge");
+        Check(
+            !cache.TryGet("en_US", original, ru, out _),
+            "merge cache: switching back misses stale be merge");
+        Check(
+            !cache.TryGet("en_US", original + "# changed\n", be, out _),
+            "merge cache: changed original CSV misses");
+        Equal(1, cache.Count, "merge cache: one entry per asset name");
     }
 
     private static void FallbackOrdering()
