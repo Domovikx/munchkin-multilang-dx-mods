@@ -1,6 +1,6 @@
 # BUG-0020 — Регрессия BUG-0001: живое переключение из force-language `ru` (база `en_US`) в `be` оставляет русский UI
 
-- **Статус:** FIXED (проверено SelfTest 90/90, живой запуск игры с force-language `ru` → `be`, релиз `v2026.12.21-0514`)
+- **Статус:** FIXED (проверено SelfTest 114/114, живой цикл всех 23 языков 23/23 PASS, релиз `v2026.12.21-0514` → перевыпуск после добивки шрифтов/защиты `TryCustomFont`)
 - **Серьёзность:** major
 - **Приоритет:** P1
 - **Область:** runtime, `TextAssetPatch` cache + live localizer injection
@@ -50,14 +50,26 @@ original CSV, table reference)`: при смене активной/forced-та�
   `LocalizationLookup.Localize` и `LocalizeWithWarning` (как `TryLocalize`/
   `Has`): даже если живой словарь не перезагружен, ключ получает строку из
   текущей таблицы.
-- `runtime/MunchkinMultilang.SelfTest` — добавлен `MergeCacheIdentity`: кэш
-  попадает только при совпадении имени, original и таблицы; смена
-  `ru → be → ru` и другой CSV дают промах.
+- `runtime/MunchkinMultilang.SelfTest` — добавлен `MergeCacheIdentity` и
+  `MergeCacheAllLocaleTransitions`: все 22 не-английских кода дают 22
+  уникальные игровые локали, и ни одна из 22×21 пар переходов не получает
+  чужой закэшированный merge. Итог SelfTest — **114 checks passed**.
+- `runtime/MunchkinMultilang/Plugin.cs` — `TryCustomFont` больше не
+  пересобирает ~6.7 млн символов на каждый merge (после первого успешного
+  прелоада пропускает): при быстром цикле переключений это ловило
+  `AccessViolationException` в `TmpFonts.AddChars` (регрессия BUG-0014).
 
 ## Проверка
 
-- `dotnet run --project runtime/MunchkinMultilang.SelfTest` — **OK: 90 checks
+- `dotnet run --project runtime/MunchkinMultilang.SelfTest` — **OK: 114 checks
   passed**.
+- Живой цикл `be → ca → en → ru → zh-CN → ja → ko → pl → uk → it → cs → pt →
+pt-BR → sv → nl → da → fi → he → fr → de → es → tr → be` (force-language
+  `ru` на `en_US` базе): **23/23 PASS** — после каждого переключения
+  `L.Localize("settings.title")` совпал с таблицей, `Error`/`Fatal` — 0,
+  `[font-audit]` missing=0; лог `e2e/runs/2026-12-21-lang-switch-force/all-locales-log-excerpt.txt`.
+- `npm run fonts:audit` — 23/23 без пропусков (после пересборки
+  `NotoSerifSC.cjk.ttf` для 4 новых иероглифов из BUG-0021).
 - Живой запуск на скрытом desktop: `Language = ru`, `SavedLocale = 0` (чистая
   база `en_US`), через тестовый harness в 35 c выполнено `SetActiveLanguage("be")
   - RunChangeLocale(en_US)`.

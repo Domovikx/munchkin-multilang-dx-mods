@@ -37,4 +37,24 @@
 
 - `e2e/runs/2026-12-21-lang-switch-force/menu-after-switch.jpg`
 - `e2e/runs/2026-12-21-lang-switch-force/log-excerpt.txt`
-- SelfTest: `dotnet run --project runtime/MunchkinMultilang.SelfTest` → `OK: 90 checks passed`
+- SelfTest: `dotnet run --project runtime/MunchkinMultilang.SelfTest` → `OK: 114 checks passed`
+
+## Проверка всех языков подряд (2026-12-21)
+
+- **Сценарий:** force-language `ru` на базе `en_US` → 23 переключения подряд:
+  `be → ca → en → ru → zh-CN → ja → ko → pl → uk → it → cs → pt → pt-BR → sv →
+nl → da → fi → he → fr → de → es → tr → be`.
+- **Проверка:** после каждого переключения читается
+  `Canis.utils.localization.L.Localize("settings.title")` и сравнивается со
+  значением из текущей таблицы; дополнительно проверяется `fonts:audit` и
+  отсутствие `Error`/`Fatal`.
+- **Результат:** `TestSwitch DONE failed=0 switches=23` — **23/23 PASS**;
+  `Error`/`Fatal` — 0; `[font-audit] ... missing=0` для всех языков.
+  Лог: `all-locales-log-excerpt.txt`.
+- Во время прогона также закрыты:
+  - `TryCustomFont` не пересобирает 6.7M-строку на каждый merge (иначе
+    `AccessViolationException` в `TmpFonts.AddChars` при быстром переключении);
+  - BUG-0021: пересобран `NotoSerifSC.cjk.ttf` под 4 новых иероглифа zh-CN.
+- SelfTest: `dotnet run --project runtime/MunchkinMultilang.SelfTest` →
+  `OK: 114 checks passed` (`MergeCacheAllLocaleTransitions`: 22 кода → 22
+  уникальные локали, 0 чужих merge на 22×21 переходах).

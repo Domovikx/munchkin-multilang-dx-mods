@@ -179,10 +179,17 @@ public sealed class Plugin : BasePlugin
         }
     }
 
+    private static bool _customFontPreloaded;
+
     /// <summary>Build the dynamic TMP fallback and preload the glyphs our tables use.</summary>
     internal static void TryCustomFont(string trigger)
     {
         if (string.IsNullOrWhiteSpace(CustomFont))
+            return;
+        // All tables are loaded before the first TextAsset merge; rebuilding
+        // the full ~6.7M-character preload string on every language switch is
+        // both slow and crash-prone (BUG-0014 regression on rapid switches).
+        if (_customFontPreloaded && TmpFonts.Active)
             return;
         try
         {
@@ -196,6 +203,8 @@ public sealed class Plugin : BasePlugin
                     text.Append(key);
             }
             TmpFonts.Ensure(file, text.ToString());
+            if (TmpFonts.Active)
+                _customFontPreloaded = true;
         }
         catch (Exception error)
         {

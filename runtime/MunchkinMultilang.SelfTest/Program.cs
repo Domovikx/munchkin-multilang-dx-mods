@@ -29,6 +29,7 @@ internal static class Program
         LocaleMapping();
         LocaleDiscovery();
         MergeCacheIdentity();
+        MergeCacheAllLocaleTransitions();
         FallbackOrdering();
 
         Console.WriteLine(
@@ -273,6 +274,50 @@ internal static class Program
             !cache.TryGet("en_US", original + "# changed\n", be, out _),
             "merge cache: changed original CSV misses");
         Equal(1, cache.Count, "merge cache: one entry per asset name");
+    }
+
+    private static void MergeCacheAllLocaleTransitions()
+    {
+        // Every shipped non-English table (22 translations, including stock
+        // fr/de/es/tr which we also overlay and base-en_US overlays be/ca).
+        var codes = new[]
+        {
+            "zh-CN", "ru", "es", "pt-BR", "de", "fr", "ja", "pl", "ko", "tr",
+            "zh-TW", "uk", "it", "cs", "pt", "nl", "sv", "da", "fi", "he",
+            "ca", "be",
+        };
+        var tables = new Dictionary<string, Dictionary<string, string>>(StringComparer.Ordinal);
+        var locales = new HashSet<string>(StringComparer.Ordinal);
+        foreach (var code in codes)
+        {
+            var locale = LocaleCatalog.LocaleFromFileStem(code);
+            Check(locale is not null, $"all locales: {code} maps to a game locale");
+            if (locale is null) continue;
+            locales.Add(LocaleCatalog.NormalizeLocale(locale));
+            tables[code] = new Dictionary<string, string>(StringComparer.Ordinal)
+            {
+                ["settings.title"] = $"TITLE:{code}",
+            };
+        }
+        Equal(codes.Length, locales.Count, "all locales: 22 non-English codes map to 22 distinct game locales");
+
+        const string original = "settings.title=Settings\n";
+        var cache = new MergeCache();
+        var stale = new List<string>();
+        foreach (var from in codes)
+        {
+            var fromTable = tables[from];
+            var fromMerged = TranslationTable.Merge(original, fromTable).Text;
+            cache.Clear();
+            cache.Store("en_US", original, fromMerged, fromTable);
+            foreach (var to in codes)
+            {
+                if (to == from) continue;
+                if (cache.TryGet("en_US", original, tables[to], out _))
+                    stale.Add($"{from}->{to}");
+            }
+        }
+        Equal(0, stale.Count, "all locales: no stale merge across any pair of the 22 tables");
     }
 
     private static void FallbackOrdering()

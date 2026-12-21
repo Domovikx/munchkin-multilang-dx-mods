@@ -1,0 +1,47 @@
+70:[Info   :Test Language Switch] TestSwitch SWITCH 1/23 code=be
+72:[Info   :Test Language Switch] TestSwitch CHECK be: PASS got='Настройкі' expected='Настройкі'
+76:[Info   :Test Language Switch] TestSwitch SWITCH 2/23 code=ca
+78:[Info   :Test Language Switch] TestSwitch CHECK ca: PASS got='Paràmetres' expected='Paràmetres'
+79:[Info   :Test Language Switch] TestSwitch SWITCH 3/23 code=en
+81:[Info   :Test Language Switch] TestSwitch CHECK en: PASS got='Settings' expected='Settings'
+84:[Info   :Test Language Switch] TestSwitch SWITCH 4/23 code=ru
+87:[Info   :Test Language Switch] TestSwitch CHECK ru: PASS got='Настройки' expected='Настройки'
+95:[Info   :Test Language Switch] TestSwitch SWITCH 5/23 code=zh-CN
+99:[Info   :Test Language Switch] TestSwitch CHECK zh-CN: PASS got='设置' expected='设置'
+107:[Info   :Test Language Switch] TestSwitch SWITCH 6/23 code=ja
+112:[Info   :Test Language Switch] TestSwitch CHECK ja: PASS got='設定' expected='設定'
+120:[Info   :Test Language Switch] TestSwitch SWITCH 7/23 code=ko
+125:[Info   :Test Language Switch] TestSwitch CHECK ko: PASS got='설정' expected='설정'
+129:[Info   :Test Language Switch] TestSwitch SWITCH 8/23 code=pl
+132:[Info   :Test Language Switch] TestSwitch CHECK pl: PASS got='Ustawienia' expected='Ustawienia'
+136:[Info   :Test Language Switch] TestSwitch SWITCH 9/23 code=uk
+139:[Info   :Test Language Switch] TestSwitch CHECK uk: PASS got='Налаштування' expected='Налаштування'
+143:[Info   :Test Language Switch] TestSwitch SWITCH 10/23 code=it
+146:[Info   :Test Language Switch] TestSwitch CHECK it: PASS got='Impostazioni' expected='Impostazioni'
+150:[Info   :Test Language Switch] TestSwitch SWITCH 11/23 code=cs
+153:[Info   :Test Language Switch] TestSwitch CHECK cs: PASS got='Nastavení' expected='Nastavení'
+157:[Info   :Test Language Switch] TestSwitch SWITCH 12/23 code=pt
+160:[Info   :Test Language Switch] TestSwitch CHECK pt: PASS got='Configurações' expected='Configurações'
+164:[Info   :Test Language Switch] TestSwitch SWITCH 13/23 code=pt-BR
+167:[Info   :Test Language Switch] TestSwitch CHECK pt-BR: PASS got='Configurações' expected='Configurações'
+171:[Info   :Test Language Switch] TestSwitch SWITCH 14/23 code=sv
+173:[Info   :Test Language Switch] TestSwitch CHECK sv: PASS got='Inställningar' expected='Inställningar'
+177:[Info   :Test Language Switch] TestSwitch SWITCH 15/23 code=nl
+179:[Info   :Test Language Switch] TestSwitch CHECK nl: PASS got='Instellingen' expected='Instellingen'
+183:[Info   :Test Language Switch] TestSwitch SWITCH 16/23 code=da
+185:[Info   :Test Language Switch] TestSwitch CHECK da: PASS got='Indstillinger' expected='Indstillinger'
+189:[Info   :Test Language Switch] TestSwitch SWITCH 17/23 code=fi
+191:[Info   :Test Language Switch] TestSwitch CHECK fi: PASS got='Asetukset' expected='Asetukset'
+199:[Info   :Test Language Switch] TestSwitch SWITCH 18/23 code=he
+201:[Info   :Test Language Switch] TestSwitch CHECK he: PASS got='הגדרות' expected='הגדרות'
+202:[Info   :Test Language Switch] TestSwitch SWITCH 19/23 code=fr
+206:[Info   :Test Language Switch] TestSwitch CHECK fr: PASS got='Paramètres' expected='Paramètres'
+207:[Info   :Test Language Switch] TestSwitch SWITCH 20/23 code=de
+211:[Info   :Test Language Switch] TestSwitch CHECK de: PASS got='Einstellungen' expected='Einstellungen'
+212:[Info   :Test Language Switch] TestSwitch SWITCH 21/23 code=es
+216:[Info   :Test Language Switch] TestSwitch CHECK es: PASS got='Ajustes' expected='Ajustes'
+217:[Info   :Test Language Switch] TestSwitch SWITCH 22/23 code=tr
+221:[Info   :Test Language Switch] TestSwitch CHECK tr: PASS got='Ayarlar' expected='Ayarlar'
+224:[Info   :Test Language Switch] TestSwitch SWITCH 23/23 code=be
+226:[Info   :Test Language Switch] TestSwitch CHECK be: PASS got='Настройкі' expected='Настройкі'
+227:[Info   :Test Language Switch] TestSwitch DONE failed=0 switches=23
