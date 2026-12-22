@@ -339,6 +339,9 @@ test.describe("landing shell", () => {
     }, data);
     await page.goto("/");
     await expect(page.getByTestId("Hero--manager-download")).toBeVisible();
+    await expect(page.getByTestId("Hero--manager-download-status")).toHaveCount(
+      0,
+    );
     expect(
       await page.getByTestId("Hero--manager-install").getAttribute("href"),
     ).toBeNull();
@@ -366,7 +369,7 @@ test.describe("landing shell", () => {
     expect(downloads).toHaveLength(1);
   });
 
-  test("manager download status survives reload and Download again re-downloads after deletion", async ({
+  test("manager download stays a normal unrestricted link without persisted state", async ({
     page,
   }) => {
     const release = manifestFixture();
@@ -399,40 +402,36 @@ test.describe("landing shell", () => {
     await expect(page.getByTestId("Hero--manager-download")).toContainText(
       "Download the manager",
     );
-    const firstDownload = page.waitForEvent("download");
-    await page.getByTestId("Hero--manager-download").click();
-    expect((await firstDownload).suggestedFilename()).toBe(
-      release.manager.asset,
+    await expect(page.getByTestId("Hero--manager-download-status")).toHaveCount(
+      0,
     );
-    const status =
-      "Manager downloaded. Open it from Downloads and run it once.";
-    await expect(page.getByTestId("Hero--manager-download-status")).toHaveText(
-      status,
-    );
-    await expect(page.getByTestId("Download--manager-link-status")).toHaveText(
-      status,
-    );
-    await expect(page.getByTestId("Hero--manager-download")).toContainText(
-      "Download again",
-    );
-    await expect(page.getByTestId("Download--manager-link")).toContainText(
-      "Download again",
-    );
-
-    // Simulate deleting the exe: the primary step-1 action saves it again.
-    await page.reload();
-    await expect(page.getByTestId("Hero--manager-download-status")).toHaveText(
-      status,
-    );
-    await expect(page.getByTestId("Hero--manager-download")).toContainText(
-      "Download again",
-    );
-    const secondDownload = page.waitForEvent("download");
-    await page.getByTestId("Hero--manager-download").click();
-    expect((await secondDownload).suggestedFilename()).toBe(
-      release.manager.asset,
-    );
+    for (let index = 0; index < 2; index++) {
+      const nextDownload = page.waitForEvent("download");
+      await page.getByTestId("Hero--manager-download").click();
+      expect((await nextDownload).suggestedFilename()).toBe(
+        release.manager.asset,
+      );
+    }
     expect(downloads).toHaveLength(2);
+
+    // A stale marker from the old persisted-state build must be ignored.
+    await page.evaluate((asset) => {
+      localStorage.setItem(
+        "munchkin-multilang.site.manager-download",
+        JSON.stringify({ asset, downloadedAt: Date.now() }),
+      );
+    }, release.manager.asset);
+    await page.reload();
+    await expect(page.getByTestId("Hero--manager-download")).toContainText(
+      "Download the manager",
+    );
+    await expect(page.getByTestId("Hero--manager-download-status")).toHaveCount(
+      0,
+    );
+    const thirdDownload = page.waitForEvent("download");
+    await page.getByTestId("Hero--manager-download").click();
+    await thirdDownload;
+    expect(downloads).toHaveLength(3);
   });
 
   test("visual screenshots 360/768/1440 (en, he, zh-CN) without overflow", async ({

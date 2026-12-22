@@ -1,12 +1,6 @@
-import { useEffect, useState } from "react";
 import * as stylex from "@stylexjs/stylex";
 import { focusRing, reducedMotion } from "@munchkin-multilang/ui/tokens.stylex";
 import { useSiteI18n } from "../i18n/i18n";
-import {
-  markManagerDownloaded,
-  readManagerDownload,
-  subscribeManagerDownload,
-} from "../lib/manager-download";
 import { Icon } from "./icons";
 import { styles } from "./ManagerInstallSteps.styles";
 
@@ -21,11 +15,11 @@ export interface ManagerInstallStepsProps {
 }
 
 /**
- * Two-step manager flow: step 1 downloads the portable manager, step 2 is an
- * honest instruction — the browser cannot run an .exe, so installation
- * happens inside the manager after the user opens it once. The step-1 label
- * always stays a working download link ("Download again" after the first
- * download), so a deleted file can be fetched again in one click.
+ * Two-step manager flow: step 1 is a plain, unlimited download link; step 2
+ * is an instruction (the browser cannot run the downloaded .exe, install
+ * happens inside the manager). No client-side "already downloaded" state is
+ * kept: a web page cannot see the Downloads folder, so pretending to know
+ * whether the file still exists only created false states.
  */
 export function ManagerInstallSteps({
   managerUrl,
@@ -37,33 +31,12 @@ export function ManagerInstallSteps({
   fullWidth = false,
 }: ManagerInstallStepsProps) {
   const { t } = useSiteI18n();
-  const [downloaded, setDownloaded] = useState(false);
-
-  useEffect(() => {
-    const sync = () =>
-      setDownloaded(readManagerDownload(managerAsset) !== null);
-    sync();
-    return subscribeManagerDownload(sync);
-  }, [managerAsset]);
 
   return (
     <div {...stylex.props(styles.flow, fullWidth && styles.flowFull)}>
-      {downloaded ? (
-        <p
-          role="status"
-          data-testid={`${downloadTestId}-status`}
-          {...stylex.props(styles.downloadedNote)}
-        >
-          <span aria-hidden="true" {...stylex.props(styles.downloadedIcon)}>
-            <Icon name="check" size={16} />
-          </span>
-          {t("Manager downloaded. Open it from Downloads and run it once.")}
-        </p>
-      ) : null}
       <a
         href={managerUrl}
         download={managerAsset}
-        onClick={() => markManagerDownloaded(managerAsset)}
         data-testid={downloadTestId}
         data-step="1"
         {...stylex.props(
@@ -79,11 +52,9 @@ export function ManagerInstallSteps({
         >
           1
         </span>
-        <span {...stylex.props(styles.label)}>
-          {downloaded ? t("Download again") : downloadLabel}
-        </span>
+        <span {...stylex.props(styles.label)}>{downloadLabel}</span>
         <span aria-hidden="true" {...stylex.props(styles.trailingIcon)}>
-          <Icon name={downloaded ? "refresh" : "download"} size={20} />
+          <Icon name="download" size={20} />
         </span>
       </a>
       <span aria-hidden="true" {...stylex.props(styles.connector)}>
