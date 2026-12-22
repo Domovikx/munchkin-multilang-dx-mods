@@ -33,6 +33,7 @@ export type MockScenario =
   | "verify-failed"
   | "corrupt-manifest"
   | "hash-fail"
+  | "size-mismatch"
   | "limited"
   | "other-plugins";
 
@@ -123,6 +124,7 @@ function parseScenario(value: string | null): MockScenario {
     "verify-failed",
     "corrupt-manifest",
     "hash-fail",
+    "size-mismatch",
     "limited",
     "other-plugins",
   ];
@@ -178,22 +180,24 @@ export function createMockBackend(options: MockOptions = {}): ManagerBackend {
           version: "1.0.4",
         };
 
+  const seededUpdate = scenario === "update" || scenario === "size-mismatch";
   const seededInstalled =
-    scenario === "update" ||
+    seededUpdate ||
     scenario === "installed" ||
     scenario === "verify-failed" ||
     scenario === "other-plugins";
   let installed = seededInstalled;
   let installedTag: string | null = seededInstalled
-    ? scenario === "update"
+    ? seededUpdate
       ? MOCK_OLD_TAG
       : MOCK_LATEST_TAG
     : null;
   let installedLanguages: string[] = seededInstalled
-    ? scenario === "update"
+    ? seededUpdate
       ? ["ru"]
       : manifestLanguages.map((entry) => entry.code).sort()
     : [];
+  let sizeMismatchPending = scenario === "size-mismatch";
   let language: string | null = seededInstalled ? "ru" : null;
   let configuredLanguage: string | null = seededInstalled ? "ru" : null;
   let runtimePresent = seededInstalled;
@@ -376,6 +380,14 @@ export function createMockBackend(options: MockOptions = {}): ManagerBackend {
       return rejectAsync(
         "hash_mismatch",
         "downloaded sha256 does not match expected manifest hash (mock scenario)",
+      );
+    }
+    if (sizeMismatchPending && !request.payloadDir) {
+      sizeMismatchPending = false;
+      return rejectAsync(
+        "size_mismatch",
+        "downloaded size 0 does not match expected 26714838",
+        ["partial bytes: 0; expected bytes: 26714838"],
       );
     }
 

@@ -390,6 +390,73 @@ test.describe("manager error scenarios and recovery actions", () => {
     await expect(page.getByTestId("ErrorBanner--action-retry")).toBeVisible();
   });
 
+  test("size mismatch shows actual sizes in details and retry recovers", async ({
+    page,
+  }) => {
+    await openApp(page, "size-mismatch");
+    await waitForGameLoaded(page);
+    await expect(page.getByTestId("ActionPanel--primary")).toHaveText(
+      "Update mod",
+    );
+    await page.getByTestId("ActionPanel--primary").click();
+    await expect(page.getByTestId("ErrorBanner--message")).toHaveText(
+      "The downloaded file size does not match the manifest. Please try again.",
+    );
+    await page.getByTestId("ErrorBanner--details-toggle").click();
+    const details = page.getByTestId("ErrorBanner--details");
+    await expect(details).toContainText(
+      "partial bytes: 0; expected bytes: 26714838",
+    );
+    await expect(details).not.toContainText("partial bytes: 26714838");
+    await page.getByTestId("ErrorBanner--action-retry").click();
+    await expect(page.getByTestId("ActionPanel--update-badge")).toHaveText(
+      "Up to date",
+      { timeout: 10_000 },
+    );
+    await expect(page.getByTestId("ErrorBanner")).toHaveCount(0);
+    const calls = await page.evaluate(
+      () =>
+        (
+          window as unknown as {
+            __managerMock?: { calls: Array<{ name: string }> };
+          }
+        ).__managerMock?.calls.filter((call) => call.name === "update_mod")
+          .length ?? 0,
+    );
+    expect(calls).toBe(2);
+  });
+
+  test("rapid double-click on retry starts only one operation", async ({
+    page,
+  }) => {
+    await openApp(page, "hash-fail");
+    await waitForGameLoaded(page);
+    await page.getByTestId("ActionPanel--primary").click();
+    await expect(page.getByTestId("ErrorBanner--action-retry")).toBeVisible();
+    const countInstallCalls = () =>
+      page.evaluate(
+        () =>
+          (
+            window as unknown as {
+              __managerMock?: { calls: Array<{ name: string }> };
+            }
+          ).__managerMock?.calls.filter((call) => call.name === "install_mod")
+            .length ?? 0,
+      );
+    expect(await countInstallCalls()).toBe(1);
+    await page.evaluate(() => {
+      const button = document.querySelector(
+        '[data-testid="ErrorBanner--action-retry"]',
+      );
+      if (!(button instanceof HTMLElement)) throw new Error("retry not found");
+      // Two clicks in the same task: both fire before React can re-render.
+      button.click();
+      button.click();
+    });
+    await page.waitForTimeout(150);
+    expect(await countInstallCalls()).toBe(2);
+  });
+
   test("verify failure details are localized in the log (ru)", async ({
     page,
   }) => {

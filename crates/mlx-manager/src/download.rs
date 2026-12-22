@@ -2,15 +2,18 @@
 
 use crate::error::{ErrorCode, ManagerError, Result};
 use crate::sha256::sha256_file;
+use crate::util::path_lock;
 use std::fs::{self, OpenOptions};
 #[cfg(not(windows))]
 use std::io::Read;
 use std::io::Write;
-use std::path::Path;
-use std::time::Duration;
+use std::path::{Path, PathBuf};
+use std::sync::atomic::{AtomicU64, Ordering};
+use std::time::{Duration, SystemTime, UNIX_EPOCH};
 
 pub const MAX_ATTEMPTS: u32 = 3;
 const RETRY_DELAY: Duration = Duration::from_millis(200);
+static PART_COUNTER: AtomicU64 = AtomicU64::new(0);
 
 /// Minimal download abstraction: the HTTP implementation is used in production,
 /// tests inject a scripted mock (no network).
@@ -36,8 +39,25 @@ pub struct DownloadStats {
     pub resumed: bool,
 }
 
-/// Download `url` into `dest` via `<dest>.part`, retrying failed attempts (with
-/// resume) and verifying size + SHA-256 before moving it into place.
+fn unique_part_path(dest: &Path) -> PathBuf {
+    let file_name = dest
+        .file_name()
+        .map(|name| name.to_string_lossy().to_string())
+        .unwrap_or_else(|| "download".to_string());
+    let count = PART_COUNTER.fetch_add(1, Ordering::SeqCst);
+    let nanos = SystemTime::now()
+        .duration_since(UNIX_EPOCH)
+        .map(|duration| duration.as_nanos())
+        .unwrap_or(0);
+    dest.with_file_name(format!(
+        "{file_name}.part-{}-{count}-{nanos}",
+        std::process::id()
+    ))
+}
+
+/// Download `url` into `dest` via a unique `<dest>.part-*` file, serializing
+/// callers per destination, retrying failed attempts (with resume within the
+/// call) and verifying size + SHA-256 before moving it into place.
 pub fn download_verified(
     downloader: &dyn Downloader,
     url: &str,
@@ -49,6 +69,13 @@ pub fn download_verified(
     if let Some(parent) = dest.parent() {
         fs::create_dir_all(parent).map_err(|error| ManagerError::io("create", parent, &error))?;
     }
+    // Single-flight per destination: a second caller waits, then reuses the
+    // verified file instead of racing on the same temp file.
+    let dest_lock = path_lock(dest);
+    let _guard = dest_lock
+        .lock()
+        .unwrap_or_else(|poisoned| poisoned.into_inner());
+
     // Reuse a complete, verified cached download.
     if dest.is_file() {
         let size = fs::metadata(dest)
@@ -65,11 +92,10 @@ pub fn download_verified(
         let _ = fs::remove_file(dest);
     }
 
-    let file_name = dest
-        .file_name()
-        .map(|name| name.to_string_lossy().to_string())
-        .unwrap_or_else(|| "download".to_string());
-    let part = dest.with_file_name(format!("{file_name}.part"));
+    // Each invocation writes its own part file: leftover `.part*` files from an
+    // interrupted run (possibly still owned by another process) are ignored
+    // and never truncated or deleted by this attempt.
+    let part = unique_part_path(dest);
     if let Some(parent) = part.parent() {
         fs::create_dir_all(parent).map_err(|error| ManagerError::io("create", parent, &error))?;
     }
@@ -84,9 +110,7 @@ pub fn download_verified(
             resumed = true;
         }
         progress(resume_from.min(expected_size), expected_size);
-        let mut last_reported = resume_from;
         let mut attempt_progress = |done: u64, total: u64| {
-            last_reported = done;
             let total = if total == 0 { expected_size } else { total };
             progress(done, total);
         };
@@ -118,7 +142,9 @@ pub fn download_verified(
                     ErrorCode::SizeMismatch,
                     format!("downloaded size {part_size} does not match expected {expected_size}"),
                 )
-                .detail(format!("partial bytes: {last_reported}")),
+                .detail(format!(
+                    "partial bytes: {part_size}; expected bytes: {expected_size}"
+                )),
             );
             if attempts < MAX_ATTEMPTS {
                 std::thread::sleep(RETRY_DELAY);
@@ -143,6 +169,7 @@ pub fn download_verified(
         });
     }
 
+    let _ = fs::remove_file(&part);
     Err(last_error.unwrap_or_else(|| {
         ManagerError::new(
             ErrorCode::DownloadFailed,
@@ -769,6 +796,7 @@ mod tests {
     enum Step {
         FailAfter(Vec<u8>),
         Body(Vec<u8>),
+        LyingBody { bytes: Vec<u8>, reported: u64 },
     }
 
     struct MockDownloader {
@@ -826,6 +854,16 @@ mod tests {
                         .map_err(|error| ManagerError::io("open", part, &error))?;
                     file.write_all(&bytes).unwrap();
                     progress(resume_from + bytes.len() as u64, resume_from);
+                    Ok(())
+                }
+                Step::LyingBody { bytes, reported } => {
+                    let mut file = OpenOptions::new()
+                        .create(true)
+                        .append(true)
+                        .open(part)
+                        .map_err(|error| ManagerError::io("open", part, &error))?;
+                    file.write_all(&bytes).unwrap();
+                    progress(reported, resume_from);
                     Ok(())
                 }
             }
@@ -929,6 +967,158 @@ mod tests {
         .unwrap();
         assert_eq!(stats.attempts, 0);
         assert_eq!(mock.calls.load(Ordering::SeqCst), 0);
+    }
+
+    #[test]
+    fn size_mismatch_detail_reports_actual_partial_size_not_progress() {
+        let dir = TempDir::new("download-size-detail");
+        let dest = dir.child("main.7z");
+        let step = || Step::LyingBody {
+            bytes: b"abc".to_vec(),
+            reported: 6,
+        };
+        let mock = MockDownloader::new(vec![step(), step(), step()]);
+        let error = download_verified(
+            &mock,
+            "https://example.test/main.7z",
+            &dest,
+            6,
+            &sha256_bytes(b"abcdef"),
+            &mut |_, _| {},
+        )
+        .unwrap_err();
+        assert_eq!(error.code, ErrorCode::SizeMismatch);
+        assert!(error.message.contains("downloaded size 3"));
+        assert!(error.message.contains("expected 6"));
+        assert!(
+            error
+                .details
+                .iter()
+                .any(|detail| detail == "partial bytes: 3; expected bytes: 6"),
+            "details were {:?}",
+            error.details
+        );
+        assert!(
+            error
+                .details
+                .iter()
+                .all(|detail| !detail.contains("partial bytes: 6")),
+            "progress-reported size must not be shown as partial bytes: {:?}",
+            error.details
+        );
+    }
+
+    #[test]
+    fn leftover_part_from_interrupted_run_is_ignored_and_never_deleted() {
+        let dir = TempDir::new("download-leftover");
+        let dest = dir.child("main.7z");
+        let old_part = dir.child("main.7z.part");
+        let foreign_part = dir.child("main.7z.part-99999-0-0");
+        fs::write(&old_part, b"stale legacy partial").unwrap();
+        fs::write(&foreign_part, b"possibly active writer").unwrap();
+        let full = b"abcdef".to_vec();
+        let mock = MockDownloader::new(vec![Step::Body(full.clone())]);
+        let stats = download_verified(
+            &mock,
+            "https://example.test/main.7z",
+            &dest,
+            full.len() as u64,
+            &sha256_bytes(&full),
+            &mut |_, _| {},
+        )
+        .expect("fresh download succeeds despite leftover parts");
+        assert_eq!(stats.attempts, 1);
+        assert_eq!(fs::read(&dest).unwrap(), full);
+        assert_eq!(fs::read(&old_part).unwrap(), b"stale legacy partial");
+        assert_eq!(fs::read(&foreign_part).unwrap(), b"possibly active writer");
+    }
+
+    #[test]
+    fn concurrent_downloads_for_same_dest_are_serialized() {
+        use std::sync::Arc;
+
+        struct SlowDownloader {
+            bytes: Vec<u8>,
+            calls: AtomicUsize,
+            active: AtomicUsize,
+            max_active: AtomicUsize,
+        }
+
+        impl Downloader for SlowDownloader {
+            fn fetch_attempt(
+                &self,
+                _url: &str,
+                part: &Path,
+                resume_from: u64,
+                expected_size: u64,
+                progress: &mut dyn FnMut(u64, u64),
+            ) -> Result<()> {
+                self.calls.fetch_add(1, Ordering::SeqCst);
+                let active = self.active.fetch_add(1, Ordering::SeqCst) + 1;
+                self.max_active.fetch_max(active, Ordering::SeqCst);
+                let append = resume_from > 0;
+                let mut file = OpenOptions::new()
+                    .create(true)
+                    .append(append)
+                    .write(!append)
+                    .truncate(!append)
+                    .open(part)
+                    .map_err(|error| ManagerError::io("open", part, &error))?;
+                let start = resume_from as usize;
+                let mut done = resume_from;
+                for chunk in self.bytes[start..].chunks(3) {
+                    std::thread::sleep(Duration::from_millis(15));
+                    file.write_all(chunk)
+                        .map_err(|error| ManagerError::io("write", part, &error))?;
+                    done += chunk.len() as u64;
+                    progress(done, expected_size);
+                }
+                file.flush()
+                    .map_err(|error| ManagerError::io("flush", part, &error))?;
+                self.active.fetch_sub(1, Ordering::SeqCst);
+                Ok(())
+            }
+
+            fn fetch_text(&self, _url: &str) -> Result<String> {
+                Ok("{}".to_string())
+            }
+        }
+
+        let dir = TempDir::new("download-race");
+        let dest = dir.child("cache/main.7z");
+        let full = b"abcdef".to_vec();
+        let expected_len = full.len() as u64;
+        let sha = sha256_bytes(&full);
+        let mock = Arc::new(SlowDownloader {
+            bytes: full.clone(),
+            calls: AtomicUsize::new(0),
+            active: AtomicUsize::new(0),
+            max_active: AtomicUsize::new(0),
+        });
+        let handles: Vec<_> = (0..2)
+            .map(|_| {
+                let mock = Arc::clone(&mock);
+                let dest = dest.clone();
+                let sha = sha.clone();
+                std::thread::spawn(move || {
+                    download_verified(
+                        mock.as_ref(),
+                        "https://example.test/main.7z",
+                        &dest,
+                        expected_len,
+                        &sha,
+                        &mut |_, _| {},
+                    )
+                })
+            })
+            .collect();
+        for handle in handles {
+            let stats = handle.join().expect("thread join").expect("download ok");
+            assert_eq!(stats.bytes, expected_len);
+        }
+        assert_eq!(mock.calls.load(Ordering::SeqCst), 1);
+        assert_eq!(mock.max_active.load(Ordering::SeqCst), 1);
+        assert_eq!(fs::read(&dest).unwrap(), full);
     }
 
     #[test]

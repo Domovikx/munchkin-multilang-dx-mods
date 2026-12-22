@@ -19,9 +19,19 @@ use mlx_manager::progress::ProgressEvent;
 use mlx_manager::steam::find_game_dir;
 use mlx_manager::{detect_and_status, status_for_game, GameInfo, StatusInfo};
 use std::path::PathBuf;
+use std::sync::Mutex;
 use tauri::{AppHandle, Emitter};
 
 const STEAM_RUN_URL: &str = "steam://rungameid/1722860";
+// The UI blocks overlapping operations, but the backend must also serialize
+// mutating commands so rapid retries/deep links cannot race on the same files.
+static MUTATING_OPERATION: Mutex<()> = Mutex::new(());
+
+fn lock_mutating_operation() -> std::sync::MutexGuard<'static, ()> {
+    MUTATING_OPERATION
+        .lock()
+        .unwrap_or_else(|poisoned| poisoned.into_inner())
+}
 
 fn emit_progress(app: &AppHandle, event: &ProgressEvent) -> String {
     let event_name = event_name_for_phase(&event.phase);
@@ -106,6 +116,7 @@ fn install_blocking(
     force: bool,
     require_installed: bool,
 ) -> Result<InstallReport, ManagerError> {
+    let _operation_guard = lock_mutating_operation();
     let game = require_game_dir()?;
     if require_installed
         && !mlx_manager::install::plugin_dir(&game)
@@ -247,6 +258,7 @@ async fn verify_mod(
 ) -> Result<VerifyReport, ManagerError> {
     let _ = language;
     tauri::async_runtime::spawn_blocking(move || {
+        let _operation_guard = lock_mutating_operation();
         let game = require_game_dir()?;
         let handle = app;
         let total = 1_u64;
@@ -270,6 +282,7 @@ async fn uninstall_mod(
 ) -> Result<UninstallReport, ManagerError> {
     let dry_run = dry_run.unwrap_or(false);
     tauri::async_runtime::spawn_blocking(move || {
+        let _operation_guard = lock_mutating_operation();
         let game = require_game_dir()?;
         let _ = app.emit(
             "install-progress",

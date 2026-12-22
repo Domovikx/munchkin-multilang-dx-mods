@@ -84,6 +84,9 @@ function ManagerApp({ backend }: AppProps) {
   stateRef.current = state;
   const bootedRef = useRef(false);
   const deepLinkTakenRef = useRef(false);
+  // Synchronous single-flight guard: stateRef updates only on render, while
+  // two clicks (or a retry click) can fire before that render commits.
+  const operationInFlightRef = useRef(false);
   const [pendingDeepLink, setPendingDeepLink] =
     useState<DeepLinkRequest | null>(null);
 
@@ -120,6 +123,8 @@ function ManagerApp({ backend }: AppProps) {
 
   const refreshStatus = useCallback(async () => {
     if (!stateRef.current.game?.detected) return;
+    if (operationInFlightRef.current) return;
+    operationInFlightRef.current = true;
     dispatch({ type: "operationStarted", kind: "status" });
     try {
       const status = await backend.getStatus(stateRef.current.selectedLanguage);
@@ -131,6 +136,8 @@ function ManagerApp({ backend }: AppProps) {
         error: parseApiError(error),
         context: "status",
       });
+    } finally {
+      operationInFlightRef.current = false;
     }
   }, [backend]);
 
@@ -153,6 +160,8 @@ function ManagerApp({ backend }: AppProps) {
   );
 
   const runDetect = useCallback(async () => {
+    if (operationInFlightRef.current) return;
+    operationInFlightRef.current = true;
     dispatch({ type: "operationStarted", kind: "detect" });
     try {
       const game = await backend.detectGame();
@@ -206,6 +215,8 @@ function ManagerApp({ backend }: AppProps) {
         error: parseApiError(error),
         context: "detect",
       });
+    } finally {
+      operationInFlightRef.current = false;
     }
   }, [backend]);
 
@@ -240,6 +251,8 @@ function ManagerApp({ backend }: AppProps) {
 
   const runCheckUpdate = useCallback(async () => {
     if (!stateRef.current.game?.detected) return;
+    if (operationInFlightRef.current) return;
+    operationInFlightRef.current = true;
     dispatch({ type: "operationStarted", kind: "check-update" });
     try {
       const update = await backend.checkUpdate(
@@ -263,6 +276,8 @@ function ManagerApp({ backend }: AppProps) {
         error: parseApiError(error),
         context: "check-update",
       });
+    } finally {
+      operationInFlightRef.current = false;
     }
   }, [backend]);
 
@@ -275,6 +290,8 @@ function ManagerApp({ backend }: AppProps) {
       const current = stateRef.current;
       const language = languageOverride ?? current.selectedLanguage;
       if (!current.game?.detected || !language) return;
+      if (operationInFlightRef.current) return;
+      operationInFlightRef.current = true;
       if (language !== current.selectedLanguage) {
         dispatch({ type: "languageSelected", language });
       }
@@ -304,6 +321,8 @@ function ManagerApp({ backend }: AppProps) {
           error: parseApiError(error),
           context: kind,
         });
+      } finally {
+        operationInFlightRef.current = false;
       }
     },
     [backend, refreshAfterChange],
@@ -340,6 +359,8 @@ function ManagerApp({ backend }: AppProps) {
 
   const runVerify = useCallback(async () => {
     if (!stateRef.current.game?.detected) return;
+    if (operationInFlightRef.current) return;
+    operationInFlightRef.current = true;
     dispatch({ type: "operationStarted", kind: "verify" });
     try {
       const report = await backend.verifyMod(stateRef.current.selectedLanguage);
@@ -355,12 +376,16 @@ function ManagerApp({ backend }: AppProps) {
         error: parseApiError(error),
         context: "verify",
       });
+    } finally {
+      operationInFlightRef.current = false;
     }
   }, [backend]);
 
   const runUninstall = useCallback(async () => {
     const current = stateRef.current;
     if (!current.game?.detected) return;
+    if (operationInFlightRef.current) return;
+    operationInFlightRef.current = true;
     dispatch({ type: "dialogChanged", dialog: "none" });
     dispatch({ type: "operationStarted", kind: "uninstall" });
     try {
@@ -396,6 +421,8 @@ function ManagerApp({ backend }: AppProps) {
         error: parseApiError(error),
         context: "uninstall",
       });
+    } finally {
+      operationInFlightRef.current = false;
     }
   }, [backend, refreshAfterChange]);
 
@@ -473,6 +500,7 @@ function ManagerApp({ backend }: AppProps) {
         return;
       }
       if (action === "install-anyway") {
+        if (operationInFlightRef.current || current.busy !== null) return;
         dispatch({ type: "errorCleared" });
         void runInstall(
           current.errorContext === "update" ? "update" : "install",
@@ -480,6 +508,7 @@ function ManagerApp({ backend }: AppProps) {
         );
         return;
       }
+      if (operationInFlightRef.current || current.busy !== null) return;
       const context: OperationKind = current.errorContext ?? "detect";
       dispatch({ type: "errorCleared" });
       switch (context) {

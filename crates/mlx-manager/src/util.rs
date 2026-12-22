@@ -1,13 +1,28 @@
 //! Small filesystem/atomic-write helpers shared by the core modules.
 
 use crate::error::{ManagerError, Result};
+use std::collections::HashMap;
 use std::fs;
 use std::io::Write;
 use std::path::{Component, Path, PathBuf};
 use std::sync::atomic::{AtomicU64, Ordering};
+use std::sync::{Arc, Mutex, OnceLock};
 use std::time::{SystemTime, UNIX_EPOCH};
 
 static COUNTER: AtomicU64 = AtomicU64::new(0);
+static PATH_LOCKS: OnceLock<Mutex<HashMap<PathBuf, Arc<Mutex<()>>>>> = OnceLock::new();
+
+/// In-process lock for a filesystem path (shared cache archive, payload dir,
+/// game dir). Callers wait for the current holder instead of racing on the
+/// same files; the map keeps one lock per normalized path.
+pub(crate) fn path_lock(path: &Path) -> Arc<Mutex<()>> {
+    let key = std::path::absolute(path).unwrap_or_else(|_| path.to_path_buf());
+    let mut locks = PATH_LOCKS
+        .get_or_init(|| Mutex::new(HashMap::new()))
+        .lock()
+        .unwrap_or_else(|poisoned| poisoned.into_inner());
+    Arc::clone(locks.entry(key).or_default())
+}
 
 /// Unique temporary directory path (not created).
 pub fn unique_temp_path(label: &str) -> PathBuf {

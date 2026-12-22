@@ -15,7 +15,7 @@ use crate::manifest::{
 use crate::progress::ProgressEvent;
 use crate::sha256::sha256_file;
 use crate::steam::{looks_like_game_dir, read_build_id};
-use crate::util::write_file_atomic;
+use crate::util::{path_lock, write_file_atomic};
 use serde::{Deserialize, Serialize};
 use std::fs;
 use std::path::Path;
@@ -218,10 +218,18 @@ pub fn prepare_payload(
 ) -> Result<PreparedPayload> {
     ensure_cache_root(cache_root)?;
     let tag = manifest.tag.as_str();
+    let final_dir = payload_cache_dir(cache_root, tag)?;
+    // Serialize payload preparation per tag: concurrent prepare/update calls
+    // wait and then reuse the extracted payload instead of racing on the same
+    // archive, staging directory and final payload directory.
+    let payload_lock = path_lock(&final_dir);
+    let _guard = payload_lock
+        .lock()
+        .unwrap_or_else(|poisoned| poisoned.into_inner());
     let archive_url = source.asset_url(&manifest.main_archive.url);
     if is_payload_ready(cache_root, tag, &manifest.main_archive.sha256) {
         return Ok(PreparedPayload {
-            dir: payload_cache_dir(cache_root, tag)?.display().to_string(),
+            dir: final_dir.display().to_string(),
             tag: tag.to_string(),
             cached: true,
             downloaded: false,
@@ -290,7 +298,6 @@ pub fn prepare_payload(
         let _ = fs::remove_dir_all(&staging);
         return Err(error);
     }
-    let final_dir = payload_cache_dir(cache_root, tag)?;
     if final_dir.exists() {
         if let Err(error) = fs::remove_dir_all(&final_dir) {
             let _ = fs::remove_dir_all(&staging);
@@ -325,6 +332,12 @@ pub fn install_release(
     options: &InstallOptions,
     progress: &mut dyn FnMut(ProgressEvent),
 ) -> Result<InstallReport> {
+    // Serialize installs/updates per game folder so two operations cannot
+    // interleave file replacement on the same game directory.
+    let game_lock = path_lock(game_dir);
+    let _guard = game_lock
+        .lock()
+        .unwrap_or_else(|poisoned| poisoned.into_inner());
     if !looks_like_game_dir(game_dir) {
         return Err(ManagerError::new(
             ErrorCode::NotAGameDir,
@@ -554,6 +567,66 @@ mod tests {
             calls_after_first,
             "cached payload must not hit the network"
         );
+    }
+
+    #[test]
+    fn concurrent_prepare_payload_serializes_and_reuses_extracted_cache() {
+        use std::sync::{Arc, Barrier};
+        use std::time::Duration;
+
+        struct SlowMock {
+            inner: MockHttp,
+        }
+
+        impl Downloader for SlowMock {
+            fn fetch_attempt(
+                &self,
+                url: &str,
+                part: &Path,
+                resume_from: u64,
+                expected_size: u64,
+                progress: &mut dyn FnMut(u64, u64),
+            ) -> Result<()> {
+                std::thread::sleep(Duration::from_millis(20));
+                self.inner
+                    .fetch_attempt(url, part, resume_from, expected_size, progress)
+            }
+
+            fn fetch_text(&self, url: &str) -> Result<String> {
+                self.inner.fetch_text(url)
+            }
+        }
+
+        let dir = TempDir::new("mgr-payload-race");
+        let source = sample_source();
+        let (manifest, bytes) = build_payload_fixture(&dir, "v2026.12.15-1430");
+        let archive_url = source.asset_url(&manifest.main_archive.url);
+        let mock = Arc::new(SlowMock {
+            inner: MockHttp::new().with_file(&archive_url, &bytes),
+        });
+        let cache_root = dir.child("cache");
+        let barrier = Arc::new(Barrier::new(2));
+        let handles: Vec<_> = (0..2)
+            .map(|_| {
+                let mock = Arc::clone(&mock);
+                let barrier = Arc::clone(&barrier);
+                let source = source.clone();
+                let manifest = manifest.clone();
+                let cache_root = cache_root.clone();
+                std::thread::spawn(move || {
+                    barrier.wait();
+                    prepare_payload(mock.as_ref(), &manifest, &source, &cache_root, &mut |_| {})
+                })
+            })
+            .collect();
+        let results: Vec<PreparedPayload> = handles
+            .into_iter()
+            .map(|handle| handle.join().expect("thread join").expect("prepare ok"))
+            .collect();
+        assert_eq!(mock.inner.calls(), 1, "archive must be downloaded once");
+        assert_eq!(results.iter().filter(|item| item.cached).count(), 1);
+        assert_eq!(results.iter().filter(|item| !item.cached).count(), 1);
+        assert!(results.iter().all(|item| Path::new(&item.dir).is_dir()));
     }
 
     #[test]
