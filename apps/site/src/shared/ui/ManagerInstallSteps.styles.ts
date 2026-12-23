@@ -4,6 +4,7 @@ import {
   fontSizes,
   fontWeights,
   radii,
+  shadows,
   sizes,
   spacing,
 } from "@munchkin-multilang/ui/tokens.stylex";
@@ -54,6 +55,9 @@ export const styles = stylex.create({
       backgroundColor: colors.accentHover,
       borderColor: colors.accentHover,
     },
+  },
+  primaryAttention: {
+    boxShadow: shadows.focus,
   },
   secondary: {
     backgroundColor: colors.bgRaised,
@@ -115,6 +119,24 @@ export const styles = stylex.create({
     fontSize: fontSizes.sm,
     lineHeight: 1.4,
     color: colors.textSubtle,
+    overflowWrap: "anywhere",
+  },
+  status: {
+    margin: 0,
+  },
+  statusVisible: {
+    marginTop: spacing.xs,
+    paddingBlock: spacing.sm,
+    paddingInline: spacing.md,
+    borderWidth: 1,
+    borderStyle: "solid",
+    borderColor: colors.teal,
+    borderRadius: radii.sm,
+    backgroundColor: colors.bgElevated,
+    fontFamily: "var(--site-font-ui, sans-serif)",
+    fontSize: fontSizes.sm,
+    lineHeight: 1.4,
+    color: colors.text,
     overflowWrap: "anywhere",
   },
 });

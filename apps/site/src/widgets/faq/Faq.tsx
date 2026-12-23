@@ -4,12 +4,15 @@ import { focusRing, reducedMotion } from "@munchkin-multilang/ui/tokens.stylex";
 import { SITE_DATA } from "../../shared/config/site";
 import { useSiteI18n, type SiteCatalogKey } from "../../shared/i18n/i18n";
 import { managerDeepLink } from "../../shared/lib/manager-link";
+import { useDeepLinkAttempt } from "../../shared/lib/use-deep-link-attempt";
 import { Container } from "../../shared/ui/Container";
 import { Icon } from "../../shared/ui/icons";
 import { SectionHeading } from "../../shared/ui/SectionHeading";
 import { styles } from "./Faq.styles";
 
 export const ROOT = "Faq";
+
+const UNINSTALL_HREF = managerDeepLink("uninstall");
 
 interface FaqEntry {
   readonly question: SiteCatalogKey;
@@ -94,17 +97,30 @@ const ENTRIES: readonly FaqEntry[] = [
       "Open the manager and remove the mod — it deletes only the files the mod added. The game itself is not changed.",
     link: {
       label: "Remove mod via manager",
-      href: managerDeepLink("uninstall"),
+      href: UNINSTALL_HREF,
     },
   },
 ];
 
 export function Faq() {
-  const { t } = useSiteI18n();
+  const { t, locale } = useSiteI18n();
   const baseId = useId();
   const [openItems, setOpenItems] = useState<ReadonlySet<number>>(
     () => new Set([0]),
   );
+  const { phase: uninstallPhase, handleClick: handleUninstallClick } =
+    useDeepLinkAttempt(`${UNINSTALL_HREF}#${locale}`);
+  const uninstallStatus =
+    uninstallPhase === "pending" || uninstallPhase === "left"
+      ? t(
+          "Opening the manager… If the browser asks for confirmation, choose “Open”.",
+        )
+      : uninstallPhase === "fallback"
+        ? t(
+            "Nothing opened? Click “{download}” (step 1), run the downloaded file once, then click this button again. You can also install from the manager window itself.",
+            { download: t("Download the manager") },
+          )
+        : null;
 
   const toggle = (index: number) => {
     setOpenItems((current) => {
@@ -167,13 +183,30 @@ export function Faq() {
                         : t(entry.answer)}
                     </p>
                     {entry.link ? (
-                      <a
-                        href={entry.link.href}
-                        data-testid={`${ROOT}--uninstall`}
-                        {...stylex.props(styles.answerLink, focusRing.ring)}
-                      >
-                        {t(entry.link.label)}
-                      </a>
+                      <>
+                        <a
+                          href={entry.link.href}
+                          data-testid={`${ROOT}--uninstall`}
+                          aria-describedby={`${ROOT}--uninstall-status`}
+                          onClick={handleUninstallClick}
+                          {...stylex.props(styles.answerLink, focusRing.ring)}
+                        >
+                          {t(entry.link.label)}
+                        </a>
+                        <p
+                          id={`${ROOT}--uninstall-status`}
+                          role="status"
+                          aria-live="polite"
+                          aria-atomic="true"
+                          data-testid={`${ROOT}--uninstall-status`}
+                          {...stylex.props(
+                            styles.status,
+                            uninstallStatus !== null && styles.statusVisible,
+                          )}
+                        >
+                          {uninstallStatus}
+                        </p>
+                      </>
                     ) : null}
                   </div>
                 </div>

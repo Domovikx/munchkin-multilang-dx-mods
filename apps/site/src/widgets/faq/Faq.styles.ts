@@ -98,4 +98,22 @@ export const styles = stylex.create({
       color: colors.accentHover,
     },
   },
+  status: {
+    margin: 0,
+  },
+  statusVisible: {
+    marginTop: spacing.xs,
+    paddingBlock: spacing.sm,
+    paddingInline: spacing.md,
+    borderWidth: 1,
+    borderStyle: "solid",
+    borderColor: colors.teal,
+    borderRadius: radii.sm,
+    backgroundColor: colors.bgRaised,
+    fontFamily: "var(--site-font-ui, sans-serif)",
+    fontSize: fontSizes.sm,
+    lineHeight: 1.4,
+    color: colors.text,
+    overflowWrap: "anywhere",
+  },
 });

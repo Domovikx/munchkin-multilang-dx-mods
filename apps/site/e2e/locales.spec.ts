@@ -146,6 +146,9 @@ test.describe("23 UI locales", () => {
       await expect(page.getByTestId("Hero--manager-install-hint")).toHaveText(
         expectedHint,
       );
+      await expect(page.getByTestId("Hero--manager-install-status")).toHaveText(
+        "",
+      );
       await expect(page.getByTestId("Hero--manual-install")).toContainText(
         expectedManualCta,
       );
@@ -182,6 +185,9 @@ test.describe("23 UI locales", () => {
       await expect(
         page.getByTestId("Download--manager-install-hint"),
       ).toHaveText(expectedHint);
+      await expect(
+        page.getByTestId("Download--manager-install-status"),
+      ).toHaveText("");
       await expect(page.getByTestId("Faq--trigger-0")).toContainText(
         expectedFaq,
       );

@@ -84,9 +84,25 @@ the manager.` — установка происходит в самом мене
   (с `?lang=<locale>` для не-английского сайта), но теперь с подсказкой
   «Run the downloaded manager once — after that this button opens it and starts
   the install» и в обеих карточках (Hero и Download): после первого запуска
-  менеджер регистрирует протокол в `HKCUSoftwareClassesmunchkin-multilang`,
+  менеджер регистрирует протокол в `HKCU\Software\Classes\munchkin-multilang`,
   и кнопка открывает последний запущенный exe. Шаг 1 остался безлимитной
   обычной ссылкой без состояния. `ManagerInstallSteps` принимает `installHref`,
   подсказка переведена на 23 локали, статическая карточка-инструкция удалена.
   Тесты: `vitest` 165/165, site E2E 36/36 (href шага 2 + отсутствие download),
   typecheck/lint/prettier — OK. Выпущено в `v2026.12.23-0512`.
+
+- 2026-12-23 (после релиза и фидбэка сабов-тестировщиков) — на чистой машине
+  клик по шагу 2 молчал (протокол не зарегистрирован до первого запуска exe).
+  Добавлен fallback-контроллер `useDeepLinkAttempt` / `reduceDeepLinkAttempt`:
+  на клик сразу показывается `role="status"` «Opening the manager… If the
+  browser asks for confirmation, choose “Open”.»; через 1.5 с без ухода фокуса
+  (или при возврате `focus` / `visibilitychange` после `blur`) — условный
+  fallback «Nothing opened? Click “Download the manager” (step 1), run the
+  downloaded file once, then click this button again. You can also install from
+  the manager window itself.» с подсветкой шага 1 (`data-attention`) и
+  `aria-describedby`. Повторный клик перезапускает попытку, смена языка/href
+  сбрасывает состояние, в storage ничего не пишется; deep link и href не
+  перехватываются. Тот же fallback добавлен ссылке FAQ `uninstall`. Новые
+  строки переведены на 23 локали. Тесты: `vitest` 170/170, site E2E 39/39
+  (pending ≤ 500 мс, fallback, blur/focus, keyboard, reload, FAQ, 320 px /
+  RTL / локали). Лендинг задеплоен через Pages.
