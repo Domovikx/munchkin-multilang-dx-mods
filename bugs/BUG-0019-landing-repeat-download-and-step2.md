@@ -89,4 +89,4 @@ the manager.` — установка происходит в самом мене
   обычной ссылкой без состояния. `ManagerInstallSteps` принимает `installHref`,
   подсказка переведена на 23 локали, статическая карточка-инструкция удалена.
   Тесты: `vitest` 165/165, site E2E 36/36 (href шага 2 + отсутствие download),
-  typecheck/lint/prettier — OK.
+  typecheck/lint/prettier — OK. Выпущено в `v2026.12.23-0512`.
