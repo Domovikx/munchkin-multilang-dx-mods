@@ -248,25 +248,23 @@ test.describe("landing shell", () => {
     expect(flowOrder.heroStartAligned).toBe(true);
     expect(flowOrder.cardTopOrder).toBe(true);
     expect(flowOrder.cardStartAligned).toBe(true);
-    await expect(page.getByTestId("Hero--manager-install")).toHaveAttribute(
-      "href",
-      "munchkin-multilang://install",
-    );
+    expect(
+      await page.getByTestId("Hero--manager-install").getAttribute("href"),
+    ).toBeNull();
     await expect(page.getByTestId("Hero--manager-install-hint")).toContainText(
-      "Run the downloaded manager once — after that this button opens it and starts the install.",
+      "Run the downloaded manager and click “Install translation” in the manager.",
     );
     await expect(page.getByTestId("Hero--manual-install")).toHaveAttribute(
       "href",
       "#download",
     );
-    await expect(page.getByTestId("Download--manager-install")).toHaveAttribute(
-      "href",
-      "munchkin-multilang://install",
-    );
+    expect(
+      await page.getByTestId("Download--manager-install").getAttribute("href"),
+    ).toBeNull();
     await expect(
       page.getByTestId("Download--manager-install-hint"),
     ).toContainText(
-      "Run the downloaded manager once — after that this button opens it and starts the install.",
+      "Run the downloaded manager and click “Install translation” in the manager.",
     );
     await expect(page.getByTestId("Download--manager-uninstall")).toHaveCount(
       0,
@@ -314,7 +312,7 @@ test.describe("landing shell", () => {
     await expect(page.getByTestId("Download--coming-soon")).toHaveCount(0);
   });
 
-  test("Hero and Download offer explicit manager download and deep-link step 2 instruction", async ({
+  test("Hero and Download offer explicit manager download and static step 2 instruction", async ({
     page,
   }) => {
     const release = manifestFixture();
@@ -344,31 +342,26 @@ test.describe("landing shell", () => {
     await expect(page.getByTestId("Hero--manager-download-status")).toHaveCount(
       0,
     );
-    await expect(page.getByTestId("Hero--manager-install")).toHaveAttribute(
-      "href",
-      "munchkin-multilang://install",
-    );
-    await expect(page.getByTestId("Download--manager-install")).toHaveAttribute(
-      "href",
-      "munchkin-multilang://install",
-    );
+    expect(
+      await page.getByTestId("Hero--manager-install").getAttribute("href"),
+    ).toBeNull();
+    expect(
+      await page.getByTestId("Download--manager-install").getAttribute("href"),
+    ).toBeNull();
     const step2Hint =
-      "Run the downloaded manager once — after that this button opens it and starts the install.";
+      "Run the downloaded manager and click “Install translation” in the manager.";
     await expect(page.getByTestId("Hero--manager-install-hint")).toHaveText(
       step2Hint,
     );
     await expect(page.getByTestId("Download--manager-install-hint")).toHaveText(
       step2Hint,
     );
-    await expect(page.getByTestId("Hero--manager-install")).not.toHaveAttribute(
-      "download",
-      /.+/,
-    );
-    await expect(
-      page.getByTestId("Download--manager-install"),
-    ).not.toHaveAttribute("download", /.+/);
     const downloads: unknown[] = [];
     page.on("download", (download) => downloads.push(download));
+    await page.getByTestId("Hero--manager-install").click();
+    await page.getByTestId("Download--manager-install").click();
+    await page.waitForTimeout(300);
+    expect(downloads).toHaveLength(0);
     const downloadPromise = page.waitForEvent("download", { timeout: 6000 });
     await page.getByTestId("Hero--manager-download").click();
     const download = await downloadPromise;
@@ -376,7 +369,7 @@ test.describe("landing shell", () => {
     expect(downloads).toHaveLength(1);
   });
 
-  test("step 2 gives immediate feedback and fallback guidance when the manager does not open", async ({
+  test("FAQ uninstall deep link gives feedback when the manager does not open", async ({
     page,
   }) => {
     await page.addInitScript(() => {
@@ -384,177 +377,34 @@ test.describe("landing shell", () => {
         "click",
         (event) => {
           const target = event.target as Element | null;
-          if (
-            target?.closest?.(
-              'a[data-step="2"], a[data-testid="Faq--uninstall"]',
-            )
-          ) {
+          if (target?.closest?.('a[data-testid="Faq--uninstall"]'))
             event.preventDefault();
-          }
         },
         true,
       );
     });
     await page.goto("/");
-    const install = page.getByTestId("Hero--manager-install");
-    const download = page.getByTestId("Hero--manager-download");
-    const status = page.getByTestId("Hero--manager-install-status");
-    const openingText =
-      "Opening the manager… If the browser asks for confirmation, choose “Open”.";
-    const fallbackText =
-      "Nothing opened? Click “Download the manager” (step 1), run the downloaded file once, then click this button again. You can also install from the manager window itself.";
-
-    await expect(status).toHaveText("");
-    await expect(status).toHaveAttribute("role", "status");
-    await expect(status).toHaveAttribute("aria-live", "polite");
-    await expect(download).not.toHaveAttribute("data-attention", "true");
-    await expect(install).toHaveAttribute(
+    await page.getByTestId("Faq--trigger-13").click();
+    const uninstall = page.getByTestId("Faq--uninstall");
+    const status = page.getByTestId("Faq--uninstall-status");
+    await expect(uninstall).toHaveAttribute(
+      "href",
+      "munchkin-multilang://uninstall",
+    );
+    await expect(uninstall).toHaveAttribute(
       "aria-describedby",
-      "Hero--manager-install-hint Hero--manager-install-status",
+      "Faq--uninstall-status",
     );
-
-    await install.click();
-    // Immediate feedback on press (well before the timeout).
-    await expect(status).toHaveText(openingText, { timeout: 500 });
-    await expect(download).not.toHaveAttribute("data-attention", "true");
-    await expect(status).toHaveText(fallbackText, { timeout: 4000 });
-    await expect(download).toHaveAttribute("data-attention", "true");
-    await expect(download).toHaveAttribute("download", /.+/);
-
-    // Repeat click restarts the attempt: opening status, then fallback again.
-    await install.click();
-    await expect(status).toHaveText(openingText, { timeout: 500 });
-    await expect(status).toHaveText(fallbackText, { timeout: 4000 });
-
-    // Nothing is persisted; reload returns to the clean idle state.
-    await page.reload();
-    await expect(page.getByTestId("Hero--manager-install-status")).toHaveText(
-      "",
-    );
-    await expect(
-      page.getByTestId("Hero--manager-download"),
-    ).not.toHaveAttribute("data-attention", "true");
-  });
-
-  test("step 2 fallback handles blur/focus return, keyboard, locale reset and FAQ uninstall", async ({
-    page,
-  }) => {
-    await page.addInitScript(() => {
-      document.addEventListener(
-        "click",
-        (event) => {
-          const target = event.target as Element | null;
-          if (
-            target?.closest?.(
-              'a[data-step="2"], a[data-testid="Faq--uninstall"]',
-            )
-          ) {
-            event.preventDefault();
-          }
-        },
-        true,
-      );
-    });
-    await page.goto("/");
-    const install = page.getByTestId("Hero--manager-install");
-    const status = page.getByTestId("Hero--manager-install-status");
-    const openingText =
-      "Opening the manager… If the browser asks for confirmation, choose “Open”.";
-    const fallbackText =
-      "Nothing opened? Click “Download the manager” (step 1), run the downloaded file once, then click this button again. You can also install from the manager window itself.";
-
-    // Focus left the page (e.g. browser prompt / manager window): the timer
-    // is cancelled, and a quick or long return to the page shows fallback.
-    await install.click();
-    await expect(status).toHaveText(openingText, { timeout: 500 });
-    await page.evaluate(() => window.dispatchEvent(new Event("blur")));
-    await page.waitForTimeout(1800);
-    await expect(status).toHaveText(openingText);
-    await page.evaluate(() => window.dispatchEvent(new Event("focus")));
-    await expect(status).toHaveText(fallbackText);
-
-    // Focus return after a long absence still shows fallback (not idle).
-    await install.click();
-    await expect(status).toHaveText(openingText, { timeout: 500 });
-    await page.evaluate(() => window.dispatchEvent(new Event("blur")));
-    await page.evaluate(() => {
-      const now = Date.now;
-      Date.now = () => now() + 60_000;
-      window.dispatchEvent(new Event("focus"));
-      Date.now = now;
-    });
-    await expect(status).toHaveText(fallbackText);
-
-    // Keyboard activation works the same way; switching locale resets state.
-    await page.getByTestId("LanguageSwitcher--trigger").click();
-    await page.getByTestId("LanguageSwitcher--option-ru").click();
-    await expect(page.locator("html")).toHaveAttribute("lang", "ru");
     await expect(status).toHaveText("");
-    await install.focus();
-    await page.keyboard.press("Enter");
+    await uninstall.click();
     await expect(status).toHaveText(
-      "Открываем менеджер… Если браузер спросит подтверждение, нажмите «Открыть».",
+      "Opening the manager… If the browser asks for confirmation, choose “Open”.",
       { timeout: 500 },
     );
     await expect(status).toHaveText(
-      "Ничего не открылось? Нажмите «Скачать менеджер» (шаг 1), один раз запустите скачанный файл и снова нажмите эту кнопку. Установку можно запустить и в самом окне менеджера.",
+      "Nothing opened? Click “Download the manager” (step 1), run the downloaded file once, then click this button again. You can also install from the manager window itself.",
       { timeout: 4000 },
     );
-    await page.getByTestId("LanguageSwitcher--trigger").click();
-    await page.getByTestId("LanguageSwitcher--option-en").click();
-    await expect(page.locator("html")).toHaveAttribute("lang", "en");
-    await expect(status).toHaveText("");
-
-    // The FAQ uninstall deep link gets the same feedback on a clean machine.
-    await page.getByTestId("Faq--trigger-13").click();
-    const uninstall = page.getByTestId("Faq--uninstall");
-    const uninstallStatus = page.getByTestId("Faq--uninstall-status");
-    await expect(uninstallStatus).toHaveText("");
-    await uninstall.click();
-    await expect(uninstallStatus).toHaveText(openingText, { timeout: 500 });
-    await expect(uninstallStatus).toHaveText(fallbackText, { timeout: 4000 });
-  });
-
-  test("step 2 feedback fits a 320 px screen across locales and RTL", async ({
-    page,
-  }) => {
-    await page.addInitScript(() => {
-      document.addEventListener(
-        "click",
-        (event) => {
-          const target = event.target as Element | null;
-          if (target?.closest?.('a[data-step="2"]')) event.preventDefault();
-        },
-        true,
-      );
-    });
-    await page.setViewportSize({ width: 320, height: 640 });
-    await page.goto("/");
-    const status = page.getByTestId("Hero--manager-install-status");
-    for (const code of ["ru", "de", "he", "ja"] as const) {
-      await page.getByTestId("LanguageSwitcher--trigger").click();
-      await page.getByTestId(`LanguageSwitcher--option-${code}`).click();
-      await expect(page.locator("html")).toHaveAttribute("lang", code);
-      await page.getByTestId("Hero--manager-install").click();
-      await expect(status).not.toHaveText("", { timeout: 500 });
-      await page.waitForTimeout(1700);
-      await expect
-        .poll(
-          () =>
-            page.evaluate(
-              () => document.documentElement.scrollWidth - window.innerWidth,
-            ),
-          { timeout: 4000 },
-        )
-        .toBeLessThanOrEqual(1);
-      const box = await status.boundingBox();
-      expect(box, code).not.toBeNull();
-      if (box) {
-        expect(box.x, code).toBeGreaterThanOrEqual(-1);
-        expect(box.x + box.width, code).toBeLessThanOrEqual(321);
-        expect(box.height, code).toBeGreaterThan(20);
-      }
-    }
   });
 
   test("manager download stays a normal unrestricted link without persisted state", async ({

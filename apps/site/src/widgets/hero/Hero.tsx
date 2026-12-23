@@ -6,7 +6,6 @@ import { SITE_DATA } from "../../shared/config/site";
 import { heroScreenshotForLocale } from "../../shared/config/hero-screenshot";
 import { SCREENSHOT_ALT_KEYS } from "../../shared/config/screenshot-alts";
 import { useSiteI18n } from "../../shared/i18n/i18n";
-import { managerDeepLink } from "../../shared/lib/manager-link";
 import { Badge } from "../../shared/ui/Badge";
 import { Container } from "../../shared/ui/Container";
 import { LinkButton } from "../../shared/ui/LinkButton";
@@ -52,7 +51,6 @@ export function Hero() {
                   <ManagerInstallSteps
                     managerUrl={release.manager.url}
                     managerAsset={release.manager.asset}
-                    installHref={managerDeepLink("install", locale)}
                     downloadLabel={t("Download the manager")}
                     installLabel={t("Install translation")}
                     downloadTestId={`${ROOT}--manager-download`}

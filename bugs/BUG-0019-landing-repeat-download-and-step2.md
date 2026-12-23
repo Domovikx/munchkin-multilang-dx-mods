@@ -106,3 +106,15 @@ the manager.` — установка происходит в самом мене
   строки переведены на 23 локали. Тесты: `vitest` 170/170, site E2E 39/39
   (pending ≤ 500 мс, fallback, blur/focus, keyboard, reload, FAQ, 320 px /
   RTL / локали). Лендинг задеплоен через Pages.
+
+- 2026-12-23 (финальное решение владельца) — deep link на шаге 2 признан
+  неоправданным: первый запуск exe всё равно ручной, а установка обычно
+  одноразовая, поэтому вторая кликабельная кнопка только создаёт ложное
+  ожидание. Шаг 2 снова **статическая карточка-инструкция** «Run the
+  downloaded manager and click “Install translation” in the manager.»;
+  `installHref`, статус/fallback шага 2 и «Opening the manager…» убраны из
+  `ManagerInstallSteps` (Hero/Download), шаг 1 остался безлимитной ссылкой.
+  Deep link сохранён только у FAQ «Remove mod via manager» (`uninstall`) —
+  там менеджер уже установлен/запущен, а fallback помогает, если exe
+  переместили/удалили. Тесты: `vitest` 170/170, site E2E 37/37. Лендинг
+  передеплоен.
