@@ -7,6 +7,7 @@ import { styles } from "./ManagerInstallSteps.styles";
 export interface ManagerInstallStepsProps {
   readonly managerUrl: string;
   readonly managerAsset: string;
+  readonly installHref: string;
   readonly downloadLabel: string;
   readonly installLabel: string;
   readonly downloadTestId: string;
@@ -16,14 +17,13 @@ export interface ManagerInstallStepsProps {
 
 /**
  * Two-step manager flow: step 1 is a plain, unlimited download link; step 2
- * is an instruction (the browser cannot run the downloaded .exe, install
- * happens inside the manager). No client-side "already downloaded" state is
- * kept: a web page cannot see the Downloads folder, so pretending to know
- * whether the file still exists only created false states.
+ * is the custom-protocol deep link that opens the downloaded manager (after
+ * it has been launched once to register the protocol) and starts install.
  */
 export function ManagerInstallSteps({
   managerUrl,
   managerAsset,
+  installHref,
   downloadLabel,
   installLabel,
   downloadTestId,
@@ -60,10 +60,16 @@ export function ManagerInstallSteps({
       <span aria-hidden="true" {...stylex.props(styles.connector)}>
         <Icon name="arrow-down" size={16} />
       </span>
-      <div
+      <a
+        href={installHref}
         data-testid={installTestId}
         data-step="2"
-        {...stylex.props(styles.instruction)}
+        {...stylex.props(
+          styles.action,
+          styles.secondary,
+          focusRing.ring,
+          reducedMotion.safe,
+        )}
       >
         <span
           aria-hidden="true"
@@ -71,18 +77,16 @@ export function ManagerInstallSteps({
         >
           2
         </span>
-        <span {...stylex.props(styles.instructionBody)}>
-          <span {...stylex.props(styles.instructionLabel)}>{installLabel}</span>
-          <span
-            data-testid={`${installTestId}-hint`}
-            {...stylex.props(styles.instructionHint)}
-          >
-            {t(
-              "Run the downloaded manager and click “Install translation” in the manager.",
-            )}
-          </span>
+        <span {...stylex.props(styles.label)}>{installLabel}</span>
+        <span aria-hidden="true" {...stylex.props(styles.trailingIcon)}>
+          <Icon name="external" size={18} />
         </span>
-      </div>
+      </a>
+      <p data-testid={`${installTestId}-hint`} {...stylex.props(styles.hint)}>
+        {t(
+          "Run the downloaded manager once — after that this button opens it and starts the install.",
+        )}
+      </p>
     </div>
   );
 }

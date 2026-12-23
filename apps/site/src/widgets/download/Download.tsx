@@ -1,6 +1,7 @@
 import * as stylex from "@stylexjs/stylex";
 import { useSiteI18n } from "../../shared/i18n/i18n";
 import { formatDate, formatFileSize } from "../../shared/lib/format";
+import { managerDeepLink } from "../../shared/lib/manager-link";
 import { Badge } from "../../shared/ui/Badge";
 import { Container } from "../../shared/ui/Container";
 import { Icon } from "../../shared/ui/icons";
@@ -89,6 +90,7 @@ export function Download() {
                   <ManagerInstallSteps
                     managerUrl={release.manager.url}
                     managerAsset={release.manager.asset}
+                    installHref={managerDeepLink("install", locale)}
                     downloadLabel={t("Download the manager")}
                     installLabel={t("Install translation")}
                     downloadTestId={`${ROOT}--manager-link`}

@@ -80,3 +80,13 @@ the manager.` — установка происходит в самом мене
   шаг 2 — неинтерактивная инструкция; `manager-download.ts`, `Download again`
   и ключи статуса удалены, старый localStorage-ключ игнорируется. Это KISS:
   никакого вранья и ограничений пользователя.
+- 2026-12-23 — по запросу владельца шаг 2 снова `munchkin-multilang://install`
+  (с `?lang=<locale>` для не-английского сайта), но теперь с подсказкой
+  «Run the downloaded manager once — after that this button opens it and starts
+  the install» и в обеих карточках (Hero и Download): после первого запуска
+  менеджер регистрирует протокол в `HKCUSoftwareClassesmunchkin-multilang`,
+  и кнопка открывает последний запущенный exe. Шаг 1 остался безлимитной
+  обычной ссылкой без состояния. `ManagerInstallSteps` принимает `installHref`,
+  подсказка переведена на 23 локали, статическая карточка-инструкция удалена.
+  Тесты: `vitest` 165/165, site E2E 36/36 (href шага 2 + отсутствие download),
+  typecheck/lint/prettier — OK.

@@ -32,7 +32,7 @@ const MANUAL_CTA = "Manual install";
 const GUIDE_TITLE = "How to install manually";
 const REMOVE_CTA = "Remove mod via manager";
 const STEP2_HINT =
-  "Run the downloaded manager and click “Install translation” in the manager.";
+  "Run the downloaded manager once — after that this button opens it and starts the install.";
 const DOWNLOAD_LEAD =
   "Two ways to install: the Windows manager in two steps — download it once, then install the translation — or manually from the archive. All files are on GitHub Releases.";
 const STEPS_LABEL = "Steps to install";
@@ -139,6 +139,10 @@ test.describe("23 UI locales", () => {
       await expect(page.getByTestId("Hero--manager-install")).not.toContainText(
         `2. ${expectedInstallCta}`,
       );
+      await expect(page.getByTestId("Hero--manager-install")).toHaveAttribute(
+        "href",
+        managerDeepLink("install", code),
+      );
       await expect(page.getByTestId("Hero--manager-install-hint")).toHaveText(
         expectedHint,
       );
@@ -169,6 +173,9 @@ test.describe("23 UI locales", () => {
       await expect(
         page.getByTestId("Download--manager-install"),
       ).not.toContainText(`2. ${expectedInstallCta}`);
+      await expect(
+        page.getByTestId("Download--manager-install"),
+      ).toHaveAttribute("href", managerDeepLink("install", code));
       await expect(page.getByTestId("Download--manager-uninstall")).toHaveCount(
         0,
       );

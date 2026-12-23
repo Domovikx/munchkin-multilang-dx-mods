@@ -248,23 +248,25 @@ test.describe("landing shell", () => {
     expect(flowOrder.heroStartAligned).toBe(true);
     expect(flowOrder.cardTopOrder).toBe(true);
     expect(flowOrder.cardStartAligned).toBe(true);
-    expect(
-      await page.getByTestId("Hero--manager-install").getAttribute("href"),
-    ).toBeNull();
+    await expect(page.getByTestId("Hero--manager-install")).toHaveAttribute(
+      "href",
+      "munchkin-multilang://install",
+    );
     await expect(page.getByTestId("Hero--manager-install-hint")).toContainText(
-      "Run the downloaded manager and click “Install translation” in the manager.",
+      "Run the downloaded manager once — after that this button opens it and starts the install.",
     );
     await expect(page.getByTestId("Hero--manual-install")).toHaveAttribute(
       "href",
       "#download",
     );
-    expect(
-      await page.getByTestId("Download--manager-install").getAttribute("href"),
-    ).toBeNull();
+    await expect(page.getByTestId("Download--manager-install")).toHaveAttribute(
+      "href",
+      "munchkin-multilang://install",
+    );
     await expect(
       page.getByTestId("Download--manager-install-hint"),
     ).toContainText(
-      "Run the downloaded manager and click “Install translation” in the manager.",
+      "Run the downloaded manager once — after that this button opens it and starts the install.",
     );
     await expect(page.getByTestId("Download--manager-uninstall")).toHaveCount(
       0,
@@ -312,7 +314,7 @@ test.describe("landing shell", () => {
     await expect(page.getByTestId("Download--coming-soon")).toHaveCount(0);
   });
 
-  test("Hero and Download offer explicit manager download and static step 2 instruction", async ({
+  test("Hero and Download offer explicit manager download and deep-link step 2 instruction", async ({
     page,
   }) => {
     const release = manifestFixture();
@@ -342,26 +344,31 @@ test.describe("landing shell", () => {
     await expect(page.getByTestId("Hero--manager-download-status")).toHaveCount(
       0,
     );
-    expect(
-      await page.getByTestId("Hero--manager-install").getAttribute("href"),
-    ).toBeNull();
-    expect(
-      await page.getByTestId("Download--manager-install").getAttribute("href"),
-    ).toBeNull();
+    await expect(page.getByTestId("Hero--manager-install")).toHaveAttribute(
+      "href",
+      "munchkin-multilang://install",
+    );
+    await expect(page.getByTestId("Download--manager-install")).toHaveAttribute(
+      "href",
+      "munchkin-multilang://install",
+    );
     const step2Hint =
-      "Run the downloaded manager and click “Install translation” in the manager.";
+      "Run the downloaded manager once — after that this button opens it and starts the install.";
     await expect(page.getByTestId("Hero--manager-install-hint")).toHaveText(
       step2Hint,
     );
     await expect(page.getByTestId("Download--manager-install-hint")).toHaveText(
       step2Hint,
     );
+    await expect(page.getByTestId("Hero--manager-install")).not.toHaveAttribute(
+      "download",
+      /.+/,
+    );
+    await expect(
+      page.getByTestId("Download--manager-install"),
+    ).not.toHaveAttribute("download", /.+/);
     const downloads: unknown[] = [];
     page.on("download", (download) => downloads.push(download));
-    await page.getByTestId("Hero--manager-install").click();
-    await page.getByTestId("Download--manager-install").click();
-    await page.waitForTimeout(300);
-    expect(downloads).toHaveLength(0);
     const downloadPromise = page.waitForEvent("download", { timeout: 6000 });
     await page.getByTestId("Hero--manager-download").click();
     const download = await downloadPromise;
