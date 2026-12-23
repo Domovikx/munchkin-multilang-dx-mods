@@ -1,6 +1,6 @@
 {
   "name": "munchkin-multilang-dx-mods",
-  "version": "2026.12.21-t0846",
+  "version": "2026.12.23-t0512",
   "private": true,
   "type": "module",
   "description": "Munchkin Multilang — fan translation tooling, manager and runtime for Munchkin Digital",
